@@ -11,11 +11,13 @@ import { displayName } from "@/lib/social/names";
 import { getSupabase } from "@/lib/supabase/client";
 import { useAuth } from "@/stores/auth";
 import { useSocial } from "@/stores/social";
+import { FirstTip } from "@/components/tutorial/FirstTip";
 
 export default function LeaguePage() {
   return (
     <Hydrated>
       <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-4 px-4 py-6">
+        <FirstTip id="league" />
         <header className="flex items-center gap-3">
           <PopButton href="/" color="white" className="px-3 py-2">
             ←

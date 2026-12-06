@@ -11,6 +11,7 @@ export function Hud({
   combo,
   fever,
   onExit,
+  highlight,
 }: {
   timeLeftMs: number;
   totalMs: number;
@@ -18,6 +19,8 @@ export function Hud({
   combo: number;
   fever: boolean;
   onExit: () => void;
+  /** チュートリアルで光らせる場所 */
+  highlight?: "timer" | "combo";
 }) {
   const ratio = Math.max(0, timeLeftMs / totalMs);
   const seconds = Math.ceil(timeLeftMs / 1000);
@@ -26,7 +29,7 @@ export function Hud({
 
   return (
     <div className="flex flex-col gap-2 px-4 pt-3">
-      <div className="flex items-center gap-3">
+      <div className={`flex items-center gap-3 ${highlight === "timer" ? GLOW : ""}`} data-testid={highlight === "timer" ? "hud-glow" : undefined}>
         <button
           type="button"
           onClick={onExit}
@@ -53,35 +56,42 @@ export function Hud({
         </motion.span>
       </div>
 
-      <div className="flex items-end justify-between">
-        <div className="flex flex-col">
-          <span className="text-xs font-black text-white/80">SCORE</span>
-          <motion.span
-            key={score}
-            data-testid="score"
-            initial={{ scale: 1.3 }}
-            animate={{ scale: 1 }}
-            className="origin-left text-3xl font-black tabular-nums text-white text-stroke"
-          >
-            {score.toLocaleString()}
-          </motion.span>
+      <div
+        className={`flex flex-col gap-2 ${highlight === "combo" ? GLOW : ""}`}
+        data-testid={highlight === "combo" ? "hud-glow" : undefined}
+      >
+        <div className="flex items-end justify-between">
+          <div className="flex flex-col">
+            <span className="text-xs font-black text-white/80">SCORE</span>
+            <motion.span
+              key={score}
+              data-testid="score"
+              initial={{ scale: 1.3 }}
+              animate={{ scale: 1 }}
+              className="origin-left text-3xl font-black tabular-nums text-white text-stroke"
+            >
+              {score.toLocaleString()}
+            </motion.span>
+          </div>
+          <ComboMeter combo={combo} fever={fever} />
         </div>
-        <ComboMeter combo={combo} fever={fever} />
-      </div>
 
-      <div className="flex items-center gap-2">
-        <span className={`text-xs font-black ${fever ? "rainbow-text" : "text-white/80"}`}>FEVER</span>
-        <div className="pop-border h-3 flex-1 overflow-hidden rounded-full bg-white/50">
-          <motion.div
-            className={`h-full ${fever ? "rainbow-bg" : "bg-gradient-to-r from-yellow-300 to-pink-400"}`}
-            animate={{ width: `${gauge * 100}%` }}
-            transition={{ type: "spring", stiffness: 300, damping: 25 }}
-          />
+        <div className="flex items-center gap-2">
+          <span className={`text-xs font-black ${fever ? "rainbow-text" : "text-white/80"}`}>FEVER</span>
+          <div className="pop-border h-3 flex-1 overflow-hidden rounded-full bg-white/50">
+            <motion.div
+              className={`h-full ${fever ? "rainbow-bg" : "bg-gradient-to-r from-yellow-300 to-pink-400"}`}
+              animate={{ width: `${gauge * 100}%` }}
+              transition={{ type: "spring", stiffness: 300, damping: 25 }}
+            />
+          </div>
         </div>
       </div>
     </div>
   );
 }
+
+const GLOW = "rounded-xl outline outline-4 outline-offset-4 outline-yellow-300 animate-pulse";
 
 function ComboMeter({ combo, fever }: { combo: number; fever: boolean }) {
   return (

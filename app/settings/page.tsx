@@ -5,6 +5,8 @@ import { PushCard } from "@/components/news/PushCard";
 import type { EffectIntensity, QuestionMode } from "@/lib/types";
 import { useProgress } from "@/stores/progress";
 import { useSettings, type Settings } from "@/stores/settings";
+import { useTutorial } from "@/stores/tutorial";
+import { useRouter } from "next/navigation";
 
 export default function SettingsPage() {
   return (
@@ -28,6 +30,7 @@ const MODES: { value: QuestionMode; label: string; note?: string }[] = [
 ];
 
 function SettingsView() {
+  const router = useRouter();
   const settings = useSettings();
   const { update } = settings;
 
@@ -104,6 +107,22 @@ function SettingsView() {
       </Panel>
 
       <PushCard />
+
+      <Panel className="flex flex-col gap-2">
+        <h2 className="font-black">チュートリアル</h2>
+        <p className="text-xs text-slate-500">遊び方の練習と、各画面の説明をもう一度見られます。</p>
+        <PopButton
+          color="yellow"
+          className="py-3"
+          testId="replay-tutorial"
+          onClick={() => {
+            useTutorial.getState().reset();
+            router.push("/tutorial");
+          }}
+        >
+          🐥 チュートリアルをもう一度
+        </PopButton>
+      </Panel>
 
       <Panel>
         <button type="button" onClick={reset} className="font-black text-pink-600">

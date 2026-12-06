@@ -16,6 +16,7 @@ import { feverConfetti, useEffectLevel } from "@/lib/fx/effects";
 import { getSkin } from "@/lib/skins";
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
+import { FirstTip } from "@/components/tutorial/FirstTip";
 
 export default function EventProgressPage() {
   return (
@@ -71,6 +72,7 @@ function Progress() {
       onClick={() => setSkip(true)}
       data-testid="event-progress"
     >
+      <FirstTip id="event-progress" delay={2500} />
       <motion.div
         className="flex flex-col items-center"
         initial={{ scale: 0.5, opacity: 0 }}

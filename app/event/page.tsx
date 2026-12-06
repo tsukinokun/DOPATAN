@@ -9,6 +9,7 @@ import { skinCopies } from "@/lib/economy/ledger";
 import { presentEventId } from "@/lib/presents/presents";
 import { timeLeftLabel } from "@/lib/events/week";
 import { getSkin } from "@/lib/skins";
+import { FirstTip } from "@/components/tutorial/FirstTip";
 
 export default function EventPage() {
   return (
@@ -27,6 +28,7 @@ function Event() {
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-4 px-4 py-6">
+      <FirstTip id="event" />
       <header className="flex items-center gap-3">
         <PopButton href="/" color="white" className="px-3 py-2">
           ←

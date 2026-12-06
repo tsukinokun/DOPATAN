@@ -17,6 +17,7 @@ import { Hydrated, Panel, PopButton } from "@/components/ui";
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
 import { useProgress, type SessionResult } from "@/stores/progress";
+import { FirstTip } from "@/components/tutorial/FirstTip";
 
 export default function ResultPage() {
   return (
@@ -52,6 +53,7 @@ function ResultView({ result }: { result: SessionResult }) {
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-4 px-4 py-6">
+      <FirstTip id="result" delay={3500} />
       <motion.h1
         initial={{ scale: 2, rotate: -10, opacity: 0 }}
         animate={{ scale: 1, rotate: -3, opacity: 1 }}

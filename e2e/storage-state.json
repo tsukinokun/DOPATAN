@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:3100",
+      "localStorage": [
+        {
+          "name": "dopatan-tutorial",
+          "value": "{\"state\":{\"practiceDone\":true,\"seenTips\":[\"result\",\"event-progress\",\"gacha\",\"collection\",\"event\",\"presents\",\"league\",\"friends\",\"news\"]},\"version\":0}"
+        }
+      ]
+    }
+  ]
+}

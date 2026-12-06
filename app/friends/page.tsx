@@ -12,6 +12,7 @@ import { getSupabase } from "@/lib/supabase/client";
 import { useAuth } from "@/stores/auth";
 import { useSettings } from "@/stores/settings";
 import { useSocial } from "@/stores/social";
+import { FirstTip } from "@/components/tutorial/FirstTip";
 
 type Tab = "ranking" | "requests" | "add";
 
@@ -19,6 +20,7 @@ export default function FriendsPage() {
   return (
     <Hydrated>
       <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-4 px-4 py-6">
+        <FirstTip id="friends" />
         <header className="flex items-center gap-3">
           <PopButton href="/" color="white" className="px-3 py-2">
             ←
