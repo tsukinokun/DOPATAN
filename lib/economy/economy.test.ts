@@ -17,7 +17,9 @@ import { GACHAS, rollGacha, skinRates } from "./gacha";
 import { balance, mergeLedgers, ownedSkins, skinCopies, type Ledger } from "./ledger";
 import { applyPercent, equippedPerks, NO_PERKS } from "./perks";
 import {
+  ACHIEVEMENT_GROUPS,
   ACHIEVEMENTS,
+  ledgerAchievementStats,
   currentStreak,
   dateKey,
   EMPTY_DAILY,
@@ -178,6 +180,50 @@ describe("rewards", () => {
 
     const ledger = Object.fromEntries(first.map((e) => [e.id, e]));
     expect(pendingRewards({ ...args, ledger })).toEqual([]);
+  });
+
+  it("counts achievement stats from the ledger", () => {
+    const stats = { score: 1000, correct: 25, wrong: 0, maxCombo: 25, fevers: 2, newWords: 0 };
+    const ledger: Ledger = {
+      "session:a": { id: "session:a", at: 0, label: "", stats },
+      "session:b": { id: "session:b", at: 1, label: "", stats: { ...stats, correct: 40, wrong: 1, fevers: 3, score: 5000 } },
+      "gacha:x": { id: "gacha:x", at: 2, label: "", coins: -100 },
+      "gacha:x:0": { id: "gacha:x:0", at: 2, label: "", skin: "bg-mint" },
+      "gacha:x:1": { id: "gacha:x:1", at: 2, label: "", skin: "bg-mint" },
+      "present:event:2026-W49:b5down": { id: "present:event:2026-W49:b5down", at: 3, label: "", skin: "ev-boss" },
+      "present:code:hello": { id: "present:code:hello", at: 4, label: "", gems: 100 },
+    };
+    expect(ledgerAchievementStats(ledger)).toEqual({
+      totalCorrect: 65,
+      totalScore: 6000,
+      perfectBest: 25,
+      feverBest: 3,
+      gachaPulls: 2,
+      eventsCleared: 1,
+      presents: 2,
+    });
+  });
+
+  it("grants the new achievements from the extra numbers", () => {
+    const ids = pendingRewards({
+      ledger: {},
+      today: "2026-12-07",
+      daily: EMPTY_DAILY,
+      achievement: { sessions: 0, bestCombo: 0, bestScore: 0, mastered: 0, bestStreak: 0, fevers: 0, level: 10, gachaPulls: 1, learned: 50 },
+      masteredWords: [],
+      now: 0,
+    }).map((e) => e.id);
+    expect(ids).toEqual(expect.arrayContaining(["ach:level5", "ach:level10", "ach:gacha1", "ach:learn50"]));
+    expect(ids).not.toContain("ach:level20");
+  });
+
+  it("every achievement has a group, a target and gems", () => {
+    for (const a of ACHIEVEMENTS) {
+      expect(a.target, a.id).toBeGreaterThan(0);
+      expect(a.gems, a.id).toBeGreaterThan(0);
+      expect(ACHIEVEMENT_GROUPS[a.group], a.id).toBeDefined();
+    }
+    expect(ACHIEVEMENTS.length).toBeGreaterThanOrEqual(50);
   });
 
   it("has unique achievement ids", () => {
