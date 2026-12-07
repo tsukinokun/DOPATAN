@@ -11,7 +11,9 @@ import { levelFromXp } from "@/lib/economy/rewards";
 import { pointsFor } from "@/lib/score";
 import { skinCopies, totalXp } from "@/lib/economy/ledger";
 import { SessionEngine, type Question } from "@/lib/session";
+import { MIN_WEAK, weakProgress, weakWords } from "@/lib/weak";
 import { filterScope, getWords } from "@/lib/words";
+import { usePlayMode } from "@/stores/playMode";
 import { useProgress, type AnswerLog } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
 import { useSocial } from "@/stores/social";
@@ -42,16 +44,24 @@ export function PlayScreen() {
   const recordAnswer = useProgress((s) => s.recordAnswer);
   const finishSession = useProgress((s) => s.finishSession);
 
-  const [engine] = useState(() => {
+  // 苦手復習は、出題範囲に関係なく苦手な単語だけを「今すぐ復習」として出す(4語未満なら普通のプレイ)
+  const [{ engine, weakMode }] = useState(() => {
+    const mode = usePlayMode.getState().next;
+    usePlayMode.getState().set("normal");
     const settings = useSettings.getState();
-    return new SessionEngine({
+    const progress = useProgress.getState().progress;
+    const scope = filterScope(getWords(), settings.bands, settings.themes);
+    const weak = mode === "weak" ? weakWords(getWords(), progress) : [];
+    const useWeak = weak.length >= MIN_WEAK;
+    const engine = new SessionEngine({
       allWords: getWords(),
-      scope: filterScope(getWords(), settings.bands, settings.themes),
-      progress: useProgress.getState().progress,
+      scope: useWeak ? weak : scope,
+      progress: useWeak ? weakProgress(weak, progress) : progress,
       modes: settings.modes,
       now: Date.now(),
       rng: Math.random,
     });
+    return { engine, weakMode: useWeak };
   });
 
   // スキン効果はプレイ開始時のものを最後まで使う
@@ -301,6 +311,11 @@ export function PlayScreen() {
     >
       <FeverOverlay active={fever} intense={level === "max"} />
       <div className="relative z-10 mx-auto flex w-full max-w-2xl flex-1 flex-col">
+        {weakMode && (
+          <span className="mx-auto mt-2 rounded-full border-2 border-slate-900 bg-orange-400 px-3 text-xs font-black text-white" data-testid="weak-mode">
+            🔥 苦手復習
+          </span>
+        )}
         <Hud
           timeLeftMs={timeLeft}
           totalMs={SESSION_MS}
