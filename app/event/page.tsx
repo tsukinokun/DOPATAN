@@ -46,9 +46,9 @@ function Event() {
       </div>
 
       <Panel className="flex flex-col gap-2">
-        <div className="flex items-baseline justify-between">
-          <h2 className="font-black">報酬</h2>
-          <PopButton href="/presents" color="white" className="px-3 py-1 text-sm">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="shrink-0 font-black">報酬</h2>
+          <PopButton href="/presents" color="white" className="whitespace-nowrap px-3 py-1 text-sm">
             🎁 プレゼントボックスへ
           </PopButton>
         </div>
