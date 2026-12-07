@@ -29,11 +29,16 @@ export function EventBanner() {
           {rules.emoji}
         </motion.span>
         <div className="flex min-w-0 flex-1 flex-col">
-          <span className="text-xs font-black text-white text-stroke">今週のイベント</span>
-          <span className="text-2xl font-black text-white text-stroke-lg">{rules.name}</span>
+          {/* せまい画面でもイベント名が折り返さないよう、残り時間は上の小さい行にまとめる */}
+          <span className="flex items-center gap-1.5 text-xs font-black text-white text-stroke">
+            今週のイベント
+            <span className="pop-border rounded-full bg-white px-2 py-0.5 text-[11px] text-slate-900 [text-shadow:none]">
+              ⏰ {timeLeftLabel(ev.end, now)}
+            </span>
+          </span>
+          <span className="whitespace-nowrap text-2xl font-black text-white text-stroke-lg">{rules.name}</span>
           <span className="truncate text-xs font-black text-slate-900">{rules.tagline}</span>
         </div>
-        <span className="pop-border shrink-0 rounded-full bg-white px-2 py-0.5 text-xs font-black">⏰ {timeLeftLabel(ev.end, now)}</span>
       </div>
       <AnimatedBar ratio={progress.value / progress.max} className="bg-gradient-to-r from-yellow-300 to-pink-400" />
       <span className="text-right text-sm font-black text-white text-stroke" data-testid="event-banner-progress">

@@ -6,7 +6,7 @@
       "localStorage": [
         {
           "name": "dopatan-tutorial",
-          "value": "{\"state\":{\"practiceDone\":true,\"seenTips\":[\"result\",\"event-progress\",\"gacha\",\"collection\",\"event\",\"presents\",\"league\",\"friends\",\"news\"]},\"version\":0}"
+          "value": "{\"state\":{\"practiceDone\":true,\"seenTips\":[\"result\",\"event-progress\",\"gacha\",\"collection\",\"event\",\"presents\",\"league\",\"friends\",\"news\",\"words\"]},\"version\":0}"
         }
       ]
     }

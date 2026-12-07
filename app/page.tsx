@@ -5,7 +5,8 @@ import Image from "next/image";
 import { useState } from "react";
 import { unlockAudio } from "@/lib/fx/audio";
 import { isDue, isMastered } from "@/lib/srs";
-import { SCORE_BANDS, THEMES, type Theme } from "@/lib/types";
+import { SCORE_BANDS, THEMES, type ScoreBand, type Theme } from "@/lib/types";
+import { MIN_WEAK, weakWords } from "@/lib/weak";
 import { filterScope, getWords } from "@/lib/words";
 import { CurrencyBar } from "@/components/economy/CurrencyBar";
 import { DailyMissions } from "@/components/economy/DailyMissions";
@@ -15,6 +16,7 @@ import { useNewsList } from "@/components/news/useNewsList";
 import { usePendingPresents } from "@/components/presents/usePresents";
 import { LevelBar, SocialNotices } from "@/components/social/common";
 import { Chip, Hydrated, Panel, PopButton } from "@/components/ui";
+import { usePlayMode } from "@/stores/playMode";
 import { useSocial } from "@/stores/social";
 import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
@@ -39,6 +41,7 @@ function Home() {
   const learned = scope.filter((w) => (progress[w.id]?.exposures ?? 0) > 0).length;
   const mastered = scope.filter((w) => isMastered(progress[w.id])).length;
   const due = scope.filter((w) => isDue(progress[w.id], now)).length;
+  const weak = weakWords(getWords(), progress).length;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-5 px-4 py-6">
@@ -63,14 +66,8 @@ function Home() {
       <CurrencyBar now={now} />
       <LevelBar />
 
-      <Panel className="grid grid-cols-3 gap-2 text-center">
-        <Stat label="学習した" value={`${learned}`} unit={`/ ${scope.length}`} />
-        <Stat label="マスター" value={`${mastered}`} unit="語" />
-        <Stat label="復習待ち" value={`${due}`} unit="語" highlight={due > 0} />
-      </Panel>
-
       <motion.div
-        className="flex justify-center py-4"
+        className="flex justify-center pt-2"
         animate={{ scale: [1, 1.06, 1] }}
         transition={{ duration: 1.2, repeat: Infinity, ease: "easeInOut" }}
       >
@@ -85,9 +82,26 @@ function Home() {
         </PopButton>
       </motion.div>
 
-      <p className="-mt-3 text-center text-sm font-black text-white">
+      <p className="-mt-2 text-center text-sm font-black text-white">
         1回90秒・{tapToAnswer ? "スワイプかタップ" : "スワイプ"}で答えよう
       </p>
+
+      {weak >= MIN_WEAK && (
+        <div className="-mt-2 flex justify-center">
+          <PopButton
+            href="/play"
+            onClick={() => {
+              unlockAudio();
+              usePlayMode.getState().set("weak");
+            }}
+            color="pink"
+            className="px-4 py-2 text-sm"
+            testId="home-weak"
+          >
+            🔥 苦手復習({weak}語)
+          </PopButton>
+        </div>
+      )}
 
       <EventBanner />
 
@@ -102,43 +116,69 @@ function Home() {
           🏆 リーグ
         </PopButton>
         <FriendsButton />
+        <PopButton href="/words" color="white" className="col-span-2 whitespace-nowrap px-2 py-3 text-lg sm:text-xl" testId="open-words">
+          📖 単語帳
+        </PopButton>
       </div>
 
       <DailyMissions now={now} />
 
       <Panel className="flex flex-col gap-3">
-        <h2 className="font-black">出題範囲</h2>
-        <div className="flex flex-wrap gap-2">
-          <Chip active={bands.length === 0} onClick={() => update({ bands: [] })}>
-            全スコア
-          </Chip>
-          {SCORE_BANDS.map((b) => (
-            <Chip key={b} active={bands.includes(b)} onClick={() => update({ bands: toggle(bands, b) })}>
-              {b}点
-            </Chip>
-          ))}
+        <div className="grid grid-cols-3 gap-2 text-center">
+          <Stat label="学習した" value={`${learned}`} unit={`/ ${scope.length}`} />
+          <Stat label="マスター" value={`${mastered}`} unit="語" />
+          <Stat label="復習待ち" value={`${due}`} unit="語" highlight={due > 0} />
         </div>
-        <div className="flex flex-wrap gap-2">
-          <Chip active={themes.length === 0} onClick={() => update({ themes: [] })}>
-            全テーマ
-          </Chip>
-          {(Object.keys(THEMES) as Theme[]).map((t) => (
-            <Chip key={t} active={themes.includes(t)} onClick={() => update({ themes: toggle(themes, t) })}>
-              {THEMES[t]}
-            </Chip>
-          ))}
+        <div className="grid grid-cols-2 gap-2 border-t-2 border-slate-200 pt-2 text-center">
+          <Stat label="ハイスコア" value={bestScore.toLocaleString()} />
+          <Stat label="最大コンボ" value={`${bestCombo}`} />
         </div>
       </Panel>
 
-      <Panel className="flex justify-around text-center">
-        <Stat label="ハイスコア" value={bestScore.toLocaleString()} />
-        <Stat label="最大コンボ" value={`${bestCombo}`} />
+      <Panel>
+        <details data-testid="scope">
+          <summary className="flex cursor-pointer items-center justify-between gap-2 font-black">
+            <span>出題範囲</span>
+            <span className="truncate text-sm text-slate-500" data-testid="scope-summary">
+              {scopeSummary(bands, themes)} ▼
+            </span>
+          </summary>
+          <div className="mt-3 flex flex-col gap-3">
+            <div className="flex flex-wrap gap-2">
+              <Chip active={bands.length === 0} onClick={() => update({ bands: [] })}>
+                全スコア
+              </Chip>
+              {SCORE_BANDS.map((b) => (
+                <Chip key={b} active={bands.includes(b)} onClick={() => update({ bands: toggle(bands, b) })}>
+                  {b}点
+                </Chip>
+              ))}
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <Chip active={themes.length === 0} onClick={() => update({ themes: [] })}>
+                全テーマ
+              </Chip>
+              {(Object.keys(THEMES) as Theme[]).map((t) => (
+                <Chip key={t} active={themes.includes(t)} onClick={() => update({ themes: toggle(themes, t) })}>
+                  {THEMES[t]}
+                </Chip>
+              ))}
+            </div>
+          </div>
+        </details>
       </Panel>
 
       <LoginBonus />
       <SocialNotices />
     </main>
   );
+}
+
+/** 出題範囲の1行の要約(例:「600・730点 / 全テーマ」) */
+function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[]): string {
+  const b = bands.length === 0 ? "全スコア" : `${[...bands].sort().join("・")}点`;
+  const t = themes.length === 0 ? "全テーマ" : themes.length <= 2 ? themes.map((x) => THEMES[x]).join("・") : `${themes.length}テーマ`;
+  return `${b} / ${t}`;
 }
 
 function Stat({

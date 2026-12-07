@@ -37,6 +37,7 @@ test("the home banner opens this week's event", async ({ page }) => {
   await expect(page).toHaveURL(/\/event$/);
   await expect(page.getByTestId("event-title")).toBeVisible();
   await expect(page.getByTestId("event-milestones").locator("li")).not.toHaveCount(0);
+  await expect(page.getByTestId("event-next-goal")).toContainText("次の目標");
 });
 
 test("finishing the event sends its rewards to the present box", async ({ page }) => {
@@ -44,6 +45,9 @@ test("finishing the event sends its rewards to the present box", async ({ page }
   await page.goto("/event");
   // 30回の調子のいいプレイなら、どのイベントでも完走している
   await expect(page.getByTestId("event-milestones")).not.toContainText("⬜");
+  await expect(page.getByTestId("event-next-goal")).toContainText("完走おめでとう");
+  // 達成済みはたたんで出す
+  await expect(page.getByTestId("event-done")).toContainText("達成済み");
   await page.goto("/");
   const badge = Number(await page.getByTestId("presents-badge").textContent());
   expect(badge).toBeGreaterThan(5);

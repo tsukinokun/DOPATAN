@@ -9,6 +9,7 @@ import { skinCopies } from "@/lib/economy/ledger";
 import { presentEventId } from "@/lib/presents/presents";
 import { timeLeftLabel } from "@/lib/events/week";
 import { getSkin } from "@/lib/skins";
+import type { Milestone } from "@/lib/events/types";
 import { FirstTip } from "@/components/tutorial/FirstTip";
 
 export default function EventPage() {
@@ -23,6 +24,14 @@ function Event() {
   const { now, ev, result, rules, ledger } = useCurrentEvent();
   const reached = new Set(result.run.reached);
   const milestones = rules.milestones(ev.week);
+  const upcoming = milestones.filter((m) => !reached.has(m.id));
+  const done = milestones.filter((m) => reached.has(m.id));
+  const next = upcoming[0];
+  const progress = (rules.progress as (s: unknown, w: string) => { value: number; max: number; text: string })(
+    result.run.state,
+    ev.week,
+  );
+  const received = (m: Milestone) => Boolean(ledger[presentEventId({ source: "event", id: `${ev.week}:${m.id}` })]);
   const skin = getSkin(rules.limitedSkin)!;
   const copies = skinCopies(ledger).get(skin.id);
 
@@ -45,6 +54,8 @@ function Event() {
         <EventBoard result={result} week={ev.week} />
       </div>
 
+      <NextGoal goal={next} progressText={progress.text} />
+
       <Panel className="flex flex-col gap-2">
         <div className="flex items-center justify-between gap-2">
           <h2 className="shrink-0 font-black">報酬</h2>
@@ -54,28 +65,23 @@ function Event() {
         </div>
         <p className="text-xs text-slate-500">報酬はプレゼントボックスに届きます(イベント終了から7日以内に受け取ってね)。</p>
         <ul className="flex flex-col gap-1.5" data-testid="event-milestones">
-          {milestones.map((m) => {
-            const got = reached.has(m.id);
-            const received = Boolean(ledger[presentEventId({ source: "event", id: `${ev.week}:${m.id}` })]);
-            return (
-              <li
-                key={m.id}
-                className={`flex flex-col gap-1 rounded-xl border-2 border-slate-900 px-2 py-1.5 ${
-                  m.final ? "bg-gradient-to-r from-yellow-100 to-pink-100" : got ? "bg-emerald-50" : "bg-white"
-                }`}
-              >
-                <div className="flex items-center justify-between gap-2 text-sm font-black">
-                  <span>
-                    {got ? "✅" : m.final ? "🏆" : "⬜"} {m.label}
-                  </span>
-                  <span className={`shrink-0 text-[11px] ${received ? "text-slate-400" : got ? "text-pink-600" : "text-slate-400"}`}>
-                    {received ? "受け取り済み" : got ? "届いています!" : ""}
-                  </span>
-                </div>
-                <RewardChips {...m.reward} small />
-              </li>
-            );
-          })}
+          {upcoming.map((m) => (
+            <MilestoneRow key={m.id} m={m} got={false} received={false} />
+          ))}
+          {done.length > 0 && (
+            <li>
+              <details data-testid="event-done">
+                <summary className="cursor-pointer rounded-xl bg-emerald-100 px-2 py-1.5 text-sm font-black">
+                  ✅ 達成済み {done.length}件 ▼
+                </summary>
+                <ul className="mt-1.5 flex flex-col gap-1.5">
+                  {done.map((m) => (
+                    <MilestoneRow key={m.id} m={m} got received={received(m)} />
+                  ))}
+                </ul>
+              </details>
+            </li>
+          )}
         </ul>
       </Panel>
 
@@ -103,5 +109,48 @@ function Event() {
         </details>
       </Panel>
     </main>
+  );
+}
+
+/** 次にねらう報酬を大きく出す。全部とったら完走の表示 */
+function NextGoal({ goal, progressText }: { goal: Milestone | undefined; progressText: string }) {
+  return (
+    <Panel className="flex flex-col gap-2 bg-gradient-to-r from-yellow-100 to-pink-100" testId="event-next-goal">
+      {goal ? (
+        <>
+          <div className="flex items-baseline justify-between gap-2">
+            <span className="text-xs font-black text-pink-600">🎯 次の目標</span>
+            <span className="text-xs font-black text-slate-500">いま {progressText}</span>
+          </div>
+          <span className="text-xl font-black leading-snug">
+            {goal.final ? "🏆 " : ""}
+            {goal.label}
+          </span>
+          <RewardChips {...goal.reward} small />
+        </>
+      ) : (
+        <span className="rainbow-text text-center text-2xl font-black">🏆 完走おめでとう!</span>
+      )}
+    </Panel>
+  );
+}
+
+function MilestoneRow({ m, got, received }: { m: Milestone; got: boolean; received: boolean }) {
+  return (
+    <li
+      className={`flex flex-col gap-1 rounded-xl border-2 border-slate-900 px-2 py-1.5 ${
+        m.final ? "bg-gradient-to-r from-yellow-100 to-pink-100" : got ? "bg-emerald-50" : "bg-white"
+      }`}
+    >
+      <div className="flex items-center justify-between gap-2 text-sm font-black">
+        <span>
+          {got ? "✅" : m.final ? "🏆" : "⬜"} {m.label}
+        </span>
+        <span className={`shrink-0 text-[11px] ${received ? "text-slate-400" : got ? "text-pink-600" : "text-slate-400"}`}>
+          {received ? "受け取り済み" : got ? "届いています!" : ""}
+        </span>
+      </div>
+      <RewardChips {...m.reward} small />
+    </li>
   );
 }
