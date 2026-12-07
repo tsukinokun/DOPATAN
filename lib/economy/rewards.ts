@@ -186,6 +186,38 @@ export type AchievementContext = {
   mastered: number;
   bestStreak: number;
   fevers: number;
+  /** ここから下は、なくても動く(古いテストや呼び出し用に 0 扱い) */
+  level?: number;
+  /** 一度でも出題された単語の数 */
+  learned?: number;
+  totalCorrect?: number;
+  totalScore?: number;
+  /** ノーミスのプレイで一番多く正解した数 */
+  perfectBest?: number;
+  /** 1回のプレイで一番多くフィーバーした数 */
+  feverBest?: number;
+  /** 初期スキンを除いた、持っているスキンの種類 */
+  skins?: number;
+  /** Lv.MAX のスキンの数 */
+  maxedSkins?: number;
+  gachaPulls?: number;
+  /** 完走したイベントの数(限定スキンを受け取った回数) */
+  eventsCleared?: number;
+  presents?: number;
+  loginDays?: number;
+};
+
+export type AchievementGroup = "play" | "score" | "combo" | "words" | "level" | "login" | "collect" | "event";
+
+export const ACHIEVEMENT_GROUPS: Record<AchievementGroup, string> = {
+  play: "🎮 プレイ",
+  score: "💯 スコア・正解",
+  combo: "🔥 コンボ・フィーバー",
+  words: "📖 単語",
+  level: "⭐ レベル",
+  login: "📅 ログイン",
+  collect: "🎰 ガチャ・スキン",
+  event: "🎉 イベント・プレゼント",
 };
 
 export type AchievementDef = {
@@ -194,25 +226,111 @@ export type AchievementDef = {
   description: string;
   gems: number;
   target: number;
+  group: AchievementGroup;
   value: (c: AchievementContext) => number;
 };
 
+type Def = Omit<AchievementDef, "group">;
+const group = (g: AchievementGroup, defs: Def[]): AchievementDef[] => defs.map((d) => ({ ...d, group: g }));
+
+/** ID は台帳に残るので、一度出した ID は変えない(並びと文言は変えてよい) */
 export const ACHIEVEMENTS: readonly AchievementDef[] = [
-  { id: "first", label: "はじめの一歩", description: "初めて遊ぶ", gems: 20, target: 1, value: (c) => c.sessions },
-  { id: "play10", label: "常連", description: "10回遊ぶ", gems: 30, target: 10, value: (c) => c.sessions },
-  { id: "play50", label: "中毒者", description: "50回遊ぶ", gems: 50, target: 50, value: (c) => c.sessions },
-  { id: "play100", label: "ドパミン廃人", description: "100回遊ぶ", gems: 100, target: 100, value: (c) => c.sessions },
-  { id: "combo20", label: "コンボ見習い", description: "20コンボを出す", gems: 20, target: 20, value: (c) => c.bestCombo },
-  { id: "combo50", label: "コンボ職人", description: "50コンボを出す", gems: 50, target: 50, value: (c) => c.bestCombo },
-  { id: "combo100", label: "コンボの神", description: "100コンボを出す", gems: 100, target: 100, value: (c) => c.bestCombo },
-  { id: "master10", label: "単語ハンター", description: "10語マスターする", gems: 30, target: 10, value: (c) => c.mastered },
-  { id: "master100", label: "単語コレクター", description: "100語マスターする", gems: 60, target: 100, value: (c) => c.mastered },
-  { id: "master500", label: "歩く辞書", description: "500語マスターする", gems: 100, target: 500, value: (c) => c.mastered },
-  { id: "streak7", label: "1週間連続", description: "7日連続でログインする", gems: 30, target: 7, value: (c) => c.bestStreak },
-  { id: "streak30", label: "1か月連続", description: "30日連続でログインする", gems: 100, target: 30, value: (c) => c.bestStreak },
-  { id: "score30k", label: "ハイスコアラー", description: "1回で30,000点を取る", gems: 50, target: 30000, value: (c) => c.bestScore },
-  { id: "fever30", label: "フィーバー常習犯", description: "フィーバーを合計30回出す", gems: 50, target: 30, value: (c) => c.fevers },
+  ...group("play", [
+    { id: "first", label: "はじめの一歩", description: "初めて遊ぶ", gems: 20, target: 1, value: (c) => c.sessions },
+    { id: "play10", label: "常連", description: "10回遊ぶ", gems: 30, target: 10, value: (c) => c.sessions },
+    { id: "play50", label: "中毒者", description: "50回遊ぶ", gems: 50, target: 50, value: (c) => c.sessions },
+    { id: "play100", label: "ドパミン廃人", description: "100回遊ぶ", gems: 100, target: 100, value: (c) => c.sessions },
+    { id: "play200", label: "英単語ジャンキー", description: "200回遊ぶ", gems: 120, target: 200, value: (c) => c.sessions },
+    { id: "play500", label: "生ける伝説", description: "500回遊ぶ", gems: 200, target: 500, value: (c) => c.sessions },
+  ]),
+  ...group("score", [
+    { id: "score10k", label: "1万点の壁", description: "1回で10,000点を取る", gems: 20, target: 10_000, value: (c) => c.bestScore },
+    { id: "score30k", label: "ハイスコアラー", description: "1回で30,000点を取る", gems: 50, target: 30_000, value: (c) => c.bestScore },
+    { id: "score50k", label: "スコアモンスター", description: "1回で50,000点を取る", gems: 80, target: 50_000, value: (c) => c.bestScore },
+    { id: "score100k", label: "10万点の向こう側", description: "1回で100,000点を取る", gems: 150, target: 100_000, value: (c) => c.bestScore },
+    { id: "total1m", label: "ミリオネア", description: "スコアを合計1,000,000点ためる", gems: 80, target: 1_000_000, value: (c) => c.totalScore ?? 0 },
+    { id: "total10m", label: "スコア長者", description: "スコアを合計10,000,000点ためる", gems: 200, target: 10_000_000, value: (c) => c.totalScore ?? 0 },
+    { id: "correct500", label: "正解ラッシュ", description: "合計500問正解する", gems: 30, target: 500, value: (c) => c.totalCorrect ?? 0 },
+    { id: "correct2000", label: "正解マシーン", description: "合計2,000問正解する", gems: 60, target: 2000, value: (c) => c.totalCorrect ?? 0 },
+    { id: "correct10000", label: "1万問の旅", description: "合計10,000問正解する", gems: 150, target: 10_000, value: (c) => c.totalCorrect ?? 0 },
+    { id: "perfect20", label: "ノーミス!", description: "1回もまちがえずに20問正解する", gems: 30, target: 20, value: (c) => c.perfectBest ?? 0 },
+    { id: "perfect40", label: "完全無欠", description: "1回もまちがえずに40問正解する", gems: 80, target: 40, value: (c) => c.perfectBest ?? 0 },
+  ]),
+  ...group("combo", [
+    { id: "combo10", label: "コンボデビュー", description: "10コンボを出す", gems: 10, target: 10, value: (c) => c.bestCombo },
+    { id: "combo20", label: "コンボ見習い", description: "20コンボを出す", gems: 20, target: 20, value: (c) => c.bestCombo },
+    { id: "combo50", label: "コンボ職人", description: "50コンボを出す", gems: 50, target: 50, value: (c) => c.bestCombo },
+    { id: "combo100", label: "コンボの神", description: "100コンボを出す", gems: 100, target: 100, value: (c) => c.bestCombo },
+    { id: "fever1", label: "はじめてのフィーバー", description: "フィーバーを出す", gems: 10, target: 1, value: (c) => c.fevers },
+    { id: "fever30", label: "フィーバー常習犯", description: "フィーバーを合計30回出す", gems: 50, target: 30, value: (c) => c.fevers },
+    { id: "fever100", label: "お祭り男", description: "フィーバーを合計100回出す", gems: 100, target: 100, value: (c) => c.fevers },
+    { id: "feverBest3", label: "フィーバー3連発", description: "1回のプレイでフィーバーを3回出す", gems: 50, target: 3, value: (c) => c.feverBest ?? 0 },
+  ]),
+  ...group("words", [
+    { id: "learn50", label: "単語との出会い", description: "50語を学習する", gems: 20, target: 50, value: (c) => c.learned ?? 0 },
+    { id: "learn300", label: "語彙が増えてきた", description: "300語を学習する", gems: 40, target: 300, value: (c) => c.learned ?? 0 },
+    { id: "learn1000", label: "単語マニア", description: "1,000語を学習する", gems: 80, target: 1000, value: (c) => c.learned ?? 0 },
+    { id: "learn2000", label: "単語の海", description: "2,000語を学習する", gems: 150, target: 2000, value: (c) => c.learned ?? 0 },
+    { id: "master1", label: "はじめてのマスター", description: "1語マスターする", gems: 10, target: 1, value: (c) => c.mastered },
+    { id: "master10", label: "単語ハンター", description: "10語マスターする", gems: 30, target: 10, value: (c) => c.mastered },
+    { id: "master100", label: "単語コレクター", description: "100語マスターする", gems: 60, target: 100, value: (c) => c.mastered },
+    { id: "master500", label: "歩く辞書", description: "500語マスターする", gems: 100, target: 500, value: (c) => c.mastered },
+    { id: "master1000", label: "生きた辞書", description: "1,000語マスターする", gems: 200, target: 1000, value: (c) => c.mastered },
+  ]),
+  ...group("level", [
+    { id: "level5", label: "駆け出し", description: "プレイヤーレベル5になる", gems: 20, target: 5, value: (c) => c.level ?? 0 },
+    { id: "level10", label: "一人前", description: "プレイヤーレベル10になる", gems: 40, target: 10, value: (c) => c.level ?? 0 },
+    { id: "level20", label: "ベテラン", description: "プレイヤーレベル20になる", gems: 80, target: 20, value: (c) => c.level ?? 0 },
+    { id: "level30", label: "達人", description: "プレイヤーレベル30になる", gems: 120, target: 30, value: (c) => c.level ?? 0 },
+    { id: "level50", label: "単語神", description: "プレイヤーレベル50になる", gems: 300, target: 50, value: (c) => c.level ?? 0 },
+  ]),
+  ...group("login", [
+    { id: "streak3", label: "三日坊主卒業", description: "3日連続でログインする", gems: 10, target: 3, value: (c) => c.bestStreak },
+    { id: "streak7", label: "1週間連続", description: "7日連続でログインする", gems: 30, target: 7, value: (c) => c.bestStreak },
+    { id: "streak30", label: "1か月連続", description: "30日連続でログインする", gems: 100, target: 30, value: (c) => c.bestStreak },
+    { id: "streak100", label: "100日連続", description: "100日連続でログインする", gems: 300, target: 100, value: (c) => c.bestStreak },
+    { id: "days30", label: "通算30日", description: "合計30日ログインする", gems: 40, target: 30, value: (c) => c.loginDays ?? 0 },
+    { id: "days100", label: "通算100日", description: "合計100日ログインする", gems: 100, target: 100, value: (c) => c.loginDays ?? 0 },
+    { id: "days365", label: "1年の相棒", description: "合計365日ログインする", gems: 300, target: 365, value: (c) => c.loginDays ?? 0 },
+  ]),
+  ...group("collect", [
+    { id: "gacha1", label: "はじめてのガチャ", description: "ガチャを1回引く", gems: 10, target: 1, value: (c) => c.gachaPulls ?? 0 },
+    { id: "gacha50", label: "ガチャ好き", description: "ガチャを合計50回引く", gems: 40, target: 50, value: (c) => c.gachaPulls ?? 0 },
+    { id: "gacha200", label: "ガチャ沼", description: "ガチャを合計200回引く", gems: 100, target: 200, value: (c) => c.gachaPulls ?? 0 },
+    { id: "skins10", label: "おしゃれさん", description: "スキンを10種類集める", gems: 30, target: 10, value: (c) => c.skins ?? 0 },
+    { id: "skins25", label: "コレクター", description: "スキンを25種類集める", gems: 80, target: 25, value: (c) => c.skins ?? 0 },
+    { id: "maxSkin1", label: "推しスキン", description: "スキンを1つLv.MAXにする", gems: 50, target: 1, value: (c) => c.maxedSkins ?? 0 },
+    { id: "maxSkin5", label: "スキンを極めし者", description: "スキンを5つLv.MAXにする", gems: 150, target: 5, value: (c) => c.maxedSkins ?? 0 },
+  ]),
+  ...group("event", [
+    { id: "event1", label: "イベント完走", description: "週替わりイベントを完走する", gems: 50, target: 1, value: (c) => c.eventsCleared ?? 0 },
+    { id: "event4", label: "イベント常連", description: "イベントを4回完走する", gems: 100, target: 4, value: (c) => c.eventsCleared ?? 0 },
+    { id: "event12", label: "イベントマスター", description: "イベントを12回完走する", gems: 200, target: 12, value: (c) => c.eventsCleared ?? 0 },
+    { id: "present10", label: "プレゼント好き", description: "プレゼントを10個受け取る", gems: 30, target: 10, value: (c) => c.presents ?? 0 },
+  ]),
 ];
+
+/** 台帳から、実績の判定に使う数値を数える */
+export function ledgerAchievementStats(ledger: Ledger): Required<
+  Pick<AchievementContext, "totalCorrect" | "totalScore" | "perfectBest" | "feverBest" | "gachaPulls" | "eventsCleared" | "presents">
+> {
+  const stats = { totalCorrect: 0, totalScore: 0, perfectBest: 0, feverBest: 0, gachaPulls: 0, eventsCleared: 0, presents: 0 };
+  for (const e of Object.values(ledger)) {
+    if (e.stats) {
+      stats.totalCorrect += e.stats.correct;
+      stats.totalScore += e.stats.score;
+      if (e.stats.wrong === 0) stats.perfectBest = Math.max(stats.perfectBest, e.stats.correct);
+      stats.feverBest = Math.max(stats.feverBest, e.stats.fevers);
+    }
+    // ガチャで当たった1枚ごとの記録(gacha:{id}:{n})
+    if (/^gacha:[^:]+:\d+$/.test(e.id)) stats.gachaPulls++;
+    if (e.id.startsWith("present:")) {
+      stats.presents++;
+      if (e.id.startsWith("present:event:") && e.skin?.startsWith("ev-")) stats.eventsCleared++;
+    }
+  }
+  return stats;
+}
 
 export const achievementEventId = (id: string) => `ach:${id}`;
 

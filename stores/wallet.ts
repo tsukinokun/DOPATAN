@@ -2,12 +2,14 @@ import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { canAfford, GACHAS, rollGacha, type GachaKind, type GachaResult } from "@/lib/economy/gacha";
 import { TICKET_LABEL, ticketFits } from "@/lib/economy/tickets";
-import { balance, ownedSkins, skinCopies, ticketBalance, totalFevers, type TicketKind, type Ledger, type LedgerEvent } from "@/lib/economy/ledger";
+import { balance, ownedSkins, skinCopies, ticketBalance, totalFevers, totalXp, type TicketKind, type Ledger, type LedgerEvent } from "@/lib/economy/ledger";
 import {
   addSessionToDaily,
   currentStreak,
   dateKey,
   EMPTY_DAILY,
+  ledgerAchievementStats,
+  levelFromXp,
   loginBonusGems,
   loginEventId,
   longestStreak,
@@ -22,7 +24,7 @@ import {
 import { applyPercent, equippedPerks } from "@/lib/economy/perks";
 import { EMPTY_WALLET, type WalletData } from "@/lib/economy/walletData";
 import { presentEvent, type Present } from "@/lib/presents/presents";
-import { getSkin, type SkinCategory } from "@/lib/skins";
+import { DEFAULT_SKINS, getSkin, MAX_SKIN_LEVEL, skinLevel, type SkinCategory } from "@/lib/skins";
 import { isMastered } from "@/lib/srs";
 import { appStorage } from "@/lib/storage";
 import { getWords } from "@/lib/words";
@@ -69,7 +71,9 @@ function masteredWordList() {
 
 /** 実績の判定に使う数値(コレクション画面の進み具合の表示にも使う) */
 export function achievementContext(state: WalletData): AchievementContext {
-  const { sessions, bestCombo, bestScore } = useProgress.getState();
+  const { sessions, bestCombo, bestScore, progress } = useProgress.getState();
+  const copies = skinCopies(state.ledger);
+  const defaults = new Set<string>(Object.values(DEFAULT_SKINS));
   return {
     sessions,
     bestCombo,
@@ -77,6 +81,12 @@ export function achievementContext(state: WalletData): AchievementContext {
     mastered: masteredWordList().length,
     bestStreak: longestStreak(state.loginDates),
     fevers: totalFevers(state.ledger),
+    level: levelFromXp(totalXp(state.ledger)),
+    learned: Object.values(progress).filter((p) => p.exposures > 0).length,
+    skins: [...copies.keys()].filter((id) => !defaults.has(id)).length,
+    maxedSkins: [...copies.values()].filter((n) => skinLevel(n) >= MAX_SKIN_LEVEL).length,
+    loginDays: new Set(state.loginDates).size,
+    ...ledgerAchievementStats(state.ledger),
   };
 }
 
@@ -91,6 +101,15 @@ function collectPending(state: WalletData, now: number): LedgerEvent[] {
     masteredWords: masteredWordList(),
     now,
   });
+}
+
+/**
+ * ガチャ・チケット・プレゼントのあとに、その場で達成した実績(ガチャ回数・スキン・プレゼントなど)も台帳に入れる。
+ * 次のプレイまで待たせないため。
+ */
+function withUnlocks(state: WalletData, events: LedgerEvent[], now: number): Ledger {
+  const ledger = withEvents(state.ledger, events);
+  return withEvents(ledger, collectPending({ ...state, ledger }, now));
 }
 
 const withEvents = (ledger: Ledger, events: LedgerEvent[]): Ledger => ({
@@ -183,7 +202,7 @@ export const useWallet = create<WalletStore>()(
             gems: r.refund.gems,
           })),
         ];
-        set({ ledger: withEvents(state.ledger, events) });
+        set({ ledger: withUnlocks(state, events, now) });
         return results;
       },
 
@@ -206,12 +225,16 @@ export const useWallet = create<WalletStore>()(
           tickets: { [kind]: -1 },
           skin: skinId,
         };
-        set({ ledger: withEvents(state.ledger, [event]) });
+        set({ ledger: withUnlocks(state, [event], now) });
         return true;
       },
 
-      receivePresents: (presents, now = Date.now()) =>
-        get().grantServerRewards(presents.map((p) => presentEvent(p, now))),
+      receivePresents: (presents, now = Date.now()) => {
+        const state = get();
+        const fresh = presents.map((p) => presentEvent(p, now)).filter((e) => !state.ledger[e.id]);
+        if (fresh.length > 0) set({ ledger: withUnlocks(state, fresh, now) });
+        return fresh;
+      },
 
       equip: (category, id) => {
         const state = get();

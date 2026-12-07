@@ -72,7 +72,9 @@ test("weak practice asks only the weak words, then play goes back to normal", as
   }
   await page.getByTestId("pause").click();
   await page.getByTestId("pause-quit").click();
-  await page.getByTestId("play").click({ force: true });
+  await expect(page).toHaveURL(/\/$/);
+  // 離れたページは隠して残されるので、見えている PLAY を押す(ずっと弾んでいるので force)
+  await page.locator('[data-testid="play"]:visible').click({ force: true });
   await expect(page.getByTestId("drag-source")).toBeVisible({ timeout: 10_000 });
   await expect(page.getByTestId("weak-mode")).toHaveCount(0);
 });
