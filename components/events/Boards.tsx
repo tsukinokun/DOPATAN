@@ -314,7 +314,8 @@ export function BossView({ state, step, skip = false, onDone }: BoardProps<BossS
             key={`${index}-${allDown}`}
             className="text-8xl"
             initial={{ scale: 0, y: -40 }}
-            animate={allDown ? { scale: 0.8, rotate: 90, opacity: 0.5 } : { scale: 1, y: 0 }}
+            // 全部倒したあとも、初めの位置(上にずらした所)に残らないよう y を戻す
+            animate={allDown ? { scale: 0.85, y: 0, opacity: 0.6 } : { scale: 1, y: 0 }}
             exit={{ scale: 2, opacity: 0, rotate: 30, transition: { duration: 0.35 } }}
             data-testid="boss-emoji"
           >
@@ -358,7 +359,11 @@ export function BossView({ state, step, skip = false, onDone }: BoardProps<BossS
           barClassName="bg-gradient-to-r from-rose-500 to-orange-400"
           levelUpText="撃破!"
           label={(level) => <span className="text-white">{BOSSES[level].name}</span>}
-          count={(level, ratio) => `HP ${Math.round(BOSSES[level].hp * (1 - ratio)).toLocaleString()} / ${BOSSES[level].hp.toLocaleString()}`}
+          count={(level, ratio) => (
+            <span className="text-slate-300" data-testid="boss-hp">
+              HP {Math.round(BOSSES[level].hp * (1 - ratio)).toLocaleString()} / {BOSSES[level].hp.toLocaleString()}
+            </span>
+          )}
           onLevelUp={(level) => {
             setBossIndex(level);
             playSound(() => sfx.fever());
