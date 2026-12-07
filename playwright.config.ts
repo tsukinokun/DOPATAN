@@ -8,6 +8,8 @@ export default defineConfig({
   use: {
     baseURL: `http://localhost:${PORT}`,
     launchOptions: { executablePath: process.env.CHROMIUM_PATH },
+    // 練習プレイと初回ヒントは済ませた状態から始める(e2e/tutorial.spec.ts だけ空にして確かめる)
+    storageState: "e2e/storage-state.json",
   },
   projects: [
     { name: "mobile", use: { ...devices["Pixel 7"] } },

@@ -7,6 +7,7 @@ import { useNewsList } from "@/components/news/useNewsList";
 import { Hydrated, Panel, PopButton } from "@/components/ui";
 import { safeInternalPath, type News } from "@/lib/news/news";
 import { useNews } from "@/stores/news";
+import { FirstTip } from "@/components/tutorial/FirstTip";
 
 export default function NewsPage() {
   return (
@@ -34,6 +35,7 @@ function NewsList() {
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-4 px-4 py-6">
+      <FirstTip id="news" />
       <header className="flex items-center gap-3">
         <PopButton href="/" color="white" className="px-3 py-2">
           ←

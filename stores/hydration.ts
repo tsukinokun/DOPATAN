@@ -5,6 +5,7 @@ import { getWords, loadWords, subscribeWords } from "@/lib/words";
 import { useNews } from "./news";
 import { useProgress } from "./progress";
 import { useSettings } from "./settings";
+import { useTutorial } from "./tutorial";
 import { useWallet } from "./wallet";
 
 let rehydrating: Promise<unknown> | null = null;
@@ -14,6 +15,7 @@ function subscribe(onChange: () => void) {
   const unsubProgress = useProgress.persist.onFinishHydration(onChange);
   const unsubWallet = useWallet.persist.onFinishHydration(onChange);
   const unsubNews = useNews.persist.onFinishHydration(onChange);
+  const unsubTutorial = useTutorial.persist.onFinishHydration(onChange);
   const unsubWords = subscribeWords(onChange);
   return () => {
     unsubWords();
@@ -21,6 +23,7 @@ function subscribe(onChange: () => void) {
     unsubProgress();
     unsubWallet();
     unsubNews();
+    unsubTutorial();
   };
 }
 
@@ -30,6 +33,7 @@ function isHydrated() {
     useProgress.persist.hasHydrated() &&
     useWallet.persist.hasHydrated() &&
     useNews.persist.hasHydrated() &&
+    useTutorial.persist.hasHydrated() &&
     getWords().length > 0
   );
 }
@@ -48,6 +52,7 @@ export function useStoresHydrated(): boolean {
       useProgress.persist.rehydrate(),
       useWallet.persist.rehydrate(),
       useNews.persist.rehydrate(),
+      useTutorial.persist.rehydrate(),
       loadWords(),
     ]);
   }, []);
