@@ -48,8 +48,14 @@ function ResultView({ result }: { result: SessionResult }) {
 
   const byId = new Map(getWords().map((w) => [w.id, w]));
   // 単語ごとに、そのセッションで1回でも間違えたかをまとめる
-  const words = new Map<string, boolean>();
-  for (const a of result.answers) words.set(a.senseId, (words.get(a.senseId) ?? true) && a.correct);
+  // 1回でもまちがえたら ❌、ヒントを見て正解しただけなら 💡、それ以外は ⭕
+  const RANK = { ok: 0, hint: 1, miss: 2 } as const;
+  const words = new Map<string, keyof typeof RANK>();
+  for (const a of result.answers) {
+    const mark = !a.correct ? "miss" : a.hinted ? "hint" : "ok";
+    const prev = words.get(a.senseId);
+    if (!prev || RANK[mark] > RANK[prev]) words.set(a.senseId, mark);
+  }
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-4 px-4 py-6">
@@ -87,7 +93,8 @@ function ResultView({ result }: { result: SessionResult }) {
 
       <h2 className="mt-2 text-xl font-black text-white text-stroke">今回の単語</h2>
       <ul className="flex flex-col gap-3" data-testid="result-words">
-        {[...words].map(([id, ok]) => {
+        {[...words].map(([id, mark]) => {
+          const ok = mark !== "miss";
           const w = byId.get(id);
           if (!w) return null;
           return (
@@ -97,7 +104,7 @@ function ResultView({ result }: { result: SessionResult }) {
                 <div className="flex min-w-0 flex-1 flex-col gap-1">
                   <div className="flex flex-wrap items-baseline gap-x-2">
                     <span className={`text-xl font-black ${ok ? "text-slate-900" : "text-pink-600"}`}>
-                      {ok ? "⭕" : "❌"} {w.word}
+                      {mark === "ok" ? "⭕" : mark === "hint" ? "💡" : "❌"} {w.word}
                     </span>
                     <span className="text-sm text-slate-500">{w.ipa}</span>
                     <button

@@ -1,11 +1,13 @@
 "use client";
 
-import { motion, type PanInfo } from "framer-motion";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { AnimatePresence, motion, type PanInfo } from "framer-motion";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { speak } from "@/lib/fx/audio";
+import { hiddenOptions, maxHints, type HintUse } from "@/lib/hints";
 import type { Question } from "@/lib/session";
 import type { WordSense } from "@/lib/types";
 import { PictureCard, WordChip, type CardState } from "./cards";
+import { useHintLevel } from "./useHints";
 
 export type Feedback = { chosenId: string; correct: boolean };
 
@@ -13,7 +15,8 @@ type Props = {
   question: Question;
   showJapanese: boolean;
   feedback: Feedback | null;
-  onAnswer: (chosenId: string, targetRect: DOMRect | undefined) => void;
+  /** hint は答えるまでに出たヒントの段階数(used)と、最後までの段階数(max) */
+  onAnswer: (chosenId: string, targetRect: DOMRect | undefined, hint?: HintUse) => void;
   onPickup?: () => void;
   /** 一時停止中は操作を受け付けない */
   paused?: boolean;
@@ -38,20 +41,29 @@ export function QuestionBoard({
   const targetRefs = useRef(new Map<string, HTMLElement>());
   const [hoverId, setHoverId] = useState<string | null>(null);
   const locked = feedback !== null || paused;
+  // 迷っているとヒント:3秒ごとにハズレが1枚ずつ消え、最後は正解だけ残る(リスニングは先に和訳)
+  const max = maxHints(question);
+  const hintLevel = useHintLevel(max, !locked);
+  const hidden = useMemo(() => hiddenOptions(question, hintLevel), [question, hintLevel]);
+  const showJa = mode === "listening" && hintLevel >= 1;
 
   const hitTest = useCallback((info: PanInfo): string | null => {
     const x = info.point.x - window.scrollX;
     const y = info.point.y - window.scrollY;
     for (const [id, el] of targetRefs.current) {
+      if (hidden.has(id)) continue;
       const r = el.getBoundingClientRect();
       if (x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return id;
     }
     return null;
-  }, []);
+  }, [hidden]);
 
   const answer = useCallback(
-    (id: string) => onAnswer(id, targetRefs.current.get(id)?.getBoundingClientRect()),
-    [onAnswer],
+    (id: string) => {
+      if (hidden.has(id)) return;
+      onAnswer(id, targetRefs.current.get(id)?.getBoundingClientRect(), { used: hintLevel, max });
+    },
+    [hidden, hintLevel, max, onAnswer],
   );
 
   useEffect(() => {
@@ -59,7 +71,7 @@ export function QuestionBoard({
       if (locked) return;
       const index = Number(e.key) - 1;
       if (Number.isInteger(index) && index >= 0 && index < options.length) {
-        answer(options[index].id);
+        answer(options[index].id); // 消えたハズレは answer の中で無視する
       } else if (options.length === 1 && (e.key === "Enter" || e.key === " ")) {
         answer(options[0].id);
       }
@@ -86,6 +98,20 @@ export function QuestionBoard({
   return (
     <div className="flex flex-1 flex-col items-center justify-between gap-6 px-4 pb-8 pt-4">
       <div className="relative flex min-h-40 w-full items-center justify-center">
+        <AnimatePresence>
+          {hintLevel > 0 && !feedback && (
+            <motion.span
+              key={hintLevel}
+              initial={{ scale: 0.4, opacity: 0, y: 6 }}
+              animate={{ scale: 1, opacity: 1, y: 0 }}
+              exit={{ opacity: 0 }}
+              className="pointer-events-none absolute -top-2 right-0 rounded-full border-2 border-slate-900 bg-yellow-200 px-2 text-xs font-black"
+              data-testid="hint-badge"
+            >
+              💡 ヒント {hintLevel}/{max}
+            </motion.span>
+          )}
+        </AnimatePresence>
         <motion.div
           key={question.step}
           data-testid="drag-source"
@@ -115,7 +141,7 @@ export function QuestionBoard({
         >
           {mode === "wordToPicture" && <WordChip sense={target} />}
           {mode === "pictureToWord" && <PictureCard sense={target} showJapanese={showJapanese} size="lg" />}
-          {mode === "listening" && <SpeakerChip />}
+          {mode === "listening" && <SpeakerChip ja={showJa ? target.ja : undefined} />}
           {isIntro && !locked && <SwipeHint />}
         </motion.div>
       </div>
@@ -125,7 +151,10 @@ export function QuestionBoard({
         className={`grid w-full gap-4 ${grid}`}
         style={picturesBelow && options.length > 2 ? { maxWidth: "min(36rem, calc(100dvh - 24rem))" } : undefined}
       >
-        {options.map((sense, i) => (
+        {options.map((sense, i) => {
+          const out = hidden.has(sense.id) && !feedback;
+          const canTap = tapToAnswer && !locked && !out;
+          return (
           <motion.div
             key={`${question.step}-${sense.id}`}
             ref={(el) => {
@@ -134,8 +163,9 @@ export function QuestionBoard({
             }}
             data-testid={sense.id === target.id ? "drop-correct" : "drop-wrong"}
             // タップでも答えられる。少し指が動いただけなら反応し、大きく動かすと取り消しになる(スクロールやスワイプで誤って答えない)
-            onTap={tapToAnswer && !locked ? () => answer(sense.id) : undefined}
-            whileTap={tapToAnswer && !locked ? { scale: 0.95 } : undefined}
+            onTap={canTap ? () => answer(sense.id) : undefined}
+            whileTap={canTap ? { scale: 0.95 } : undefined}
+            data-hinted={out ? "out" : undefined}
             role={tapToAnswer ? "button" : undefined}
             aria-label={tapToAnswer ? `選択肢${i + 1}` : undefined}
             data-sfx="off"
@@ -143,10 +173,12 @@ export function QuestionBoard({
             animate={
               stateFor(sense) === "wrong"
                 ? { scale: 1, opacity: 1, x: [0, -14, 14, -10, 10, 0] }
-                : { scale: 1, opacity: 1, x: 0 }
+                : out
+                  ? { scale: 0.82, opacity: 0.15, x: 0, filter: "grayscale(1)" }
+                  : { scale: 1, opacity: 1, x: 0, filter: "grayscale(0)" }
             }
             transition={{ delay: feedback ? 0 : i * 0.05, type: "spring", stiffness: 420, damping: 20 }}
-            className={`relative ${picturesBelow ? "aspect-square" : "h-24"} ${tapToAnswer && !locked ? "cursor-pointer" : ""}`}
+            className={`relative ${picturesBelow ? "aspect-square" : "h-24"} ${canTap ? "cursor-pointer" : ""} ${out ? "pointer-events-none" : ""}`}
           >
             {picturesBelow ? (
               <PictureCard
@@ -165,20 +197,32 @@ export function QuestionBoard({
               </span>
             )}
           </motion.div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
 }
 
 /** リスニングで持ち上げる「音」。タップするともう一度聞ける */
-function SpeakerChip() {
+function SpeakerChip({ ja }: { ja?: string }) {
   return (
     <div className="pop-border flex h-full w-full flex-col items-center justify-center rounded-3xl bg-white px-6 py-3" data-testid="speaker">
       <span className="text-5xl" aria-hidden>
         🔊
       </span>
-      <span className="text-xs font-black text-slate-500">タップでもう一度</span>
+      {ja ? (
+        <motion.span
+          initial={{ scale: 0.5, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          className="text-sm font-black text-pink-600"
+          data-testid="hint-ja"
+        >
+          💡 {ja}
+        </motion.span>
+      ) : (
+        <span className="text-xs font-black text-slate-500">タップでもう一度</span>
+      )}
     </div>
   );
 }

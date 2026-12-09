@@ -6,6 +6,8 @@ import { shuffle } from "@/lib/random";
 import type { Question } from "@/lib/session";
 import { PictureCard } from "./cards";
 import type { Feedback } from "./QuestionBoard";
+import { useHintLevel } from "./useHints";
+import type { HintUse } from "@/lib/hints";
 
 /** つづり並べ替えで間違えたときに onAnswer に渡す ID(正解の ID と一致しない) */
 export const WRONG_SPELLING = "__wrong_spelling__";
@@ -14,7 +16,7 @@ type Props = {
   question: Question;
   showJapanese: boolean;
   feedback: Feedback | null;
-  onAnswer: (chosenId: string, targetRect: DOMRect | undefined) => void;
+  onAnswer: (chosenId: string, targetRect: DOMRect | undefined, hint?: HintUse) => void;
   onPickup?: () => void;
   /** 一時停止中は操作を受け付けない */
   paused?: boolean;
@@ -35,6 +37,14 @@ export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPi
   const slotsRef = useRef<HTMLDivElement>(null);
   const locked = feedback !== null || paused;
   const typed = used.map((k) => tiles.find((t) => t.key === k)!.letter).join("");
+  // 3秒止まると、次に押す文字が光る。光った文字の数をヒントの回数として数える
+  const hintNow = useHintLevel(1, !locked, typed.length) > 0;
+  const hinted = useRef(new Set<number>());
+  useEffect(() => {
+    if (hintNow) hinted.current.add(typed.length);
+  }, [hintNow, typed.length]);
+  const nextLetter = word[typed.length];
+  const hintKey = hintNow && !locked ? tiles.find((t) => t.letter === nextLetter && !used.includes(t.key))?.key : undefined;
 
   const press = (key: number) => {
     if (locked || used.includes(key)) return;
@@ -47,7 +57,9 @@ export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPi
     }
     const next = [...used, key];
     setUsed(next);
-    if (next.length === word.length) onAnswer(question.target.id, slotsRef.current?.getBoundingClientRect());
+    if (next.length === word.length) {
+      onAnswer(question.target.id, slotsRef.current?.getBoundingClientRect(), { used: hinted.current.size, max: word.length });
+    }
   };
 
   useEffect(() => {
@@ -101,10 +113,17 @@ export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPi
             disabled={locked || used.includes(t.key)}
             onClick={() => press(t.key)}
             data-testid={`tile-${t.letter}`}
-            animate={wrongKey === t.key ? { x: [0, -10, 10, -6, 6, 0] } : { x: 0 }}
+            data-hint={hintKey === t.key ? "next" : undefined}
+            animate={
+              wrongKey === t.key
+                ? { x: [0, -10, 10, -6, 6, 0] }
+                : hintKey === t.key
+                  ? { x: 0, scale: [1, 1.15, 1], transition: { duration: 0.8, repeat: Infinity } }
+                  : { x: 0, scale: 1 }
+            }
             whileTap={{ scale: 0.9 }}
             className={`pop-border grid h-14 w-12 place-items-center rounded-2xl text-3xl font-black transition-opacity ${
-              wrongKey === t.key ? "bg-red-400 text-white" : "bg-white"
+              wrongKey === t.key ? "bg-red-400 text-white" : hintKey === t.key ? "bg-yellow-300 ring-4 ring-yellow-200" : "bg-white"
             } ${used.includes(t.key) ? "opacity-20" : ""}`}
           >
             {t.letter}

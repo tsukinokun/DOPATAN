@@ -4,7 +4,8 @@ import { appStorage } from "@/lib/storage";
 import type { LevelBonus } from "@/lib/economy/levelBonus";
 import { applyAnswer, type SenseProgress } from "@/lib/srs";
 
-export type AnswerLog = { senseId: string; correct: boolean };
+/** hinted:ヒントを見て正解した(結果画面で 💡 を出す) */
+export type AnswerLog = { senseId: string; correct: boolean; hinted?: boolean };
 
 export type SessionResult = {
   /** レベルのボーナス込みのスコア(ハイスコア・ミッション・実績・イベントにはこれを使う) */
