@@ -6,6 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Bgm, preloadVoice, sfx, speak, unlockAudio } from "@/lib/fx/audio";
 import { burstConfetti, feverConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { applyLevelBonus } from "@/lib/economy/levelBonus";
+import { hintMultiplier, type HintUse } from "@/lib/hints";
 import { equippedPerks } from "@/lib/economy/perks";
 import { levelFromXp } from "@/lib/economy/rewards";
 import { pointsFor } from "@/lib/score";
@@ -226,19 +227,24 @@ export function PlayScreen() {
   }, [level, playSound, shake, showBanner]);
 
   const handleAnswer = useCallback(
-    (chosenId: string, rect: DOMRect | undefined) => {
+    (chosenId: string, rect: DOMRect | undefined, hint?: HintUse) => {
       if (!question || feedback || phase !== "playing" || pausedRef.current) return;
       const correct = chosenId === question.target.id;
-      engine.answer(question, correct);
-      recordAnswer(question.target.id, correct);
-      stats.current.answers.push({ senseId: question.target.id, correct });
+      // ヒントを見て正解したときは、点は減らしてコンボは続ける。覚えたことにはせず、また近いうちに出す
+      const hinted = correct && (hint?.used ?? 0) > 0;
+      engine.answer(question, correct && !hinted);
+      recordAnswer(question.target.id, correct && !hinted);
+      stats.current.answers.push({ senseId: question.target.id, correct, ...(hinted ? { hinted } : {}) });
       setFeedback({ chosenId, correct });
 
       if (correct) {
         stats.current.correct++;
         if (question.isIntro) stats.current.newWords++;
         const nextCombo = question.isIntro ? combo : combo + 1;
-        const points = pointsFor(nextCombo, fever, question.isIntro, perks);
+        const points = Math.max(
+          1,
+          Math.round(pointsFor(nextCombo, fever, question.isIntro, perks) * hintMultiplier(hint?.used ?? 0, hint?.max ?? 0)),
+        );
         scoreRef.current += points;
         setScore(scoreRef.current);
         setCombo(nextCombo);
@@ -254,7 +260,7 @@ export function PlayScreen() {
             { x: (rect.left + rect.width / 2) / window.innerWidth, y: (rect.top + rect.height / 2) / window.innerHeight },
             fever ? 1.5 : 0.6 + Math.min(nextCombo, 20) / 20,
           );
-          setPopup({ id: Date.now(), x: rect.left + rect.width / 2, y: rect.top, text: `+${points}` });
+          setPopup({ id: Date.now(), x: rect.left + rect.width / 2, y: rect.top, text: hinted ? `💡+${points}` : `+${points}` });
         }
         if (!question.isIntro && nextCombo > 0) {
           if (nextCombo % FEVER_EVERY === 0) startFever();

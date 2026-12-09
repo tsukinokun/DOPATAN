@@ -59,7 +59,7 @@ export const PRACTICE_STEPS: PracticeStep[] = [
     senseId: "email-1",
     mode: "wordToPicture",
     choices: 4,
-    text: "慣れてくると4択になるよ。間違えると、正解の絵が光って発音が流れるよ。",
+    text: "慣れてくると4択になるよ。迷ったら少し待つと💡ヒントでハズレが消えていくよ(点は減るよ)。",
   },
   {
     kind: "question",
