@@ -1,0 +1,150 @@
+vicinity-1|civar|окре́стности|Civarda birçok otel var.|В окрестностях много отелей.
+proximity-1|yakınlık|бли́зость|Otelin havalimanına yakınlığı çok kullanışlı.|Близость отеля к аэропорту очень удобна.
+adjacent-1|bitişik|приле́гающий|Otopark otele bitişik.|Парковка прилегает к отелю.
+secluded-1|ıssız|уединённый|Issız bir sahil evinde kaldık.|Мы жили в уединённом доме на пляже.
+picturesque-1|pitoresk|живопи́сный|Pitoresk bir köy.|Это живописная деревня.
+breathtaking-1|nefes kesici|захва́тывающий дух|Tepeden manzara nefes kesici.|Вид с вершины захватывает дух.
+panoramic-1|panoramik|панора́мный|Restoran panoramik manzara sunuyor.|Из ресторана открывается панорамный вид.
+renovated-1|yenilenmiş|отремонти́рованный|Otel yakın zamanda yenilendi.|Отель недавно отремонтировали.
+dilapidated-1|harap|ве́тхий|Harap bir ev satın aldılar.|Они купили ветхий дом.
+realtor-1|emlak komisyoncusu|аге́нт по недви́жимости|Bir emlak komisyoncusu ev bulmamıza yardım etti.|Агент по недвижимости помог нам найти дом.
+broker-1|komisyoncu|бро́кер|Komisyoncumuz bize iyi bir ofis buldu.|Наш брокер нашёл нам хороший офис.
+listing-1|ilan|объявле́ние|İlanları çevrimiçi kontrol edin.|Посмотрите объявления онлайн.
+occupancy-1|doluluk oranı|загру́женность|Otel doluluk oranı yazın yüksek.|Летом загруженность отелей высокая.
+lessee-1|kiracı|аренда́тор|Onarımları kiracı ödemeli.|Ремонт оплачивает арендатор.
+lessor-1|kiraya veren|арендода́тель|Bina kiraya verene ait.|Здание принадлежит арендодателю.
+sublet-1|devren kiralamak|сдава́ть в субаре́нду|Daireyi devren kiralayamazsınız.|Квартиру нельзя сдавать в субаренду.
+security-deposit-1|depozito|зало́г за кварти́ру|Depozito bir aylık kira.|Залог за квартиру — месячная аренда.
+eviction-1|tahliye|выселе́ние|Kiracı bir tahliye bildirimi aldı.|Жилец получил уведомление о выселении.
+zoning-1|imar|зони́рование|İmar kanunları burada fabrikaya izin vermiyor.|Правила зонирования не разрешают здесь заводы.
+infrastructure-1|altyapı|инфраструкту́ра|Şehrin daha iyi bir altyapıya ihtiyacı var.|Городу нужна лучшая инфраструктура.
+urban-1|kentsel|городско́й|Daha fazla insan kentsel alanlarda yaşıyor.|Всё больше людей живут в городских районах.
+rural-1|kırsal|се́льский|Kırsal bir bölgede büyüdü.|Она выросла в сельской местности.
+suburban-1|banliyö|при́городный|Banliyöde bir kasabada yaşıyorlar.|Они живут в пригородном городке.
+suburb-1|varoş|при́город|Chicago'nun bir varoşuna taşındık.|Мы переехали в пригород Чикаго.
+outskirts-1|kenar mahalle|окра́ина|Fabrika kasabanın kenar mahallesinde.|Завод находится на окраине города.
+metropolitan-1|büyükşehir|столи́чный|Büyükşehir bölgesinde on milyon insan var.|В столичном регионе десять миллионов человек.
+heritage-1|miras|насле́дие|Tapınak bir Dünya Mirası alanı.|Храм — объект всемирного наследия.
+monument-1|anıt|па́мятник|Ünlü bir anıtı ziyaret ettik.|Мы посетили знаменитый памятник.
+memorial-1|anma yeri|мемориа́л|Anma yeri askerleri onurlandırıyor.|Мемориал посвящён солдатам.
+pavilion-1|pavyon|павильо́н|Fuardaki Japonya pavyonunu ziyaret edin.|Посетите японский павильон на выставке.
+gratuity-1|bahşiş|чаевы́е|Hesaba yüzde on beş bahşiş ekleniyor.|К счёту добавляется пятнадцать процентов чаевых.
+cybersecurity-1|siber güvenlik|кибербезопа́сность|Siber güvenliğe çok yatırım yapıyoruz.|Мы много вкладываем в кибербезопасность.
+firewall-1|güvenlik duvarı|файрво́л|Güvenlik duvarı bilinmeyen bağlantıları engelliyor.|Файрвол блокирует неизвестные подключения.
+authentication-1|kimlik doğrulama|аутентифика́ция|İki adımlı kimlik doğrulama gerekiyor.|Требуется двухэтапная аутентификация.
+encryption-1|şifreleme|шифрова́ние|Tüm mesajlar şifrelemeyle korunuyor.|Все сообщения защищены шифрованием.
+bandwidth-1|bant genişliği|пропускна́я спосо́бность кана́ла|Görüntülü aramalar çok bant genişliği gerektirir.|Видеозвонкам нужна высокая пропускная способность канала.
+algorithm-1|algoritma|алгори́тм|Uygulama ürün önermek için bir algoritma kullanıyor.|Приложение использует алгоритм для рекомендаций.
+artificial-intelligence-1|yapay zekâ|иску́сственный интелле́кт|Yapay zekâ birçok işi değiştiriyor.|Искусственный интеллект меняет многие профессии.
+automation-1|otomasyon|автоматиза́ция|Otomasyon maliyetleri düşürdü.|Автоматизация снизила затраты.
+digitize-1|dijitalleştirmek|оцифро́вывать|Eski kayıtlarımızı dijitalleştiriyoruz.|Мы оцифровываем старые записи.
+integrate-1|entegre olmak|интегри́роваться|Yeni uygulama takviminizle entegre oluyor.|Новое приложение интегрируется с календарём.
+deploy-1|devreye almak|развёртывать|Yeni sistemi gelecek ay devreye alacağız.|Мы развернём новую систему в следующем месяце.
+migrate-1|taşımak|переноси́ть|Tüm verileri yeni sunucuya taşıyacağız.|Мы перенесём все данные на новый сервер.
+pilot-program-1|pilot program|пило́тный прое́кт|İki mağazada pilot program başlattık.|Мы запустили пилотный проект в двух магазинах.
+trial-run-1|deneme çalışması|про́бный пуск|Pazartesi bir deneme çalışması yapacağız.|В понедельник проведём пробный пуск.
+feasibility-study-1|fizibilite çalışması|техни́ко-экономи́ческое обоснова́ние|Fizibilite çalışması altı ay sürdü.|Технико-экономическое обоснование заняло полгода.
+hypothesis-1|hipotez|гипо́теза|Veriler hipotezimizi destekliyor.|Данные подтверждают нашу гипотезу.
+empirical-1|deneysel|эмпири́ческий|Deneysel kanıtlara ihtiyacımız var.|Нам нужны эмпирические доказательства.
+quantitative-1|nicel|коли́чественный|Nicel veri topladık.|Мы собрали количественные данные.
+qualitative-1|nitel|ка́чественный|Görüşmeler bize nitel veri sağladı.|Интервью дали нам качественные данные.
+variable-1|değişken|переме́нная|Hava önemli bir değişken.|Погода — важная переменная.
+correlation-1|korelasyon|корреля́ция|Fiyat ve satışlar arasında bir korelasyon var.|Между ценой и продажами есть корреляция.
+sample-size-1|örneklem büyüklüğü|объём вы́борки|Örneklem büyüklüğü bin kişiydi.|Объём выборки составил тысячу человек.
+margin-of-error-1|hata payı|погре́шность|Hata payı yüzde üç.|Погрешность — три процента.
+ecosystem-1|ekosistem|экосисте́ма|Kirlilik yerel ekosisteme zarar veriyor.|Загрязнение вредит местной экосистеме.
+biodiversity-1|biyoçeşitlilik|биоразнообра́зие|Park biyoçeşitliliği koruyor.|Парк защищает биоразнообразие.
+deforestation-1|ormansızlaşma|вы́рубка лесо́в|Ormansızlaşma ciddi bir sorun.|Вырубка лесов — серьёзная проблема.
+contamination-1|kirlenme|загрязне́ние|Testler suda kirlenme bulmadı.|Анализы не выявили загрязнения воды.
+pollutant-1|kirletici|загрязня́ющее вещество́|Fabrika kirleticilerini azalttı.|Завод сократил выбросы загрязняющих веществ.
+emit-1|salmak|выделя́ть|Elektrikli arabalar egzoz salmaz.|Электромобили не выделяют выхлопных газов.
+offset-1|telafi etmek|компенси́ровать|Daha yüksek satışlar artan maliyetleri telafi etti.|Рост продаж компенсировал растущие затраты.
+renewable-energy-1|yenilenebilir enerji|возобновля́емая эне́ргия|Tüm mağazalarımızda yenilenebilir enerji kullanıyoruz.|Во всех наших магазинах используется возобновляемая энергия.
+solar-panel-1|güneş paneli|со́лнечная пане́ль|Çatıya güneş panelleri kurduk.|Мы установили на крыше солнечные панели.
+wind-farm-1|rüzgâr çiftliği|ветряна́я электроста́нция|Kıyıda yeni bir rüzgâr çiftliği açıldı.|У побережья открылась новая ветряная электростанция.
+fossil-fuel-1|fosil yakıt|иско́паемое то́пливо|Daha az fosil yakıt kullanmak istiyoruz.|Мы хотим меньше использовать ископаемое топливо.
+pharmaceutical-1|ilaç|фармацевти́ческий|Bir ilaç şirketinde çalışıyor.|Она работает в фармацевтической компании.
+prescription-1|reçete|реце́пт|Bu ilaç için reçete gerekiyor.|На это лекарство нужен рецепт.
+prescribe-1|reçete yazmak|выпи́сывать|Doktor bazı ilaçlar yazdı.|Врач выписал лекарство.
+diagnosis-1|teşhis|диа́гноз|Doktor hızlı bir teşhis koydu.|Врач быстро поставил диагноз.
+symptom-1|belirti|симпто́м|Ateş gribin yaygın bir belirtisi.|Температура — частый симптом гриппа.
+physician-1|hekim|врач|Lütfen hekiminize danışın.|Пожалуйста, проконсультируйтесь с врачом.
+surgeon-1|cerrah|хиру́рг|Ameliyatı cerrah yaptı.|Операцию провёл хирург.
+outpatient-1|ayakta tedavi hastası|амбулато́рный пацие́нт|Klinik sadece ayakta tedavi hastalarına bakıyor.|Клиника принимает только амбулаторных пациентов.
+ward-1|servis|отделе́ние|Çocuk servisinde çalışıyor.|Она работает в детском отделении.
+pharmacist-1|eczacı|фармаце́вт|Yan etkileri eczacıya sorun.|О побочных эффектах спросите фармацевта.
+dosage-1|doz|дозиро́вка|Önerilen dozu aşmayın.|Не превышайте рекомендуемую дозировку.
+side-effect-1|yan etki|побо́чный эффе́кт|Bu ilacın az yan etkisi var.|У этого лекарства мало побочных эффектов.
+immunization-1|aşılama|вакцина́ция|Çocuklar için aşılama ücretsiz.|Для детей вакцинация бесплатная.
+nutrition-1|beslenme|пита́ние|İyi beslenme sağlık için önemli.|Правильное питание важно для здоровья.
+nutritious-1|besleyici|пита́тельный|Kafeterya besleyici yemekler sunuyor.|В столовой подают питательную еду.
+sedentary-1|hareketsiz|сидя́чий|Ofis işi genellikle hareketsizdir.|Офисная работа часто сидячая.
+fatigue-1|yorgunluk|уста́лость|Uzun uçuşlar yorgunluğa yol açabilir.|Долгие перелёты могут вызвать усталость.
+ailment-1|rahatsızlık|недомога́ние|Klinik hafif rahatsızlıkları tedavi ediyor.|Клиника лечит лёгкие недомогания.
+account-for-1|oluşturmak|составля́ть|Çevrimiçi satışlar gelirin yüzde kırkını oluşturuyor.|Онлайн-продажи составляют сорок процентов выручки.
+attribute-to-1|borçlu olmak|объясня́ть|Başarımızı personelimize borçluyuz.|Мы объясняем свой успех работой сотрудников.
+boil-down-to-1|varmak|своди́ться к|Bu sorunlar sonunda paraya varıyor.|Все эти проблемы сводятся к деньгам.
+bring-about-1|getirmek|влечь за собо́й|Yeni genel müdür birçok değişiklik getirecek.|Новый генеральный директор повлечёт за собой много перемен.
+bring-up-1|gündeme getirmek|поднима́ть вопро́с|Lütfen konuyu toplantıda gündeme getirin.|Пожалуйста, поднимите этот вопрос на совещании.
+brush-up-on-1|tazelemek|освежа́ть|Fransızcamı tazelemem gerekiyor.|Мне нужно освежить французский.
+build-up-1|biriktirmek|нака́пливать|Birikimlerimizi artırmamız gerekiyor.|Нам нужно накопить сбережения.
+carry-over-1|devretmek|переноси́ть|Kullanılmayan izni gelecek yıla devredebilirsiniz.|Неиспользованный отпуск можно перенести на следующий год.
+cut-back-1|kısmak|уреза́ть|Harcamaları kısmamız gerekiyor.|Нам нужно урезать расходы.
+draw-up-1|düzenlemek|составля́ть|Avukat sözleşmeyi düzenleyecek.|Юрист составит договор.
+fall-behind-1|geride kalmak|отстава́ть|Programın gerisinde kalamayız.|Мы не можем отставать от графика.
+fall-through-1|suya düşmek|срыва́ться|Anlaşma suya düşebilir.|Сделка может сорваться.
+fill-in-for-1|yerine bakmak|заменя́ть|Yarın benim yerime bakabilir misin?|Можешь заменить меня завтра?
+cover-for-1|vekâlet etmek|подменя́ть|Sen yokken sana vekâlet edeceğim.|Я подменю тебя, пока тебя нет.
+get-across-1|anlatabilmek|доноси́ть|Karmaşık fikirleri anlatabilmek zor.|Сложные идеи трудно донести.
+go-through-1|üzerinden geçmek|просма́тривать|Listenin üzerinden bir daha geçelim.|Давайте ещё раз просмотрим список.
+hand-down-1|devretmek|передава́ть по насле́дству|İşi oğullarına devredecekler.|Они передадут бизнес по наследству сыну.
+hold-off-1|beklemek|повремени́ть|Karar için biraz bekleyelim.|Давайте повременим с решением.
+iron-out-1|halletmek|ула́живать|Birkaç ayrıntıyı halletmemiz gerekiyor.|Нам нужно уладить несколько деталей.
+kick-off-1|başlatmak|открыва́ть|Toplantıyı dokuzda başlatacağız.|Мы откроем совещание в девять.
+lay-out-1|ortaya koymak|излага́ть|Gelecek yılın planını ortaya koyacak.|Она изложит план на следующий год.
+live-up-to-1|karşılamak|опра́вдывать|Otel beklentilerimizi karşılamadı.|Отель не оправдал наших ожиданий.
+look-up-to-1|örnek almak|равня́ться на|Birçok genç çalışan onu örnek alıyor.|Многие молодые сотрудники равняются на неё.
+make-up-for-1|telafi etmek|навёрстывать|Kaybedilen zamanı telafi edeceğiz.|Мы наверстаем упущенное время.
+narrow-down-1|daraltmak|сужа́ть|Listeyi üç adaya daralttık.|Мы сузили список до трёх кандидатов.
+opt-for-1|tercih etmek|выбира́ть|Birçok müşteri büyük boyu tercih ediyor.|Многие покупатели выбирают больший размер.
+pass-on-1|iletmek|передава́ть|Lütfen mesajı müdürünüze iletin.|Пожалуйста, передайте сообщение менеджеру.
+phase-in-1|aşamalı olarak getirmek|вводи́ть поэта́пно|Yeni kurallar bir yıl içinde aşamalı olarak getirilecek.|Новые правила будут вводить поэтапно в течение года.
+pull-off-1|başarmak|провора́чивать|Ekip etkinliği bir haftada başarabilir mi?|Сможет ли команда провернуть мероприятие за неделю?
+put-forward-1|öne sürmek|выдвига́ть|Yeni bir fikir öne sürdü.|Она выдвинула новую идею.
+rule-out-1|göz ardı etmek|исключа́ть|Bir gecikmeyi göz ardı edemeyiz.|Мы не можем исключить задержку.
+scale-back-1|küçültmek|свора́чивать|Projeyi küçültmek zorunda kaldık.|Нам пришлось свернуть часть проекта.
+see-to-1|ilgilenmek|взять на себя́|Seyahat düzenlemeleriyle ben ilgileneceğim.|Я возьму на себя организацию поездки.
+set-back-1|geciktirmek|заде́рживать|Fırtına işi bir hafta geciktirdi.|Шторм задержал работу на неделю.
+setback-1|aksilik|неуда́ча|Gecikme küçük bir aksilikti.|Задержка была небольшой неудачей.
+sort-out-1|çözüme kavuşturmak|разреша́ть|Sorunu çözüme kavuşturmamız gerekiyor.|Нам нужно разрешить проблему.
+spell-out-1|açık açık belirtmek|подро́бно пропи́сывать|Sözleşme tüm şartları açık açık belirtiyor.|В договоре подробно прописаны все условия.
+stand-out-1|öne çıkmak|выделя́ться|Özgeçmişi diğerlerinden öne çıkıyor.|Её резюме выделяется среди других.
+step-up-1|hızlandırmak|активизи́ровать|Pazarlamamızı hızlandırmamız gerekiyor.|Нам нужно активизировать маркетинг.
+take-into-account-1|hesaba katmak|учи́тывать|Lütfen kargo maliyetini hesaba katın.|Пожалуйста, учтите стоимость доставки.
+think-over-1|iyice düşünmek|обду́мывать|Lütfen teklifimizi iyice düşünün.|Пожалуйста, обдумайте наше предложение.
+touch-base-1|görüşmek|созва́ниваться|Gelecek hafta görüşelim.|Давайте созвонимся на следующей неделе.
+weigh-up-1|tartmak|взве́шивать|Artıları ve eksileri tartmamız gerekiyor.|Нам нужно взвесить все за и против.
+wind-down-1|yavaş yavaş bitirmek|постепе́нно свора́чивать|Proje martta yavaş yavaş bitirilecek.|Проект постепенно свернут в марте.
+wrap-up-1|toparlamak|подводи́ть ито́ги|Toplantıyı toparlayalım.|Давайте подведём итоги совещания.
+write-off-1|silmek|спи́сывать|Banka borcu silecek.|Банк спишет долг.
+in-light-of-1|ışığında|в све́те|Veriler ışığında planı değiştirdik.|В свете данных мы изменили план.
+on-short-notice-1|kısa sürede|в после́дний моме́нт|Kısa sürede geldiğiniz için teşekkürler.|Спасибо, что пришли, хотя предупредили в последний момент.
+until-further-notice-1|ikinci bir duyuruya kadar|до дальне́йшего уведомле́ния|Havuz ikinci bir duyuruya kadar kapalı.|Бассейн закрыт до дальнейшего уведомления.
+at-your-earliest-convenience-1|en kısa zamanda|при пе́рвой возмо́жности|Lütfen en kısa zamanda cevap verin.|Пожалуйста, ответьте при первой возможности.
+in-accordance-with-1|uyarınca|в соотве́тствии с|Kanun uyarınca hareket ediyoruz.|Мы действуем в соответствии с законом.
+on-a-first-come-first-served-basis-1|gelene göre sırayla|в поря́дке о́череди|Koltuklar gelene göre sırayla veriliyor.|Места предоставляются в порядке очереди.
+by-no-means-1|asla|ника́к не|Görev asla kolay değil.|Задача никак не простая.
+as-a-token-of-1|nişanesi olarak|в знак|Lütfen bu hediyeyi teşekkürümüzün nişanesi olarak kabul edin.|Примите этот подарок в знак нашей благодарности.
+accountability-1|hesap verebilirlik|подотчётность|Müdürler hesap verebilirlik göstermeli.|Менеджеры должны проявлять подотчётность.
+transparency-1|şeffaflık|прозра́чность|Yatırımcılar daha fazla şeffaflık istiyor.|Инвесторы хотят большей прозрачности.
+integrity-1|dürüstlük|поря́дочность|Dürüstlüğe ve doğruluğa değer veriyoruz.|Мы ценим честность и порядочность.
+ethics-1|etik|э́тика|Şirketin katı bir etik kuralları var.|В компании строгий этический кодекс.
+ethical-1|etik|эти́чный|Sadece etik tedarikçilerden alıyoruz.|Мы закупаем только у этичных поставщиков.
+oversight-1|gözden kaçırma|недосмо́тр|Hata bir gözden kaçırmadan kaynaklandı.|Ошибка произошла по недосмотру.
+governance-1|yönetişim|управле́ние|Yönetim kurulu kurumsal yönetişimi iyileştirdi.|Правление улучшило корпоративное управление.
+mandate-1|yetki|полномо́чие|Komitenin maliyetleri düşürme yetkisi var.|У комитета есть полномочия сокращать расходы.
+directive-1|direktif|директи́ва|Yeni direktif tüm şubeler için geçerli.|Новая директива касается всех филиалов.
+protocol-1|protokol|протоко́л|Lütfen güvenlik protokolüne uyun.|Пожалуйста, соблюдайте протокол безопасности.
+guideline-1|yönerge|рекоменда́ция|Lütfen yeni yönergelere uyun.|Пожалуйста, следуйте новым рекомендациям.
+framework-1|çerçeve|осно́ва|Kararlar için net bir çerçeveye ihtiyacımız var.|Нам нужна чёткая основа для решений.
+endeavor-1|girişim|начина́ние|Yeni girişiminizde başarılar dileriz.|Желаем успехов в новом начинании.

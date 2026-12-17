@@ -57,12 +57,33 @@ test("the word book shows only the chosen language, and English progress stays",
   await pickLang(page, "tr");
   await page.getByTestId("open-words").click();
   await expect(page.getByTestId("words-lang")).toContainText("トルコ語");
-  await expect(page.getByTestId("words-count")).toHaveText(`${tr.length}語`);
+  await expect(page.getByTestId("words-count")).toHaveText(`${tr.length.toLocaleString()}語`);
+  // 英単語(budget)ではなくトルコ語で見つかる
   await page.getByTestId("words-search").fill("bütçe");
-  await expect(page.getByTestId("words-count")).toHaveText("1語");
+  await expect(page.getByTestId("words-count")).toHaveText(`${tr.filter((w) => w.word.includes("bütçe")).length}語`);
+  await page.getByTestId("words-search").fill("budget");
+  await expect(page.getByTestId("words-count")).toHaveText("0語");
+  // レベルで絞れる(英語の 600点 にあたるのがレベル1)
+  await page.getByTestId("words-search").fill("");
+  await page.getByRole("button", { name: "レベル1" }).click();
+  await expect(page.getByTestId("words-count")).toHaveText(`${tr.filter((w) => w.band === 600).length.toLocaleString()}語`);
   await page.goto("/");
   await pickLang(page, "en");
   await page.getByTestId("open-words").click();
   await expect(page.getByTestId("words-lang")).toHaveCount(0);
-  await expect(page.getByTestId("words-count")).not.toHaveText(`${tr.length}語`);
+  await page.getByTestId("words-search").fill("budget");
+  await expect(page.getByTestId("words-count")).not.toHaveText("0語");
+});
+
+test("Turkish and Russian can be narrowed by level on the home screen", async ({ page }) => {
+  await openHome(page);
+  await pickLang(page, "ru");
+  await expect(page.getByTestId("scope-summary")).toContainText("全レベル / 全テーマ");
+  await page.getByTestId("scope").locator("summary").click();
+  await page.getByRole("button", { name: "レベル2" }).click();
+  await page.getByRole("button", { name: "レベル1" }).click();
+  await expect(page.getByTestId("scope-summary")).toContainText("レベル1・2 / 全テーマ");
+  // 英語に戻すと同じ選択が点数帯で表示される
+  await pickLang(page, "en");
+  await expect(page.getByTestId("scope-summary")).toContainText("600・730点 / 全テーマ");
 });

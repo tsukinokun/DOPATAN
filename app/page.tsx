@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { unlockAudio } from "@/lib/fx/audio";
 import { isDue, isMastered } from "@/lib/srs";
-import { LANGS, SCORE_BANDS, THEMES, type Lang, type ScoreBand, type Theme } from "@/lib/types";
+import { allBandsLabel, bandLabel, LANGS, SCORE_BANDS, THEMES, type Lang, type ScoreBand, type Theme } from "@/lib/types";
 import { MIN_WEAK, weakWords } from "@/lib/weak";
 import { getWords, wordsInScope } from "@/lib/words";
 import { CurrencyBar } from "@/components/economy/CurrencyBar";
@@ -142,22 +142,20 @@ function Home() {
           <summary className="flex cursor-pointer items-center justify-between gap-2 font-black">
             <span>出題範囲</span>
             <span className="truncate text-sm text-slate-500" data-testid="scope-summary">
-              {scopeSummary(lang === "en" ? bands : [], themes, lang)} ▼
+              {scopeSummary(bands, themes, lang)} ▼
             </span>
           </summary>
           <div className="mt-3 flex flex-col gap-3">
-            {lang === "en" && (
             <div className="flex flex-wrap gap-2">
               <Chip active={bands.length === 0} onClick={() => update({ bands: [] })}>
-                全スコア
+                {allBandsLabel(lang)}
               </Chip>
               {SCORE_BANDS.map((b) => (
                 <Chip key={b} active={bands.includes(b)} onClick={() => update({ bands: toggle(bands, b) })}>
-                  {b}点
+                  {bandLabel(b, lang)}
                 </Chip>
               ))}
             </div>
-            )}
             <div className="flex flex-wrap gap-2">
               <Chip active={themes.length === 0} onClick={() => update({ themes: [] })}>
                 全テーマ
@@ -190,7 +188,7 @@ function LangPicker({ lang, onChange }: { lang: Lang; onChange: (lang: Lang) => 
           aria-checked={lang === l.value}
           onClick={() => onChange(l.value)}
           data-testid={`lang-${l.value}`}
-          className={`rounded-full border-[3px] border-slate-900 px-3 py-1 text-sm font-black ${
+          className={`whitespace-nowrap rounded-full border-[3px] border-slate-900 px-2.5 py-1 text-sm font-black ${
             lang === l.value ? "bg-slate-900 text-yellow-300" : "bg-white/90 text-slate-900"
           }`}
         >
@@ -201,9 +199,15 @@ function LangPicker({ lang, onChange }: { lang: Lang; onChange: (lang: Lang) => 
   );
 }
 
-/** 出題範囲の1行の要約(例:「600・730点 / 全テーマ」)。英語以外は点数帯が無い */
+/** 出題範囲の1行の要約(例:「600・730点 / 全テーマ」「レベル1・2 / 全テーマ」) */
 function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[], lang: Lang): string {
-  const b = lang !== "en" ? "全単語" : bands.length === 0 ? "全スコア" : `${[...bands].sort().join("・")}点`;
+  const sorted = [...bands].sort();
+  const b =
+    bands.length === 0
+      ? allBandsLabel(lang)
+      : lang === "en"
+        ? `${sorted.join("・")}点`
+        : `レベル${sorted.map((x) => SCORE_BANDS.indexOf(x) + 1).join("・")}`;
   const t = themes.length === 0 ? "全テーマ" : themes.length <= 2 ? themes.map((x) => THEMES[x]).join("・") : `${themes.length}テーマ`;
   return `${b} / ${t}`;
 }

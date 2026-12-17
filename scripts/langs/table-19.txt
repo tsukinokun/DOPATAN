@@ -1,0 +1,150 @@
+disburse-1|ödemek|выпла́чивать|Fonlar gelecek ay ödenecek.|Средства будут выплачены в следующем месяце.
+conform-1|uygun olmak|соотве́тствовать|Bina yangın yönetmeliğine uygun olmalı.|Здание должно соответствовать противопожарным нормам.
+deviate-1|sapmak|отклоня́ться|Lütfen plandan sapmayın.|Пожалуйста, не отклоняйтесь от плана.
+uphold-1|savunmak|отста́ивать|Yüksek etik standartları savunuyoruz.|Мы отстаиваем высокие этические стандарты.
+endorse-2|ciro etmek|индосси́ровать|Lütfen çeki arkasından ciro edin.|Пожалуйста, индоссируйте чек на обороте.
+validate-1|onaylatmak|подтвержда́ть|Lütfen park biletinizi masada onaylatın.|Подтвердите, пожалуйста, парковочный талон у стойки.
+corroborate-1|doğrulamak|подкрепля́ть|Veriler teorimizi doğruluyor.|Данные подкрепляют нашу теорию.
+substantiate-1|kanıtlamak|обосно́вывать|İddianızı kanıtlayabilir misiniz?|Можете обосновать своё утверждение?
+ascertain-1|tespit etmek|устана́вливать|Gerçekleri tespit etmemiz gerekiyor.|Нам нужно установить факты.
+discern-1|ayırt etmek|различа́ть|Farkı ayırt etmek zor.|Разницу трудно различить.
+deduce-1|sonuç çıkarmak|выводи́ть|Verilerden nedeni çıkarabiliriz.|Причину можно вывести из данных.
+infer-1|çıkarım yapmak|заключа́ть|Bu sonuçlardan ne çıkarabiliriz?|Что мы можем заключить из этих результатов?
+speculate-1|spekülasyon yapmak|гада́ть|Spekülasyon yapmak için çok erken.|Гадать ещё слишком рано.
+contemplate-1|düşünmek|обду́мывать|Kariyer değişikliğini düşünüyor.|Она обдумывает смену карьеры.
+deliberate-1|müzakere etmek|совеща́ться|Jüri yarın müzakere edecek.|Присяжные будут совещаться завтра.
+reconsider-1|yeniden düşünmek|переду́мывать|Lütfen kararınızı yeniden düşünün.|Пожалуйста, пересмотрите своё решение.
+reiterate-1|yinelemek|повторя́ть|Güvenliğe bağlılığımızı yinelemek istiyorum.|Хочу повторить нашу приверженность безопасности.
+elaborate-1|ayrıntılandırmak|разъясня́ть|Planınızı ayrıntılandırabilir misiniz?|Не могли бы вы разъяснить свой план?
+articulate-1|dile getirmek|формули́ровать|Fikirlerini açıkça dile getirdi.|Она чётко сформулировала свои идеи.
+convey-1|iletmek|передава́ть|Lütfen ekibinize teşekkürlerimi iletin.|Пожалуйста, передайте мою благодарность команде.
+outline-2|ana hatlarıyla anlatmak|излага́ть в о́бщих черта́х|Genel müdür yeni stratejiyi ana hatlarıyla anlattı.|Генеральный директор изложил новую стратегию в общих чертах.
+underscore-1|altını çizmek|подчёркивать|Rapor değişim ihtiyacının altını çiziyor.|Отчёт подчёркивает необходимость перемен.
+stress-1|vurgulamak|акценти́ровать|Güvenliğin önemini vurguladı.|Она акцентировала важность безопасности.
+concede-1|kabullenmek|признава́ть|Planın sorunları olduğunu kabullendi.|Он признал, что у плана есть проблемы.
+dispute-2|itiraz etmek|оспа́ривать|Müşteri ücrete itiraz etti.|Клиент оспорил списание.
+refute-1|çürütmek|опроверга́ть|Şirket iddiaları çürüttü.|Компания опровергла обвинения.
+contradict-1|çelişmek|противоре́чить|İki rapor birbiriyle çelişiyor.|Два отчёта противоречат друг другу.
+comprehensive-1|kapsamlı|всесторо́нний|Kapsamlı bir eğitim programı sunuyoruz.|Мы предлагаем всестороннюю программу обучения.
+exhaustive-1|eksiksiz|исче́рпывающий|Ekip eksiksiz bir arama yaptı.|Команда провела исчерпывающий поиск.
+thorough-1|titiz|тща́тельный|Müfettiş titiz bir kontrol yaptı.|Инспектор провёл тщательную проверку.
+thoroughly-1|baştan sona|тща́тельно|Lütfen sözleşmeyi baştan sona okuyun.|Пожалуйста, тщательно прочитайте договор.
+concise-1|özlü|сжа́тый|Lütfen raporunuzu özlü tutun.|Пожалуйста, сделайте отчёт сжатым.
+succinct-1|veciz|лакони́чный|Cevabı net ve veciz.|Её ответ был ясным и лаконичным.
+coherent-1|tutarlı|после́довательный|Tutarlı bir plana ihtiyacımız var.|Нам нужен последовательный план.
+explicit-1|açık|я́вный|Talimatlar açıktı.|Инструкции были явными.
+implicit-1|örtük|негла́сный|Örtük bir anlaşma vardı.|Было негласное соглашение.
+ambiguous-1|muğlak|двусмы́сленный|Sözleşmenin ifadesi muğlak.|Формулировка договора двусмысленная.
+vague-1|belirsiz|расплы́вчатый|Cevabı belirsizdi.|Его ответ был расплывчатым.
+preliminary-1|ön|предвари́тельный|Ön sonuçlar iyi görünüyor.|Предварительные результаты выглядят хорошо.
+interim-1|geçici|вре́менный|Geçici müdür o.|Она временный менеджер.
+definitive-1|nihai|оконча́тельный|Gelecek hafta nihai bir cevap vereceğiz.|Мы дадим окончательный ответ на следующей неделе.
+conclusive-1|kesin|неопровержи́мый|Kesin bir kanıt yok.|Неопровержимых доказательств нет.
+pertinent-1|alakalı|относя́щийся к де́лу|Lütfen tüm alakalı bilgileri ekleyin.|Укажите всю информацию, относящуюся к делу.
+applicable-1|geçerli|примени́мый|Geçerli tüm bölümleri doldurun.|Заполните все применимые разделы.
+entitled-1|hak sahibi|име́ющий пра́во|Tam iadeye hak sahibisiniz.|Вы имеете право на полный возврат денег.
+liable-1|sorumlu|несу́щий отве́тственность|Şirket hasardan sorumlu.|Компания несёт ответственность за ущерб.
+accountable-1|hesap verebilir|подотчётный|Müdürler ekiplerinden hesap verebilir.|Менеджеры подотчётны за свои команды.
+authentic-1|otantik|аутенти́чный|Restoran otantik Tay yemekleri sunuyor.|Ресторан подаёт аутентичную тайскую еду.
+genuine-1|hakiki|натура́льный|Bu çanta hakiki deriden yapılmış.|Эта сумка из натуральной кожи.
+legitimate-1|meşru|зако́нный|Bu meşru bir işletme mi?|Это законный бизнес?
+credible-1|inandırıcı|достове́рный|İnandırıcı kaynaklara ihtiyacımız var.|Нам нужны достоверные источники.
+reputable-1|saygın|с хоро́шей репута́цией|Her zaman saygın bir satıcıdan alın.|Всегда покупайте у продавца с хорошей репутацией.
+acclaimed-1|beğeni toplamış|при́знанный|Beğeni toplamış bir yazar.|Она признанный автор.
+esteemed-1|kıymetli|почита́емый|Ekibimizin kıymetli bir üyesi.|Он почитаемый член нашей команды.
+distinguished-1|seçkin|почётный|Seçkin konuklarımızı ağırlıyoruz.|Приветствуем наших почётных гостей.
+notable-1|kayda değer|заме́тный|Satışlarda kayda değer bir artış oldu.|Произошёл заметный рост продаж.
+noteworthy-1|dikkat çekici|досто́йный внима́ния|Çalışması özellikle dikkat çekici.|Её работа особенно достойна внимания.
+unprecedented-1|eşi görülmemiş|беспрецеде́нтный|Satışlar eşi görülmemiş bir seviyeye ulaştı.|Продажи достигли беспрецедентного уровня.
+exponential-1|üstel|экспоненциа́льный|Şirket üstel bir büyüme yaşadı.|Компания пережила экспоненциальный рост.
+marginal-1|marjinal|незначи́тельный|Sadece marjinal bir artış oldu.|Был лишь незначительный рост.
+negligible-1|ihmal edilebilir|ничто́жный|Maliyet ihmal edilebilir.|Затраты ничтожны.
+tangible-1|somut|осяза́емый|Somut sonuçlara ihtiyacımız var.|Нам нужны осязаемые результаты.
+intangible-1|maddi olmayan|нематериа́льный|Marka değeri maddi olmayan bir varlık.|Стоимость бренда — нематериальный актив.
+prosperous-1|müreffeh|процвета́ющий|Müreffeh bir kasaba.|Это процветающий город.
+thriving-1|gelişen|преуспева́ющий|Gelişen bir işletme yürütüyor.|Она ведёт преуспевающий бизнес.
+sluggish-1|durgun|вя́лый|Bu yıl satışlar durgun.|В этом году продажи вялые.
+stagnant-1|yerinde sayan|засто́йный|Ücretler yıllardır yerinde sayıyor.|Зарплаты годами в застое.
+robust-1|sağlam|кре́пкий|Ekonomi sağlam.|Экономика крепкая.
+resilient-1|dirençli|усто́йчивый|Turizm sektörü dirençli.|Туристическая отрасль устойчива.
+imperative-1|elzem|настоя́тельно необходи́мый|Hemen harekete geçmemiz elzem.|Нам настоятельно необходимо действовать сейчас.
+indispensable-1|vazgeçilmez|незамени́мый|Ekip için vazgeçilmez.|Она незаменима для команды.
+pivotal-1|kilit|ключево́й|Anlaşmada kilit bir rol oynadı.|Он сыграл ключевую роль в сделке.
+paramount-1|her şeyden önemli|первостепе́нный|Güvenlik her şeyden önemli.|Безопасность имеет первостепенное значение.
+integral-1|ayrılmaz|неотъе́млемый|Eğitim işin ayrılmaz bir parçası.|Обучение — неотъемлемая часть работы.
+inherent-1|doğal|прису́щий|Her yatırımın doğal riskleri var.|Каждой инвестиции присущи риски.
+intrinsic-1|asıl|вну́тренний|Paranın asıl değeri düşük.|Внутренняя стоимость монеты низкая.
+inevitable-1|kaçınılmaz|неизбе́жный|Bazı gecikmeler kaçınılmaz.|Некоторые задержки неизбежны.
+imminent-1|çok yakın|немину́емый|Lansman çok yakın.|Запуск неминуем.
+impending-1|yaklaşmakta olan|надвига́ющийся|Yaklaşmakta olan fırtınaya hazırlandık.|Мы подготовились к надвигающемуся шторму.
+subsequent-1|sonraki|после́дующий|Sonraki toplantılar çevrimiçi yapılacak.|Последующие совещания пройдут онлайн.
+subsequently-1|ardından|впосле́дствии|İki bin onda katıldı ve ardından genel müdür oldu.|Он пришёл в две тысячи десятом и впоследствии стал генеральным директором.
+prior-1|önceki|предвари́тельный|Önceden deneyim gerekmiyor.|Предварительный опыт не нужен.
+foregoing-1|önceki|предше́ствующий|Lütfen önceki bölümü okuyun.|Прочитайте, пожалуйста, предшествующий раздел.
+respective-1|kendi|соотве́тствующий|Kendi ofislerine döndüler.|Они вернулись в свои офисы.
+respectively-1|sırasıyla|соотве́тственно|Satışlar sırasıyla yüzde beş ve yüzde sekiz arttı.|Продажи выросли на пять и восемь процентов соответственно.
+collectively-1|topluca|сообща́|Personel topluca bağış yapmaya karar verdi.|Сотрудники сообща решили сделать пожертвование.
+deliberation-1|müzakere|обсужде́ние|Uzun bir müzakereden sonra ikinci planı seçtik.|После долгого обсуждения мы выбрали второй план.
+quorum-1|yeter sayı|кво́рум|Yeter sayı olmadan oylama yapamayız.|Без кворума мы не можем голосовать.
+motion-1|önerge|предложе́ние|Yönetim kurulu önergeyi kabul etti.|Правление приняло предложение.
+adjourn-1|ara vermek|закрыва́ть заседа́ние|Toplantıya beşte ara verildi.|Заседание закрыли в пять.
+preside-1|başkanlık etmek|председа́тельствовать|Toplantıya genel müdür başkanlık edecek.|На собрании будет председательствовать генеральный директор.
+rapport-1|yakın ilişki|взаимопонима́ние|Müşterileriyle iyi bir yakın ilişkisi var.|У неё хорошее взаимопонимание с клиентами.
+diplomacy-1|diplomasi|диплома́тия|Konu diplomasi gerektiriyor.|Этот вопрос требует дипломатии.
+diplomatic-1|diplomatik|дипломати́чный|Diplomatik bir cevap verdi.|Она дала дипломатичный ответ.
+tactful-1|incelikli|такти́чный|Lütfen müşteriye karşı incelikli olun.|Пожалуйста, будьте тактичны с клиентом.
+candid-1|samimi|открове́нный|Samimi geri bildiriminiz için teşekkürler.|Спасибо за откровенный отзыв.
+frank-1|açık sözlü|прямо́й|Size karşı açık sözlü olayım.|Скажу вам прямо.
+constructive-1|yapıcı|конструкти́вный|Yapıcı bir tartışma yaptık.|У нас была конструктивная дискуссия.
+dialogue-1|diyalog|диало́г|Personelle açık bir diyaloğa ihtiyacımız var.|Нам нужен открытый диалог с сотрудниками.
+discourse-1|söylem|диску́ссия|Konferans kamusal söylemi teşvik ediyor.|Конференция поощряет общественную дискуссию.
+rhetoric-1|söz sanatı|рито́рика|Konuşma söz sanatlarıyla doluydu.|Речь была полна риторики.
+eloquent-1|belagatli|красноречи́вый|Belagatli bir konuşma yaptı.|Она произнесла красноречивую речь.
+verbal-1|sözlü|у́стный|Sözlü bir anlaşmamız var.|У нас устная договорённость.
+written-1|yazılı|пи́сьменный|Lütfen bize yazılı bildirimde bulunun.|Пожалуйста, уведомите нас в письменном виде.
+memorandum-1|muhtıra|служе́бная запи́ска|Muhtıra tüm personele gönderildi.|Служебную записку разослали всем сотрудникам.
+bulletin-1|bülten|бюллете́нь|Haber bu ayın bülteninde.|Новость в бюллетене этого месяца.
+bulletin-board-1|ilan panosu|доска́ объявле́ний|Lütfen ilan panosunu kontrol edin.|Пожалуйста, проверьте доску объявлений.
+circulate-1|dolaştırmak|распространя́ть|Lütfen bu notu dolaştırın.|Пожалуйста, распространите эту записку.
+disseminate-1|yaymak|распространя́ть|Bilgileri çevrimiçi yayıyoruz.|Мы распространяем информацию онлайн.
+relay-1|aktarmak|передава́ть|Lütfen haberi ekibinize aktarın.|Пожалуйста, передайте новость команде.
+notification-1|bildirim|уведомле́ние|E-postayla bir bildirim alacaksınız.|Вы получите уведомление по почте.
+reminder-1|hatırlatma|напомина́ние|Bu yarınki toplantı için bir hatırlatma.|Это напоминание о завтрашнем совещании.
+follow-up-1|takip etmek|сле́довать|Bir e-postayla takip edeceğim.|Я пришлю письмо вдогонку.
+follow-up-2|takip|повто́рное сообще́ние|Gelecek hafta bir takip mesajı göndereceğiz.|На следующей неделе мы пришлём повторное сообщение.
+correspond-1|uyuşmak|совпада́ть|Rakamlar uyuşmuyor.|Цифры не совпадают.
+cc-1|bilgi olarak eklemek|ста́вить в ко́пию|Lütfen beni e-postaya bilgi olarak ekleyin.|Пожалуйста, поставьте меня в копию письма.
+recipient-1|alıcı|получа́тель|Paketi alıcı imzalamalı.|Получатель должен расписаться за посылку.
+sender-1|gönderici|отправи́тель|Lütfen mektubu göndericiye iade edin.|Пожалуйста, верните письмо отправителю.
+undeliverable-1|teslim edilemez|недоста́вленный|E-posta teslim edilemedi.|Письмо не было доставлено.
+postmark-1|posta damgası|почто́вый ште́мпель|Başvuruların posta damgası en geç bir haziran olmalı.|На заявках должен быть почтовый штемпель не позднее первого июня.
+registered-mail-1|taahhütlü posta|заказно́е письмо́|Sözleşme taahhütlü postayla gönderildi.|Договор отправили заказным письмом.
+interpreter-1|tercüman|перево́дчик|Toplantı için bir tercüman tuttuk.|Мы наняли переводчика для совещания.
+translation-1|çeviri|перево́д|Çeviri çok doğruydu.|Перевод был очень точным.
+transcript-1|döküm|стеногра́мма|Konuşmanın dökümü çevrimiçi.|Стенограмма речи есть онлайн.
+proceedings-1|tutanak|протоко́л|Tutanaklar kaydedildi.|Протокол заседания был записан.
+panel-1|panel|коми́ссия|Bir uzmanlar paneli soruları yanıtladı.|Комиссия экспертов ответила на вопросы.
+panel-discussion-1|panel tartışması|пане́льная диску́ссия|Panel tartışması ikide başlıyor.|Панельная дискуссия начинается в два.
+symposium-1|sempozyum|симпо́зиум|Tıp sempozyumunda konuştu.|Она выступила на медицинском симпозиуме.
+summit-1|zirve|са́ммит|Liderler zirvede buluştu.|Лидеры встретились на саммите.
+delegation-1|heyet|делега́ция|Japonya'dan bir heyet fabrikayı ziyaret etti.|Делегация из Японии посетила завод.
+delegate-2|delege|делега́т|Konferansa beş yüzden fazla delege katıldı.|На конференции было более пятисот делегатов.
+dignitary-1|ileri gelen|высокопоста́вленный гость|Törene birkaç ileri gelen katıldı.|На церемонии присутствовали высокопоставленные гости.
+emcee-1|sunucu|веду́щий|Sunucu grubu tanıttı.|Ведущий представил группу.
+accommodating-1|anlayışlı|услу́жливый|Otel personeli çok anlayışlıydı.|Персонал отеля был очень услужливым.
+gracious-1|zarif|любе́зный|Zarif bir ev sahibiydi.|Она была любезной хозяйкой.
+hospitable-1|konuksever|гостеприи́мный|Yerel halk çok konukseverdi.|Местные жители были очень гостеприимными.
+deluxe-1|lüks|улу́чшенный|Lüks bir oda ayırttık.|Мы забронировали улучшенный номер.
+overbook-1|fazla rezervasyon almak|продава́ть сверх ме́ст|Havayolu uçuş için fazla rezervasyon aldı.|Авиакомпания продала билеты сверх мест.
+standby-1|yedek|в листе́ ожида́ния|Yedek listesindeyim.|Я в листе ожидания.
+reroute-1|güzergâhını değiştirmek|перенаправля́ть|Fırtına nedeniyle uçuşun güzergâhı değiştirildi.|Из-за шторма рейс перенаправили.
+divert-1|yönlendirmek|направля́ть в объе́зд|Trafik kazanın etrafından yönlendiriliyor.|Движение направляют в объезд места аварии.
+stopover-1|ara durak|остано́вка|Dubai'de bir ara durağımız var.|У нас остановка в Дубае.
+jet-lag-1|jet lag|сбой биори́тмов|Hâlâ jet lag yaşıyorum.|Я всё ещё страдаю от смены часовых поясов.
+time-zone-1|saat dilimi|часово́й по́яс|Londra farklı bir saat diliminde.|Лондон в другом часовом поясе.
+expatriate-1|yurt dışında yaşayan|экспа́т|Bu bölgede yurt dışında yaşayan birçok kişi var.|В этом районе живёт много экспатов.
+relocation-1|taşınma|перее́зд|Şirket taşınma masraflarını ödedi.|Компания оплатила её переезд.
+congestion-1|tıkanıklık|зато́р|Trafik tıkanıklığı burada büyük bir sorun.|Пробки здесь — большая проблема.
+gridlock-1|trafik kilidi|тра́нспортный колла́пс|Kardan sonra şehirde trafik kilitlendi.|После снегопада в городе случился транспортный коллапс.
+transit-1|toplu taşıma|обще́ственный тра́нспорт|Şehir toplu taşımaya yatırım yapıyor.|Город вкладывает в общественный транспорт.
+thoroughfare-1|ana cadde|магистра́ль|Ana cadde kasabanın en işlek caddesi.|Главная улица — самая оживлённая магистраль города.

@@ -1,0 +1,150 @@
+self-motivated-1|kendi kendini motive eden|инициати́вный|İdeal aday kendi kendini motive eden biri.|Идеальный кандидат — инициативный человек.
+interpersonal-1|kişilerarası|межли́чностный|İyi kişilerarası beceriler şart.|Хорошие навыки межличностного общения обязательны.
+aptitude-1|yatkınlık|скло́нность|Sayılara yatkınlığı var.|У неё склонность к цифрам.
+credentials-1|belgeler|квалификацио́нные докуме́нты|Lütfen belgelerinizi e-postayla gönderin.|Пришлите, пожалуйста, квалификационные документы по почте.
+accreditation-1|akreditasyon|аккредита́ция|Okul geçen yıl akreditasyon aldı.|Школа получила аккредитацию в прошлом году.
+tenure-1|görev süresi|срок пребыва́ния в до́лжности|Görev süresi boyunca satışlar iki katına çıktı.|За срок его пребывания в должности продажи удвоились.
+probation-1|deneme süresi|испыта́тельный срок|Yeni çalışanlar üç ay deneme süresindedir.|У новых сотрудников испытательный срок три месяца.
+seniority-1|kıdem|стаж|Terfiler kıdeme dayanmıyor.|Повышения не зависят от стажа.
+hierarchy-1|hiyerarşi|иера́рхия|Şirketin yatay bir hiyerarşisi var.|В компании плоская иерархия.
+subordinate-1|ast|подчинённый|Astlarına adil davranıyor.|Она справедливо относится к подчинённым.
+superior-2|üst|нача́льник|Lütfen üstünüze rapor verin.|Пожалуйста, доложите своему начальнику.
+peer-1|meslektaş|колле́га|Meslektaşları ona saygı duyuyor.|Её уважают коллеги.
+liaison-1|irtibat görevlisi|связно́й|İki ekip arasında irtibat görevlisi olarak çalışıyor.|Он работает связным между двумя командами.
+intermediary-1|aracı|посре́дник|Banka aracı olarak hareket etti.|Банк выступил посредником.
+headhunt-1|transfer etmek|перема́нивать|Rakip bir firma tarafından transfer edildi.|Её переманила конкурирующая фирма.
+shortlist-1|kısa listeye almak|включа́ть в шорт-лист|Beş aday kısa listeye alındı.|Пять кандидатов включили в шорт-лист.
+screen-2|elemek|отбира́ть|Tüm adayları dikkatle eliyoruz.|Мы тщательно отбираем всех кандидатов.
+vacate-1|boşaltmak|освобожда́ть|Lütfen odayı öğlene kadar boşaltın.|Пожалуйста, освободите номер до полудня.
+reinstate-1|göreve iade etmek|восстана́вливать в до́лжности|İşçi incelemeden sonra göreve iade edildi.|После проверки рабочего восстановили в должности.
+dismiss-1|kovmak|увольня́ть|Görevi kötüye kullandığı için kovuldu.|Его уволили за нарушение дисциплины.
+misconduct-1|görevi kötüye kullanma|наруше́ние дисципли́ны|Görevi kötüye kullanma işten çıkarılmaya yol açabilir.|Нарушение дисциплины может привести к увольнению.
+grievance-1|şikâyet|жа́лоба|Çalışanlar insan kaynaklarına şikâyette bulunabilir.|Сотрудники могут подать жалобу в отдел кадров.
+harassment-1|taciz|домога́тельство|Şirketin tacize karşı katı bir politikası var.|В компании строгая политика против домогательств.
+discrimination-1|ayrımcılık|дискримина́ция|Her türlü ayrımcılık yasak.|Любая дискриминация запрещена.
+diversity-1|çeşitlilik|многообра́зие|İş yerinde çeşitliliğe değer veriyoruz.|Мы ценим многообразие на рабочем месте.
+inclusive-1|kapsayıcı|инклюзи́вный|Kapsayıcı bir iş yeri istiyoruz.|Мы хотим инклюзивное рабочее место.
+morale-1|moral|боево́й дух|İkramiye personelin moralini yükseltti.|Премия подняла боевой дух сотрудников.
+burnout-1|tükenmişlik|выгора́ние|Uzun mesai tükenmişliğe yol açabilir.|Долгие часы работы могут привести к выгоранию.
+well-being-1|esenlik|благополу́чие|Personelimizin esenliğini önemsiyoruz.|Мы заботимся о благополучии сотрудников.
+work-life-balance-1|iş yaşam dengesi|бала́нс рабо́ты и жи́зни|Esnek saatler iş yaşam dengesini iyileştirir.|Гибкий график улучшает баланс работы и жизни.
+perk-1|ayrıcalık|льго́та|Ücretsiz öğle yemeği işin ayrıcalıklarından biri.|Бесплатный обед — одна из льгот этой работы.
+fringe-benefit-1|yan hak|социа́льный паке́т|Yan haklar arasında şirket arabası var.|Социальный пакет включает служебную машину.
+stipend-1|burs ödeneği|стипе́ндия|Stajyerler aylık bir burs ödeneği alıyor.|Стажёры получают ежемесячную стипендию.
+remuneration-1|ücret|вознагражде́ние|Ücret paketi çok cazip.|Пакет вознаграждения очень привлекательный.
+severance-pay-1|kıdem tazminatı|вы́ходное посо́бие|İşten çıkarılan işçiler kıdem tazminatı alıyor.|Сокращённые работники получают выходное пособие.
+workshop-2|atölye|мастерска́я|Mobilyalar atölyemizde yapılıyor.|Мебель делают в нашей мастерской.
+apprentice-1|çırak|подмасте́рье|Fırında çırak olarak başladı.|Он начинал подмастерьем в пекарне.
+internship-1|staj|стажиро́вка|Bir bankada staj yaptı.|Она проходила стажировку в банке.
+fellowship-1|araştırma bursu|иссле́довательский грант|Araştırma bursu aldı.|Он получил исследовательский грант.
+sabbatical-1|akademik izin|академи́ческий о́тпуск|Profesör bu yıl akademik izinde.|Профессор в этом году в академическом отпуске.
+leave-of-absence-1|izin|о́тпуск за свой счёт|Annesine bakmak için izin aldı.|Она взяла отпуск за свой счёт, чтобы ухаживать за мамой.
+maternity-leave-1|doğum izni|декре́тный о́тпуск|Mayısta doğum izninden dönecek.|Она вернётся из декретного отпуска в мае.
+paternity-leave-1|babalık izni|о́тпуск по ухо́ду за ребёнком|İki haftalık babalık izni alıyor.|Он берёт двухнедельный отпуск по уходу за ребёнком.
+shift-work-1|vardiyalı çalışma|сме́нная рабо́та|Hemşireler genellikle vardiyalı çalışır.|У медсестёр часто сменная работа.
+night-shift-1|gece vardiyası|ночна́я сме́на|Fabrikada gece vardiyasında çalışıyor.|Он работает в ночную смену на заводе.
+timesheet-1|puantaj|табе́ль|Lütfen puantajınızı her cuma teslim edin.|Сдавайте табель каждую пятницу.
+clock-in-1|giriş kartı basmak|отмеча́ться на вхо́де|Çalışanlar dokuza kadar giriş kartı basmalı.|Сотрудники должны отметиться на входе до девяти.
+punctuality-1|dakiklik|пунктуа́льность|Bu işte dakiklik önemli.|В этой работе важна пунктуальность.
+dress-code-1|kıyafet kuralı|дресс-ко́д|Kıyafet kuralı iş rahat.|Дресс-код — деловой повседневный.
+etiquette-1|görgü kuralları|этике́т|Lütfen temel e-posta görgü kurallarına uyun.|Соблюдайте базовый этикет электронной переписки.
+code-of-conduct-1|davranış kuralları|ко́декс поведе́ния|Tüm personel davranış kurallarını imzalamalı.|Все сотрудники должны подписать кодекс поведения.
+compliance-1|uyum|соблюде́ние норм|Uyumu çok ciddiye alıyoruz.|Мы очень серьёзно относимся к соблюдению норм.
+adhere-1|bağlı kalmak|приде́рживаться|Tüm personel kurallara bağlı kalmalı.|Все сотрудники должны придерживаться правил.
+abide-by-1|riayet etmek|соблюда́ть|Ziyaretçiler güvenlik kurallarına riayet etmeli.|Посетители должны соблюдать правила безопасности.
+legislation-1|mevzuat|законода́тельство|Yeni mevzuat tüketicileri koruyacak.|Новое законодательство защитит потребителей.
+statute-1|kanun|зако́н|Kanun iki bin onda kabul edildi.|Закон был принят в две тысячи десятом году.
+ordinance-1|yönetmelik|постановле́ние|Bir belediye yönetmeliği parklarda sigarayı yasaklıyor.|Городское постановление запрещает курить в парках.
+enact-1|yürürlüğe koymak|принима́ть|Kanun geçen yıl yürürlüğe kondu.|Закон приняли в прошлом году.
+enforce-1|uygulamak|сле́дить за соблюде́нием|Polis hız sınırını uyguluyor.|Полиция следит за соблюдением скоростного режима.
+in-effect-1|yürürlükte|в си́ле|Yeni kurallar artık yürürlükte.|Новые правила уже в силе.
+null-and-void-1|hükümsüz|недействи́тельный|Eski sözleşme hükümsüz.|Старый договор недействителен.
+void-1|geçersiz|недействи́тельный|Bilet hasar görürse geçersiz olur.|Повреждённый билет недействителен.
+breach-1|ihlal|наруше́ние|Bu sözleşmenin ihlalidir.|Это нарушение договора.
+violate-1|ihlal etmek|наруша́ть|Şirket güvenlik kurallarını ihlal etti.|Компания нарушила правила безопасности.
+violation-1|kural ihlali|правонаруше́ние|Buraya park etmek kural ihlalidir.|Парковка здесь — правонарушение.
+penalty-1|ceza|пе́ня|Geç ödeme için ceza var.|За просрочку платежа начисляется пеня.
+fine-2|para cezası|штраф|Yasadışı park ettiği için para cezası ödedi.|Ему пришлось заплатить штраф за неправильную парковку.
+lawsuit-1|dava|иск|Müşteri mağazaya dava açtı.|Покупатель подал иск против магазина.
+sue-1|dava etmek|суди́ться|Şirkete tazminat davası açabilirler.|Они могут подать в суд на компанию за ущерб.
+plaintiff-1|davacı|исте́ц|Davacı tazminat istedi.|Истец потребовал компенсацию.
+defendant-1|sanık|отве́тчик|Sanık tüm suçlamaları reddetti.|Ответчик отверг все обвинения.
+litigation-1|yargılama|суде́бное разбира́тельство|Dava hâlâ yargılama aşamasında.|Дело всё ещё в судебном разбирательстве.
+arbitration-1|tahkim|арбитра́ж|Anlaşmazlık tahkime gidecek.|Спор передадут в арбитраж.
+mediate-1|arabuluculuk yapmak|быть посре́дником|Bir avukat iki taraf arasında arabuluculuk yapacak.|Юрист будет посредником между сторонами.
+verdict-1|karar|верди́кт|Jüri bir karara vardı.|Присяжные вынесли вердикт.
+attorney-1|avukat|адвока́т|Lütfen avukatımızla iletişime geçin.|Свяжитесь, пожалуйста, с нашим адвокатом.
+legal-counsel-1|hukuk müşaviri|юриско́нсульт|Hukuk müşavirimizden tavsiye istedik.|Мы обратились за советом к юрисконсульту.
+notary-1|noter|нота́риус|Belge noter huzurunda imzalanmalı.|Документ нужно подписать у нотариуса.
+affidavit-1|yeminli beyan|пи́сьменное показа́ние под прися́гой|Yeminli bir beyan imzaladı.|Он подписал письменное показание под присягой.
+testimony-1|ifade|показа́ния|İfadesi çok önemliydi.|Её показания были очень важны.
+witness-1|tanık|свиде́тель|Kazanın tanığı var mıydı?|Были ли свидетели аварии?
+jurisdiction-1|yetki alanı|юрисди́кция|Bu dava yetki alanımızın dışında.|Это дело вне нашей юрисдикции.
+intellectual-property-1|fikri mülkiyet|интеллектуа́льная со́бственность|Fikri mülkiyetimizi koruyoruz.|Мы защищаем нашу интеллектуальную собственность.
+copyright-1|telif hakkı|а́вторское пра́во|Fotoğraflar telif hakkıyla korunuyor.|Фотографии защищены авторским правом.
+trademark-1|ticari marka|торго́вая ма́рка|Logo tescilli bir ticari marka.|Логотип — зарегистрированная торговая марка.
+license-1|ruhsat|лице́нзия|Yiyecek satmak için ruhsat gerekiyor.|Для продажи еды нужна лицензия.
+licensing-1|lisanslama|лицензи́рование|Lisanslama anlaşması beş yıl sürüyor.|Соглашение о лицензировании действует пять лет.
+royalty-1|telif ücreti|роя́лти|Yazar her kitaptan telif ücreti alıyor.|Автор получает роялти с каждой книги.
+warrant-1|haklı çıkarmak|опра́вдывать|Durum bir iadeyi haklı çıkarmıyor.|Ситуация не оправдывает возврат денег.
+indemnify-1|tazmin etmek|возмеща́ть|Sigortacı zararınızı tazmin edecek.|Страховщик возместит вам убытки.
+waive-1|feragat etmek|отменя́ть|Bu sefer gecikme ücretinden feragat edeceğiz.|В этот раз мы отменим штраф за просрочку.
+waiver-1|feragatname|отка́з от прете́нзий|Etkinlikten önce lütfen feragatnameyi imzalayın.|Перед занятием подпишите отказ от претензий.
+exempt-1|muaf|освобождённый|Küçük işletmeler vergiden muaf.|Малый бизнес освобождён от налога.
+exemption-1|muafiyet|освобожде́ние|Öğrenciler ücret muafiyetine başvurabilir.|Студенты могут подать заявку на освобождение от платы.
+stipulation-1|şart|огово́рка|Sözleşmede teslim tarihleriyle ilgili bir şart var.|В договоре есть оговорка о сроках поставки.
+provision-1|hüküm|положе́ние|Sözleşmenin hükümleri açık.|Положения договора ясны.
+hereby-1|işbu|настоя́щим|İşbu yazıyla görevimden istifa ediyorum.|Настоящим я ухожу с должности.
+henceforth-1|bundan böyle|впредь|Bundan böyle tüm toplantılar dokuzda başlayacak.|Впредь все совещания будут начинаться в девять.
+aforementioned-1|yukarıda belirtilen|вышеупомя́нутый|Yukarıda belirtilen kurallar tüm personel için geçerli.|Вышеупомянутые правила касаются всех сотрудников.
+undersigned-1|aşağıda imzası bulunan|нижеподписа́вшийся|Aşağıda imzası bulunanlar şartları kabul eder.|Нижеподписавшиеся согласны с условиями.
+signatory-1|imzacı|подписа́нт|Her iki imzacı da hazır bulunmalı.|Оба подписанта должны присутствовать.
+ratify-1|onaylamak|ратифици́ровать|Antlaşma her iki ülke tarafından onaylandı.|Договор ратифицировали обе страны.
+nullify-1|geçersiz kılmak|аннули́ровать|Mahkeme sözleşmeyi geçersiz kıldı.|Суд аннулировал договор.
+revoke-1|iptal etmek|отзыва́ть|Belediye ruhsatı iptal edebilir.|Город может отозвать лицензию.
+rescind-1|geri çekmek|отменя́ть|Şirket iş teklifini geri çekti.|Компания отменила предложение о работе.
+retract-1|geri almak|опроверга́ть|Gazete haberi geri aldı.|Газета опровергла статью.
+amendment-1|değişiklik|попра́вка|Yönetim kurulu değişikliği onayladı.|Правление одобрило поправку.
+addendum-1|ek|приложе́ние|Sözleşmeye bir ek eklendi.|К договору добавили приложение.
+appendix-1|ek|приложе́ние|Daha fazla veri için eke bakın.|Дополнительные данные смотрите в приложении.
+confidentiality-agreement-1|gizlilik sözleşmesi|соглаше́ние о неразглаше́нии|Lütfen gizlilik sözleşmesini imzalayın.|Пожалуйста, подпишите соглашение о неразглашении.
+disclaimer-1|sorumluluk reddi|отка́з от отве́тственности|Lütfen web sitemizdeki sorumluluk reddini okuyun.|Прочитайте отказ от ответственности на нашем сайте.
+fine-print-1|ince yazı|ме́лкий шрифт|Her zaman ince yazıları okuyun.|Всегда читайте то, что написано мелким шрифтом.
+loophole-1|açık kapı|лазе́йка|Yeni kanun bir vergi açığını kapatıyor.|Новый закон закрывает налоговую лазейку.
+audit-2|denetlemek|проводи́ть ауди́т|Dışarıdan bir firma hesaplarımızı denetliyor.|Внешняя фирма проводит аудит наших счетов.
+auditor-1|denetçi|ауди́тор|Denetçiler gelecek hafta gelecek.|Аудиторы приедут на следующей неделе.
+fraud-1|dolandırıcılık|моше́нничество|Banka müşterileri dolandırıcılığa karşı uyardı.|Банк предупредил клиентов о мошенничестве.
+counterfeit-1|sahte|подде́льный|Polis sahte saatler buldu.|Полиция обнаружила поддельные часы.
+embezzle-1|zimmetine geçirmek|растра́чивать|Müdür fonları zimmetine geçirmekle suçlandı.|Менеджера обвинили в растрате средств.
+accrue-1|işlemek|начисля́ться|Ödenmemiş bakiyeye faiz işleyecek.|На неоплаченный остаток будут начисляться проценты.
+amortize-1|amorti etmek|погаша́ть|Kredi on yılda amorti edilecek.|Кредит будет погашаться в течение десяти лет.
+depreciation-1|amortisman|амортиза́ция|Amortisman makinelerin değerini düşürüyor.|Амортизация снижает стоимость машин.
+appreciate-2|değer kazanmak|дорожа́ть|Evin değeri arttı.|Дом подорожал.
+collateral-1|teminat|зало́г|Banka kredi için teminat istedi.|Банк потребовал залог по кредиту.
+creditor-1|alacaklı|кредито́р|Şirketin birçok alacaklıya borcu var.|Компания должна многим кредиторам.
+debtor-1|borçlu|должни́к|Borçlu taksitle ödemeyi kabul etti.|Должник согласился платить в рассрочку.
+default-2|temerrüde düşmek|не выпла́чивать долг|Şirket kredisinde temerrüde düştü.|Компания не выплатила кредит.
+solvent-1|ödeme gücü olan|платёжеспосо́бный|Banka hâlâ ödeme gücüne sahip.|Банк всё ещё платёжеспособен.
+liquidity-1|likidite|ликви́дность|Firmanın faturalarını ödeyecek kadar likiditesi var.|У фирмы достаточно ликвидности, чтобы оплачивать счета.
+cash-flow-1|nakit akışı|де́нежный пото́к|Nakit akışımızı iyileştirmemiz gerekiyor.|Нам нужно улучшить денежный поток.
+revenue-stream-1|gelir kaynağı|исто́чник дохо́да|Çevrimiçi satışlar yeni bir gelir kaynağı.|Онлайн-продажи — новый источник дохода.
+net-1|net|чи́стый|Net kârımız yüzde on arttı.|Наша чистая прибыль выросла на десять процентов.
+gross-1|brüt|валово́й|Brüt satışlar bir milyon dolara ulaştı.|Валовые продажи достигли миллиона долларов.
+pretax-1|vergi öncesi|доналогово́й|Vergi öncesi kâr beklenenden yüksekti.|Доналоговая прибыль оказалась выше ожиданий.
+deductible-1|indirilebilir|вычита́емый|Bu masraflar vergiden indirilebilir.|Эти расходы вычитаются из налогооблагаемой базы.
+levy-1|harç|сбор|Belediye otel odalarına bir harç ekledi.|Город ввёл сбор с гостиничных номеров.
+tariff-1|gümrük tarifesi|тари́ф|Hükümet ithalata gümrük tarifelerini artırdı.|Правительство повысило тарифы на импорт.
+duty-2|gümrük vergisi|по́шлина|Bu mallar için gümrük vergisi ödemeniz gerekebilir.|За эти товары, возможно, придётся заплатить пошлину.
+subsidy-1|sübvansiyon|субси́дия|Çiftçiler devlet sübvansiyonu alıyor.|Фермеры получают государственную субсидию.
+subsidize-1|sübvanse etmek|субсиди́ровать|Belediye toplu taşımayı sübvanse ediyor.|Город субсидирует общественный транспорт.
+grant-1|hibe|грант|Müze belediyeden hibe aldı.|Музей получил грант от города.
+grant-2|vermek|предоставля́ть|Banka bize kredi verdi.|Банк предоставил нам кредит.
+endowment-1|vakıf fonu|эндау́мент|Üniversitenin büyük bir vakıf fonu var.|У университета большой эндаумент.
+philanthropy-1|hayırseverlik|филантро́пия|Genel müdür hayırseverliğiyle tanınıyor.|Генеральный директор известен своей филантропией.
+benefactor-1|hayırsever|благоде́тель|Yerel bir hayırsever yeni kütüphaneyi finanse etti.|Местный благодетель оплатил новую библиотеку.
+monetary-1|parasal|де́нежный|Bu iş için parasal bir ödül yok.|За эту работу нет денежного вознаграждения.
+budgetary-1|bütçesel|бюдже́тный|Bu yıl bütçesel sınırlarla karşı karşıyayız.|В этом году у нас бюджетные ограничения.
+ledger-1|defter-i kebir|гла́вная кни́га|Tüm ödemeler defter-i kebire kaydediliyor.|Все платежи записываются в главную книгу.
+balance-sheet-1|bilanço|бухга́лтерский бала́нс|Bilanço varlıklarımızı ve borçlarımızı gösteriyor.|Бухгалтерский баланс показывает наши активы и долги.
+reconcile-1|mutabakat yapmak|сверя́ть|Her ay hesapların mutabakatını yapıyoruz.|Мы сверяем счета каждый месяц.
+discrepancy-1|tutarsızlık|расхожде́ние|Rakamlarda bir tutarsızlık var.|В цифрах есть расхождение.

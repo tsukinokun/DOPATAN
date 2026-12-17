@@ -26,6 +26,19 @@ export type Theme = keyof typeof THEMES;
 
 export const SCORE_BANDS: ScoreBand[] = [600, 730, 860, 990];
 
+/**
+ * 難しさの区分の表示名。英語は TOEIC の点数帯、それ以外の言語は同じ区分を「レベル1〜4」と呼ぶ
+ * (トルコ語・ロシア語の単語は英単語の訳なので、区分は元の英単語のものを使う)。
+ */
+export function bandLabel(band: ScoreBand, lang: Lang = "en"): string {
+  return lang === "en" ? `${band}点` : `レベル${SCORE_BANDS.indexOf(band) + 1}`;
+}
+
+/** 区分を全部選んだときの表示名 */
+export function allBandsLabel(lang: Lang = "en"): string {
+  return lang === "en" ? "全スコア" : "全レベル";
+}
+
 export type PartOfSpeech = "noun" | "verb" | "adjective" | "adverb";
 
 export const POS_LABEL: Record<PartOfSpeech, string> = {

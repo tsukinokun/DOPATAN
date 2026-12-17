@@ -1,0 +1,150 @@
+extol-1|methetmek|превозноси́ть|Eleştiri otelin hizmetini methediyor.|Обзор превозносит сервис отеля.
+fabricate-1|imal etmek|изготовля́ть|Parçalar Ohio'da imal ediliyor.|Детали изготавливают в Огайо.
+flout-1|hiçe saymak|пренебрега́ть|Bazı sürücüler hız sınırını hiçe sayıyor.|Некоторые водители пренебрегают ограничением скорости.
+forgo-1|vazgeçmek|отка́зываться|Bu yıl ikramiyemizden vazgeçeceğiz.|В этом году мы откажемся от премии.
+fortify-1|zenginleştirmek|обогаща́ть|Mısır gevreği vitaminlerle zenginleştirilmiş.|Хлопья обогащены витаминами.
+gratify-1|memnun etmek|ра́довать|Tepki bizi memnun etti.|Отклик нас порадовал.
+impart-1|aktarmak|передава́ть|Öğretmenler öğrencilere bilgi aktarır.|Учителя передают знания ученикам.
+implore-1|yalvarmak|умоля́ть|Yeniden düşünmeniz için size yalvarıyoruz.|Умоляем вас передумать.
+inundate-1|boğmak|засыпа́ть|Aramalara boğulduk.|Нас засыпали звонками.
+jeopardize-1|tehlikeye atmak|ста́вить под угро́зу|Gecikme projeyi tehlikeye atabilir.|Задержка может поставить проект под угрозу.
+oust-1|görevden almak|смеща́ть|Yönetim kurulu genel müdürü görevden aldı.|Правление сместило генерального директора.
+overrule-1|reddetmek|отклоня́ть|Hâkim itirazı reddetti.|Судья отклонил возражение.
+perpetuate-1|sürdürmek|увекове́чивать|Eski hataları sürdürmemeliyiz.|Мы не должны увековечивать старые ошибки.
+precipitate-1|hızlandırmak|ускоря́ть|Skandal istifasını hızlandırdı.|Скандал ускорил его отставку.
+rebuke-1|paylamak|отчи́тывать|Müdür onu hatası için payladı.|Менеджер отчитал его за ошибку.
+replicate-1|tekrarlamak|повторя́ть|Diğer mağazalar başarımızı tekrarlamaya çalıştı.|Другие магазины пытались повторить наш успех.
+scrutiny-1|sıkı inceleme|прове́рка|Anlaşma sıkı bir incelemeye alındı.|Сделку подвергли тщательной проверке.
+transcend-1|aşmak|выходи́ть за преде́лы|İyi tasarım kültürü aşar.|Хороший дизайн выходит за пределы культуры.
+vilify-1|kötülemek|черни́ть|Basın şirketi kötüledi.|Пресса чернила компанию.
+abysmal-1|berbat|ужа́сный|Geçen ay satışlar berbattı.|В прошлом месяце продажи были ужасными.
+lackluster-1|sönük|невырази́тельный|Şirket sönük sonuçlar açıkladı.|Компания отчиталась о невыразительных результатах.
+tepid-1|ılık|прохла́дный|Yeni ürün ılık bir tepki aldı.|Новый продукт встретили прохладно.
+buoyant-1|canlı|оживлённый|Konut piyasası canlı.|Рынок жилья оживлён.
+bullish-1|iyimser|бы́чий|Yatırımcılar teknoloji hisseleri konusunda iyimser.|Инвесторы настроены по-бычьи в отношении техноакций.
+bearish-1|kötümser|медве́жий|Analistler petrol fiyatları konusunda kötümser.|Аналитики настроены по-медвежьи насчёт цен на нефть.
+tenable-1|savunulabilir|защити́мый|Pozisyonu artık savunulabilir değil.|Его позиция больше не защитима.
+expedient-1|uygun|целесообра́зный|Kararı ertelemek uygundu.|Отложить решение было целесообразно.
+judicious-1|akıllıca|разу́мный|Kaynakları akıllıca kullandık.|Мы разумно использовали ресурсы.
+circumspect-1|ihtiyatlı|осмотри́тельный|Yatırımcılar ihtiyatlı davranıyor.|Инвесторы ведут себя осмотрительно.
+wary-1|tedbirli|насторо́женный|Müşteriler çevrimiçi dolandırıcılığa karşı tedbirli.|Покупатели насторожены из-за интернет-мошенничества.
+contentious-1|çekişmeli|спо́рный|Çekişmeli bir konu.|Это спорный вопрос.
+divisive-1|bölücü|раска́лывающий|Plan bölücü oldu.|План раскалывал коллектив.
+polarizing-1|kutuplaştırıcı|поляризу́ющий|Yeni tasarım kutuplaştırıcı oldu.|Новый дизайн вызвал полярные мнения.
+unequivocal-1|kesin|недвусмы́сленный|Cevap kesin bir hayırdı.|Ответ был недвусмысленным «нет».
+categorical-1|kategorik|категори́чный|Kategorik bir yalanlama yaptı.|Он категорично всё опроверг.
+emphatic-1|kesin|реши́тельный|Kesin bir evet dedi.|Она решительно ответила «да».
+equivocal-1|kaçamak|укло́нчивый|Cevabı kaçamaktı.|Его ответ был уклончивым.
+nebulous-1|bulanık|тума́нный|Plan hâlâ bulanık.|План пока туманный.
+cryptic-1|şifreli|зага́дочный|Şifreli bir mesaj bıraktı.|Он оставил загадочное сообщение.
+esoteric-1|ezoterik|эзотери́ческий|Kitap çoğu okur için fazla ezoterik.|Книга слишком эзотерическая для большинства читателей.
+arcane-1|anlaşılmaz|запу́танный|Vergi kuralları anlaşılmaz.|Налоговые правила запутанные.
+convoluted-1|dolambaçlı|замыслова́тый|Süreç fazla dolambaçlı.|Процесс слишком замысловатый.
+cumbersome-1|hantal|громо́здкий|Eski sistem hantaldı.|Старая система была громоздкой.
+unwieldy-1|elverişsiz|неуклю́жий|Kutu taşımak için fazla elverişsiz.|Коробка слишком неуклюжая, чтобы её нести.
+streamlined-1|sadeleştirilmiş|оптимизи́рованный|Artık sadeleştirilmiş bir sürecimiz var.|Теперь у нас оптимизированный процесс.
+seamless-1|kesintisiz|бесшо́вный|Kesintisiz bir geçiş istiyoruz.|Мы хотим бесшовного перехода.
+holistic-1|bütüncül|це́лостный|Sağlığa bütüncül bir yaklaşım benimsiyoruz.|Мы придерживаемся целостного подхода к здоровью.
+cohesive-1|uyumlu|сплочённый|Uyumlu bir ekibimiz var.|У нас сплочённая команда.
+synergistic-1|sinerjik|синерги́чный|İki firmanın sinerjik bir ilişkisi var.|У двух фирм синергичные отношения.
+symbiotic-1|simbiyotik|симбиоти́ческий|Dükkânların simbiyotik bir ilişkisi var.|У магазинов симбиотические отношения.
+auspicious-1|uğurlu|благоприя́тный|Uğurlu bir başlangıçtı.|Это было благоприятное начало.
+propitious-1|elverişli|подходя́щий|Şimdi yatırım için elverişli bir zaman.|Сейчас подходящее время для инвестиций.
+ominous-1|uğursuz|злове́щий|Piyasada uğursuz işaretler var.|На рынке зловещие признаки.
+dire-1|vahim|о́стрый|Şirketin vahim bir nakit ihtiyacı var.|Компания остро нуждается в деньгах.
+acute-1|şiddetli|о́стрый|Şiddetli bir hemşire eksikliği var.|Острая нехватка медсестёр.
+chronic-1|kronik|хрони́ческий|Şehirde kronik bir konut eksikliği var.|В городе хроническая нехватка жилья.
+endemic-1|kök salmış|повсеме́стный|Eski sistemde yolsuzluk kök salmıştı.|В старой системе коррупция была повсеместной.
+systemic-1|sistemik|систе́мный|Süreçte sistemik bir sorun var.|В процессе есть системная проблема.
+adherence-1|bağlılık|соблюде́ние|Güvenlik kurallarına sıkı bağlılık istiyoruz.|Мы требуем строгого соблюдения правил безопасности.
+allocation-1|tahsis|распределе́ние|Eğitim için bütçe tahsisi arttı.|Бюджетное распределение на обучение увеличилось.
+amalgamation-1|birleşme|объедине́ние|İki bankanın birleşmesi tamamlandı.|Объединение двух банков завершено.
+arbitrator-1|hakem|арби́тр|Anlaşmazlığı bir hakem çözecek.|Спор разрешит арбитр.
+benchmarking-1|kıyaslama|бенчма́ркинг|Kıyaslama kaliteyi iyileştirmemize yardım ediyor.|Бенчмаркинг помогает нам повышать качество.
+complacency-1|rehavet|самоуспоко́енность|İş hayatında rehavet tehlikelidir.|Самоуспокоенность в бизнесе опасна.
+conformity-1|uygunluk|соотве́тствие|Ürün AB kurallarına uygun.|Продукт соответствует правилам ЕС.
+consolidation-1|konsolidasyon|консолида́ция|Sektör konsolidasyondan geçiyor.|Отрасль проходит через консолидацию.
+depletion-1|tükenme|истоще́ние|Kaynakların tükenmesi bir endişe kaynağı.|Истощение ресурсов вызывает беспокойство.
+deterrent-1|caydırıcı|сде́рживающий фа́ктор|Kameralar caydırıcı görevi görüyor.|Камеры служат сдерживающим фактором.
+disbursement-1|ödeme|вы́плата|Fonların ödemesi gecikti.|Выплата средств задерживается.
+dissemination-1|yayılım|распростране́ние|Bilginin yayılımı önemli.|Распространение информации важно.
+efficacy-1|etkinlik|эффекти́вность|Testler ilacın etkinliğini kanıtladı.|Испытания доказали эффективность лекарства.
+enactment-1|yasalaşma|приня́тие зако́на|Kanunun yasalaşması iki yıl sürdü.|Принятие закона заняло два года.
+encumbrance-1|yük|обремене́ние|Mülk her türlü yükten arınmış.|Имущество свободно от обременений.
+impediment-1|engel|поме́ха|Maliyet büyümenin önündeki ana engel.|Стоимость — главная помеха росту.
+hindrance-1|ayak bağı|препя́тствие|Eski kurallar ilerlemeye ayak bağı.|Старые правила — препятствие прогрессу.
+implementation-1|uygulama|реализа́ция|Planın uygulanması mayısta başlıyor.|Реализация плана начнётся в мае.
+inducement-1|teşvik|поощре́ние|Ücretsiz hediye almaya bir teşvik.|Бесплатный подарок — поощрение к покупке.
+infringement-1|ihlal|наруше́ние|Şirkete patent ihlali davası açıldı.|На компанию подали в суд за нарушение патента.
+infringe-1|ihlal etmek|наруша́ть|Ürün telif hakkımızı ihlal ediyor.|Продукт нарушает наши авторские права.
+mediation-1|arabuluculuk|посре́дничество|Anlaşmazlık arabuluculukla çözüldü.|Спор урегулировали через посредничество.
+mitigation-1|azaltma|сниже́ние|Risk azaltma planın bir parçası.|Снижение рисков — часть плана.
+noncompliance-1|uyumsuzluk|несоблюде́ние|Uyumsuzluk para cezasına yol açabilir.|Несоблюдение может повлечь штраф.
+optimization-1|optimizasyon|оптимиза́ция|Web sitesi optimizasyonu satışları artırdı.|Оптимизация сайта увеличила продажи.
+predecessor-1|selef|предше́ственник|Yeni model selefinden daha hafif.|Новая модель легче своей предшественницы.
+prospectus-1|izahname|проспе́кт эми́ссии|Yatırım yapmadan önce izahnameyi okuyun.|Прочтите проспект эмиссии перед инвестированием.
+ratification-1|onay|ратифика́ция|Antlaşma onay bekliyor.|Договор ожидает ратификации.
+reconciliation-1|mutabakat|све́рка|Banka mutabakatı aylık yapılıyor.|Сверку с банком проводят ежемесячно.
+redundancy-1|işten çıkarma|сокраще́ние|Fabrika yüz kişilik işten çıkarma açıkladı.|Завод объявил о ста сокращениях.
+remediation-1|iyileştirme|рекультива́ция|Toprak iyileştirmesi bir yıl sürecek.|Рекультивация почвы займёт год.
+stratification-1|katmanlaşma|стратифика́ция|Pazar katmanlaşması müşterileri hedeflemeye yardım eder.|Стратификация рынка помогает выбирать целевых клиентов.
+succession-1|halefiyet|прее́мственность|Yönetim kurulu genel müdür halefiyetini görüştü.|Правление обсудило преемственность генерального директора.
+surveillance-1|gözetim|наблюде́ние|Bina video gözetimi altında.|Здание находится под видеонаблюдением.
+underpinning-1|temel|обоснова́ние|Teorinin güçlü temelleri var.|У теории серьёзное обоснование.
+upsurge-1|ani artış|подъём|Talepte ani bir artış oldu.|Произошёл подъём спроса.
+validation-1|doğrulama|валида́ция|Verilerin doğrulanması gerekiyor.|Данным нужна валидация.
+abridge-1|kısaltmak|сокраща́ть|Kitap genç okurlar için kısaltıldı.|Книгу сократили для юных читателей.
+accentuate-1|ön plana çıkarmak|подчёркивать|Aydınlatma ürünleri ön plana çıkarıyor.|Освещение подчёркивает товары.
+adulate-1|tapınmak|превозноси́ть|Hayranlar şarkıcıya tapıyor.|Фанаты превозносят певца.
+alienate-1|uzaklaştırmak|отта́лкивать|Yüksek fiyatlar müşterileri uzaklaştırabilir.|Высокие цены могут оттолкнуть клиентов.
+appropriate-2|tahsis etmek|ассигнова́ть|Belediye park için fon tahsis etti.|Город ассигновал средства на парк.
+arbitrate-1|hakemlik yapmak|выступа́ть арби́тром|Tarafsız bir taraf anlaşmazlıkta hakemlik yapacak.|Нейтральная сторона выступит арбитром в споре.
+ascribe-1|bağlamak|припи́сывать|Satışlardaki düşüşü havaya bağlıyorlar.|Падение продаж они приписывают погоде.
+assimilate-1|kaynaşmak|влива́ться|Yeni personel ekibe hızla kaynaşıyor.|Новые сотрудники быстро вливаются в команду.
+chastise-1|azarlamak|брани́ть|Antrenör oyuncuları azarladı.|Тренер бранил игроков.
+circumscribe-1|kısıtlamak|ограни́чивать|Yetkisi yönetim kurulu tarafından kısıtlanıyor.|Его власть ограничена правлением.
+commiserate-1|teselli etmek|сочу́вствовать|Kaybınız için başınız sağ olsun.|Мы сочувствуем вашей утрате.
+condense-1|özetlemek|сжима́ть|Lütfen raporu bir sayfaya özetleyin.|Пожалуйста, сожмите отчёт до одной страницы.
+contravene-1|aykırı düşmek|противоре́чить|Plan belediye kurallarına aykırı düşüyor.|План противоречит городским правилам.
+convoke-1|toplantıya çağırmak|созыва́ть|Başkan özel bir toplantı çağıracak.|Председатель созовёт внеочередное собрание.
+debrief-1|değerlendirme yapmak|опра́шивать|Müdür geziden sonra ekiple değerlendirme yapacak.|После поездки менеджер опросит команду.
+decimate-1|kırıp geçirmek|уничтожа́ть|Fırtına ekini kırıp geçirdi.|Шторм уничтожил урожай.
+defray-1|karşılamak|покрыва́ть|Şirket yol masraflarınızı karşılayacak.|Компания покроет ваши расходы на поездку.
+delve-1|derinlemesine incelemek|вника́ть|Ayrıntıları derinlemesine inceleyelim.|Давайте вникнем в детали.
+disband-1|dağılmak|распуска́ться|Komite projeden sonra dağılacak.|Комитет распустят после проекта.
+dispel-1|dağıtmak|разве́ивать|Her türlü şüpheyi dağıtmak istiyoruz.|Мы хотим развеять любые сомнения.
+encumber-1|yüklenmek|обременя́ть|Firma borçla yüklü.|Фирма обременена долгами.
+entrench-1|yerleşmek|укореня́ться|Eski alışkanlıklar derinden yerleşmiş.|Старые привычки глубоко укоренились.
+equivocate-1|lafı dolandırmak|увили́вать|Bütçe sorulunca lafı dolandırdı.|Когда спросили о бюджете, он увиливал.
+exhort-1|teşvik etmek|призыва́ть|Antrenör takımı daha çok çabalamaya teşvik etti.|Тренер призвал команду стараться больше.
+exploit-1|değerlendirmek|испо́льзовать|Bu fırsatı değerlendirmeliyiz.|Мы должны использовать эту возможность.
+fathom-1|kavramak|постига́ть|Satışların neden düştüğünü kavrayamıyorum.|Не могу постичь, почему упали продажи.
+forge-1|kurmak|скрепля́ть|Koreli bir firmayla ortaklık kurduk.|Мы скрепили партнёрство с корейской фирмой.
+glean-1|derlemek|почерпну́ть|Anketten faydalı bilgiler derledik.|Мы почерпнули из опроса полезные сведения.
+hone-1|bilemek|отта́чивать|Satış becerilerini bileyor.|Она оттачивает навыки продаж.
+interject-1|söze girmek|вставля́ть|Bir yorumla söze girebilir miyim?|Можно вставить замечание?
+orchestrate-1|organize etmek|организо́вывать|Birleşmeyi o organize etti.|Она организовала слияние.
+peruse-1|dikkatle okumak|изуча́ть|Lütfen sözleşmeyi dikkatle okuyun.|Пожалуйста, изучите договор.
+pinpoint-1|tam olarak belirlemek|то́чно определя́ть|Sorunun nedenini tam olarak belirledik.|Мы точно определили причину проблемы.
+reinvigorate-1|yeniden canlandırmak|вдохну́ть но́вую жизнь|Yeni menü restoranı yeniden canlandırdı.|Новое меню вдохнуло в ресторан новую жизнь.
+renege-1|sözünden dönmek|наруша́ть обеща́ние|Alıcı anlaşmadaki sözünden döndü.|Покупатель нарушил обещание по сделке.
+repudiate-1|reddetmek|отверга́ть|Genel müdür iddiaları reddetti.|Генеральный директор отверг обвинения.
+reverberate-1|yankılanmak|отзыва́ться|Kriz sektör genelinde yankılandı.|Кризис отозвался во всей отрасли.
+tout-1|övmek|расхва́ливать|Şirket yeni telefonunu en iyisi olarak övüyor.|Компания расхваливает свой новый телефон как лучший.
+underpin-1|desteklemek|служи́ть опо́рой|Güçlü satışlar büyümemizi destekliyor.|Высокие продажи служат опорой нашего роста.
+amenable-1|açık|сгово́рчивый|Müşteri daha sonraki bir tarihe açık.|Клиент сговорчив насчёт более поздней даты.
+averse-1|karşı|не скло́нный|Birçok yatırımcı riske karşı.|Многие инвесторы не склонны к риску.
+conversant-1|aşina|осведомлённый|Yeni yazılıma aşina.|Она хорошо осведомлена о новой программе.
+cognizant-1|bilincinde|созна́ющий|Risklerin bilincindeyiz.|Мы сознаём риски.
+oblivious-1|habersiz|не замеча́ющий|Sorundan habersizdi.|Он не замечал проблемы.
+lax-1|gevşek|нестро́гий|Sahadaki güvenlik gevşekti.|Охрана на объекте была нестрогой.
+punitive-1|cezai|штрафно́й|Mahkeme cezai tazminata hükmetti.|Суд присудил штрафные убытки.
+remedial-1|düzeltici|корректи́рующий|Düzeltici önlem aldık.|Мы приняли корректирующие меры.
+preventive-1|önleyici|профилакти́ческий|Her ay önleyici bakım yapıyoruz.|Мы проводим профилактическое обслуживание каждый месяц.
+retroactive-1|geriye dönük|име́ющий обра́тную си́лу|Maaş artışı nisana geriye dönük.|Повышение зарплаты имеет обратную силу с апреля.
+contractual-1|sözleşmeye dayalı|догово́рный|Sözleşmeye dayalı bir yükümlülüğümüz var.|У нас есть договорное обязательство.
+statutory-1|yasal|устано́вленный зако́ном|Çalışanlar yasal tatil hakkı alıyor.|Сотрудникам положены установленные законом выходные.
+regulatory-1|düzenleyici|регуляти́вный|Anlaşma düzenleyici onay gerektiriyor.|Сделке нужно одобрение регулятивных органов.
+clandestine-1|gizli|та́йный|Gizli bir toplantı yaptılar.|Они провели тайную встречу.
+covert-1|örtülü|скры́тый|Şirket örtülü bir anket yürüttü.|Компания провела скрытый опрос.
+overt-1|açık|откры́тый|Açık bir muhalefet yoktu.|Открытой оппозиции не было.

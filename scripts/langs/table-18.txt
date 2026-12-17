@@ -1,0 +1,150 @@
+itemize-1|kalem kalem yazmak|распи́сывать по статья́м|Lütfen masraflarınızı kalem kalem yazın.|Пожалуйста, распишите расходы по статьям.
+remit-1|havale etmek|перечисля́ть|Lütfen ödemeyi otuz gün içinde havale edin.|Пожалуйста, перечислите оплату в течение тридцати дней.
+remittance-1|havale|де́нежный перево́д|Havalenizi aldık.|Мы получили ваш денежный перевод.
+wire-transfer-1|banka havalesi|банко́вский перево́д|Banka havalesiyle ödeyebilirsiniz.|Можно оплатить банковским переводом.
+direct-deposit-1|hesaba yatırma|зачисле́ние на счёт|Maaşlar doğrudan hesaba yatırılıyor.|Зарплата перечисляется прямо на счёт.
+petty-cash-1|küçük kasa|ме́лкая ка́сса|Küçük alımlar için küçük kasayı kullanın.|Для мелких покупок используйте мелкую кассу.
+austerity-1|kemer sıkma|жёсткая эконо́мия|Hükümet kemer sıkma önlemleri getirdi.|Правительство ввело меры жёсткой экономии.
+frugal-1|tutumlu|бережли́вый|Bu yıl tutumlu olmalıyız.|В этом году нам нужно быть бережливыми.
+lavish-1|şatafatlı|пы́шный|Açılış için şatafatlı bir parti verdiler.|Они устроили пышную вечеринку в честь открытия.
+exorbitant-1|fahiş|непоме́рный|Otel fahiş fiyatlar istiyor.|Отель берёт непомерные цены.
+steep-1|tuzlu|куса́чий|Burada kiralar tuzlu.|Аренда здесь кусачая.
+nominal-1|cüzi|символи́ческий|Kurs için cüzi bir ücret var.|За курс берётся символическая плата.
+token-1|göstermelik|чи́сто симво́лический|Sadece göstermelik bir miktar ödediler.|Они заплатили чисто символическую сумму.
+lump-sum-1|toplu ödeme|единовре́менная су́мма|Toplu ödeme veya taksitle ödeyebilirsiniz.|Можно заплатить единовременной суммой или в рассрочку.
+down-payment-1|peşinat|первонача́льный взнос|Ev için peşinat ödedik.|Мы внесли первоначальный взнос за дом.
+underwrite-1|güvence vermek|гаранти́ровать|Banka krediye güvence vermeyi kabul etti.|Банк согласился гарантировать кредит.
+fiduciary-1|emanete dayalı|фидуциа́рный|Yöneticilerin hissedarlara karşı emanete dayalı yükümlülüğü var.|У директоров фидуциарная обязанность перед акционерами.
+actuary-1|aktüer|актуа́рий|Aktüer riski hesapladı.|Актуарий рассчитал риск.
+premium-1|prim|страхово́й взнос|Sigorta primleri gelecek yıl artacak.|Страховые взносы вырастут в следующем году.
+premium-2|birinci sınıf|премиа́льный|Birinci sınıf kahve çekirdeği satıyoruz.|Мы продаём премиальный кофе в зёрнах.
+policyholder-1|poliçe sahibi|страхова́тель|Poliçe sahipleri çevrimiçi talepte bulunabilir.|Страхователи могут подать заявление онлайн.
+beneficiary-1|lehtar|выгодоприобрета́тель|Sigorta poliçesinin lehtarı o.|Она выгодоприобретатель по страховому полису.
+demographic-1|demografik grup|демографи́ческая гру́ппа|Reklam genç bir demografik grubu hedefliyor.|Реклама нацелена на молодую демографическую группу.
+segment-1|segment|сегме́нт|Pazarın bu segmenti büyüyor.|Этот сегмент рынка растёт.
+positioning-1|konumlandırma|позициони́рование|Markanın konumlandırması net.|Позиционирование бренда понятное.
+branding-1|markalaşma|бре́ндинг|İyi markalaşma müşteri güveni oluşturur.|Хороший брендинг создаёт доверие клиентов.
+rebrand-1|marka yenilemek|проводи́ть ребре́ндинг|Şirket gelecek yıl markasını yenileyecek.|Компания проведёт ребрендинг в следующем году.
+endorsement-1|tavsiye|одобре́ние|Ürün ünlü bir şeften tavsiye aldı.|Продукт получил одобрение знаменитого шеф-повара.
+testimonial-1|müşteri yorumu|о́тзыв|Müşterilerimizin yorumlarını okuyun.|Прочитайте отзывы наших клиентов.
+word-of-mouth-1|kulaktan kulağa|сарафа́нное ра́дио|Yeni müşterilerin çoğu bizi kulaktan kulağa buluyor.|Большинство новых клиентов узнают о нас через сарафанное радио.
+viral-1|viral|ви́русный|Video bir gecede viral oldu.|Видео стало вирусным за одну ночь.
+buzz-1|ses getirme|ажиота́ж|Yeni telefon çok ses getirdi.|Новый телефон вызвал большой ажиотаж.
+hype-1|abartılı reklam|шуми́ха|Film abartılı reklamı hak etmedi.|Фильм не оправдал шумихи.
+outreach-1|tanıtım faaliyeti|просвети́тельская рабо́та|Müze okullar için bir tanıtım programı yürütüyor.|Музей ведёт просветительскую работу со школами.
+incentivize-1|teşvik etmek|стимули́ровать|Müşterileri puanlarla teşvik ediyoruz.|Мы стимулируем клиентов баллами.
+upsell-1|daha pahalısını satmak|предлага́ть доро́же|Personel daha pahalısını satmak için eğitiliyor.|Сотрудников учат предлагать товары подороже.
+cross-sell-1|çapraz satış yapmak|предлага́ть сопу́тствующие това́ры|Web sitesi ilgili ürünlerin çapraz satışını yapıyor.|Сайт предлагает сопутствующие товары.
+bundle-1|paket|компле́кт|Yazılım dizüstü bilgisayarla birlikte paket halinde geliyor.|Программа идёт в комплекте с ноутбуком.
+rebate-1|geri ödeme|кешбэ́к|Bu televizyonda elli dolar geri ödeme alabilirsiniz.|На этот телевизор можно получить кешбэк пятьдесят долларов.
+markup-1|kâr payı|наце́нка|Mağazanın içeceklerdeki kâr payı yüksek.|В магазине высокая наценка на напитки.
+clearance-1|stok eritme|распрода́жа оста́тков|Stok eritme indirimindeki her şey yarı fiyatına.|На распродаже остатков всё за полцены.
+liquidation-sale-1|kapanış indirimi|ликвидацио́нная распрода́жа|Mağaza kapanış indirimi yapıyor.|В магазине ликвидационная распродажа.
+consignment-1|konsinye|коми́ссия|Dükkân kıyafetleri konsinye satıyor.|Магазин продаёт одежду на комиссии.
+merchandising-1|ürün sergileme|мерчанда́йзинг|İyi ürün sergileme satışları artırabilir.|Хороший мерчандайзинг может увеличить продажи.
+point-of-sale-1|satış noktası|то́чка прода́ж|Satış noktasındaki teşhirler alıcıları çeker.|Выкладка в точке продаж привлекает покупателей.
+foot-traffic-1|yaya trafiği|посеща́емость|Yeni AVM yaya trafiğini artırdı.|Новый торговый центр увеличил посещаемость.
+storefront-1|vitrin|фаса́д магази́на|Vitrini kırmızıya boyadılar.|Они покрасили фасад магазина в красный.
+showroom-1|teşhir salonu|шо́у-ру́м|Yeni arabaları görmek için teşhir salonumuzu ziyaret edin.|Приходите в наш шоу-рум посмотреть новые машины.
+outlet-1|outlet|аутле́т|Ayakkabıları fabrika outletinden aldık.|Мы купили обувь в заводском аутлете.
+franchise-1|bayilik|фра́ншиза|Üç fast food bayiliği var.|У него три франшизы фастфуда.
+chain-1|zincir|сеть|Otel zincirinin iki yüz şubesi var.|У гостиничной сети двести отелей.
+flagship-1|amiral gemisi|флагма́нский магази́н|Şirketin amiral gemisi mağazası Paris'te.|Флагманский магазин компании находится в Париже.
+unveil-1|tanıtmak|представля́ть|Şirket yeni logosunu tanıttı.|Компания представила новый логотип.
+showcase-1|sergilemek|демонстри́ровать|Fuar yerel ürünleri sergiliyor.|Ярмарка демонстрирует местную продукцию.
+tagline-1|reklam sloganı|рекла́мный деви́з|Yeni reklam sloganı kısa ve akılda kalıcı.|Новый рекламный девиз короткий и запоминающийся.
+catchy-1|akılda kalıcı|запомина́ющийся|Reklamdaki şarkı çok akılda kalıcı.|Песня из рекламы очень запоминающаяся.
+eye-catching-1|göz alıcı|бро́ский|Göz alıcı bir afişe ihtiyacımız var.|Нам нужен броский плакат.
+compelling-1|ikna edici|убеди́тельный|İkna edici bir argüman sundu.|Она привела убедительный довод.
+persuasive-1|inandırıcı|убеди́тельный|Reklam çok inandırıcıydı.|Реклама была очень убедительной.
+appealing-1|çekici|привлека́тельный|Tasarım gençlere çekici geliyor.|Дизайн привлекателен для молодёжи.
+appeal-1|hitap etmek|нра́виться|Ürün ailelere hitap ediyor.|Продукт нравится семьям.
+lure-1|cezbetmek|зама́нивать|Düşük fiyatlar alışverişçileri mağazaya cezbediyor.|Низкие цены заманивают покупателей в магазин.
+entice-1|özendirmek|соблазня́ть|Ücretsiz hediyeler müşterileri daha fazla almaya özendiriyor.|Бесплатные подарки соблазняют клиентов покупать больше.
+solicit-1|istemek|запра́шивать|Müşterilerimizden geri bildirim istiyoruz.|Мы запрашиваем отзывы у клиентов.
+canvass-1|kapı kapı dolaşmak|обходи́ть дома́|Gönüllüler mahallede kapı kapı dolaşıyor.|Волонтёры обходят дома в районе.
+poll-1|kamuoyu yoklaması|опро́с обще́ственного мне́ния|Yakın tarihli bir kamuoyu yoklaması artan desteği gösteriyor.|Недавний опрос общественного мнения показывает рост поддержки.
+consumer-behavior-1|tüketici davranışı|потреби́тельское поведе́ние|Çevrimiçi tüketici davranışını inceliyoruz.|Мы изучаем потребительское поведение онлайн.
+purchasing-power-1|satın alma gücü|покупа́тельная спосо́бность|Enflasyon satın alma gücünü azaltır.|Инфляция снижает покупательную способность.
+affluent-1|varlıklı|зажи́точный|Dükkân varlıklı bir semtte.|Магазин находится в зажиточном районе.
+upscale-1|lüks|фешене́бельный|Lüks bir restoran açtılar.|Они открыли фешенебельный ресторан.
+high-end-1|üst segment|эли́тный|Mağaza üst segment saatler satıyor.|Магазин продаёт элитные часы.
+budget-3|ekonomik|бюдже́тный|Ekonomik bir otelde kaldık.|Мы остановились в бюджетном отеле.
+no-frills-1|ekstrasız|без изли́шеств|Ekstrasız bir havayolu şirketi.|Это авиакомпания без излишеств.
+mass-produced-1|seri üretim|ма́ссового произво́дства|Bu oyuncaklar Çin'de seri üretiliyor.|Эти игрушки массового производства делают в Китае.
+tailor-1|uyarlamak|подстра́ивать|Hizmetlerimizi her müşteriye göre uyarlıyoruz.|Мы подстраиваем услуги под каждого клиента.
+customize-1|kişiselleştirmek|персонализи́ровать|Telefon kılıfınızı kişiselleştirebilirsiniz.|Чехол для телефона можно персонализировать.
+personalized-1|kişiye özel|персона́льный|Üyelere kişiye özel teklifler gönderiyoruz.|Мы отправляем участникам персональные предложения.
+procure-1|tedarik etmek|заку́пать|Parçaları beş ülkeden tedarik ediyoruz.|Мы закупаем детали в пяти странах.
+procurement-1|tedarik|заку́пки|Tedarik bölümünde çalışıyor.|Она работает в отделе закупок.
+sourcing-1|kaynak bulma|заку́почная поли́тика|Etik kaynak bulmaya odaklanıyoruz.|Мы делаем упор на этичную закупочную политику.
+source-1|temin etmek|поставля́ть|Kahvemizi Kenya'dan temin ediyoruz.|Кофе нам поставляют из Кении.
+commodity-1|emtia|сырьево́й това́р|Petrol önemli bir emtia.|Нефть — важный сырьевой товар.
+stockpile-1|stok yapmak|запаса́ть|Bazı mağazalar maske stoku yaptı.|Некоторые магазины запаслись масками.
+lead-time-1|tedarik süresi|срок поста́вки|Bu parçanın tedarik süresi altı hafta.|Срок поставки этой детали — шесть недель.
+turnaround-time-1|işlem süresi|срок выполне́ния|Kısa bir işlem süresi sunuyoruz.|Мы предлагаем короткий срок выполнения.
+throughput-1|verim|пропускна́я спосо́бность|Yeni hat verimi yüzde yirmi artırdı.|Новая линия увеличила пропускную способность на двадцать процентов.
+yield-1|rekolte|урожа́й|Bu yılın rekoltesi yüksekti.|Урожай в этом году был высоким.
+yield-2|sağlamak|приноси́ть|Yatırım iyi bir getiri sağladı.|Вложение принесло хороший доход.
+bottleneck-1|darboğaz|у́зкое ме́сто|Eski makine bir darboğaz.|Старый станок — узкое место.
+downtime-1|duruş süresi|просто́й|Makine duruş süresini azaltmak istiyoruz.|Мы хотим сократить простой оборудования.
+calibrate-1|kalibre etmek|калиброва́ть|Teraziler her ay kalibre ediliyor.|Весы калибруют каждый месяц.
+tolerance-1|tolerans|до́пуск|Parçanın toleransı sıfır virgül bir milimetre.|Допуск детали — ноль целых одна десятая миллиметра.
+defect-1|kusur|дефе́кт|Her ürün kusurlara karşı kontrol ediliyor.|Каждое изделие проверяют на дефекты.
+faulty-1|kusurlu|неиспра́вный|Kusurlu parça değiştirildi.|Неисправную деталь заменили.
+rectify-1|düzeltmek|исправля́ть|Sorunu hemen düzelteceğiz.|Мы немедленно исправим проблему.
+remedy-1|çare bulmak|исправля́ть|Duruma bir çare bulmaya çalışıyoruz.|Мы пытаемся исправить ситуацию.
+hazard-1|tehlike|опа́сность|Islak zeminler bir güvenlik tehlikesi.|Мокрый пол представляет опасность.
+toxic-1|zehirli|токси́чный|Fabrika zehirli kimyasallarla çalışıyor.|Завод работает с токсичными химикатами.
+flammable-1|yanıcı|легковоспламеня́ющийся|Yanıcı maddeleri ısıdan uzak tutun.|Держите легковоспламеняющиеся предметы подальше от тепла.
+ergonomic-1|ergonomik|эргономи́чный|Ofis için ergonomik sandalyeler aldık.|Мы купили для офиса эргономичные кресла.
+machinery-1|makine|обору́дование|Fabrika yeni makineler aldı.|Завод закупил новое оборудование.
+apparatus-1|aparat|аппара́т|Laboratuvarda özel solunum aparatı var.|В лаборатории есть специальный дыхательный аппарат.
+fixture-1|tesisat|сантехни́ческое обору́дование|Banyo tesisatı yeni.|Сантехническое оборудование в ванной новое.
+gauge-1|gösterge|да́тчик|Yola çıkmadan önce yakıt göstergesini kontrol edin.|Перед выездом проверьте датчик топлива.
+gauge-2|ölçmek|оце́нивать|İlgiyi ölçmek için bir anket kullandık.|Мы оценили интерес с помощью опроса.
+sensor-1|sensör|се́нсор|Işıklarda hareket sensörü var.|У ламп есть сенсор движения.
+circuit-1|devre|цепь|Bir elektrikçi devreyi onardı.|Электрик починил цепь.
+voltage-1|voltaj|напряже́ние|Cihazı kullanmadan önce voltajı kontrol edin.|Перед использованием прибора проверьте напряжение.
+generator-1|jeneratör|генера́тор|Hastanenin yedek bir jeneratörü var.|В больнице есть резервный генератор.
+turbine-1|türbin|турби́на|Rüzgâr türbinleri elektrik üretir.|Ветряные турбины вырабатывают электричество.
+carbon-footprint-1|karbon ayak izi|углеро́дный след|Karbon ayak izimizi azaltmak istiyoruz.|Мы хотим уменьшить углеродный след.
+biodegradable-1|biyolojik olarak parçalanabilir|биоразлага́емый|Biyolojik olarak parçalanabilir ambalaj kullanıyoruz.|Мы используем биоразлагаемую упаковку.
+packaging-1|ambalaj|упако́вка|Ambalaj geri dönüştürülmüş kâğıttan yapılmış.|Упаковка сделана из переработанной бумаги.
+shrink-wrap-1|streç filmle sarmak|запа́ивать в плёнку|Kitaplar streç filmle sarılmış.|Книги запаяны в плёнку.
+barcode-1|barkod|штрихко́д|Kasada barkodu okutun.|Отсканируйте штрихкод на кассе.
+serial-number-1|seri numarası|сери́йный но́мер|Lütfen seri numarasını not edin.|Пожалуйста, запишите серийный номер.
+batch-1|parti|па́ртия|İlk ürün partisi hazır.|Первая партия продукции готова.
+consignee-1|alıcı|грузополуча́тель|Paketi alıcı imzalamalı.|Грузополучатель должен расписаться за посылку.
+bill-of-lading-1|konşimento|коносаме́нт|Konşimento tüm malları listeliyor.|В коносаменте перечислены все товары.
+customs-clearance-1|gümrükleme|тамо́женное оформле́ние|Gümrükleme iki gün sürdü.|Таможенное оформление заняло два дня.
+import-1|ithal etmek|импорти́ровать|Fransa'dan şarap ithal ediyoruz.|Мы импортируем вино из Франции.
+export-1|ihraç etmek|экспорти́ровать|Japonya çok araba ihraç ediyor.|Япония экспортирует много машин.
+embargo-1|ambargo|эмба́рго|Ülke petrole ambargo koydu.|Страна ввела эмбарго на нефть.
+en-route-1|yolda|по пути́|Paket size gelmek üzere yolda.|Посылка уже по пути к вам.
+fleet-1|filo|парк|Şirketin elli kamyonluk bir filosu var.|У компании парк из пятидесяти грузовиков.
+inventory-control-1|envanter kontrolü|контро́ль запа́сов|İyi envanter kontrolü para tasarrufu sağlar.|Хороший контроль запасов экономит деньги.
+replenish-1|ikmal etmek|восполня́ть|Stoku her hafta ikmal ediyoruz.|Мы восполняем запасы каждую неделю.
+alleviate-1|hafifletmek|облегча́ть|Yeni yol trafiği hafifletecek.|Новая дорога облегчит движение.
+ease-1|dindirmek|унима́ть|İlaç ağrıyı dindirecek.|Лекарство уймёт боль.
+mitigate-1|azaltmak|смягча́ть|Riski azaltmak için adımlar attık.|Мы приняли меры, чтобы смягчить риск.
+exacerbate-1|şiddetlendirmek|усугубля́ть|Yağmur trafik sorununu şiddetlendirdi.|Дождь усугубил проблему с пробками.
+deteriorate-1|kötüleşmek|ухудша́ться|Bina zamanla kötüleşti.|Со временем здание обветшало.
+aggravate-1|ağırlaştırmak|обостря́ть|Stres hastalığı ağırlaştırabilir.|Стресс может обострить болезнь.
+augment-1|artırmak|увели́чивать|Gelirini artırmak için yarı zamanlı çalışıyor.|Она подрабатывает, чтобы увеличить доход.
+bolster-1|desteklemek|подкрепля́ть|Reklam kampanyası satışları destekledi.|Рекламная кампания подкрепила продажи.
+foster-1|geliştirmek|развива́ть|Ekip çalışmasını geliştirmek istiyoruz.|Мы хотим развивать командную работу.
+cultivate-1|kurmak|выстра́ивать|Tedarikçilerle iyi ilişkiler kuruyoruz.|Мы выстраиваем хорошие отношения с поставщиками.
+nurture-1|yetiştirmek|расти́ть|İyi müdürler yetenek yetiştirir.|Хорошие менеджеры растят таланты.
+stimulate-1|canlandırmak|стимули́ровать|Düşük vergiler ekonomiyi canlandırabilir.|Снижение налогов может стимулировать экономику.
+accelerate-1|hızlandırmak|ускоря́ть|Üretimi hızlandırmamız gerekiyor.|Нам нужно ускорить производство.
+hinder-1|engel olmak|меша́ть|Kötü hava işe engel oldu.|Плохая погода помешала работе.
+impede-1|engellemek|препя́тствовать|Yüksek maliyetler büyümeyi engelliyor.|Высокие затраты препятствуют росту.
+hamper-1|sekteye uğratmak|затрудня́ть|Grev teslimatları sekteye uğrattı.|Забастовка затруднила доставку.
+deter-1|caydırmak|отпу́гивать|Kameralar hırsızlığı caydırıyor.|Камеры отпугивают воров.
+curb-1|dizginlemek|сде́рживать|Hükümet enflasyonu dizginlemek istiyor.|Правительство хочет сдержать инфляцию.
+curtail-1|kısıtlamak|уреза́ть|Seyahat bütçemizi kısıtlamak zorunda kaldık.|Нам пришлось урезать бюджет на поездки.
+trim-2|kırpmak|сокраща́ть|Şirket maliyetleri kırpmayı planlıyor.|Компания планирует сократить расходы.
+slash-1|büyük indirim yapmak|ре́зко снижа́ть|Mağaza fiyatları yarı yarıya indirdi.|Магазин резко снизил цены вдвое.
+allot-1|tahsis etmek|отводи́ть|Her konuşmacıya on dakika tahsis edildi.|Каждому докладчику отводится десять минут.
+earmark-1|ayırmak|предназнача́ть|Para onarımlar için ayrıldı.|Деньги предназначены на ремонт.

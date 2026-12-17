@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { conflicts, pickDistractors } from "./distractors";
 import { seededRng } from "./random";
 import { ALL_WORDS as WORDS } from "./testWords";
+import type { WordSense } from "./types";
+import trWords from "../data/words/tr.json";
+import ruWords from "../data/words/ru.json";
 
 const byId = (id: string) => WORDS.find((w) => w.id === id)!;
 
@@ -26,6 +29,21 @@ describe("pickDistractors", () => {
     expect(conflicts(byId("reserve-1"), byId("book-1"))).toBe(true);
     expect(conflicts(byId("postpone-1"), byId("delay-1"))).toBe(true);
     expect(conflicts(byId("issue-1"), byId("budget-1"))).toBe(false);
+  });
+
+  it("never pairs Turkish or Russian cards that share a spelling", () => {
+    // 訳すと同じつづりになる英単語がある(postpone と put off は どちらも ertelemek)
+    for (const words of [trWords, ruWords] as WordSense[][]) {
+      const bySpelling = new Map<string, WordSense[]>();
+      for (const w of words) bySpelling.set(w.word, [...(bySpelling.get(w.word) ?? []), w]);
+      const shared = [...bySpelling.values()].filter((list) => list.length > 1);
+      expect(shared.length).toBeGreaterThan(0);
+      for (const [a, b] of shared.map((list) => list.slice(0, 2))) expect(conflicts(a, b)).toBe(true);
+      for (const [target] of shared) {
+        const options = [target, ...pickDistractors(target, words, 3, seededRng(1))];
+        expect(new Set(options.map((o) => o.word)).size).toBe(options.length);
+      }
+    }
   });
 
   it("prefers distractors with the same part of speech", () => {

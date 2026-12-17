@@ -1,0 +1,150 @@
+prompt-1|hızlı|опера́тивный|Hızlı cevabınız için teşekkürler.|Спасибо за оперативный ответ.
+promptly-1|tam vaktinde|то́чно в срок|Toplantı tam vaktinde, dokuzda başlayacak.|Совещание начнётся точно в девять.
+confidential-1|gizli|конфиденциа́льный|Bu bilgi kesinlikle gizli.|Эта информация строго конфиденциальна.
+sensitive-1|hassas|секре́тный|Hassas verileri e-postayla paylaşmayın.|Не пересылайте секретные данные по почте.
+disclose-1|açıklamak|раскрыва́ть|Şirket fiyatı açıklamadı.|Компания не раскрыла цену.
+vendor-1|satıcı|продаве́ц-поставщи́к|Yeni bir satıcı arıyoruz.|Мы ищем нового продавца-поставщика.
+distributor-1|distribütör|дистрибью́тор|Distribütör ürünlerimizi Asya'da satıyor.|Дистрибьютор продаёт нашу продукцию в Азии.
+wholesale-1|toptan|опто́вый|Toptan fiyatına alıyoruz.|Мы покупаем по оптовым ценам.
+retail-1|perakende|ро́зничный|Perakende fiyatı elli dolar.|Розничная цена — пятьдесят долларов.
+retailer-1|perakendeci|ро́зничный продаве́ц|Ürün büyük perakendeciler tarafından satılıyor.|Товар продают крупные розничные продавцы.
+bulk-1|toptan alım|опт|Toptan alarak para tasarrufu yapabilirsiniz.|Покупая оптом, можно сэкономить.
+quantity-1|miktar|коли́чество|Her ürünün miktarını kontrol edin.|Проверьте количество каждого товара.
+minimum-1|asgari|минима́льный|Asgari sipariş on kutu.|Минимальный заказ — десять коробок.
+maximum-1|azami|максима́льный|Azami misafir sayısı elli.|Максимальное число гостей — пятьдесят.
+specify-1|belirtmek|ука́зывать|Beden ve rengi belirtin lütfen.|Укажите, пожалуйста, размер и цвет.
+specification-1|teknik özellik|специфика́ция|Ürün tüm teknik özellikleri karşılıyor.|Продукт соответствует всем спецификациям.
+requirement-1|şart|тре́бование|Bu iş için ehliyet şart.|Водительские права — требование для этой работы.
+require-1|gerektirmek|тре́бовать|Bu iş iyi bilgisayar becerisi gerektiriyor.|Эта работа требует хороших навыков работы с компьютером.
+procedure-1|prosedür|процеду́ра|Güvenlik prosedürlerine uyun.|Соблюдайте процедуры безопасности.
+proceed-1|ilerlemek|проходи́ть|Yolcular beşinci kapıya ilerlemeli.|Пассажирам следует пройти к выходу номер пять.
+finance-1|finans|фина́нсы|Finans departmanında çalışıyor.|Она работает в отделе финансов.
+financial-1|mali|фина́нсовый|Mali rapor cuma günü teslim edilecek.|Финансовый отчёт нужно сдать в пятницу.
+fund-1|fon|фонд|Yeni hastane için fon topluyoruz.|Мы собираем средства в фонд новой больницы.
+fund-2|finanse etmek|финанси́ровать|Proje belediye tarafından finanse ediliyor.|Проект финансирует город.
+capital-1|sermaye|капита́л|Büyümek için daha fazla sermayeye ihtiyacımız var.|Для роста нам нужно больше капитала.
+asset-1|varlık|акти́в|Çalışanlarımız en büyük varlığımız.|Наши сотрудники — наш главный актив.
+debt-1|borç|долг|Şirket borcunu ödedi.|Компания выплатила долг.
+interest-1|faiz|проце́нты|Faiz oranı yüzde üç.|Процентная ставка — три процента.
+rate-1|tarife|расце́нка|Otel gruplara özel tarifeler sunuyor.|Отель предлагает специальные расценки для групп.
+exchange-rate-1|döviz kuru|валю́тный курс|Döviz kuru her gün değişiyor.|Валютный курс меняется каждый день.
+currency-1|para birimi|валю́та|Yerel para birimiyle ödeyebilirsiniz.|Можно платить в местной валюте.
+stock-2|hisse senedi|а́кции|Şirketin hisse fiyatı bugün yükseldi.|Акции компании сегодня подорожали.
+share-2|hisse|до́ля|Şirketten hisse satın aldı.|Он купил долю в компании.
+shareholder-1|hissedar|акционе́р|Hissedarlar toplantısı haziranda.|Собрание акционеров в июне.
+investor-1|yatırımcı|инве́стор|Yatırımcılar yeni planla ilgileniyor.|Инвесторы заинтересованы в новом плане.
+investment-1|yatırım|инвести́ция|Yeni makine iyi bir yatırımdı.|Новая машина была хорошей инвестицией.
+return-3|getiri|дохо́дность|Bu yatırımdan yüksek getiri bekliyoruz.|Мы ожидаем высокую доходность от этих вложений.
+gain-1|artış|приро́ст|Şirket satışlarda artış bildirdi.|Компания сообщила о приросте продаж.
+loss-1|zarar|убы́ток|Mağaza geçen yıl zarar etti.|В прошлом году у магазина был убыток.
+deficit-1|açık|дефици́т|Belediyenin bütçe açığı var.|У города дефицит бюджета.
+surplus-1|fazla|изли́шек|Bu ay kâğıt fazlamız var.|В этом месяце у нас излишек бумаги.
+earnings-1|kazanç|дохо́ды|Çeyrek kazançları beklenenden yüksekti.|Квартальные доходы оказались выше ожиданий.
+figure-1|rakam|ци́фра|Bu ay satış rakamları iyi görünüyor.|Цифры продаж в этом месяце хорошие.
+statistics-1|istatistik|стати́стика|İstatistikler çevrimiçi satışlarda artış gösteriyor.|Статистика показывает рост онлайн-продаж.
+analysis-1|analiz|ана́лиз|Pazarın ayrıntılı bir analizine ihtiyacımız var.|Нам нужен подробный анализ рынка.
+analyze-1|analiz etmek|анализи́ровать|Anket sonuçlarını analiz ettik.|Мы проанализировали результаты опроса.
+analyst-1|analist|анали́тик|Analist fiyatların düşmesini bekliyor.|Аналитик ожидает снижения цен.
+forecast-2|öngörmek|прогнози́ровать|Gelecek yıl güçlü bir büyüme öngörüyoruz.|Мы прогнозируем сильный рост в следующем году.
+projection-1|projeksiyon|прогно́зная оце́нка|Satışlar projeksiyonlarımızın üzerinde.|Продажи выше наших прогнозных оценок.
+growth-1|büyüme|рост|Şirket istikrarlı bir büyüme gösterdi.|Компания показывает стабильный рост.
+decline-2|düşüş|спад|Geçen ay satışlarda düşüş oldu.|В прошлом месяце был спад продаж.
+drop-2|düşüş|паде́ние|Fiyatlarda keskin bir düşüş gördük.|Мы увидели резкое падение цен.
+significant-1|önemli ölçüde|значи́тельный|Satışlarda önemli bir artış oldu.|Произошёл значительный рост продаж.
+steady-1|düzenli|постоя́нный|Düzenli bir müşteri akışımız var.|У нас постоянный поток клиентов.
+stable-1|istikrarlı|стаби́льный|Bu yıl fiyatlar istikrarlı.|В этом году цены стабильные.
+sharp-1|keskin|ре́зкий|Yakıt fiyatlarında keskin bir artış oldu.|Произошёл резкий рост цен на топливо.
+gradual-1|kademeli|постепе́нный|Satışlarda kademeli bir artış bekliyoruz.|Мы ожидаем постепенного роста продаж.
+gradually-1|giderek|постепе́нно|Fiyatlar giderek artıyor.|Цены постепенно растут.
+economy-1|ekonomi|эконо́мика|Yerel ekonomi turizme bağlı.|Местная экономика зависит от туризма.
+economic-1|ekonomik|экономи́ческий|Geçen yıl ekonomik büyüme yavaştı.|В прошлом году экономический рост был медленным.
+economical-1|tasarruflu|эконо́мный|Bu arabayı kullanmak çok tasarruflu.|Эта машина очень экономная.
+inflation-1|enflasyon|инфля́ция|Bu yıl enflasyon yükseliyor.|В этом году инфляция растёт.
+tax-2|vergilendirmek|облага́ть нало́гом|Bu eyalette gıda vergilendirilmiyor.|В этом штате продукты не облагаются налогом.
+deduct-1|kesmek|вычита́ть|Vergiler maaşınızdan kesiliyor.|Налоги вычитают из зарплаты.
+accounting-1|muhasebe|бухгалте́рия|Faturayı muhasebeye gönderin.|Отправьте счёт в бухгалтерию.
+bookkeeping-1|defter tutma|бухучёт|Dükkânın defterini o tutuyor.|Она ведёт бухучёт магазина.
+transaction-1|işlem|опера́ция|Her işlem çevrimiçi kaydediliyor.|Каждая операция фиксируется онлайн.
+statement-1|hesap özeti|вы́писка|Banka hesap özetiniz her ay geliyor.|Банковская выписка приходит каждый месяц.
+balance-2|denkleştirmek|баланси́ровать|Bütçeyi denkleştirmemiz gerekiyor.|Нам нужно сбалансировать бюджет.
+expenditure-1|harcama|расхо́ды|Harcamalarımızı azaltmalıyız.|Мы должны сократить расходы.
+spending-1|tüketim harcaması|тра́ты|Tüketici harcamaları aralıkta arttı.|Потребительские траты выросли в декабре.
+overhead-1|genel gider|накладны́е расхо́ды|Çevrimiçine geçmek genel giderlerimizi azaltacak.|Переход в онлайн сократит накладные расходы.
+reimbursement-1|geri ödeme|возмеще́ние|Geri ödeme için fişlerinizi teslim edin.|Сдайте чеки для возмещения.
+allowance-1|ödenek|посо́бие|Çalışanlar yol ödeneği alıyor.|Сотрудники получают пособие на поездки.
+compensation-1|ücret paketi|вознагражде́ние|Rekabetçi bir ücret paketi sunuyoruz.|Мы предлагаем конкурентоспособное вознаграждение.
+pension-1|emekli maaşı|пе́нсия|Şirketten emekli maaşı alıyor.|Он получает пенсию от компании.
+insurance-1|sigorta|страхо́вка|Plan sağlık sigortası içeriyor mu?|План включает медицинскую страховку?
+coverage-1|teminat|страхово́е покры́тие|Sigorta teminatı hırsızlığı içeriyor.|Страховое покрытие включает кражу.
+cover-1|karşılamak|покрыва́ть|Şirket yol masraflarınızı karşılayacak.|Компания покроет ваши расходы на поездку.
+claim-1|talep|страхово́й иск|Sigorta talebinde bulunun.|Подайте страховой иск.
+claim-2|teslim almak|получа́ть|Çantanızı beşinci kontuardan teslim alabilirsiniz.|Сумку можно получить у стойки номер пять.
+outstanding-1|ödenmemiş|неопла́ченный|Elli dolarlık ödenmemiş bakiyeniz var.|У вас неоплаченный остаток в пятьдесят долларов.
+overdue-1|vadesi geçmiş|просро́ченный|Bu ödemenin vadesi iki hafta geçti.|Этот платёж просрочен на две недели.
+due-1|vadesi gelen|подлежа́щий опла́те|Kira ayın ilk günü ödenir.|Аренду нужно платить первого числа месяца.
+installment-1|taksit|взнос|Altı aylık taksitle ödeyebilirsiniz.|Можно заплатить шестью ежемесячными взносами.
+in-advance-1|önceden|зара́нее|Lütfen önceden ödeyin.|Пожалуйста, заплатите заранее.
+upfront-1|peşin|ава́нсом|Ücretin yarısını peşin istiyoruz.|Мы просим половину суммы авансом.
+mortgage-1|konut kredisi|ипоте́ка|Ev almak için konut kredisi çektiler.|Они взяли ипотеку, чтобы купить дом.
+lease-1|kira sözleşmesi|догово́р аре́нды|Ofisin kira sözleşmesi gelecek yıl bitiyor.|Договор аренды офиса истекает в следующем году.
+lease-2|kiralamak|брать в аре́нду|Yerel bir şirketten üç kamyon kiralıyoruz.|Мы берём в аренду три грузовика у местной компании.
+landlord-1|ev sahibi|арендода́тель|Tamir için ev sahibini arayın.|Позвоните арендодателю насчёт ремонта.
+tenant-1|kiracı|аренда́тор|Binada on kiracı var.|В здании десять арендаторов.
+profitable-1|kârlı|при́быльный|Yeni mağaza şimdiden kârlı.|Новый магазин уже прибыльный.
+lucrative-1|kazançlı|дохо́дный|Kazançlı bir iş.|Это доходный бизнес.
+cost-effective-1|uygun maliyetli|рента́бельный|Çevrimiçi reklamlar çok uygun maliyetli.|Онлайн-реклама очень рентабельна.
+affordable-1|uygun fiyatlı|досту́пный|Uygun fiyatlı konut sunuyoruz.|Мы предлагаем доступное жильё.
+personnel-1|personel bölümü|отде́л ка́дров|İzniniz için personel bölümüyle görüşün.|По поводу отпуска обратитесь в отдел кадров.
+human-resources-1|insan kaynakları|ка́дровая слу́жба|Sözleşmeyi insan kaynakları gönderecek.|Договор вам пришлёт кадровая служба.
+workforce-1|iş gücü|рабо́чая си́ла|İş gücümüzün yarısı otuz yaşın altında.|Половине наших работников меньше тридцати.
+recruitment-1|işe alım|подбо́р персона́ла|Yaz personeli için işe alım mayısta başlıyor.|Подбор летнего персонала начинается в мае.
+recruiter-1|işe alım uzmanı|ре́крутер|Bir işe alım uzmanı beni bir iş için aradı.|Мне позвонил рекрутер насчёт работы.
+job-opening-1|açık pozisyon|вака́нсия|Satışta üç açık pozisyonumuz var.|У нас три вакансии в отделе продаж.
+vacancy-1|boş oda|свобо́дный но́мер|Otelde bu gece boş oda yok.|Сегодня в отеле нет свободных номеров.
+fill-2|doldurmak|закрыва́ть вака́нсию|Pozisyonu hızla doldurmamız gerekiyor.|Нам нужно быстро закрыть вакансию.
+qualification-1|nitelik|квалифика́ция|Hangi niteliklere sahipsiniz?|Какая у вас квалификация?
+certificate-1|sertifika|сертифика́т|Kurstan sonra bir sertifika alacaksınız.|После курса вы получите сертификат.
+certified-1|sertifikalı|дипломи́рованный|Sertifikalı bir muhasebeci.|Она дипломированный бухгалтер.
+degree-1|diploma|сте́пень|Mühendislik diploması var.|У него степень по инженерии.
+background-1|geçmiş|о́пыт рабо́ты|Pazarlama geçmişi var.|У неё опыт работы в маркетинге.
+reference-1|referans|рекоменда́тель|Lütfen iki referans verin.|Укажите, пожалуйста, двух рекомендателей.
+recommendation-1|tavsiye|рекоменда́ция|Onun tavsiyesiyle işe alındı.|Его наняли по её рекомендации.
+recommend-1|tavsiye etmek|рекомендова́ть|Balığı tavsiye ederim.|Рекомендую рыбу.
+cover-letter-1|ön yazı|сопроводи́тельное письмо́|Özgeçmişinizle birlikte bir ön yazı gönderin.|Пришлите сопроводительное письмо вместе с резюме.
+job-description-1|iş tanımı|описа́ние вака́нсии|İş tanımını dikkatlice okuyun.|Внимательно прочитайте описание вакансии.
+duty-1|görev|обя́занность|Görevleri arasında telefonlara cevap vermek var.|В его обязанности входит отвечать на звонки.
+responsibility-1|sorumluluk|зо́на отве́тственности|Yeni personeli eğitmek onun sorumluluğu.|Обучение новых сотрудников — её зона ответственности.
+in-charge-of-1|sorumlu|отвеча́ющий за|Etkinlikten kim sorumlu?|Кто отвечает за мероприятие?
+oversee-1|denetlemek|кури́ровать|Yeni projeyi o denetleyecek.|Она будет курировать новый проект.
+supervise-1|gözetmek|руководи́ть|Yirmi işçiyi gözetiyor.|Он руководит двадцатью рабочими.
+executive-1|yönetici|руководи́тель вы́сшего зве́на|Yöneticiler birleşmeyi görüşmek için toplandı.|Руководители высшего звена собрались обсудить слияние.
+ceo-1|genel müdür|генера́льный дире́ктор|Genel müdür toplantıda konuşacak.|Генеральный директор выступит на собрании.
+vice-president-1|başkan yardımcısı|вице-президе́нт|Satıştan sorumlu başkan yardımcısı oldu.|Её назначили вице-президентом по продажам.
+chairperson-1|başkan|председа́тель|Başkan toplantıyı açtı.|Председатель открыл собрание.
+committee-1|komite|комите́т|Komite ayda bir toplanıyor.|Комитет собирается раз в месяц.
+board-of-directors-1|yönetim kurulu|правле́ние|Yönetim kurulu bütçeyi onayladı.|Правление утвердило бюджет.
+representative-1|temsilci|представи́тель|Bir satış temsilcisi sizi arayacak.|Вам позвонит торговый представитель.
+represent-1|temsil etmek|представля́ть|Fuarda şirketimizi temsil ediyor.|Она представляет нашу компанию на ярмарке.
+appoint-1|atamak|назнача́ть|Satış müdürlüğüne atandı.|Его назначили главой отдела продаж.
+assign-1|görevlendirmek|поруча́ть|Yeni projeye görevlendirildim.|Мне поручили новый проект.
+assignment-1|görevlendirme|командиро́вка|İlk görevlendirmesi Tokyo'daydı.|Её первая командировка была в Токио.
+delegate-1|devretmek|делеги́ровать|İyi müdürler görevleri devreder.|Хорошие менеджеры делегируют задачи.
+promotion-1|terfi|повыше́ние|Terfiniz için tebrikler!|Поздравляю с повышением!
+raise-1|zam|приба́вка|Patronundan zam istedi.|Она попросила у начальника прибавку.
+raise-2|yükseltmek|повыша́ть|Mağaza gelecek ay fiyatları yükseltecek.|В следующем месяце магазин повысит цены.
+evaluation-1|değerlendirme|аттеста́ция|Değerlendirmeniz gelecek hafta.|Ваша аттестация на следующей неделе.
+appraisal-1|performans değerlendirmesi|оце́нка рабо́ты|Yıllık performans değerlendirmeleri martta yapılır.|Ежегодная оценка работы проходит в марте.
+assess-1|tespit etmek|оце́нивать|Hasarı tespit etmemiz gerekiyor.|Нам нужно оценить ущерб.
+productivity-1|verimlilik|производи́тельность|Yeni yazılım verimliliği artırdı.|Новая программа повысила производительность.
+productive-1|verimli|продукти́вный|Çok verimli bir toplantıydı.|Это было очень продуктивное совещание.
+efficient-1|etkin|эффекти́вный|Yeni sistem daha etkin.|Новая система эффективнее.
+efficiency-1|etkinlik|эффекти́вность|Enerji etkinliğini artırmak istiyoruz.|Мы хотим повысить энергоэффективность.
+achievement-1|başarı|достиже́ние|Ödülü kazanmak büyük bir başarıydı.|Получить награду было большим достижением.
+accomplish-1|başarmak|выполня́ть|Hedefimizi vaktinden önce başardık.|Мы выполнили цель досрочно.
+contribute-1|katkıda bulunmak|вноси́ть вклад|Başarıya herkes katkıda bulundu.|Все внесли вклад в успех.
+contribution-1|katkı|вклад|Katkınız için teşekkürler.|Спасибо за ваш вклад.
+recognize-1|takdir etmek|отмеча́ть|Sıkı çalışması takdir edildi.|Её отметили за усердную работу.
+recognition-1|takdir|призна́ние|Hizmeti için takdir gördü.|Он получил признание за свою службу.
+reward-1|ödül|бо́нус|Üyeler her alışverişte ödül kazanır.|Участники получают бонусы с каждой покупки.
+incentive-1|teşvik|поощре́ние|En iyi satıcılara teşvik sunuyoruz.|Мы предлагаем поощрения лучшим продавцам.
+motivate-1|motive etmek|мотиви́ровать|İyi bir lider ekibi motive eder.|Хороший лидер мотивирует команду.

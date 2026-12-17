@@ -1,0 +1,150 @@
+afternoon-1|öğleden sonra|день|Bu öğleden sonra boşum.|Сегодня днём я свободен.
+time-1|saat|вре́мя|Mağaza saat kaçta açılıyor?|Во сколько открывается магазин?
+firm-1|firma|фи́рма|Bir hukuk firmasında çalışıyor.|Она работает в юридической фирме.
+corporation-1|şirket|корпора́ция|Şirketin on ülkede ofisi var.|У корпорации офисы в десяти странах.
+own-1|sahip olmak|владе́ть|Aile üç restorana sahip.|Семья владеет тремя ресторанами.
+customer-base-1|müşteri kitlesi|клие́нтская ба́за|Müşteri kitlemizi büyütmek istiyoruz.|Мы хотим расширить клиентскую базу.
+agreement-1|anlaşma|соглаше́ние|İki şirket de anlaşmayı imzaladı.|Обе компании подписали соглашение.
+meeting-room-1|toplantı odası|перегово́рная|Toplantı odasında büyük bir ekran var.|В переговорной большой экран.
+schedule-3|program|гра́фик|İşte turun programı.|Вот график экскурсии.
+call-2|görüşme|звоно́к|Saat üçte bir müşteriyle görüşmem var.|В три у меня звонок с клиентом.
+conference-call-1|telekonferans|конфере́нц-звоно́к|Londra ile bir telekonferansımız var.|У нас конференц-звонок с Лондоном.
+chart-1|tablo|диагра́мма|Tablo satışları bölgelere göre gösteriyor.|Диаграмма показывает продажи по регионам.
+purpose-1|amaç|цель|Ziyaretinizin amacı nedir?|Какова цель вашего визита?
+point-1|nokta|замеча́ние|Bu iyi bir nokta.|Это хорошее замечание.
+topic-1|konu|те́ма|Bugünün ana konusu bütçe.|Главная тема сегодня — бюджет.
+subject-1|konu|те́ма письма́|E-postanın konusunu açıkça yazın.|Чётко напишите тему письма.
+card-1|kartvizit|визи́тка|İşte kartvizitim.|Вот моя визитка.
+badge-1|yaka kartı|бейдж|Ziyaretçiler yaka kartı takmalı.|Посетители должны носить бейдж.
+id-1|kimlik|удостовере́ние ли́чности|Kapıda kimliğinizi gösterin.|Покажите удостоверение личности на входе.
+follow-1|uymak|сле́довать|Lütfen talimatlara uyun.|Пожалуйста, следуйте инструкциям.
+instruction-1|talimat|указа́ние|Makineyi kullanmadan önce talimatları okuyun.|Прочитайте указания перед использованием машины.
+way-1|yol|спо́соб|Bunu yapmanın daha hızlı bir yolu var mı?|Есть более быстрый способ это сделать?
+work-1|çalışmak|рабо́тать|Yazıcı çalışmıyor.|Принтер не работает.
+work-2|iş|рабо́та|İşe bisikletle gidiyorum.|Я езжу на работу на велосипеде.
+workplace-1|iş yeri|рабо́чее ме́сто|Herkes için güvenli bir iş yeri istiyoruz.|Мы хотим безопасное рабочее место для всех.
+coworker-1|iş arkadaşı|сослужи́вец|İş arkadaşlarım bana doğum günü pastası verdi.|Сослуживцы подарили мне торт на день рождения.
+membership-1|üyelik|чле́нство|Üyeliğinizi internetten yenileyebilirsiniz.|Продлить членство можно онлайн.
+public-1|halka açık|обще́ственный|Park halka açık.|Парк открыт для всех.
+private-1|özel|ча́стный|Bu özel bir toplantı.|Это частная встреча.
+personal-1|kişisel|ли́чный|Telefonu kişisel aramalar için kullanmayın.|Не используйте телефон для личных звонков.
+international-1|uluslararası|междунаро́дный|Uluslararası bir şirkette çalışıyor.|Она работает в международной компании.
+global-1|küresel|глоба́льный|Biz küresel bir markayız.|Мы глобальный бренд.
+foreign-1|yabancı|иностра́нный|Buraya çok yabancı ziyaretçi geliyor.|Сюда приезжает много иностранных гостей.
+national-1|ulusal|национа́льный|Şirketin ulusal bir mağaza ağı var.|У компании национальная сеть магазинов.
+region-1|bölge|регио́н|Satışlar her bölgede arttı.|Продажи выросли в каждом регионе.
+downtown-1|şehir merkezine|в центр|Otobüs her on dakikada şehir merkezine gidiyor.|Автобус идёт в центр каждые десять минут.
+nearby-1|yakındaki|близлежа́щий|Yakında bir otel var.|Есть близлежащий отель.
+near-1|yakın|бли́зкий|İstasyon çok yakın.|Станция совсем близко.
+far-1|uzak|далёкий|Havalimanı şehre uzak.|Аэропорт далеко от города.
+across-1|karşısında|напро́тив|Banka caddenin karşısında.|Банк напротив, через улицу.
+inside-1|içeride|внутри́|Lütfen içeride bekleyin.|Подождите, пожалуйста, внутри.
+outside-1|dışarıda|на у́лице|Öğle yemeğini dışarıda yiyelim.|Давайте пообедаем на улице.
+upstairs-1|üst kat|наверху́|Toplantı odası üst katta.|Переговорная наверху.
+downstairs-1|alt kat|внизу́|Kafeterya alt katta.|Столовая внизу.
+front-1|ön|пе́ред|Benimle istasyonun önünde buluşun.|Встретимся перед станцией.
+side-1|taraf|сторона́|Lütfen sol taraftan yürüyün.|Идите, пожалуйста, по левой стороне.
+middle-1|orta|середи́на|Çeşme parkın ortasında.|Фонтан в середине парка.
+top-1|üst|верх|Adınızı sayfanın üstüne yazın.|Напишите имя вверху страницы.
+bottom-1|alt|низ|Lütfen alta imza atın.|Распишитесь, пожалуйста, внизу.
+clinic-1|klinik|кли́ника|Klinik cumartesi günleri açık.|Клиника открыта по субботам.
+gym-1|spor salonu|спортза́л|Otelin bir spor salonu ve havuzu var.|В отеле есть спортзал и бассейн.
+rest-1|dinlenme|о́тдых|Yolculuktan sonra biraz dinlenmeye ihtiyacın var.|После поездки тебе нужен отдых.
+sleep-1|uyumak|спать|Uçakta uyuyamadım.|Я не смог спать в самолёте.
+fresh-1|taze|све́жий|Sadece taze malzemeler kullanıyoruz.|Мы используем только свежие продукты.
+delicious-1|lezzetli|вку́сный|Pasta çok lezzetliydi.|Торт был очень вкусный.
+hungry-1|aç|голо́дный|Aç mısın?|Ты голоден?
+grocery-store-1|bakkal|продукто́вый магази́н|İşten sonra bakkala uğradım.|После работы я зашёл в продуктовый магазин.
+present-1|hediye|сюрпри́з|Doğum günü hediyesi için teşekkürler.|Спасибо за сюрприз на день рождения.
+environment-1|çevre|окружа́ющая среда́|Çevreyi korumak istiyoruz.|Мы хотим защищать окружающую среду.
+air-1|hava|во́здух|Şehirde hava temiz.|В городе чистый воздух.
+pollution-1|kirlilik|загрязне́ние|Fabrika hava kirliliğini azalttı.|Завод сократил загрязнение воздуха.
+waste-1|atık|отхо́ды|Atıkları azaltmaya çalışıyoruz.|Мы стараемся сокращать отходы.
+community-1|topluluk|о́бщество|Şirket yerel topluluğu destekliyor.|Компания поддерживает местное общество.
+resident-1|sakin|жи́тель|Sakinler ücretsiz park edebilir.|Жители могут парковаться бесплатно.
+town-1|kasaba|городо́к|Küçük bir kasabada büyüdü.|Она выросла в маленьком городке.
+article-1|makale|статья́|Şirketimiz hakkındaki makaleyi okudun mu?|Ты читал статью о нашей компании?
+birthday-1|doğum günü|день рожде́ния|Doğum gününü öğle yemeğinde kutladık.|Мы отметили её день рождения за обедом.
+english-1|İngilizce|англи́йский язы́к|Toplantılarımızda İngilizce kullanılıyor.|На наших совещаниях используется английский язык.
+history-1|tarih|исто́рия|Kasabanın uzun bir tarihi var.|У городка долгая история.
+post-office-1|postane|по́чта|Postaneye gitmem lazım.|Мне нужно сходить на почту.
+emergency-1|acil durum|чрезвыча́йная ситуа́ция|Acil durumda bu numarayı arayın.|В чрезвычайной ситуации звоните по этому номеру.
+help-2|yardım|по́мощь|Yardımın için teşekkürler.|Спасибо за помощь.
+software-1|yazılım|програ́ммное обеспе́чение|Yeni bir muhasebe yazılımı aldık.|Мы купили новое бухгалтерское программное обеспечение.
+program-1|program|програ́мма|Eğitim programı üç ay sürüyor.|Программа обучения длится три месяца.
+smartphone-1|akıllı telefon|смартфо́н|Müşterilerin çoğu alışverişte akıllı telefon kullanıyor.|Большинство клиентов делают покупки со смартфона.
+charger-1|şarj aleti|заря́дка|Telefon şarj aletini getirdin mi?|Ты взял зарядку для телефона?
+projector-1|projeksiyon cihazı|прое́ктор|Projeksiyon cihazı sunum için hazır.|Проектор готов к презентации.
+speaker-1|konuşmacı|докла́дчик|İlk konuşmacı Japonya'dan.|Первый докладчик из Японии.
+account-3|hesap|аккау́нт|Sipariş vermek için bir hesap oluşturun.|Чтобы сделать заказ, создайте аккаунт.
+log-in-1|giriş yapmak|входи́ть в систе́му|Çalışan numaranızla giriş yapın.|Войдите в систему с табельным номером.
+online-2|çevrimiçi|онла́йновый|Her hafta çevrimiçi toplantılar yapıyoruz.|Каждую неделю мы проводим онлайновые встречи.
+digital-1|dijital|цифрово́й|Derginin dijital versiyonunu sunuyoruz.|Мы предлагаем цифровую версию журнала.
+electronic-1|elektronik|электро́нный|Elektronik ürünler satıyoruz.|Мы продаём электронные товары.
+click-1|tıklamak|щёлкать|Videoyu başlatmak için buraya tıklayın.|Щёлкните здесь, чтобы запустить видео.
+search-1|aramak|иска́ть|Web sitemizde ürün arayabilirsiniz.|На нашем сайте можно искать товары.
+upload-1|yüklemek|загружа́ть|Fotoğrafınızı sisteme yükleyin.|Загрузите своё фото в систему.
+post-1|yayınlamak|размеща́ть|İş ilanını web sitemizde yayınladık.|Мы разместили вакансию на нашем сайте.
+blog-1|blog|блог|Seyahat hakkında bir blog yazıyor.|Она ведёт блог о путешествиях.
+social-media-1|sosyal medya|соцсе́ти|Sosyal medyada reklam veriyoruz.|Мы даём рекламу в соцсетях.
+text-1|mesaj atmak|писа́ть сообще́ние|Varınca bana mesaj at.|Напиши мне сообщение, когда приедешь.
+voicemail-1|sesli mesaj|автоотве́тчик|Sesli mesajına bir not bıraktım.|Я оставил сообщение на автоответчике.
+fax-1|faks|факс|Siparişi faksla gönderin.|Отправьте заказ по факсу.
+mailbox-1|posta kutusu|почто́вый я́щик|Her sabah posta kutusuna bakın.|Проверяйте почтовый ящик каждое утро.
+clock-1|duvar saati|часы́|Toplantı odasındaki saat geri kalıyor.|Часы в переговорной отстают.
+red-1|kırmızı|кра́сный|Kırmızı mürekkeple imzalayın.|Распишитесь красными чернилами.
+blue-1|mavi|си́ний|Mavi klasör rafta.|Синяя папка на полке.
+black-1|siyah|чёрный|Etkinliğe siyah takım elbise giyin.|Наденьте на мероприятие чёрный костюм.
+white-1|beyaz|бе́лый|Duvarlar beyaza boyanacak.|Стены покрасят в белый цвет.
+green-1|yeşil|зелёный|Fabrikamızda yeşil enerji kullanıyoruz.|На заводе мы используем зелёную энергию.
+bright-1|aydınlık|све́тлый|Yeni ofis aydınlık ve ferah.|Новый офис светлый и просторный.
+dark-1|karanlık|тёмный|Oda çok karanlıktı.|В комнате было слишком темно.
+hot-1|sıcak|жа́ркий|Bugün çok sıcak.|Сегодня очень жарко.
+cold-1|soğuk|холо́дный|Su çok soğuk.|Вода очень холодная.
+warm-1|ılık|тёплый|Dışarıda yemek için hava yeterince ılıktı.|Было достаточно тепло, чтобы поесть на улице.
+cool-1|serin|прохла́дный|İlacı serin bir yerde saklayın.|Храните лекарство в прохладном месте.
+long-1|uzun|дли́нный|Uzun bir toplantıydı.|Это было длинное совещание.
+short-1|kısa|коро́ткий|Konuşmanızı kısa tutun.|Сделайте речь короткой.
+high-1|yüksek|высо́кий|Bu bölgede fiyatlar yüksek.|В этом районе высокие цены.
+low-1|düşük|ни́зкий|Şehrin en düşük fiyatlarını sunuyoruz.|У нас самые низкие цены в городе.
+big-1|kocaman|кру́пный|Bu hafta sonu büyük bir indirimimiz var.|В эти выходные у нас крупная распродажа.
+little-1|biraz|немно́го|Toplantıdan önce biraz vaktim var.|До совещания у меня есть немного времени.
+young-1|genç|молодо́й|Ekipte çok genç üye var.|В команде много молодых сотрудников.
+right-1|sağ|пра́вый|Köşeden sağa dönün.|На углу поверните направо.
+left-1|sol|ле́вый|Asansör solunuzda.|Лифт слева от вас.
+wrong-1|yanlış|неве́рный|Bence bu numara yanlış.|Думаю, этот номер неверный.
+true-1|gerçek|ве́рный|Mağazanın kapanacağı doğru mu?|Верно, что магазин закрывается?
+real-1|hakiki|настоя́щий|Bu hakiki deri bir çanta.|Это сумка из настоящей кожи.
+sure-1|emin|уве́ренный|Tarihten emin misin?|Ты уверен насчёт даты?
+free-2|boş|свобо́ден|Perşembe öğleden sonra boş musun?|Ты свободен в четверг днём?
+able-1|muktedir|в состоя́нии|Partiye gelebilecek misin?|Ты сможешь прийти на вечеринку?
+late-2|geç saate kadar|допоздна́|Sık sık geç saate kadar çalışıyor.|Она часто работает допоздна.
+hard-1|sıkı|усе́рдно|Herkes projede sıkı çalıştı.|Все усердно работали над проектом.
+well-1|iyi|хорошо́|Etkinlik çok iyi geçti.|Мероприятие прошло очень хорошо.
+very-1|çok|о́чень|Çok teşekkür ederim.|Большое спасибо.
+too-1|fazla|сли́шком|Bu ceket bana fazla büyük.|Эта куртка мне слишком велика.
+really-1|gerçekten|действи́тельно|Semineri gerçekten beğendim.|Мне действительно понравился семинар.
+check-3|çek|банко́вский чек|Çekle ödeyebilirsiniz.|Можно оплатить банковским чеком.
+deposit-1|depozito|зало́г|Odayı ayırtmak için depozito gerekiyor.|Для брони номера нужен залог.
+withdraw-1|çekmek|снима́ть|Biraz nakit çekmem lazım.|Мне нужно снять немного наличных.
+atm-1|bankamatik|банкома́т|Buralarda ATM var mı?|Здесь рядом есть банкомат?
+coin-1|madeni para|моне́та|Makine sadece madeni para alıyor.|Автомат принимает только монеты.
+worth-1|değer|сто́ящий|Müze görülmeye değer.|Музей стоит посетить.
+afford-1|parası yetmek|позволя́ть себе́|Bu yıl yeni bir arabaya paramız yetmez.|В этом году мы не можем позволить себе новую машину.
+borrow-1|ödünç almak|брать взаймы́|Zımbanı ödünç alabilir miyim?|Можно взять твой степлер?
+lend-1|ödünç vermek|дава́ть взаймы́|Banka yeni mağaza için bize borç verdi.|Банк дал нам взаймы на новый магазин.
+owe-1|borçlu olmak|быть до́лжным|Sana ne kadar borçluyum?|Сколько я тебе должен?
+receipt-2|alındı|получе́ние|Bu e-postanın alındığını onaylayın.|Подтвердите получение этого письма.
+order-number-1|sipariş numarası|но́мер зака́за|Sipariş numaranızı hazır bulundurun.|Приготовьте номер заказа.
+customer-number-1|müşteri numarası|но́мер клие́нта|Müşteri numaranızı girin.|Введите номер клиента.
+tip-1|ipucu|сове́т|İşte seyahatiniz için birkaç ipucu.|Вот несколько советов для поездки.
+plan-3|tarife|тари́ф|Bu telefon tarifesi ücretsiz aramaları içeriyor.|Этот тариф включает бесплатные звонки.
+choice-1|seçim|ассортиме́нт|Mağazada geniş bir ayakkabı seçimi var.|В магазине большой ассортимент обуви.
+order-4|emretmek|прика́зывать|Müdür herkese binayı terk etmesini emretti.|Менеджер приказал всем покинуть здание.
+manage-1|yönetmek|руководи́ть|On kişilik bir ekibi yönetiyor.|Она руководит командой из десяти человек.
+lead-1|liderlik etmek|возглавля́ть|Yeni projeye o liderlik edecek.|Он возглавит новый проект.
+run-1|işletmek|управля́ть|Küçük bir fırın işletiyor.|Она управляет небольшой пекарней.
+open-3|açılmak|открыва́ться|Yeni şube nisanda açılacak.|Новый филиал откроется в апреле.
+close-2|kapanmak|закрыва́ться|Fabrika gelecek yıl kapanacak.|Завод закроется в следующем году.
+hire-2|yeni çalışan|новичо́к|Yeni çalışanlarımız pazartesi başlıyor.|Наши новички начинают в понедельник.
+staff-2|personel sağlamak|укомплекто́вывать|Mağazada öğrenciler çalışıyor.|Магазин укомплектован студентами.

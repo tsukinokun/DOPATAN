@@ -2,6 +2,8 @@
 //
 // scripts/langs/table-*.txt の1行が1語。列は「|」区切り(# で始まる行と空行は無視):
 //   英単語のID  トルコ語  ロシア語(アクセント記号付き)  トルコ語の例文  ロシア語の例文  例文の和訳
+// 例文の和訳が空欄なら、元の英単語の例文の和訳を使う(例文は英語の例文を訳したもの)。
+// 同じつづりの単語が別の意味で何度出てもよい(英語と同じく、意味ごとに1枚のカード)。
 //
 // 絵・和訳・テーマ・レベルは元の英単語から写す。ID は「tr-budget-1」のように言語を前に付ける。
 // 出力: data/words/tr.json と data/words/ru.json(何度実行しても同じ結果になる)
@@ -12,7 +14,8 @@ const ROOT = new URL("..", import.meta.url).pathname;
 const english = new Map(
   ["600", "730", "860", "990"].flatMap((b) => JSON.parse(readFileSync(join(ROOT, "data", "words", `${b}.json`), "utf8"))).map((w) => [w.id, w]),
 );
-const LETTERS = { tr: /^[a-zçğıöşüâîû]+$/, ru: /^[а-яё]+$/ };
+// 熟語のために、空白・ハイフン・アポストロフィもつなぎに使える
+const LETTERS = { tr: /^[a-zçğıöşüâîûİ]+(?:[ '-][a-zçğıöşüâîû]+)*$/, ru: /^[а-яё]+(?:[ '-][а-яё]+)*$/ };
 /** ロシア語のアクセント記号(結合用アキュート)を外す */
 const plain = (s) => s.normalize("NFD").replace(/\u0301/g, "").normalize("NFC");
 
@@ -25,20 +28,18 @@ const rows = readdirSync(dir)
 
 const errors = [];
 const out = { tr: [], ru: [] };
-const seen = { tr: new Map(), ru: new Map(), id: new Set() };
+const seen = { id: new Set() };
 for (const { line, where } of rows) {
   const [id, tr, ruStressed, exTr, exRu, exJa, ...rest] = line.split("|").map((c) => c.trim());
   const base = english.get(id);
   if (!base) errors.push(`${where}: 英単語の ID「${id}」がありません`);
-  else if (rest.length || !exJa) errors.push(`${where}: 列の数が違います`);
+  else if (rest.length || exRu === undefined || !exTr || !exRu) errors.push(`${where}: 列の数が違います`);
   else if (seen.id.has(id)) errors.push(`${where}: ${id} が2回あります`);
-  if (errors.length && !base) continue;
+  if (!base) continue;
   seen.id.add(id);
   const ru = plain(ruStressed);
   for (const [lang, word] of [["tr", tr], ["ru", ru]]) {
-    if (!LETTERS[lang].test(word)) errors.push(`${where}: ${lang}「${word}」に使えない文字があります(小文字1語)`);
-    if (seen[lang].has(word)) errors.push(`${where}: ${lang}「${word}」が ${seen[lang].get(word)} と重なっています`);
-    seen[lang].set(word, id);
+    if (!LETTERS[lang].test(word)) errors.push(`${where}: ${lang}「${word}」に使えない文字があります(小文字)`);
   }
   const common = {
     pos: base.pos,
@@ -50,9 +51,14 @@ for (const { line, where } of rows) {
     ...(base.synonymGroup ? { synonymGroup: base.synonymGroup } : {}),
     pictureId: id,
   };
-  out.tr.push({ id: `tr-${id}`, word: tr, lang: "tr", ...common, ipa: "", example: { en: exTr, ja: exJa } });
-  out.ru.push({ id: `ru-${id}`, word: ru, lang: "ru", ...common, ipa: ruStressed, example: { en: exRu, ja: exJa } });
+  const ja = exJa || base.example.ja;
+  out.tr.push({ id: `tr-${id}`, word: tr, lang: "tr", ...common, ipa: "", example: { en: exTr, ja } });
+  out.ru.push({ id: `ru-${id}`, word: ru, lang: "ru", ...common, ipa: ruStressed, example: { en: exRu, ja } });
 }
+
+// 英語のデータと同じ並び(レベル順)にそろえる
+const order = new Map([...english.keys()].map((id, i) => [id, i]));
+for (const lang of ["tr", "ru"]) out[lang].sort((a, b) => order.get(a.pictureId) - order.get(b.pictureId));
 
 if (errors.length) {
   console.error(errors.join("\n"));

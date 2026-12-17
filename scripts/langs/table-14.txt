@@ -1,0 +1,150 @@
+principle-1|ilke|при́нцип|Önce güvenlik ilkesine uyuyoruz.|Мы следуем принципу «безопасность прежде всего».
+standard-practice-1|yerleşik uygulama|обы́чная пра́ктика|Sözleşme imzalamak yerleşik bir uygulama.|Подписывать договор — обычная практика.
+tendency-1|eğilim|тенде́нция|Müşteriler hafta sonları daha çok alma eğiliminde.|У клиентов есть тенденция покупать больше по выходным.
+tend-1|eğiliminde olmak|быть скло́нным|Fiyatlar yazın artma eğiliminde.|Цены склонны расти летом.
+circumstance-1|koşul|обстоя́тельство|Bu koşullarda beklemeliyiz.|При этих обстоятельствах мы должны подождать.
+situation-1|vaziyet|ситуа́ция|Vaziyet düzeliyor.|Ситуация улучшается.
+occasion-1|vesile|слу́чай|Bu elbise özel vesileler için mükemmel.|Это платье идеально для особых случаев.
+incident-1|olay|инциде́нт|Her olayı güvenliğe bildirin.|Сообщайте охране о любом инциденте.
+risk-1|risk|риск|Yarın yağmur riski var.|Завтра есть риск дождя.
+threat-1|tehdit|угро́за|Çevrimiçi mağazalar küçük dükkânlar için bir tehdit.|Интернет-магазины — угроза для маленьких лавок.
+obstacle-1|engel|препя́тствие|Maliyet en büyük engel.|Стоимость — главное препятствие.
+difficulty-1|güçlük|тру́дность|Oteli bulmakta güçlük çektik.|У нас были трудности с поиском отеля.
+capability-1|kabiliyet|возмо́жность|Makinenin yeni kabiliyetleri var.|У машины новые возможности.
+ability-1|yetenek|спосо́бность|Bir ekibi yönetme yeteneği var.|У неё есть способность руководить командой.
+knowledge-1|bilgi|зна́ние|Bilgisayarlar hakkında iyi bilgisi var.|У него хорошие знания компьютеров.
+expertise-1|uzmanlık|эксперти́за|Pazarlamadaki uzmanlığınıza ihtiyacımız var.|Нам нужна ваша экспертиза в маркетинге.
+insight-1|içgörü|понима́ние|Rapor müşteri ihtiyaçlarına içgörü sağlıyor.|Отчёт даёт понимание потребностей клиентов.
+awareness-1|farkındalık|осведомлённость|Kampanya markaya dair farkındalığı artırdı.|Кампания повысила осведомлённость о бренде.
+aware-1|haberdar|осведомлённый|Yeni kuraldan haberdar mısınız?|Вы осведомлены о новом правиле?
+familiar-1|aşina|знако́мый|Bu yazılıma aşina mısınız?|Вы знакомы с этой программой?
+set-aside-1|kenara ayırmak|откла́дывать|Onarımlar için para kenara ayırıyoruz.|Мы откладываем деньги на ремонт.
+lay-off-1|işten çıkarmak|сокраща́ть|Fabrika elli işçiyi işten çıkarmak zorunda kaldı.|Заводу пришлось сократить пятьдесят рабочих.
+take-over-1|devralmak|принима́ть дела́|Gelecek ay müdürlüğü devralacak.|В следующем месяце она примет дела менеджера.
+step-down-1|görevi bırakmak|уходи́ть в отста́вку|Genel müdür yıl sonunda görevi bırakacak.|Генеральный директор уйдёт в отставку в конце года.
+take-on-1|işe almak|нанима́ть|Yazın daha fazla personel işe alacağız.|Летом мы наймём больше сотрудников.
+turn-in-1|teslim etmek|сдава́ть|Lütfen raporunuzu pazartesiye kadar teslim edin.|Сдайте, пожалуйста, отчёт до понедельника.
+go-over-1|gözden geçirmek|пересма́тривать|Planı bir daha gözden geçirelim.|Давайте ещё раз пересмотрим план.
+look-over-1|göz gezdirmek|просма́тривать|Bu rapora göz gezdirebilir misiniz?|Не могли бы вы просмотреть этот отчёт?
+point-out-1|işaret etmek|ука́зывать на|Verilerdeki bir hataya işaret etti.|Она указала на ошибку в данных.
+figure-out-1|çözmek|разбира́ться|Sorunu çözmemiz gerekiyor.|Нам нужно разобраться в проблеме.
+work-out-1|yoluna girmek|ула́живаться|Umarım her şey yoluna girer.|Надеюсь, всё уладится.
+come-up-with-1|bulmak|приду́мывать|Yeni bir fikir bulmamız gerekiyor.|Нам нужно придумать новую идею.
+deal-with-1|ilgilenmek|занима́ться|Müşteri şikâyetleriyle ilgilenmek zorunda.|Ей приходится заниматься жалобами клиентов.
+cope-with-1|başa çıkmak|справля́ться|Ek işle başa çıkmaya çalışıyoruz.|Мы пытаемся справиться с дополнительной работой.
+take-care-of-1|halletmek|позабо́титься|Biletleri ben hallederim.|Я позабочусь о билетах.
+look-forward-to-1|dört gözle beklemek|с нетерпе́нием ждать|Sizinle tanışmayı dört gözle bekliyorum.|С нетерпением жду встречи с вами.
+keep-up-with-1|ayak uydurmak|поспева́ть|Yeni teknolojiye ayak uydurmak zor.|Трудно поспевать за новыми технологиями.
+catch-up-1|yetişmek|навёрстывать|E-postalarıma yetişmem gerekiyor.|Мне нужно навёрстывать почту.
+run-out-of-1|tüketmek|конча́ться|Yakında kâğıdımız tükenecek.|Скоро у нас закончится бумага.
+run-into-1|karşılaşmak|ста́лкиваться|Programla ilgili sorunlarla karşılaşabiliriz.|Мы можем столкнуться с проблемами в графике.
+break-down-1|bozulmak|лома́ться|Otobüs yolda bozulabilir.|Автобус может сломаться в пути.
+shut-down-1|kapatmak|выключа́ть|Lütfen bilgisayarınızı gece kapatın.|Пожалуйста, выключайте компьютер на ночь.
+start-up-1|açılmak|загружа́ться|Bilgisayarın açılması bir dakika sürüyor.|Компьютер загружается минуту.
+start-up-2|girişim şirketi|ста́ртап|Bir teknoloji girişim şirketinde çalışıyor.|Она работает в технологическом стартапе.
+put-together-1|hazırlamak|составля́ть|Bir rapor hazırlamamız gerekiyor.|Нам нужно составить отчёт.
+put-away-1|kaldırmak|убира́ть|Lütfen aletleri kaldırın.|Пожалуйста, уберите инструменты.
+clean-up-1|toparlamak|прибира́ться|Partiden sonra toparlayalım.|Давайте приберёмся после вечеринки.
+pick-out-1|seçmek|выбира́ть|Lütfen beğendiğiniz bir renk seçin.|Выберите, пожалуйста, цвет, который вам нравится.
+try-out-1|denemek|опро́бовать|Yeni telefonu mağazada deneyebilirsiniz.|Новый телефон можно опробовать в магазине.
+check-out-2|göz atmak|загляну́ть|Yeni web sitemize göz atın.|Загляните на наш новый сайт.
+sign-in-1|giriş yapmak|отмеча́ться|Tüm ziyaretçiler resepsiyonda giriş yapmalı.|Все посетители должны отметиться на стойке.
+log-out-1|çıkış yapmak|выходи́ть из систе́мы|Ayrılmadan önce lütfen çıkış yapın.|Перед уходом выйдите из системы.
+show-up-1|gelmek|появля́ться|Sadece on kişi gelebilir.|Может появиться всего десять человек.
+turn-up-1|gelmek|прийти́|Havalimanına birçok hayran gelecek.|В аэропорт придёт много поклонников.
+turn-down-1|reddetmek|отка́зываться|İş teklifini reddedebilir.|Она может отказаться от предложения о работе.
+hand-over-1|teslim etmek|передава́ть|Ayrılırken lütfen anahtarları teslim edin.|Уходя, передайте, пожалуйста, ключи.
+get-in-touch-1|iletişime geçmek|свя́зываться|Gelecek hafta sizinle iletişime geçeceğim.|Я свяжусь с вами на следующей неделе.
+keep-in-touch-1|irtibatta kalmak|быть на свя́зи|İrtibatta kalalım.|Давайте будем на связи.
+in-person-1|şahsen|ли́чно|Şahsen başvurmanız gerekiyor.|Подавать заявление нужно лично.
+in-time-1|zamanında|во́время|Gösteriye tam zamanında geldik.|Мы пришли на шоу как раз вовремя.
+in-advance-of-1|önce|до|Lütfen başlama saatinden önce gelin.|Пожалуйста, приходите до начала.
+as-soon-as-possible-1|en kısa sürede|как мо́жно скоре́е|Lütfen en kısa sürede cevap verin.|Пожалуйста, ответьте как можно скорее.
+at-the-latest-1|en geç|не поздне́е|Lütfen en geç cumaya kadar gönderin.|Отправьте, пожалуйста, не позднее пятницы.
+in-a-hurry-1|aceleyle|в спе́шке|Kusura bakmayın, acelem var.|Извините, я в спешке.
+on-behalf-of-1|adına|от и́мени|Şirketim adına yazıyorum.|Я пишу от имени своей компании.
+in-charge-1|sorumlu|гла́вный|Burada sorumlu kim?|Кто здесь главный?
+out-of-town-1|şehir dışında|в отъе́зде|Müdür bu hafta şehir dışında.|Менеджер на этой неделе в отъезде.
+out-of-service-1|hizmet dışı|не рабо́тает|Bu asansör hizmet dışı.|Этот лифт не работает.
+up-to-date-1|güncel|актуа́льный|Lütfen kayıtlarınızı güncel tutun.|Пожалуйста, поддерживайте записи в актуальном состоянии.
+on-duty-1|nöbetçi|на дежу́рстве|Bu gece iki hemşire nöbetçi.|Сегодня ночью на дежурстве две медсестры.
+off-duty-1|izinli|не на сме́не|Doktor bugün izinli.|Врач сегодня не на смене.
+on-display-1|sergilenen|вы́ставленный|Yeni arabalar lobide sergileniyor.|Новые машины выставлены в лобби.
+on-track-1|yolunda|в гра́фике|Proje yolunda.|Проект идёт в графике.
+take-place-1|yapılmak|проходи́ть|Toplantı B salonunda yapılacak.|Совещание пройдёт в комнате Б.
+make-sure-1|emin olmak|убежда́ться|Lütfen kapının kilitli olduğundan emin olun.|Пожалуйста, убедитесь, что дверь заперта.
+make-a-reservation-1|rezervasyon yapmak|брони́ровать|İki kişilik rezervasyon yapmak istiyorum.|Я хочу забронировать столик на двоих.
+make-a-decision-1|karar vermek|принима́ть реше́ние|Bugün karar vermemiz gerekiyor.|Сегодня нам нужно принять решение.
+pay-attention-1|dikkat etmek|обраща́ть внима́ние|Lütfen güvenlik kurallarına dikkat edin.|Пожалуйста, обращайте внимание на правила безопасности.
+take-advantage-of-1|yararlanmak|по́льзоваться|Özel teklifimizden yararlanın.|Воспользуйтесь нашим специальным предложением.
+take-part-in-1|katılmak|принима́ть уча́стие|Birçok personel etkinliğe katılacak.|Многие сотрудники примут участие в мероприятии.
+be-responsible-for-1|sorumlu olmak|отвеча́ть за|Eğitimden o sorumlu olacak.|Она будет отвечать за обучение.
+environmental-1|çevresel|экологи́ческий|Çevresel konulara önem veriyoruz.|Мы заботимся об экологических проблемах.
+eco-friendly-1|çevre dostu|экологи́чный|Çevre dostu ambalaj kullanıyoruz.|Мы используем экологичную упаковку.
+sustainable-1|sürdürülebilir|усто́йчивый|Sürdürülebilir bir iş kurmak istiyoruz.|Мы хотим построить устойчивый бизнес.
+renewable-1|yenilenebilir|возобновля́емый|Fabrika yenilenebilir enerji kullanıyor.|Завод использует возобновляемую энергию.
+emission-1|emisyon|вы́брос|Karbon emisyonlarını yüzde yirmi azalttık.|Мы сократили выбросы углерода на двадцать процентов.
+conserve-1|idareli kullanmak|эконо́мить|Lütfen suyu idareli kullanın.|Пожалуйста, экономьте воду.
+conservation-1|koruma|охра́на|Park bir doğa koruma alanı.|Парк — природоохранная зона.
+preserve-1|korumak|сохраня́ть|Eski binaları korumalıyız.|Мы должны сохранить старые здания.
+disposal-1|bertaraf|утилиза́ция|Belediye atıkların bertarafıyla ilgileniyor.|Город занимается утилизацией отходов.
+dispose-of-1|atmak|утилизи́ровать|Lütfen pilleri uygun şekilde atın.|Пожалуйста, утилизируйте батарейки правильно.
+recycling-1|geri dönüşüm|перерабо́тка|Geri dönüşüm kutuları kapının yanında.|Контейнеры для переработки у двери.
+garbage-1|çöp|му́сор|Çöpler pazartesi günleri toplanıyor.|Мусор вывозят по понедельникам.
+litter-1|çöp|му́сор на у́лице|Lütfen parkta çöp bırakmayın.|Пожалуйста, не оставляйте мусор в парке.
+resource-1|kaynak|ресу́рс|Kaynaklarımızı akıllıca kullanmalıyız.|Мы должны разумно использовать ресурсы.
+natural-1|doğal|натура́льный|Dükkân doğal ürünler satıyor.|Магазин продаёт натуральные продукты.
+organic-1|organik|органи́ческий|Organik sebze satıyoruz.|Мы продаём органические овощи.
+ingredient-1|malzeme|ингредие́нт|Sadece taze malzemeler kullanıyoruz.|Мы используем только свежие ингредиенты.
+recipe-1|tarif|реце́пт|Bu tarif çok kolay.|Этот рецепт очень простой.
+cuisine-1|mutfak|ку́хня|Restoran İtalyan mutfağı sunuyor.|Ресторан предлагает итальянскую кухню.
+beverage-1|içecek|напи́ток|Kütüphanede içecek yasak.|В библиотеку нельзя с напитками.
+appetizer-1|meze|заку́ска|Bir meze ister misiniz?|Хотите закуску?
+main-course-1|ana yemek|основно́е блю́до|Ana yemek olarak balık alacağım.|На основное блюдо я возьму рыбу.
+diner-1|yemek yiyen|посети́тель рестора́на|Restoran yüz kişiyi ağırlayabiliyor.|Ресторан вмещает сто посетителей.
+dine-1|yemek yemek|у́жинать|Bu akşam otelde yemek yiyeceğiz.|Сегодня вечером мы ужинаем в отеле.
+local-2|yerli|ме́стный жи́тель|Restoran yerliler arasında popüler.|Ресторан популярен среди местных жителей.
+council-1|meclis|сове́т|Belediye meclisi planı onayladı.|Городской совет одобрил план.
+mayor-1|belediye başkanı|мэр|Belediye başkanı yeni kütüphaneyi açtı.|Мэр открыл новую библиотеку.
+government-1|hükümet|прави́тельство|Hükümet vergileri düşürecek.|Правительство снизит налоги.
+municipal-1|belediyeye ait|муниципа́льный|Belediye havuzu bütün yıl açık.|Муниципальный бассейн открыт круглый год.
+citizen-1|vatandaş|граждани́н|Tüm vatandaşlar kütüphaneyi kullanabilir.|Библиотекой могут пользоваться все граждане.
+population-1|nüfus|населе́ние|Şehrin nüfusu bir milyon.|Население города — миллион человек.
+charity-1|hayır kurumu|благотвори́тельность|Yerel bir hayır kurumuna para bağışladık.|Мы пожертвовали деньги на местную благотворительность.
+donate-1|bağışlamak|же́ртвовать|Okula kitap bağışladık.|Мы пожертвовали книги школе.
+donation-1|bağış|поже́ртвование|Cömert bağışınız için teşekkürler.|Спасибо за щедрое пожертвование.
+fundraiser-1|bağış etkinliği|благотвори́тельная а́кция|Hastane için bir bağış etkinliği düzenliyoruz.|Мы проводим благотворительную акцию для больницы.
+nonprofit-1|kâr amacı gütmeyen|некомме́рческий|Kâr amacı gütmeyen bir grupta çalışıyor.|Она работает в некоммерческой организации.
+volunteer-2|gönüllü olmak|вызыва́ться|Birçok öğrenci yardım etmeye gönüllü oldu.|Многие студенты вызвались помочь.
+organization-1|kuruluş|организа́ция|Uluslararası bir kuruluşta çalışıyor.|Она работает в международной организации.
+institution-1|kurum|учрежде́ние|Banka büyük bir finans kurumu.|Банк — крупное финансовое учреждение.
+institute-1|enstitü|институ́т|Bir araştırma enstitüsünde çalışıyor.|Он работает в научно-исследовательском институте.
+association-1|dernek|ассоциа́ция|Otelciler derneğinin üyesi.|Она член гостиничной ассоциации.
+academic-1|akademik|уче́бный|Akademik yıl nisanda başlıyor.|Учебный год начинается в апреле.
+education-1|eğitim|образова́ние|Toplumda eğitimi destekliyoruz.|Мы поддерживаем образование в нашем районе.
+educational-1|eğitici|просвети́тельский|Müze eğitici programlar sunuyor.|Музей предлагает просветительские программы.
+instructor-1|eğitmen|инстру́ктор|Eğitmen bize makineyi nasıl kullanacağımızı gösterdi.|Инструктор показал нам, как пользоваться машиной.
+lecture-1|ders|ле́кция|Ders yedide başlıyor.|Лекция начинается в семь.
+enroll-1|kaydolmak|запи́сываться|Kursa çevrimiçi kaydolabilirsiniz.|На курс можно записаться онлайн.
+tuition-1|öğrenim ücreti|пла́та за обуче́ние|Çalışanlar için öğrenim ücreti yok.|Для сотрудников обучение бесплатное.
+scholarship-1|burs|стипе́ндия|Yurt dışında okumak için burs kazandı.|Она получила стипендию для учёбы за границей.
+graduate-1|mezun olmak|выпуска́ться|Haziranda üniversiteden mezun olacak.|Он выпустится из колледжа в июне.
+graduate-2|mezun|выпускни́к|Birçok yeni mezunu işe alıyoruz.|Мы нанимаем много свежих выпускников.
+curriculum-1|müfredat|уче́бная програ́мма|Yeni müfredat gelecek yıl başlıyor.|Новая учебная программа начнётся в следующем году.
+literature-1|tanıtım materyali|документа́ция|Lütfen ürün tanıtım materyallerini okuyun.|Пожалуйста, ознакомьтесь с документацией к продукту.
+exhibit-1|sergilenen eser|экспона́т|Sergilenen eserlere dokunmayın.|Не трогайте экспонаты.
+admission-fee-1|giriş ücreti|пла́та за вход|Giriş ücreti on dolar.|Плата за вход — десять долларов.
+performance-2|gösteri|спекта́кль|Bu akşamki gösterinin biletleri tükendi.|На сегодняшний спектакль все билеты проданы.
+audience-1|seyirci|пу́блика|Seyirciler gösteriden keyif aldı.|Публике понравилось шоу.
+performer-1|sanatçı|исполни́тель|Sanatçılar gösteriden sonra hayranlarıyla buluşacak.|После шоу исполнители встретятся с поклонниками.
+orchestra-1|orkestra|орке́стр|Şehir orkestrası her pazar çalıyor.|Городской оркестр играет каждое воскресенье.
+intermission-1|ara|антра́кт|On beş dakikalık bir ara olacak.|Будет пятнадцатиминутный антракт.
+premiere-1|gala|премье́ра|Filmin galası gelecek cuma.|Премьера фильма в следующую пятницу.
+critic-1|eleştirmen|кри́тик|Eleştirmenler yeni oyunu çok sevdi.|Критикам очень понравилась новая пьеса.
+review-2|eleştiri|реце́нзия|Restoran harika bir eleştiri aldı.|Ресторан получил отличную рецензию.
+craft-1|el sanatı|ремесло́|Pazarda yerel el sanatları satılıyor.|На рынке продают местные ремёсла.
+handmade-1|el yapımı|ручно́й рабо́ты|Bu fincanlar el yapımı.|Эти чашки ручной работы.
+pottery-1|çömlekçilik|кера́мика|Boş zamanlarında çömlek yapıyor.|В свободное время она делает керамику.
+sculpture-1|heykel|скульпту́ра|Lobide büyük bir heykel var.|В лобби большая скульптура.
+painting-1|tablo|карти́на|Müzede birçok ünlü tablo var.|В музее много знаменитых картин.
+software-update-1|yazılım güncellemesi|обновле́ние програ́ммы|Lütfen yazılım güncellemesini yükleyin.|Пожалуйста, установите обновление программы.

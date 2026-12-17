@@ -62,5 +62,5 @@ export function wordsInScope(
   bands: readonly ScoreBand[],
   themes: readonly Theme[],
 ): WordSense[] {
-  return filterScope(getWords(lang), lang === "en" ? bands : [], themes);
+  return filterScope(getWords(lang), bands, themes);
 }

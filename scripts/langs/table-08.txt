@@ -1,0 +1,150 @@
+play-1|çalmak|игра́ть|Lobide bir grup çalacak.|В лобби будет играть группа.
+swim-1|yüzmek|пла́вать|Otelin havuzunda yüzebilirsiniz.|Можно плавать в бассейне отеля.
+draw-1|çizmek|рисова́ть|Ofisinize giden yolun haritasını çizin.|Нарисуйте, пожалуйста, схему проезда к офису.
+type-1|yazmak|набира́ть|Şifrenizi yazın lütfen.|Наберите, пожалуйста, пароль.
+lucky-1|şanslı|везу́чий|Bilet bulduğumuz için şanslıydık.|Нам повезло достать билеты.
+sad-1|üzgün|гру́стный|Onun ayrılmasına üzülüyoruz.|Нам грустно, что она уходит.
+angry-1|kızgın|серди́тый|Müşteri gecikme yüzünden kızgındı.|Клиент был сердит из-за задержки.
+surprised-1|şaşırmış|удивлённый|Habere şaşırdım.|Я был удивлён новостью.
+excited-1|heyecanlı|взволно́ванный|Lansman için heyecanlıyız.|Мы взволнованы предстоящим запуском.
+nervous-1|gergin|не́рвный|Mülakattan önce gergindim.|Перед собеседованием я нервничал.
+afraid-1|korkmuş|испу́ганный|Korkarım mağaza kapalı.|Боюсь, магазин закрыт.
+bored-1|sıkılmış|скуча́ющий|Uzun toplantıda çocuklar sıkıldı.|Дети скучали на долгом совещании.
+worried-1|endişeli|встрево́женный|Sınav için endişeli.|Она встревожена из-за экзамена.
+proud-1|gururlu|го́рдый|Ekibimizle gurur duyuyoruz.|Мы гордимся нашей командой.
+kind-2|tür|вид|Nasıl bir oda istersiniz?|Какой вид номера вы хотите?
+type-2|tip|тип|Bu tip yazıcı çok popüler.|Этот тип принтера очень популярен.
+double-1|ikiye katlanmak|удва́иваться|Satışlarımız geçen yıl ikiye katlandı.|В прошлом году наши продажи удвоились.
+dozen-1|düzine|дю́жина|İki düzine kalem sipariş ettik.|Мы заказали две дюжины ручек.
+piece-1|parça|лист|Bir parça kâğıt alın.|Возьмите лист бумаги.
+bit-1|biraz|чуть-чу́ть|Biraz daha bekleyebilir misiniz?|Можете подождать ещё чуть-чуть?
+lot-1|çok|мно́го|Bu hafta çok işimiz var.|На этой неделе у нас много работы.
+most-1|çoğu|большинство́|Çalışanların çoğu trene biniyor.|Большинство сотрудников ездят на поезде.
+several-1|birkaç|не́сколько|Birkaç e-posta aldık.|Мы получили несколько писем.
+both-1|her iki|о́ба|Her iki odanın da deniz manzarası var.|Из обоих номеров видно море.
+either-1|herhangi biri|любо́й|Herhangi bir tarafa oturabilirsiniz.|Можно сесть с любой стороны.
+another-1|bir tane daha|ещё оди́н|Bir fincan daha ister misiniz?|Хотите ещё одну чашку?
+single-1|tek kişilik|одноме́стный|Tek kişilik bir oda istiyorum.|Мне одноместный номер, пожалуйста.
+round-trip-1|gidiş dönüş|туда́ и обра́тно|Gidiş dönüş bilet daha ucuz.|Билет туда и обратно дешевле.
+one-way-1|tek yön|в оди́н коне́ц|Boston'a tek yön bir bilete ihtiyacım var.|Мне нужен билет в один конец до Бостона.
+level-1|kat|у́ровень|Otoparkın üç katı var.|На парковке три уровня.
+shape-1|şekil|фо́рма|Masa yuvarlak şekilde.|Стол круглой формы.
+round-1|yuvarlak|кру́глый|Toplantı için yuvarlak bir masaya ihtiyacımız var.|Для совещания нужен круглый стол.
+square-1|kare|квадра́тный|Oda kare şeklinde.|Комната квадратная.
+wide-1|geniş|широ́кий|Cadde çok geniş.|Улица очень широкая.
+narrow-1|dar|у́зкий|Yol kamyonlar için fazla dar.|Дорога слишком узкая для грузовиков.
+deep-1|derin|глубо́кий|Göl çok derin.|Озеро очень глубокое.
+thick-1|kalın|то́лстый|Bu kitap çok kalın.|Эта книга очень толстая.
+thin-1|ince|то́нкий|Duvarlar ince.|Стены тонкие.
+soft-1|yumuşak|мя́гкий|Bu yastık çok yumuşak.|Эта подушка очень мягкая.
+clear-1|açık|поня́тный|Talimatlar çok açık.|Инструкции очень понятные.
+loud-1|yüksek sesli|гро́мкий|Müzik fazla yüksek sesli.|Музыка слишком громкая.
+wet-1|ıslak|мо́крый|Dikkat edin, yer ıslak.|Осторожно, пол мокрый.
+dry-1|kuru|сухо́й|Kutuyu kuru bir yerde saklayın.|Храните коробку в сухом месте.
+fine-1|iyi|в поря́дке|İyiyim, teşekkür ederim.|Я в порядке, спасибо.
+beautiful-1|güzel|краси́вый|Otelden manzara çok güzel.|Вид из отеля красивый.
+nice-1|hoş|прия́тный|Tanıştığımıza memnun oldum.|Было приятно познакомиться.
+wonderful-1|muhteşem|замеча́тельный|Muhteşem vakit geçirdik.|Мы замечательно провели время.
+terrible-1|berbat|ужа́сный|Bu sabah trafik berbattı.|Сегодня утром движение было ужасным.
+strange-1|tuhaf|стра́нный|Makine tuhaf bir ses çıkarıyor.|Машина издаёт странный шум.
+usual-1|her zamanki|обы́чный|Her zamanki yerde buluşalım.|Давайте встретимся на обычном месте.
+normal-1|normal|норма́льный|Çalışma saatleri normale döndü.|Часы работы вернулись к нормальному режиму.
+ready-made-1|hazır|гото́вый|Hazır perde satıyoruz.|Мы продаём готовые шторы.
+alone-1|yalnız|оди́н|Londra'ya yalnız gitti.|Она поехала в Лондон одна.
+instead-1|onun yerine|вме́сто э́того|Çay yok, onun yerine kahve içeceğim.|Чая нет, поэтому вместо этого я выпью кофе.
+maybe-1|belki|мо́жет быть|Belki gelecek hafta buluşabiliriz.|Может быть, встретимся на следующей неделе.
+perhaps-1|belki de|возмо́жно|Belki de tren gecikmiştir.|Возможно, поезд опаздывает.
+probably-1|muhtemelen|вероя́тно|Yarın muhtemelen yağmur yağacak.|Завтра, вероятно, будет дождь.
+exactly-1|tam|ро́вно|Toplantı tam dokuzda başlıyor.|Совещание начинается ровно в девять.
+just-1|az önce|то́лько что|Raporu az önce bitirdim.|Я только что закончил отчёт.
+even-1|bile|да́же|Mağaza bayramlarda bile açık.|Магазин открыт даже в праздники.
+once-1|bir kez|одна́жды|Paris'e bir kez gittim.|Я однажды был в Париже.
+twice-1|iki kez|два́жды|Otobüs saatte iki kez geçiyor.|Автобус ходит дважды в час.
+ago-1|önce|наза́д|Şirkete iki yıl önce katıldı.|Она пришла в компанию два года назад.
+everyone-1|herkes|все|Herkese günaydın.|Доброе утро всем.
+someone-1|biri|кто-то|Biri buraya bir şemsiye bırakmış.|Кто-то оставил здесь зонт.
+anything-1|bir şey|что́-нибудь|Başka bir şeye ihtiyacınız var mı?|Вам нужно что-нибудь ещё?
+thing-1|eşya|вещь|Eşyalarınızı yanınıza alın.|Не забудьте взять свои вещи.
+kid-1|çocuk|малы́ш|Altı yaş altı çocuklar ücretsiz girebilir.|Малыши до шести лет проходят бесплатно.
+husband-1|koca|муж|Kocası doktor.|Её муж врач.
+wife-1|karısı|жена́|Partiye karısıyla geldi.|Он пришёл на вечеринку с женой.
+issue-2|düzenlemek|выдава́ть|Banka yeni bir kart düzenleyecek.|Банк выдаст новую карту.
+order-2|sıra|поря́док|İsimleri alfabetik sırayla yazın.|Перечислите имена в алфавитном порядке.
+recruit-1|eleman almak|набира́ть|Firma yeni mezun eleman alıyor.|Фирма набирает выпускников.
+promote-2|tanıtımını yapmak|продвига́ть|Yeni ürünün tanıtımını televizyonda yaptılar.|Они продвигали новый продукт на телевидении.
+extension-1|dahili numara|доба́вочный|Beni iki yüz beş dahili numaradan arayın.|Позвоните мне по добавочному двести пять.
+extension-2|uzatma|продле́ние|Son tarih için uzatma istedi.|Он попросил продление срока.
+revenue-1|gelir|вы́ручка|Gelir yüzde yirmi arttı.|Выручка выросла на двадцать процентов.
+estimate-1|tahmini fiyat|сме́та|Bana tahmini bir fiyat verebilir misiniz?|Можете составить для меня смету?
+negotiate-1|pazarlık etmek|догова́риваться|Daha iyi bir fiyat için pazarlık ettik.|Мы договорились о лучшей цене.
+brochure-1|broşür|брошю́ра|Ücretsiz bir broşür alın.|Возьмите бесплатную брошюру.
+itinerary-1|seyahat planı|маршру́т|Seyahat planını size e-postayla gönderdim.|Я отправил вам маршрут по почте.
+board-2|yönetim kurulu|сове́т дире́кторов|Yönetim kurulu planı onayladı.|Совет директоров одобрил план.
+accommodation-1|konaklama|прожива́ние|Fiyata konaklama dahil.|Проживание включено в стоимость.
+customs-1|gümrük|тамо́жня|Gümrükten çabuk geçtik.|Мы быстро прошли таможню.
+reception-2|resepsiyon|приём|Konuşmadan sonra bir resepsiyon verilecek.|После доклада состоится приём.
+inventory-1|envanter|запа́сы|Envanterimizi her ay kontrol ediyoruz.|Мы проверяем запасы каждый месяц.
+assemble-1|monte etmek|собира́ть|İşçiler arabaları elle monte ediyor.|Рабочие собирают машины вручную.
+inspection-1|denetim|инспе́кция|Makineler güvenlik denetiminden geçti.|Оборудование прошло инспекцию безопасности.
+defective-1|kusurlu|брако́ванный|Kusurlu ürünleri değiştireceğiz.|Мы заменим любой бракованный товар.
+warranty-1|garanti|гара́нтия|Televizyon iki yıl garantili.|У телевизора гарантия два года.
+temporarily-1|geçici olarak|вре́менно|Mağaza geçici olarak kapalı.|Магазин временно закрыт.
+renovate-1|yenilemek|ремонти́ровать|Lobi yenileniyor.|В лобби идёт ремонт.
+relocate-1|taşınmak|переезжа́ть|Ofisimiz Osaka'ya taşınacak.|Наш офис переедет в Осаку.
+subscribe-1|abone olmak|подпи́сываться на|Bir iş dergisine aboneyim.|Я подписан на деловой журнал.
+contract-2|anlaşma yapmak|заключа́ть контра́кт|Depoyu inşa etmesi için yerel bir firmayla anlaşma yaptık.|Мы заключили контракт с местной фирмой на строительство склада.
+contractor-1|müteahhit|подря́дчик|Müteahhit işi hazirana kadar bitirecek.|Подрядчик закончит работу к июню.
+terms-1|şartlar|усло́вия|Anlaşmanın şartlarını okuyun.|Прочитайте условия соглашения.
+condition-1|durum|состоя́ние|Araba mükemmel durumda.|Машина в отличном состоянии.
+clause-1|madde|пункт|Bu madde geç ödemeleri kapsıyor.|Этот пункт касается просроченных платежей.
+draft-1|taslak|чернови́к|Sözleşmenin ilk taslağını size gönderdim.|Я отправил вам первый черновик договора.
+draft-2|taslağını hazırlamak|составля́ть|Avukatımız anlaşmanın taslağını hazırlayacak.|Наш юрист составит соглашение.
+revise-1|revize etmek|перераба́тывать|Toplantıdan sonra planı revize ettik.|После совещания мы переработали план.
+amend-1|değişiklik yapmak|вноси́ть попра́вки|Sözleşmede yeni bir madde eklemek için değişiklik yapıldı.|В договор внесли поправки и добавили новый пункт.
+modify-1|değiştirmek|видоизменя́ть|Maliyeti düşürmek için tasarımı değiştirdik.|Мы видоизменили дизайн, чтобы сократить расходы.
+finalize-1|kesinleştirmek|утвержда́ть|Ayrıntıları gelecek hafta kesinleştireceğiz.|Мы утвердим детали на следующей неделе.
+renew-1|yenilemek|продлева́ть|Sözleşmeyi bir yıl daha yenilemeyi planlıyoruz.|Мы планируем продлить договор ещё на год.
+expire-1|süresi dolmak|истека́ть|Pasaportumun süresi gelecek ay doluyor.|Срок действия паспорта истекает в следующем месяце.
+valid-1|geçerli|действи́тельный|Bu bilet bir hafta geçerli.|Этот билет действителен неделю.
+terminate-1|feshetmek|расторга́ть|Taraflardan biri sözleşmeyi feshedebilir.|Любая сторона может расторгнуть договор.
+binding-1|bağlayıcı|обяза́тельный|Anlaşma yasal olarak bağlayıcı.|Соглашение юридически обязательно.
+negotiation-1|müzakere|перегово́ры|Müzakereler üç gün sürdü.|Переговоры длились три дня.
+proposal-1|teklif|предложе́ние|Yönetim kurulu teklifi onayladı.|Совет директоров одобрил предложение.
+counteroffer-1|karşı teklif|встре́чное предложе́ние|Alıcı bir karşı teklif yaptı.|Покупатель сделал встречное предложение.
+compromise-1|uzlaşma|компроми́сс|İki taraf uzlaşmaya vardı.|Стороны достигли компромисса.
+consensus-1|fikir birliği|консе́нсус|Ekip bütçe konusunda fikir birliğine vardı.|Команда достигла консенсуса по бюджету.
+concern-1|endişe|озабо́ченность|Müşteriler fiyat konusunda endişelerini dile getirdi.|Клиенты выразили озабоченность ценой.
+address-2|ele almak|реша́ть|Bu sorunu hızla ele almalıyız.|Нужно быстро решить эту проблему.
+resolve-1|çözüme kavuşturmak|урегули́ровать|Sorun bir saat içinde çözüme kavuşturuldu.|Проблему урегулировали в течение часа.
+dispute-1|anlaşmazlık|спор|İki şirket anlaşmazlığı çözdü.|Две компании уладили спор.
+settle-1|halletmek|ула́живать|Meseleyi mahkemeye gitmeden hallettik.|Мы уладили дело без суда.
+mutual-1|karşılıklı|взаи́мный|Anlaşma karşılıklı yararımıza.|Сделка в наших взаимных интересах.
+favorable-1|elverişli|вы́годный|Bankadan elverişli koşullar aldık.|Мы получили от банка выгодные условия.
+acceptable-1|kabul edilebilir|прие́млемый|Bu fiyat sizin için kabul edilebilir mi?|Эта цена для вас приемлема?
+reasonable-1|makul|разу́мный|Otel makul fiyatlar sunuyor.|Отель предлагает разумные цены.
+firm-2|kesin|твёрдый|Cumaya kadar kesin bir cevaba ihtiyacımız var.|Нам нужен твёрдый ответ до пятницы.
+commit-1|kendini adamak|обя́зываться|Kaliteye kendimizi adadık.|Мы обязуемся обеспечивать качество.
+commitment-1|bağlılık|пре́данность|Ekibe bağlılığınız için teşekkürler.|Спасибо за вашу преданность команде.
+obligation-1|zorunluluk|обяза́тельство|Satın alma zorunluluğu yok.|Никаких обязательств купить нет.
+liability-1|sorumluluk|отве́тственность|Şirket kazanın sorumluluğunu kabul etti.|Компания признала ответственность за аварию.
+legal-1|hukuki|юриди́ческий|Hukuk departmanına sorun.|Обратитесь в юридический отдел.
+regulation-1|yönetmelik|регла́мент|Yeni güvenlik yönetmeliği gelecek ay başlıyor.|Новый регламент безопасности вступает в силу в следующем месяце.
+permit-1|izin belgesi|разреше́ние|Burada park etmek için izin belgesi gerekiyor.|Для парковки здесь нужно разрешение.
+permit-2|izin vermek|разреша́ть|Binada sigara içmeye izin verilmiyor.|Курить в здании не разрешается.
+authorize-1|yetkilendirmek|санкциони́ровать|İadeleri sadece müdürler yetkilendirebilir.|Только менеджеры могут санкционировать возврат.
+authority-1|yetki|полномо́чия|Sözleşme imzalama yetkisi var.|У неё есть полномочия подписывать договоры.
+official-1|resmi|официа́льный|Resmi açıklama yarın yapılacak.|Официальное заявление сделают завтра.
+official-2|yetkili|чино́вник|Belediye yetkilileri fabrikayı ziyaret etti.|Городские чиновники посетили завод.
+document-2|belgelemek|документи́ровать|Sürecin her adımını belgeleyin.|Документируйте каждый шаг процесса.
+duplicate-1|suret|дублика́т|Formun bir suretini saklayın.|Сохраните дубликат формы.
+original-1|asıl|оригина́льный|Asıl fişi getirin lütfen.|Принесите, пожалуйста, оригинал чека.
+copy-2|bilgi vermek|ста́вить в ко́пию|Beni e-postada bilgiye ekleyin.|Поставьте меня в копию письма.
+enclose-1|iliştirmek|вкла́дывать|Fişinizin bir kopyasını iliştirin.|Вложите копию чека.
+attached-1|ekli|прило́женный|Ekli dosyaya bakın.|См. приложенный файл.
+forward-1|iletmek|пересыла́ть|E-postayı size ileteceğim.|Я перешлю вам письмо.
+acknowledge-1|teyit etmek|подтвержда́ть получе́ние|Bu mektubun alındığını teyit edin.|Подтвердите получение этого письма.
+correspondence-1|yazışma|перепи́ска|Müşteriyle tüm yazışmaları saklayın.|Сохраняйте всю переписку с клиентом.
+inquiry-1|sorgu|запро́с|İndirim hakkında birçok sorgu aldık.|Мы получили много запросов о распродаже.
+inquire-1|bilgi almak|осведомля́ться|Hizmetleriniz hakkında bilgi almak için yazıyorum.|Пишу, чтобы осведомиться о ваших услугах.
+respond-1|yanıt vermek|реаги́ровать|Lütfen hafta sonuna kadar yanıt verin.|Пожалуйста, отреагируйте до конца недели.
+response-1|tepki|о́тклик|İlanımıza gelen tepki çok iyiydi.|Отклик на наше объявление был очень хорошим.

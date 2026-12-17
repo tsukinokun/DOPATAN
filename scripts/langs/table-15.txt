@@ -1,0 +1,150 @@
+compatible-1|uyumlu|совмести́мый|Bu şarj cihazı çoğu telefonla uyumlu.|Это зарядное устройство совместимо с большинством телефонов.
+wireless-1|kablosuz|беспроводно́й|Otel ücretsiz kablosuz internet sunuyor.|Отель предлагает бесплатный беспроводной интернет.
+portable-1|taşınabilir|портати́вный|Bu taşınabilir hoparlör çok hafif.|Эта портативная колонка очень лёгкая.
+user-friendly-1|kullanıcı dostu|удо́бный|Yeni uygulama çok kullanıcı dostu.|Новое приложение очень удобное.
+interface-1|arayüz|интерфе́йс|Yeni arayüzü anlamak kolay.|Новый интерфейс легко понять.
+function-1|işlev|фу́нкция|Bu düğmenin iki işlevi var.|У этой кнопки две функции.
+properly-1|düzgünce|пра́вильно|Lütfen kabloların düzgünce bağlandığından emin olun.|Убедитесь, что кабели подключены правильно.
+setting-1|ayar|настро́йка|Ayarları ekrandan değiştirebilirsiniz.|Настройки можно изменить на экране.
+configure-1|yapılandırmak|настра́ивать|Teknisyenimiz bilgisayarınızı yapılandıracak.|Наш техник настроит ваш компьютер.
+default-1|varsayılan|по умолча́нию|Varsayılan dil İngilizce.|Язык по умолчанию — английский.
+virus-1|virüs|ви́рус|Bilinmeyen göndericilerden dosya açmayın, virüs içerebilir.|Не открывайте файлы от неизвестных отправителей: в них может быть вирус.
+secure-2|güvenli|защищённый|Web sitemiz güvenli.|Наш сайт надёжно защищён.
+encrypt-1|şifrelemek|шифрова́ть|Tüm veriler şifreleniyor.|Все данные шифруются.
+username-1|kullanıcı adı|и́мя по́льзователя|Lütfen kullanıcı adınızı ve şifrenizi girin.|Введите, пожалуйста, имя пользователя и пароль.
+reset-1|sıfırlamak|сбра́сывать|Şifrenizi sıfırlamak için buraya tıklayın.|Нажмите здесь, чтобы сбросить пароль.
+restart-1|yeniden başlatmak|перезагружа́ть|Lütfen bilgisayarınızı yeniden başlatın.|Пожалуйста, перезагрузите компьютер.
+crash-1|çökmek|зависа́ть|Bilgisayarım bu sabah çöktü.|Мой компьютер завис сегодня утром.
+glitch-1|aksaklık|глюк|Sistemdeki bir aksaklık gecikmeye yol açtı.|Глюк в системе вызвал задержку.
+bug-1|hata|баг|Yeni sürüm birkaç hatayı düzeltiyor.|Новая версия исправляет несколько багов.
+server-1|sunucu|се́рвер|Sunucu bakım için kapalı olacak.|Сервер будет недоступен из-за техобслуживания.
+storage-space-1|depolama alanı|свобо́дное ме́сто|Telefonumda depolama alanı kalmadı.|На телефоне закончилось свободное место.
+cloud-1|bulut|о́блако|Tüm dosyalar bulutta saklanıyor.|Все файлы хранятся в облаке.
+digital-camera-1|dijital fotoğraf makinesi|цифрово́й фотоаппара́т|Bu dijital fotoğraf makinesini kullanmak kolay.|Этим цифровым фотоаппаратом легко пользоваться.
+gadget-1|elektronik alet|га́джет|Yeni elektronik aletlere bayılıyor.|Он обожает новые гаджеты.
+headphones-1|kulaklık|нау́шники|Trende lütfen kulaklık kullanın.|В поезде пользуйтесь, пожалуйста, наушниками.
+tablet-1|tablet|планше́т|Her personele bir tablet veriliyor.|Каждому сотруднику выдают планшет.
+monitor-2|ekran|монито́р|İşte iki ekran kullanıyorum.|На работе я пользуюсь двумя мониторами.
+scanner-1|tarayıcı|ска́нер|Tarayıcı yazıcının yanında.|Сканер рядом с принтером.
+scan-1|taramak|скани́ровать|Lütfen belgeleri tarayıp e-postayla gönderin.|Отсканируйте документы и отправьте их по почте.
+print-out-1|çıktısını almak|распеча́тывать|Lütfen biniş kartının çıktısını alın.|Пожалуйста, распечатайте посадочный талон.
+hard-copy-1|basılı kopya|бума́жная ко́пия|Lütfen özgeçmişinizin basılı bir kopyasını getirin.|Принесите, пожалуйста, бумажную копию резюме.
+electronically-1|elektronik olarak|в электро́нном ви́де|Formlar elektronik olarak gönderilebilir.|Формы можно подать в электронном виде.
+virtual-1|sanal|виртуа́льный|Sanal bir toplantı yaptık.|Мы провели виртуальную встречу.
+remote-1|uzak|отдалённый|Bazı personel uzak yerlerden çalışıyor.|Некоторые сотрудники работают из отдалённых мест.
+remotely-1|uzaktan|удалённо|Birçok çalışan uzaktan çalışıyor.|Многие сотрудники работают удалённо.
+telecommute-1|evden çalışmak|рабо́тать из до́ма|Haftada iki gün evden çalışıyor.|Она работает из дома два дня в неделю.
+video-conference-1|video konferans|видеоконфере́нция|Tokyo ile video konferansımız var.|У нас видеоконференция с Токио.
+webinar-1|web semineri|вебина́р|Gelecek haftaki ücretsiz web seminerimize katılın.|Присоединяйтесь к нашему бесплатному вебинару на следующей неделе.
+livestream-1|canlı yayınlamak|трансли́ровать онла́йн|Etkinlik çevrimiçi canlı yayınlanacak.|Мероприятие будут транслировать онлайн.
+platform-2|platform|платфо́рма|Ürünlerimizi birçok platformda satıyoruz.|Мы продаём товары на многих платформах.
+browse-1|gezinmek|просма́тривать|Çevrimiçi mağazamızda rahatça gezinin.|Просматривайте наш интернет-магазин.
+navigate-1|gezinmek|ориенти́роваться|Web sitesinde gezinmek kolay.|На сайте легко ориентироваться.
+resolution-1|çözüm|разреше́ние|Soruna bir çözüm arıyoruz.|Мы ищем способ разрешения проблемы.
+technical-1|teknik|техни́ческий|Teknik bir sorun yaşadık.|У нас возникла техническая проблема.
+engineering-1|mühendislik|инжене́рия|Üniversitede mühendislik okudu.|Он изучал инженерию в колледже.
+specialist-1|uzman|специали́ст|Bir bilgisayar uzmanına danıştık.|Мы проконсультировались со специалистом по компьютерам.
+specialize-1|uzmanlaşmak|специализи́роваться|Firma vergi hukukunda uzmanlaşmış.|Фирма специализируется на налоговом праве.
+consult-1|danışmak|консульти́роваться|Lütfen önce doktorunuza danışın.|Сначала проконсультируйтесь с врачом.
+consultant-1|danışman|консульта́нт|Bize yardım etmesi için bir danışman tuttuk.|Мы наняли консультанта.
+consultation-1|danışma|консульта́ция|İlk danışma ücretsiz.|Первая консультация бесплатная.
+respondent-1|katılımcı|респонде́нт|Katılımcıların çoğu yeni tasarımı beğendi.|Большинству респондентов понравился новый дизайн.
+sample-2|tatmak|про́бовать|Müşteriler peyniri tadabilir.|Покупатели могут попробовать сыр.
+focus-group-1|odak grubu|фо́кус-гру́ппа|Ürünü bir odak grubuyla test ettik.|Мы протестировали продукт на фокус-группе.
+focus-1|odaklanmak|сосредота́чиваться|Ana soruna odaklanalım.|Давайте сосредоточимся на главной проблеме.
+lead-to-1|yol açmak|вести́ к|İyi hizmet daha fazla satışa yol açabilir.|Хороший сервис может вести к росту продаж.
+contribute-to-1|neden olmak|спосо́бствовать|Kötü hava gecikmelere neden olabilir.|Плохая погода может способствовать задержкам.
+occupation-1|meslek|род заня́тий|Lütfen mesleğinizi forma yazın.|Укажите в форме род занятий.
+profession-1|meslek|профе́ссия|Öğretmenlik saygın bir meslek.|Учитель — уважаемая профессия.
+professional-1|profesyonel|профессиона́льный|Profesyonel bir fotoğrafçı tuttuk.|Мы наняли профессионального фотографа.
+counterpart-1|muadil|колле́га|Paris'teki muadiliyle görüştü.|Она встретилась с коллегой из Парижа.
+acquaintance-1|tanıdık|знако́мый|Eski bir tanıdığım.|Он мой старый знакомый.
+patron-1|ziyaretçi|посети́тель|Kütüphane tüm ziyaretçilere açık.|Библиотека открыта для всех посетителей.
+clientele-1|müşteri kitlesi|клиенту́ра|Dükkânın sadık bir müşteri kitlesi var.|У магазина постоянная клиентура.
+occupant-1|sakin|жиле́ц|Binanın sakinleri tahliye edildi.|Жильцов здания эвакуировали.
+spokesperson-1|sözcü|пресс-секрета́рь|Şirket sözcüsü bir açıklama yaptı.|Пресс-секретарь компании сделал заявление.
+correspondent-1|muhabir|корреспонде́нт|Londra'da muhabir.|Она корреспондент в Лондоне.
+laborer-1|işçi|разнорабо́чий|Çiftlik yazın işçi alıyor.|Летом ферма нанимает разнорабочих.
+labor-1|işçilik|труд|İşçilik maliyetleri artıyor.|Затраты на труд растут.
+payroll-1|bordro|расчёт зарпла́ты|Bordro bölümü personele her ay ödeme yapıyor.|Отдел расчёта зарплаты платит сотрудникам каждый месяц.
+paycheck-1|maaş çeki|зарпла́та|Maaşımı cuma günü alıyorum.|Я получаю зарплату в пятницу.
+expense-report-1|masraf raporu|ава́нсовый отчёт|Lütfen masraf raporunuzu pazartesiye kadar teslim edin.|Сдайте, пожалуйста, авансовый отчёт до понедельника.
+budget-2|bütçe ayırmak|закла́дывать в бюдже́т|Parti için beş bin dolar bütçe ayırdık.|Мы заложили в бюджет вечеринки пять тысяч долларов.
+quotation-1|fiyat teklifi|сме́та|Lütfen iş için bize bir fiyat teklifi gönderin.|Пришлите нам, пожалуйста, смету на работу.
+purchase-order-1|satın alma siparişi|зая́вка на заку́пку|Lütfen satın alma siparişini imzalayın.|Пожалуйста, подпишите заявку на закупку.
+bid-1|teklif|ста́вка|Üç şirket proje için teklif verdi.|Три компании сделали ставки на проект.
+auction-1|açık artırma|аукцио́н|Tablo açık artırmada satıldı.|Картину продали на аукционе.
+sum-1|meblağ|су́мма|Arazi için büyük bir meblağ ödediler.|Они заплатили за землю крупную сумму.
+portion-1|porsiyon|по́рция|Bu restoranda porsiyonlar büyük.|В этом ресторане большие порции.
+proportion-1|oran|до́ля|Satışlarımızın büyük bir kısmı çevrimiçi.|Большая доля наших продаж — онлайн.
+percentage-1|yüzde|проце́нт|Personelin yüzde kaçı evden çalışıyor?|Какой процент сотрудников работает из дома?
+ratio-1|oran|соотноше́ние|Erkek kadın oranı eşit.|Соотношение мужчин и женщин равное.
+dimension-1|boyut|разме́р|Kutunun boyutları nedir?|Какие размеры у коробки?
+length-1|uzunluk|длина́|Köprünün uzunluğu beş yüz metre.|Длина моста — пятьсот метров.
+volume-1|hacim|объём|Sipariş hacmi iki katına çıktı.|Объём заказов удвоился.
+version-1|sürüm|ве́рсия|Lütfen en son sürümü indirin.|Скачайте, пожалуйста, последнюю версию.
+model-1|model|моде́ль|Bu en yeni model.|Это новейшая модель.
+category-1|kategori|катего́рия|Tasarım kategorisinde ödül kazandı.|Она получила награду в категории дизайна.
+sector-1|sektör|се́ктор|Kamu sektöründe çalışıyor.|Он работает в государственном секторе.
+scope-1|kapsam|ра́мки|Bu, projenin kapsamı dışında.|Это выходит за рамки проекта.
+extent-1|boyut|масшта́б|Hasarın boyutunu bilmiyoruz.|Мы не знаем масштаба ущерба.
+outcome-1|netice|ито́г|Neticeden memnunuz.|Мы довольны итогом.
+finding-1|bulgu|вы́вод|Çalışmanın bulguları yayımlanacak.|Выводы исследования опубликуют.
+evidence-1|kanıt|доказа́тельство|Bir sorun olduğuna dair kanıt yok.|Нет доказательств проблемы.
+fact-1|gerçek|факт|Yazmadan önce lütfen gerçekleri kontrol edin.|Проверьте факты, прежде чем писать.
+description-1|tanım|описа́ние|Lütfen ürünün kısa bir tanımını yazın.|Напишите, пожалуйста, краткое описание товара.
+describe-1|tarif etmek|опи́сывать|Sorunu tarif edebilir misiniz?|Можете описать проблему?
+explanation-1|açıklama|объясне́ние|Net açıklama için teşekkürler.|Спасибо за понятное объяснение.
+definition-1|tanım|определе́ние|Bu kelimenin tanımı nedir?|Какое определение у этого слова?
+term-1|süre|срок|Sözleşmenin süresi iki yıl.|Срок договора — два года.
+duration-1|süre|продолжи́тельность|Lütfen uçuş süresince oturun.|Пожалуйста, оставайтесь на местах на протяжении всего полёта.
+interval-1|aralık|интерва́л|Otobüsler on dakikalık aralıklarla geçiyor.|Автобусы ходят с интервалом в десять минут.
+frequency-1|sıklık|частота́|Trenlerin sıklığını artırdık.|Мы увеличили частоту поездов.
+sequence-1|sıra|после́довательность|Lütfen sayfaları sıraya koyun.|Разложите, пожалуйста, страницы по порядку.
+priority-seating-1|öncelikli koltuk|приорите́тные места́|Lütfen öncelikli koltukları ihtiyacı olanlara bırakın.|Пожалуйста, уступайте приоритетные места нуждающимся.
+access-code-1|giriş kodu|код до́ступа|Kapıyı açmak için giriş kodunu girin.|Введите код доступа, чтобы открыть дверь.
+identification-1|kimlik|удостовере́ние ли́чности|Lütfen fotoğraflı kimlik gösterin.|Предъявите, пожалуйста, удостоверение личности с фото.
+initials-1|baş harfler|инициа́лы|Lütfen her sayfaya baş harflerinizi yazın.|Поставьте, пожалуйста, инициалы на каждой странице.
+authorization-1|yetki|разреше́ние|Bu odaya girmek için yetkiniz olmalı.|Чтобы войти в эту комнату, нужно разрешение.
+approval-1|onay|одобре́ние|Plan müdürün onayını gerektiriyor.|Плану нужно одобрение менеджера.
+consent-1|rıza|согла́сие|Yazılı rızanıza ihtiyacımız var.|Нам нужно ваше письменное согласие.
+permission-1|izin|позволе́ние|Burada fotoğraf çekmek için izin gerekiyor.|Чтобы фотографировать здесь, нужно позволение.
+accompany-1|eşlik etmek|сопровожда́ть|Gruba bir rehber eşlik edecek.|Группу будет сопровождать гид.
+attachment-1|ek|вложе́ние|Eki açamadım.|Я не смог открыть вложение.
+assure-1|temin etmek|заверя́ть|İşin zamanında biteceğini temin ederim.|Заверяю вас, работа будет сделана в срок.
+reassure-1|içini rahatlatmak|успока́ивать|Doktor hastanın içini rahatlattı.|Врач успокоил пациента.
+clarify-1|açıklığa kavuşturmak|уточня́ть|Sorunuzu açıklığa kavuşturabilir misiniz?|Не могли бы вы уточнить вопрос?
+interpret-1|tercümanlık yapmak|переводи́ть у́стно|Ziyaretçiler için tercümanlık yapacak.|Она будет устно переводить для гостей.
+translate-1|çevirmek|переводи́ть|Lütfen bu mektubu Japoncaya çevirin.|Пожалуйста, переведите это письмо на японский.
+mention-1|bahsetmek|упомина́ть|Toplantıda yeni projeden bahsetti.|Он упомянул новый проект на совещании.
+refer-1|başvurmak|обраща́ться|Ayrıntılar için lütfen kılavuza başvurun.|За подробностями обращайтесь к руководству.
+state-1|belirtmek|констати́ровать|Rapor satışların arttığını belirtiyor.|В отчёте констатируется рост продаж.
+express-1|ifade etmek|выража́ть|Teşekkürlerimizi ifade etmek istiyoruz.|Мы хотим выразить благодарность.
+announce-1|duyurmak|объявля́ть|Şirket sonuçlarını bugün duyuracak.|Компания объявит результаты сегодня.
+alert-1|uyarmak|оповеща́ть|Siparişiniz kargoya verildiğinde uygulama sizi uyaracak.|Приложение оповестит вас об отправке заказа.
+warn-1|ikaz etmek|предупрежда́ть|Tabela sürücüleri yavaşlamaları için ikaz ediyor.|Знак предупреждает водителей сбавить скорость.
+warning-1|uyarı|предупрежде́ние|Lütfen etiketteki uyarıyı okuyun.|Прочитайте предупреждение на этикетке.
+advise-1|tavsiye etmek|сове́товать|Erken rezervasyon yapmanızı tavsiye ederiz.|Советуем бронировать заранее.
+instruct-1|talimat vermek|веле́ть|Müdür beklememiz için talimat verdi.|Менеджер велел нам подождать.
+oblige-1|zorunlu kılmak|обя́зывать|Personelin üniforma giymesi zorunlu.|Сотрудники обязаны носить форму.
+prohibit-1|yasaklamak|запреща́ть|Binada sigara içmek yasak.|Курение в здании запрещено.
+forbid-1|men etmek|воспреща́ть|Kurallar laboratuvarda yemek yemeyi men ediyor.|Правила воспрещают есть в лаборатории.
+restrict-1|kısıtlamak|ограни́чивать|Bu alana erişim kısıtlı.|Доступ в эту зону ограничен.
+limit-1|sınırlamak|ограни́чивать|Lütfen konuşmanızı on dakikayla sınırlayın.|Пожалуйста, ограничьте выступление десятью минутами.
+fulfill-1|karşılamak|выполня́ть|Siparişleri yirmi dört saat içinde karşılıyoruz.|Мы выполняем заказы в течение суток.
+meet-2|yetiştirmek|укла́дываться в|Son teslim tarihine yetiştirmeliyiz.|Мы должны уложиться в срок.
+process-2|işlemek|обраба́тывать|Siparişiniz işleniyor.|Ваш заказ обрабатывается.
+sort-1|ayıklamak|сортирова́ть|Lütfen postaları bölümlere göre ayıklayın.|Рассортируйте, пожалуйста, почту по отделам.
+categorize-1|sınıflandırmak|классифици́ровать|Kitaplar konuya göre sınıflandırılmış.|Книги классифицированы по темам.
+weigh-1|tartmak|ве́сить|Paket iki kilo geliyor.|Посылка весит два килограмма.
+lift-1|kaldırmak|поднима́ть|Lütfen ağır kutuları tek başınıza kaldırmayın.|Пожалуйста, не поднимайте тяжёлые коробки в одиночку.
+pour-1|dökmek|налива́ть|Garson su dolduruyor.|Официант наливает воду.
+stir-1|karıştırmak|поме́шивать|Çorbayı yavaşça karıştırın.|Медленно помешивайте суп.
+slice-1|dilimlemek|нареза́ть|Ekmek dilimliyor.|Он нарезает хлеб.
+chop-1|doğramak|руби́ть|Lütfen soğanları doğrayın.|Пожалуйста, порубите лук.
+heat-2|ısıtmak|разогрева́ть|Pişirmeden önce fırını ısıtın.|Разогрейте духовку перед выпечкой.
+taste-2|tadına bakmak|дегусти́ровать|Şarabın tadına bakmak ister misiniz?|Хотите продегустировать вино?
+represent-2|temsil etmek|обознача́ть|Mavi çizgi satışları temsil ediyor.|Синяя линия обозначает продажи.
+symbolize-1|simgelemek|символизи́ровать|Logo barışı simgeliyor.|Логотип символизирует мир.
+reflect-1|yansıtmak|отража́ть|Fiyat yüksek kaliteyi yansıtıyor.|Цена отражает высокое качество.
+illustrate-1|göstermek|иллюстри́ровать|Grafik satışlardaki artışı gösteriyor.|График иллюстрирует рост продаж.

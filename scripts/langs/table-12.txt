@@ -1,0 +1,150 @@
+spacious-1|ferah|просто́рный|Odalar aydınlık ve ferah.|Номера светлые и просторные.
+furnished-1|eşyalı|меблиро́ванный|Eşyalı daireler kiralıyoruz.|Мы сдаём меблированные квартиры.
+utilities-1|faturalar|коммуна́льные услу́ги|Kiraya faturalar dahil.|В аренду входят коммунальные услуги.
+square-meter-1|metrekare|квадра́тный метр|Ofis iki yüz metrekare.|Офис — двести квадратных метров.
+floor-plan-1|kat planı|плани́ровка|İşte yeni ofisin kat planı.|Вот планировка нового офиса.
+blueprint-1|proje çizimi|чертёж|Mimar bize proje çizimlerini gösterdi.|Архитектор показал нам чертежи.
+architect-1|mimar|архите́ктор|Müzeyi ünlü bir mimar tasarladı.|Музей спроектировал знаменитый архитектор.
+architecture-1|mimari|архитекту́ра|Şehir eski mimarisiyle ünlü.|Город славится старинной архитектурой.
+construct-1|inşa etmek|стро́ить|Yeni bir köprü inşa etmeyi planlıyorlar.|Они планируют построить новый мост.
+construction-site-1|şantiye|стро́йка|Şantiyede baret takın.|На стройке надевайте каску.
+crane-1|vinç|подъёмный кран|Bir vinç çelik kirişleri kaldırıyor.|Подъёмный кран поднимает стальные балки.
+scaffolding-1|iskele|строи́тельные леса́|İşçiler iskelede duruyor.|Рабочие стоят на строительных лесах.
+renovation-1|tadilat|реконстру́кция|Lobi tadilat nedeniyle kapalı.|Лобби закрыто на реконструкцию.
+remodel-1|yenilemek|перестра́ивать|Mutfağı yeniliyoruz.|Мы перестраиваем кухню.
+expand-1|genişlemek|расширя́ться|Asya'ya genişlemeyi planlıyoruz.|Мы планируем расширяться в Азию.
+expansion-1|genişleme|расшире́ние|Fabrikanın genişlemesi iş yaratacak.|Расширение завода создаст рабочие места.
+extend-1|uzatmak|продлева́ть|Mağaza çalışma saatlerini uzattı.|Магазин продлил часы работы.
+demolish-1|yıkmak|сноси́ть|Eski bina yıkılacak.|Старое здание снесут.
+installation-1|kurulum|устано́вка|Her alımda kurulum ücretsiz.|Установка бесплатна при каждой покупке.
+plumber-1|tesisatçı|санте́хник|Sızıntıyı onarmak için tesisatçı çağırdık.|Мы вызвали сантехника, чтобы устранить протечку.
+electrician-1|elektrikçi|эле́ктрик|Bir elektrikçi kabloları kontrol ediyor.|Электрик проверяет провода.
+leak-1|sızıntı|проте́чка|Çatıda bir sızıntı var.|В крыше протечка.
+pipe-1|boru|труба́|Dün gece bir su borusu patladı.|Вчера ночью лопнула водопроводная труба.
+wire-1|kablo|про́вод|Kablolara dokunmayın.|Не трогайте провода.
+heating-1|ısıtma|отопле́ние|Isıtma çalışmıyor.|Отопление не работает.
+ventilation-1|havalandırma|вентиля́ция|Odanın havalandırması kötü.|В комнате плохая вентиляция.
+fire-alarm-1|yangın alarmı|пожа́рная сигнализа́ция|Pazartesi yangın alarmını test edeceğiz.|В понедельник проверим пожарную сигнализацию.
+fire-drill-1|yangın tatbikatı|уче́бная трево́га|Saat ikide yangın tatbikatı olacak.|В два часа будет учебная тревога.
+evacuate-1|tahliye etmek|эвакуи́ровать|Herkes binayı tahliye etmek zorunda kaldı.|Всех пришлось эвакуировать из здания.
+emergency-exit-1|acil çıkış|авари́йный вы́ход|Acil çıkışları kapatmayın.|Не загораживайте аварийные выходы.
+staircase-1|merdiven|ле́стница|Koridorun sonunda bir merdiven var.|В конце коридора есть лестница.
+escalator-1|yürüyen merdiven|эскала́тор|Üçüncü kata yürüyen merdivenle çıkın.|Поднимитесь на эскалаторе на третий этаж.
+corridor-1|koridor|коридо́р|Tuvaletler koridorun sonunda.|Туалеты в конце коридора.
+lounge-1|bekleme salonu|зал ожида́ния|Lütfen bekleme salonunda bekleyin.|Пожалуйста, подождите в зале ожидания.
+break-room-1|dinlenme odası|ко́мната о́тдыха|Dinlenme odasında kahve var.|В комнате отдыха есть кофе.
+locker-1|dolap|шка́фчик|Çantanızı bir dolapta bırakabilirsiniz.|Сумку можно оставить в шкафчике.
+storeroom-1|depo odası|кладова́я|Fazla sandalyeler depo odasında.|Лишние стулья в кладовой.
+basement-1|bodrum|подва́л|Otopark bodrumda.|Парковка в подвале.
+ground-floor-1|zemin kat|пе́рвый эта́ж|Kafe zemin katta.|Кафе на первом этаже.
+rooftop-1|çatı katı|кры́ша|Otelin çatı katında bir bar var.|На крыше отеля есть бар.
+balcony-1|balkon|балко́н|Her odanın bir balkonu var.|В каждом номере есть балкон.
+patio-1|teras|вера́нда|Öğle yemeğini terasta yedik.|Мы пообедали на веранде.
+courtyard-1|avlu|вну́тренний двор|Avluda bir çeşme var.|Во внутреннем дворе есть фонтан.
+fountain-1|çeşme|фонта́н|Çocuklar çeşmenin yanında oynuyor.|Дети играют у фонтана.
+statue-1|heykel|ста́туя|Belediye binasının önünde bir heykel var.|Перед мэрией стоит статуя.
+bench-1|bank|скамья́|Bir adam bankta oturuyor.|Мужчина сидит на скамье.
+lawn-1|çim|газо́н|Bir bahçıvan çimleri biçiyor.|Садовник косит газон.
+gardener-1|bahçıvan|садо́вник|Bahçıvan çalıları buduyor.|Садовник подстригает кусты.
+landscaping-1|peyzaj|ландша́фтный диза́йн|Binanın çevresindeki peyzaj çok güzel.|Ландшафтный дизайн вокруг здания прекрасен.
+mow-1|biçmek|коси́ть|Bu hafta sonu çimleri biçmemiz gerek.|В эти выходные нужно покосить траву.
+trim-1|budamak|подстрига́ть|Ağaçları buduyorlar.|Они подстригают деревья.
+pave-1|asfaltlamak|асфальти́ровать|Belediye gelecek ay yolu asfaltlayacak.|Город заасфальтирует дорогу в следующем месяце.
+paved-1|asfalt|мощёный|Patika asfalt.|Дорожка мощёная.
+pillar-1|sütun|коло́нна|Çatı taş sütunlarla destekleniyor.|Крыша держится на каменных колоннах.
+railing-1|korkuluk|пери́ла|Lütfen korkuluğa tutunun.|Пожалуйста, держитесь за перила.
+doorway-1|kapı aralığı|дверно́й проём|Kapı aralığında bir adam duruyor.|В дверном проёме стоит мужчина.
+shelving-1|raf sistemi|стелла́жи|Mağazaya yeni raf sistemi kurduk.|Мы установили в магазине новые стеллажи.
+drawer-1|çekmece|я́щик стола́|Anahtarlar üst çekmecede.|Ключи в верхнем ящике стола.
+cupboard-1|büfe|шкаф|Bardaklar büfede.|Чашки в шкафу.
+carpet-1|halı|ковёр|Halıyı temizliyorlar.|Они чистят ковёр.
+curtain-1|perde|занаве́ска|Lütfen perdeleri kapatın.|Пожалуйста, задёрните занавески.
+lighting-1|aydınlatma|освеще́ние|Bu odanın aydınlatması çok karanlık.|Освещение в этой комнате слишком тусклое.
+inconvenience-1|rahatsızlık|неудо́бство|Her türlü rahatsızlık için özür dileriz.|Приносим извинения за неудобства.
+inconvenient-1|uygunsuz|неудо́бный|Bu saat sizin için uygunsuz mu?|Вам неудобно в это время?
+apology-1|özür|извине́ние|Gecikme için özürlerimizi kabul edin.|Примите наши извинения за задержку.
+complain-1|şikâyet etmek|жа́ловаться|Birkaç misafir gürültüden şikâyet etti.|Несколько гостей пожаловались на шум.
+dissatisfied-1|memnuniyetsiz|недово́льный|Hizmetimizden memnun kalmadığınız için üzgünüz.|Нам жаль, что вы остались недовольны обслуживанием.
+frustrated-1|sinirli|раздражённый|Müşteriler uzun beklemeden dolayı sinirli.|Клиенты раздражены долгим ожиданием.
+compensate-1|tazmin etmek|компенси́ровать|Hasarı tazmin edeceğiz.|Мы компенсируем вам ущерб.
+return-policy-1|iade politikası|пра́вила возвра́та|Lütfen iade politikamızı okuyun.|Пожалуйста, ознакомьтесь с правилами возврата.
+proof-of-purchase-1|satın alma belgesi|подтвержде́ние поку́пки|Lütfen satın alma belgesi getirin.|Пожалуйста, принесите подтверждение покупки.
+store-credit-1|mağaza kredisi|депози́т магази́на|Nakit yerine mağaza kredisi verebiliriz.|Вместо наличных можем зачислить депозит магазина.
+troubleshoot-1|sorun gidermek|устраня́ть непола́дки|Personelimiz sorunu gidermenize yardım edebilir.|Наши сотрудники помогут устранить неполадки.
+technical-support-1|teknik destek|техни́ческая подде́ржка|Lütfen teknik desteği arayın.|Позвоните, пожалуйста, в техническую поддержку.
+help-desk-1|yardım masası|спра́вочная слу́жба|Yardım masası yirmi dört saat açık.|Справочная служба работает круглосуточно.
+hotline-1|yardım hattı|горя́чая ли́ния|Yardım için müşteri hattımızı arayın.|Звоните на нашу горячую линию.
+toll-free-1|ücretsiz|беспла́тный|Lütfen ücretsiz numaramızı arayın.|Звоните по нашему бесплатному номеру.
+on-hold-1|beklemede|на удержа́нии|Yirmi dakika beklemede kaldım.|Я двадцать минут провисел на удержании.
+hold-2|hatta beklemek|не клади́те тру́бку|Aramanızı aktarırken lütfen hatta bekleyin.|Не кладите трубку, я переведу ваш звонок.
+transfer-2|aktarmak|переводи́ть|Sizi satış bölümüne aktaracağım.|Я переведу вас в отдел продаж.
+put-through-1|bağlamak|соединя́ть|Santral aramanızı bağlayacak.|Оператор соединит вас.
+get-back-to-1|dönüş yapmak|перезва́нивать|Size yarın dönüş yapacağım.|Я перезвоню вам завтра.
+reach-1|ulaşmak|свя́зываться|Bana bu numaradan ulaşabilirsiniz.|Со мной можно связаться по этому номеру.
+assistance-1|yardım|по́мощь|Yardıma ihtiyacınız olursa bize bildirin.|Сообщите, если вам нужна помощь.
+accommodate-1|ağırlamak|вмеща́ть|Salon üç yüz kişiyi ağırlayabilir.|Зал вмещает триста человек.
+preference-1|tercih|предпочте́ние|Oturma tercihiniz var mı?|У вас есть предпочтения по месту?
+prefer-1|tercih etmek|предпочита́ть|Cam kenarı koltuğu tercih ederim.|Я предпочитаю место у окна.
+convenience-1|uygunluk|удо́бное вре́мя|Lütfen size uygun bir zamanda cevap verin.|Пожалуйста, ответьте в удобное время.
+courtesy-1|nezaket|любе́зность|Otel ücretsiz bir servis otobüsü sunuyor.|Отель по любезности предоставляет автобус.
+courteous-1|nazik|ве́жливый|Personel çok nazikti.|Персонал был очень вежливым.
+attentive-1|ilgili|внима́тельный|Garsonlar çok ilgiliydi.|Официанты были очень внимательны.
+patient-1|sabırlı|терпели́вый|Sabırlı olduğunuz için teşekkürler.|Спасибо, что были терпеливы.
+patience-1|sabır|терпе́ние|Sabrınız için teşekkürler.|Спасибо за терпение.
+appreciate-1|minnettar olmak|цени́ть|Yardımınıza minnettarım.|Я ценю вашу помощь.
+grateful-1|minnettar|благода́рный|Desteğiniz için minnettarız.|Мы благодарны за вашу поддержку.
+sincerely-1|içtenlikle|и́скренне|Hata için içtenlikle özür dileriz.|Мы искренне извиняемся за ошибку.
+regret-1|üzülmek|сожале́ть|Etkinliğin iptal edildiğini bildirmekten üzüntü duyuyoruz.|С сожалением сообщаем, что мероприятие отменено.
+unfortunately-1|maalesef|к сожале́нию|Maalesef ürün tükendi.|К сожалению, товар распродан.
+fortunately-1|neyse ki|к сча́стью|Neyse ki kimse yaralanmadı.|К счастью, никто не пострадал.
+apparently-1|görünüşe göre|по-ви́димому|Görünüşe göre tren gecikmeli.|По-видимому, поезд задерживается.
+obviously-1|açıkça|очеви́дно|Açıkça daha fazla personele ihtiyacımız var.|Очевидно, нам нужно больше сотрудников.
+incorrect-1|yanlış|непра́вильный|Etiketteki adres yanlış.|Адрес на этикетке неправильный.
+missing-1|eksik|недостаю́щий|Siparişimden bir ürün eksik.|В моём заказе не хватает одного товара.
+misplace-1|yerini unutmak|засу́нуть куда́-то|Anahtarlarımın yerini unuttum galiba.|Кажется, я куда-то засунул ключи.
+lost-and-found-1|kayıp eşya bürosu|бюро́ нахо́док|Lütfen kayıp eşya bürosuna bakın.|Загляните, пожалуйста, в бюро находок.
+lost-1|kaybolmuş|потеря́вшийся|Otele giderken kaybolduk.|Мы заблудились по дороге в отель.
+retrieve-1|geri almak|забира́ть|Çantanızı resepsiyondan geri alabilirsiniz.|Сумку можно забрать на стойке регистрации.
+investigate-1|soruşturmak|рассле́довать|Sorunun nedenini soruşturacağız.|Мы расследуем причину проблемы.
+cause-1|neden|причи́на|Yangının nedeni bilinmiyor.|Причина пожара неизвестна.
+cause-2|neden olmak|вызыва́ть|Fırtına uzun gecikmelere neden oldu.|Шторм вызвал долгие задержки.
+affect-1|etkilemek|влия́ть|Grev birçok uçuşu etkiledi.|Забастовка повлияла на многие рейсы.
+impact-1|etki|возде́йствие|Yeni yolun trafiğe büyük etkisi oldu.|Новая дорога оказала большое воздействие на движение.
+effect-1|yürürlük|си́ла|Yeni kurallar mayısta yürürlüğe girecek.|Новые правила вступят в силу в мае.
+effective-1|etkili|де́йственный|Yeni reklam çok etkiliydi.|Новая реклама оказалась очень действенной.
+consequence-1|sonuç|после́дствие|Sonuçları düşünmeliyiz.|Мы должны подумать о последствиях.
+temporary-1|geçici|вре́менный|Bu sadece geçici bir sorun.|Это лишь временная проблема.
+permanent-1|kalıcı|постоя́нный|Kalıcı bir iş buldu.|Она получила постоянную работу.
+interrupt-1|sözünü kesmek|перебива́ть|Sözünüzü kestiğim için üzgünüm ama bir aramanız var.|Простите, что перебиваю, вам звонят.
+disruption-1|aksama|сбой|Kar tren seferlerinde aksamaya neden oldu.|Снег вызвал сбой в движении поездов.
+suspend-1|askıya almak|приостана́вливать|Fırtına nedeniyle tren seferleri askıya alındı.|Из-за шторма движение поездов приостановили.
+resume-2|yeniden başlamak|возобновля́ться|Hizmet öğlen yeniden başlayacak.|Работа возобновится в полдень.
+restore-1|geri getirmek|восстана́вливать|Elektrik iki saat sonra geri geldi.|Электричество восстановили через два часа.
+power-outage-1|elektrik kesintisi|отключе́ние электри́чества|Elektrik kesintisi bir saat sürdü.|Отключение электричества длилось час.
+inclement-weather-1|kötü hava|нена́стье|Maç kötü hava nedeniyle iptal edildi.|Игру отменили из-за ненастья.
+alternative-1|alternatif|альтернати́ва|Araba kullanmaya bir alternatif var mı?|Есть ли альтернатива поездке на машине?
+acquire-1|satın almak|приобрета́ть|Şirket küçük bir rakibini satın aldı.|Компания приобрела небольшого конкурента.
+acquisition-1|satın alma|поглоще́ние|Satın alma mayısta tamamlandı.|Поглощение завершилось в мае.
+merge-1|birleşmek|слива́ться|İki banka gelecek yıl birleşecek.|Два банка сольются в следующем году.
+establish-1|kurmak|учрежда́ть|Şirket bin dokuz yüz doksanda kuruldu.|Компания была учреждена в тысяча девятьсот девяностом году.
+found-1|kurmak|основа́ть|Şirketi yirmi yıl önce kurdu.|Он основал компанию двадцать лет назад.
+founder-1|kurucu|основа́тель|Kurucu hâlâ şirkette çalışıyor.|Основатель до сих пор работает в компании.
+generate-1|yaratmak|приноси́ть|Yeni mağaza daha fazla satış yaratacak.|Новый магазин принесёт больше продаж.
+boost-1|artırmak|подстёгивать|Reklam kampanyası satışları artırdı.|Рекламная кампания подстегнула продажи.
+enhance-1|güzelleştirmek|улучша́ть|Yeni ışıklar mağazanın görünümünü güzelleştiriyor.|Новые лампы улучшают вид магазина.
+strengthen-1|güçlendirmek|укрепля́ть|Markamızı güçlendirmek istiyoruz.|Мы хотим укрепить наш бренд.
+maximize-1|en üst düzeye çıkarmak|максимизи́ровать|Kârı en üst düzeye çıkarmak istiyoruz.|Мы хотим максимизировать прибыль.
+minimize-1|en aza indirmek|минимизи́ровать|Riski en aza indirmeliyiz.|Мы должны минимизировать риск.
+eliminate-1|ortadan kaldırmak|устраня́ть|Yeni sistem hataları ortadan kaldıracak.|Новая система устранит ошибки.
+simplify-1|basitleştirmek|упроща́ть|Sipariş sürecini basitleştirdik.|Мы упростили процесс заказа.
+streamline-1|düzene sokmak|оптимизи́ровать|Faaliyetlerimizi düzene sokmak istiyoruz.|Мы хотим оптимизировать работу.
+adjust-1|ayarlamak|регули́ровать|Lütfen ses seviyesini ayarlayın.|Пожалуйста, отрегулируйте громкость.
+adapt-1|uyum sağlamak|адапти́роваться|Değişen pazara uyum sağlamalıyız.|Мы должны адаптироваться к меняющемуся рынку.
+convert-1|dönüştürmek|переобору́довать|Eski fabrika dairelere dönüştürüldü.|Старый завод переоборудовали под квартиры.
+transform-1|baştan değiştirmek|преобразо́вывать|İnternet alışveriş şeklimizi baştan değiştirdi.|Интернет преобразовал то, как мы делаем покупки.
+reorganize-1|yeniden düzenlemek|реорганизова́ть|Satış ekibini yeniden düzenledik.|Мы реорганизовали отдел продаж.
+restructure-1|yeniden yapılandırmak|реструктури́ровать|Şirket işini yeniden yapılandırıyor.|Компания реструктурирует бизнес.
+outsource-1|dış kaynak kullanmak|передава́ть на аутсо́рсинг|Muhasebe işimiz için dış kaynak kullanıyoruz.|Мы передаём бухгалтерию на аутсорсинг.
+monitor-1|izlemek|контроли́ровать|Sıcaklığı her saat izliyoruz.|Мы контролируем температуру каждый час.
+examine-1|muayene etmek|осма́тривать|Doktor hastayı muayene etti.|Врач осмотрел пациента.
+verify-1|doğrulamak|подтвержда́ть|Lütfen e-posta adresinizi doğrulayın.|Пожалуйста, подтвердите адрес электронной почты.

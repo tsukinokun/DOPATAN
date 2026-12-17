@@ -1,0 +1,150 @@
+press-1|basın|пре́сса|Genel müdür basına konuştu.|Генеральный директор выступил перед прессой.
+media-1|medya|ме́диа|Haber medyada yer aldı.|Новость осветили СМИ.
+journalist-1|gazeteci|журнали́ст|Bir gazeteci belediye başkanıyla röportaj yaptı.|Журналист взял интервью у мэра.
+broadcast-1|yayınlamak|трансли́ровать|Konser canlı yayınlanacak.|Концерт будут транслировать в прямом эфире.
+publish-1|yayımlamak|издава́ть|Şirket seyahat rehberleri yayımlıyor.|Компания издаёт путеводители.
+publisher-1|yayınevi|изда́тельство|Yayınevi yeni kitabını mayısta çıkaracak.|Издательство выпустит её новую книгу в мае.
+edition-1|baskı|изда́ние|Yeni baskıda daha fazla fotoğraf var.|В новом издании больше фотографий.
+release-1|vizyona girmek|выходи́ть|Film temmuzda vizyona girecek.|Фильм выйдет в июле.
+upcoming-1|yaklaşan|предстоя́щий|Yaklaşan indirimimizi kaçırmayın.|Не пропустите нашу предстоящую распродажу.
+anniversary-1|yıl dönümü|годовщи́на|Ellinci yıl dönümümüzü kutluyoruz.|Мы празднуем пятидесятую годовщину.
+brief-1|bilgilendirmek|инструкти́ровать|Müdür bizi yeni plan hakkında bilgilendirdi.|Менеджер проинструктировал нас о новом плане.
+briefly-1|kısaca|кра́тко|Programı kısaca açıklayayım.|Позвольте кратко объяснить расписание.
+summary-1|özet|резюме́|Lütfen bana toplantının bir özetini gönderin.|Пришлите мне, пожалуйста, резюме совещания.
+summarize-1|özetlemek|обобща́ть|Ana noktaları özetleyebilir misiniz?|Можете обобщить главные моменты?
+outline-1|taslak|набро́сок|İşte projenin bir taslağı.|Вот набросок проекта.
+overview-1|genel bakış|о́бзор|Pazara kısa bir genel bakış sundu.|Она сделала краткий обзор рынка.
+agenda-item-1|gündem maddesi|пункт пове́стки|Bugün beş gündem maddemiz var.|Сегодня у нас пять пунктов повестки.
+attendee-1|katılımcı|прису́тствующий|Tüm katılımcılar isim kartı alacak.|Все присутствующие получат бейджи.
+participant-1|iştirakçi|уча́стник|Her iştirakçi bir hediye alacak.|Каждый участник получит подарок.
+facilitate-1|yönetmek|модери́ровать|Tartışmayı o yönetecek.|Она будет модерировать дискуссию.
+moderator-1|moderatör|модера́тор|Moderatör konuşmacıları tanıttı.|Модератор представил докладчиков.
+keynote-speech-1|açılış konuşması|програ́ммный докла́д|Açılış konuşması onda başlıyor.|Программный доклад начинается в десять.
+session-1|oturum|се́ссия|Sabah oturumu öğlen bitiyor.|Утренняя сессия заканчивается в полдень.
+brainstorm-1|beyin fırtınası yapmak|устра́ивать мозгово́й штурм|Kampanya için beyin fırtınası yapalım.|Давайте устроим мозговой штурм по кампании.
+input-1|görüş|мне́ние|Görüşünüz için teşekkürler.|Спасибо за ваше мнение.
+suggestion-1|öneri|предложе́ние|Herhangi bir öneriniz var mı?|У вас есть предложения?
+objection-1|itiraz|возраже́ние|Plana itiraz var mı?|Есть возражения против плана?
+object-1|itiraz etmek|возража́ть|Yeni kurallara kimse itiraz etmedi.|Никто не возразил против новых правил.
+vote-1|oy vermek|голосова́ть|Yönetim kurulu yarın plan için oy verecek.|Правление проголосует по плану завтра.
+unanimous-1|oybirliğiyle|единоду́шный|Karar oybirliğiyle alındı.|Решение было единодушным.
+majority-1|çoğunluk|большинство́|Personelin çoğunluğu kabul etti.|Большинство сотрудников согласились.
+priority-1|öncelik|приорите́т|Güvenlik en büyük önceliğimiz.|Безопасность — наш главный приоритет.
+prioritize-1|öncelik vermek|ста́вить в приорите́т|Müşteri taleplerine öncelik vermeliyiz.|Нужно ставить в приоритет запросы клиентов.
+objective-1|amaç|зада́ча|Ana amaç maliyetleri düşürmek.|Главная задача — сократить расходы.
+aim-1|gaye|цель|Programın gayesi lider yetiştirmek.|Цель программы — подготовка лидеров.
+strategy-1|strateji|страте́гия|Yeni bir pazarlama stratejisine ihtiyacımız var.|Нам нужна новая маркетинговая стратегия.
+initiative-1|girişim|инициати́ва|Şirket yeşil bir girişim başlattı.|Компания запустила экологическую инициативу.
+phase-1|aşama|эта́п|Projenin ilk aşaması tamamlandı.|Первый этап проекта завершён.
+milestone-1|dönüm noktası|ве́ха|Bir milyon kullanıcıya ulaşmak bir dönüm noktasıydı.|Миллион пользователей стал важной вехой.
+progress-1|ilerleme|прогре́сс|İyi bir ilerleme kaydediyoruz.|Мы делаем хороший прогресс.
+status-1|durum|ста́тус|Siparişimin durumunu kontrol edebilir misiniz?|Можете проверить статус моего заказа?
+on-schedule-1|planlandığı gibi|по гра́фику|Proje planlandığı gibi ilerliyor.|Проект идёт по графику.
+behind-schedule-1|programın gerisinde|с отстава́нием от гра́фика|İnşaat programın gerisinde.|Строительство идёт с отставанием от графика.
+reschedule-1|yeniden planlamak|переноси́ть|Toplantıyı yeniden planlayabilir miyiz?|Можно перенести совещание?
+call-off-1|iptal etmek|отменя́ть|Yağmur yüzünden maçı iptal edebilirler.|Из-за дождя игру могут отменить.
+put-off-1|ertelemek|откла́дывать|Lansmanı ertelemek zorunda kaldık.|Нам пришлось отложить запуск.
+convene-1|toplanmak|собира́ться|Komite gelecek pazartesi toplanacak.|Комитет соберётся в следующий понедельник.
+convention-1|kongre|съезд|Kongre merkezi beş bin kişi alabiliyor.|Центр для съездов вмещает пять тысяч человек.
+venue-1|mekân|ме́сто проведе́ния|Partinin mekânı değişti.|Место проведения вечеринки изменилось.
+registration-1|kayıt|регистра́ция|Kayıt sekiz buçukta açılıyor.|Регистрация открывается в восемь тридцать.
+register-1|kaydolmak|регистри́роваться|Lütfen cumaya kadar çevrimiçi kaydolun.|Пожалуйста, зарегистрируйтесь онлайн до пятницы.
+admission-1|giriş|вход|Çocuklar için giriş ücretsiz.|Для детей вход бесплатный.
+admit-1|kabul etmek|пропуска́ть|Bu bilet bir kişiyi kabul eder.|Этот билет пропускает одного человека.
+refreshments-1|ikram|угоще́ние|Konuşmadan sonra ikram yapılacak.|После доклада будет угощение.
+catering-1|yemek hizmeti|ке́йтеринг|Etkinliğin yemek hizmeti mükemmeldi.|Кейтеринг на мероприятии был отличным.
+cater-1|yemek hizmeti vermek|обслу́живать|Düğün ve partilere yemek hizmeti veriyoruz.|Мы обслуживаем свадьбы и вечеринки.
+banquet-1|ziyafet|банке́т|Ödül ziyafeti cuma akşamı.|Банкет с вручением наград в пятницу вечером.
+ceremony-1|tören|церемо́ния|Açılış töreni onda başlıyor.|Церемония открытия начинается в десять.
+organizer-1|organizatör|организа́тор|Organizatörler üç yüz misafir bekliyor.|Организаторы ожидают триста гостей.
+coordinate-1|koordine etmek|координи́ровать|Teslimat programını o koordine ediyor.|Она координирует график доставки.
+coordinator-1|koordinatör|координа́тор|Lütfen etkinlik koordinatörüyle iletişime geçin.|Обратитесь, пожалуйста, к координатору мероприятия.
+collaborate-1|işbirliği yapmak|сотру́дничать|İki ekip tasarım üzerinde işbirliği yaptı.|Две команды сотрудничали над дизайном.
+collaboration-1|ortak çalışma|совме́стная рабо́та|Bu kitap iki yazarın ortak çalışması.|Эта книга — совместная работа двух авторов.
+cooperate-1|yardımcı olmak|соде́йствовать|Bize yardımcı olduğunuz için teşekkürler.|Спасибо, что содействуете нам.
+cooperation-1|işbirliği|сотру́дничество|İşbirliğiniz için teşekkür ederiz.|Благодарим за сотрудничество.
+department-head-1|bölüm başkanı|нача́льник отде́ла|Bölüm başkanları her pazartesi toplanıyor.|Начальники отделов собираются каждый понедельник.
+administrative-1|idari|администрати́вный|İdari bir işi var.|У неё административная работа.
+administration-1|yönetim|администра́ция|Hastane yönetiminde çalışıyor.|Он работает в администрации больницы.
+clerical-1|büro|канцеля́рский|Büro personeli alıyoruz.|Мы набираем канцелярских работников.
+paperwork-1|evrak işi|бума́жная рабо́та|Yapacak çok evrak işim var.|У меня много бумажной работы.
+filing-cabinet-1|dosya dolabı|картоте́чный шкаф|Dosyalar dosya dolabında.|Папки лежат в картотечном шкафу.
+record-1|kayıt|учёт|Lütfen masraflarınızın kaydını tutun.|Пожалуйста, ведите учёт расходов.
+record-2|kaydetmek|запи́сывать|Toplantı kaydedilecek.|Совещание будут записывать.
+database-1|veritabanı|ба́за да́нных|Tüm müşteri verileri veritabanında saklanıyor.|Все данные клиентов хранятся в базе данных.
+spreadsheet-1|elektronik tablo|электро́нная табли́ца|Rakamları elektronik tabloya girdim.|Я внёс цифры в электронную таблицу.
+input-2|girmek|вводи́ть|Lütfen personel numaranızı girin.|Пожалуйста, введите табельный номер.
+back-up-1|yedeklemek|де́лать резе́рвную ко́пию|Lütfen dosyalarınızı her gün yedekleyin.|Пожалуйста, делайте резервную копию файлов каждый день.
+access-1|erişim|до́ступ|Tüm personelin spor salonuna erişimi var.|У всех сотрудников есть доступ в спортзал.
+accessible-1|ulaşılabilir|досту́пный|Otele trenle ulaşılabilir.|До отеля можно добраться на поезде.
+business-trip-1|iş seyahati|командиро́вка|İş seyahatinde.|Он в командировке.
+excursion-1|gezi|экску́рсия|Göle bir geziye çıktık.|Мы ездили на экскурсию к озеру.
+sightseeing-1|gezip görme|осмо́тр достопримеча́тельностей|Gezip görmek için boş bir günümüz var.|У нас свободный день для осмотра достопримечательностей.
+attraction-1|turistik yer|достопримеча́тельность|Kale şehrin ana turistik yeri.|Замок — главная достопримечательность города.
+attract-1|çekmek|привлека́ть|Festival birçok turist çekiyor.|Фестиваль привлекает много туристов.
+attractive-1|cazip|привлека́тельный|Otel cazip fiyatlar sunuyor.|Отель предлагает привлекательные цены.
+landmark-1|simge yapı|ориенти́р|Kule ünlü bir simge yapı.|Башня — известный ориентир.
+scenery-1|manzara|пейза́ж|Sahil boyunca manzara çok güzel.|Пейзаж вдоль побережья прекрасен.
+scenic-1|manzaralı|живопи́сный|Manzaralı yoldan gittik.|Мы поехали живописной дорогой.
+view-1|görünüm|вид|Odanın okyanus görünümü var.|Из номера вид на океан.
+historic-1|tarihi|истори́ческий|Otel tarihi bir binada.|Отель находится в историческом здании.
+guided-tour-1|rehberli tur|экску́рсия с ги́дом|Her saat rehberli turlar düzenleniyor.|Экскурсии с гидом проходят каждый час.
+tour-guide-1|tur rehberi|экскурсово́д|Tur rehberi üç dil konuşuyor.|Экскурсовод говорит на трёх языках.
+travel-agency-1|seyahat acentesi|тураге́нтство|Geziyi bir seyahat acentesi aracılığıyla ayarladım.|Я забронировал поездку через турагентство.
+agency-1|ajans|аге́нтство|Bir reklam ajansı tuttuk.|Мы наняли рекламное агентство.
+agent-1|görevli|сотру́дник|Lütfen bilet görevlisine sorun.|Спросите, пожалуйста, у сотрудника кассы.
+fully-booked-1|tamamen dolu|всё заброни́ровано|Otel bu hafta sonu tamamen dolu.|В эти выходные в отеле всё забронировано.
+availability-1|müsaitlik|нали́чие|Lütfen oda müsaitliğini çevrimiçi kontrol edin.|Проверьте наличие номеров онлайн.
+vacant-1|boş|свобо́дный|Bu koltuk boş mu?|Это место свободно?
+occupied-1|dolu|за́нятый|Toplantı odası şu anda dolu.|Переговорная сейчас занята.
+lodging-1|konaklama|прожива́ние|Fiyata yemekler ve konaklama dahil.|Цена включает питание и проживание.
+inn-1|han|гости́ница|Deniz kenarında küçük bir handa kaldık.|Мы остановились в маленькой гостинице у моря.
+suite-1|süit|люкс|Genel müdür otelin en iyi süitinde kaldı.|Генеральный директор остановился в лучшем люксе отеля.
+amenities-1|olanaklar|удо́бства|Otelin havuz dahil birçok olanağı var.|В отеле много удобств, включая бассейн.
+room-service-1|oda servisi|обслу́живание в номера́х|Oda servisi gece yarısına kadar var.|Обслуживание в номерах работает до полуночи.
+housekeeping-1|kat hizmetleri|го́рничная слу́жба|Daha fazla havlu için kat hizmetlerini arayın.|Позвоните в горничную службу, чтобы принесли ещё полотенца.
+concierge-1|konsiyerj|консье́рж|Konsiyerj sizin için taksi ayarlayabilir.|Консьерж может вызвать вам такси.
+wake-up-call-1|uyandırma servisi|звоно́к-буди́льник|Altıda uyandırma servisi istiyorum.|Я бы хотел звонок-будильник в шесть.
+complimentary-breakfast-1|ücretsiz kahvaltı|беспла́тный за́втрак|Ücretsiz kahvaltı lobide servis ediliyor.|Бесплатный завтрак подают в лобби.
+shuttle-1|servis aracı|тра́нсфер|Havalimanına ücretsiz servis aracı var.|До аэропорта ходит бесплатный трансфер.
+boarding-pass-1|biniş kartı|поса́дочный тало́н|Lütfen kapıda biniş kartınızı gösterin.|Пожалуйста, покажите посадочный талон у выхода.
+boarding-1|biniş|поса́дка|Biniş on dakika içinde başlayacak.|Посадка начнётся через десять минут.
+aisle-seat-1|koridor tarafı koltuk|ме́сто у прохо́да|Koridor tarafında bir koltuk tercih ederim.|Я бы предпочёл место у прохода.
+aisle-1|reyon|ряд|Pirinç beşinci reyonda.|Рис в пятом ряду.
+carry-on-1|kabin|ручно́й|Bir kabin çantası getirebilirsiniz.|Можно взять одну сумку ручной клади.
+baggage-1|bagaj|бага́ж|Lütfen bagajınızı ikinci banttan alın.|Получите багаж на второй ленте.
+baggage-claim-1|bagaj teslim alanı|вы́дача багажа́|Benimle bagaj teslim alanında buluş.|Встретимся в зоне выдачи багажа.
+layover-1|aktarma beklemesi|переса́дка|Seul'de iki saatlik aktarma beklememiz var.|У нас двухчасовая пересадка в Сеуле.
+connecting-flight-1|aktarmalı uçuş|стыко́вочный рейс|Aktarmalı uçuşumu kaçırdım.|Я опоздал на стыковочный рейс.
+direct-flight-1|direkt uçuş|прямо́й рейс|Londra'ya direkt uçuş var.|Есть прямой рейс в Лондон.
+nonstop-1|aktarmasız|беспереса́дочный|Paris'e aktarmasız bir uçuşla gittik.|Мы летели в Париж беспересадочным рейсом.
+commuter-1|işe gidip gelen|пассажи́р-ма́ятник|Tren işe gidip gelenlerle dolu.|Поезд полон людей, едущих на работу.
+rush-hour-1|yoğun saat|час пик|Yoğun saatte araba kullanmaktan kaçının.|Не ездите на машине в час пик.
+traffic-jam-1|trafik sıkışıklığı|про́бка|Trafik sıkışıklığına takıldım.|Я застрял в пробке.
+detour-1|yan yol|объе́зд|Lütfen inşaatın etrafından yan yola sapın.|Пожалуйста, воспользуйтесь объездом вокруг стройки.
+route-1|güzergâh|маршру́т|Bu otobüs güzergâhı havalimanına gidiyor.|Этот автобусный маршрут идёт в аэропорт.
+toll-1|geçiş ücreti|пла́та за прое́зд|Bu yolda geçiş ücreti ödemeniz gerekiyor.|На этой дороге нужно вносить плату за проезд.
+highway-1|otoyol|шоссе́|Zaman kazanmak için otoyolu kullanın.|Поезжайте по шоссе, чтобы сэкономить время.
+intersection-1|kavşak|перекрёсток|Bir sonraki kavşakta sağa dönün.|На следующем перекрёстке поверните направо.
+pedestrian-1|yaya|пешехо́д|Bu cadde sadece yayalar için.|Эта улица только для пешеходов.
+sidewalk-1|kaldırım|тротуа́р|İnsanlar kaldırımda yürüyor.|Люди идут по тротуару.
+vehicle-1|araç|тра́нспортное сре́дство|Lütfen aracınızı burada bırakmayın.|Пожалуйста, не оставляйте здесь транспортное средство.
+rental-car-1|kiralık araba|маши́на напрока́т|Kiralık arabayı havalimanından aldık.|Мы забрали машину напрокат в аэропорту.
+fuel-1|yakıt|то́пливо|Yakıt fiyatları yine arttı.|Цены на топливо снова выросли.
+gas-station-1|benzin istasyonu|автозапра́вка|Yakınlarda benzin istasyonu var mı?|Здесь рядом есть автозаправка?
+ferry-1|feribot|паро́м|Adaya feribotla gittik.|Мы поплыли на остров на пароме.
+cruise-1|gemi turu|круи́з|Yıl dönümleri için gemi turuna çıktılar.|На годовщину они отправились в круиз.
+journey-1|yolculuk|пое́здка|Yolculuk yaklaşık beş saat sürüyor.|Поездка занимает около пяти часов.
+overseas-1|yurt dışına|за грани́цу|Sık sık yurt dışına seyahat ediyor.|Она часто ездит за границу.
+domestic-1|iç hat|вну́тренний|İç hat uçuşları birinci terminalden kalkıyor.|Внутренние рейсы вылетают из первого терминала.
+terminal-1|terminal|термина́л|Havalimanının üç terminali var.|В аэропорту три терминала.
+embassy-1|büyükelçilik|посо́льство|Vizeyi büyükelçilikten alabilirsiniz.|Визу можно получить в посольстве.
+declare-1|beyan etmek|деклари́ровать|Beyan edecek bir şeyiniz var mı?|Вам есть что декларировать?
+souvenir-shop-1|hediyelik eşya dükkânı|сувени́рный магази́н|Hediyelik eşya dükkânı çıkışın yanında.|Сувенирный магазин рядом с выходом.
+tourism-1|turizm|тури́зм|Turizm yerel ekonomi için önemli.|Туризм важен для местной экономики.
+premises-1|tesis|террито́рия|Tesiste sigara içmek yasak.|Курить на территории запрещено.
+branch-office-1|şube|филиа́л|Seul'de bir şube açtık.|Мы открыли филиал в Сеуле.
+subsidiary-1|yan kuruluş|доче́рняя компа́ния|Firma büyük bir bankanın yan kuruluşu.|Фирма — дочерняя компания крупного банка.
+real-estate-agent-1|emlakçı|риэ́лтор|Bir emlakçı bize daireyi gösterdi.|Риэлтор показал нам квартиру.
+residential-1|konut|жило́й|Burası sakin bir konut bölgesi.|Это тихий жилой район.
+residence-1|konut|резиде́нция|Belediye başkanının konutu parkın yakınında.|Резиденция мэра рядом с парком.

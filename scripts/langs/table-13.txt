@@ -1,0 +1,150 @@
+ensure-1|sağlamak|обеспе́чивать|Lütfen tüm kapıların kilitli olduğundan emin olun.|Пожалуйста, обеспечьте, чтобы все двери были заперты.
+guarantee-1|garanti etmek|гаранти́ровать|İki gün içinde teslimatı garanti ediyoruz.|Мы гарантируем доставку в течение двух дней.
+determine-1|belirlemek|определя́ть|Nedeni belirlememiz gerekiyor.|Нам нужно определить причину.
+indicate-1|göstermek|ука́зывать|Anket müşterilerin mutlu olduğunu gösteriyor.|Опрос указывает, что клиенты довольны.
+reveal-1|ortaya koymak|выявля́ть|Çalışma bazı şaşırtıcı gerçekleri ortaya koydu.|Исследование выявило удивительные факты.
+identify-1|saptamak|выявля́ть|Sorunu hızla saptadık.|Мы быстро выявили проблему.
+allocate-1|ayırmak|выделя́ть|Eğitime daha fazla para ayırdık.|Мы выделили больше денег на обучение.
+obtain-1|edinmek|получа́ть|Önce bir izin edinmeniz gerekiyor.|Сначала нужно получить разрешение.
+gain-2|kazanmak|приобрета́ть|Birçok yeni müşteri kazandık.|Мы приобрели много новых клиентов.
+secure-1|sağlamak|обеспе́чивать|Proje için finansman sağladık.|Мы обеспечили финансирование проекта.
+retain-1|elde tutmak|удержа́ть|En iyi çalışanlarımızı elde tutmak istiyoruz.|Мы хотим удержать лучших сотрудников.
+pursue-1|peşinden gitmek|стреми́ться|Hukuk alanında kariyer peşinden gitmek istiyor.|Она стремится сделать карьеру в юриспруденции.
+seek-1|aramak|иска́ть|Yeni bir müdür arıyoruz.|Мы ищем нового менеджера.
+undergo-1|geçirmek|подверга́ться|Bina onarımdan geçecek.|Здание подвергнется ремонту.
+conduct-1|yürütmek|проводи́ть|Müşterilerimiz arasında bir anket yürüttük.|Мы провели опрос клиентов.
+carry-out-1|yerine getirmek|осуществля́ть|İşçiler onarımları yerine getirecek.|Рабочие осуществят ремонт.
+perform-1|sahne almak|выступа́ть|Grup bu gece sahne alacak.|Группа выступит сегодня вечером.
+execute-1|uygulamak|выполня́ть|Planı dikkatle uygulamalıyız.|Мы должны тщательно выполнить план.
+undertake-1|üstlenmek|бра́ться|Projeyi gelecek yıl üstleneceğiz.|Мы возьмёмся за проект в следующем году.
+initiate-1|başlatmak|иниции́ровать|Şirket yeni bir program başlattı.|Компания инициировала новую программу.
+commence-1|başlamak|начина́ться|Tören öğlen başlayacak.|Церемония начнётся в полдень.
+conclude-1|sona ermek|заверша́ться|Toplantı beşte sona erdi.|Совещание завершилось в пять.
+conclusion-1|sonuç|вы́вод|Uzun bir konuşmadan sonra bir sonuca vardık.|После долгого разговора мы пришли к выводу.
+emerge-1|ortaya çıkmak|появля́ться|Asya'da yeni pazarlar ortaya çıkıyor.|В Азии появляются новые рынки.
+occur-1|meydana gelmek|происходи́ть|Kaza öğlen meydana geldi.|Авария произошла в полдень.
+arise-1|çıkmak|возника́ть|Taşınma sırasında sorunlar çıkabilir.|Во время переезда могут возникнуть проблемы.
+remain-1|kalmak|остава́ться|Lütfen oturmaya devam edin.|Пожалуйста, оставайтесь на местах.
+last-2|sürmek|дли́ться|Toplantı yaklaşık bir saat sürecek.|Совещание продлится около часа.
+consist-1|oluşmak|состоя́ть|Ekip beş üyeden oluşuyor.|Команда состоит из пяти человек.
+involve-1|içermek|включа́ть|İş çok seyahat içeriyor.|Работа включает много поездок.
+rely-1|güvenmek|полага́ться|Hizmetimize güvenebilirsiniz.|На наш сервис можно положиться.
+depend-1|bağlı olmak|зави́сеть|Fiyat boyuta bağlı.|Цена зависит от размера.
+benefit-2|yararlanmak|извлека́ть по́льзу|Herkes yeni sistemden yararlanacak.|Все извлекут пользу из новой системы.
+qualify-1|hak kazanmak|име́ть пра́во|İndirime hak kazandınız.|Вы имеете право на скидку.
+deserve-1|hak etmek|заслу́живать|Bir molayı hak ediyorsunuz.|Вы заслуживаете отдыха.
+encourage-1|teşvik etmek|поощря́ть|Personeli mola vermeye teşvik ediyoruz.|Мы поощряем сотрудников делать перерывы.
+urge-1|ısrarla tavsiye etmek|призыва́ть|Erken rezervasyon yapmanızı ısrarla tavsiye ediyoruz.|Призываем вас бронировать заранее.
+additional-1|ek|дополни́тельный|Ek ücret yok.|Дополнительной платы нет.
+entire-1|bütün|весь|Bütün personel partiye katıldı.|Весь персонал пришёл на вечеринку.
+overall-1|toplam|о́бщий|Toplam satışlar yüzde beş arttı.|Общие продажи выросли на пять процентов.
+individual-1|bireysel|отде́льный|Her bir odada televizyon var.|В каждом отдельном номере есть телевизор.
+specific-1|belirli|конкре́тный|Lütfen bana belirli bir tarih verin.|Назовите, пожалуйста, конкретную дату.
+particular-1|özel|определённый|Tercih ettiğiniz özel bir gün var mı?|Есть определённый день, который вам удобен?
+general-1|genel|о́бщий|Bu, tüm personel için genel bir toplantı.|Это общее собрание для всех сотрудников.
+common-1|yaygın|распространённый|Bu yaygın bir sorun.|Это распространённая проблема.
+rare-1|nadir|ре́дкий|Bu nadir bir fırsat.|Это редкий шанс.
+typical-1|tipik|типи́чный|Tipik bir gün dokuzda başlar.|Типичный день начинается в девять.
+ordinary-1|sıradan|обы́чный|Ofiste sıradan bir gündü.|Это был обычный день в офисе.
+regular-1|düzenli|регуля́рный|Düzenli toplantılar yapıyoruz.|Мы проводим регулярные совещания.
+frequent-1|sık|ча́стый|Sık uçan bir yolcu.|Он часто летает.
+frequently-1|sık sık|ча́сто|Bu otobüs sık sık geçiyor.|Этот автобус ходит часто.
+occasionally-1|ara sıra|иногда́|Ara sıra hafta sonları çalışıyorum.|Иногда я работаю по выходным.
+previous-1|önceki|пре́жний|Önceki işinde bir bankada çalıştı.|На прежней работе она работала в банке.
+previously-1|daha önce|ра́нее|Daha önce satışta çalıştı.|Ранее он работал в продажах.
+former-1|eski|бы́вший|Eski bir çalışan.|Она бывшая сотрудница.
+latest-1|en yeni|нове́йший|Bu en yeni modelimiz.|Это наша новейшая модель.
+updated-1|güncel|обновлённый|Lütfen bana güncel programı gönderin.|Пришлите, пожалуйста, обновлённое расписание.
+outdated-1|eskimiş|устаре́вший|Bilgisayarlarımız eskimiş.|Наши компьютеры устарели.
+advanced-1|ileri|передово́й|Fabrika ileri teknoloji kullanıyor.|Завод использует передовые технологии.
+basic-1|temel|осно́вный|Kurs temel becerileri öğretiyor.|Курс учит основным навыкам.
+essential-1|vazgeçilmez|необходи́мый|Su yaşam için vazgeçilmez.|Вода необходима для жизни.
+crucial-1|kritik|реша́ющий|Bu toplantı geleceğimiz için kritik.|Это совещание решающее для нашего будущего.
+vital-1|hayati|жи́зненно ва́жный|İyi iletişim hayati.|Хорошая коммуникация жизненно важна.
+major-1|büyük|кру́пный|Üç büyük müşterimiz var.|У нас три крупных клиента.
+minor-1|küçük|незначи́тельный|Birkaç küçük değişiklik var.|Есть несколько незначительных изменений.
+primary-1|birincil|первостепе́нный|Birincil hedefimiz güvenlik.|Наша первостепенная цель — безопасность.
+initial-1|ilk|первонача́льный|İlk maliyet yüksek.|Первоначальные затраты высокие.
+flexible-1|esnek|ги́бкий|Esnek çalışma saatleri sunuyoruz.|Мы предлагаем гибкий график.
+strict-1|katı|стро́гий|Şirketin güvenlik konusunda katı kuralları var.|В компании строгие правила безопасности.
+complex-1|karmaşık|сло́жный|Bu karmaşık bir sorun.|Это сложная проблема.
+complicated-1|girift|запу́танный|Talimatlar çok girift.|Инструкция слишком запутанная.
+challenging-1|zorlu|тру́дный|Zorlu bir iş.|Это трудная работа.
+challenge-1|zorluk|вы́зов|En büyük zorluğumuz personel bulmak.|Наш главный вызов — найти персонал.
+demanding-1|yorucu|тре́бовательный|Hemşirelik yorucu bir iş.|Работа медсестры очень требовательная.
+rewarding-1|tatmin edici|благода́рный|Öğretmenlik tatmin edici bir iş.|Преподавание — благодарная работа.
+beneficial-1|yararlı|поле́зный|Eğitim herkes için yararlıydı.|Обучение было полезно для всех.
+valuable-1|değerli|це́нный|Değerli tavsiyeniz için teşekkürler.|Спасибо за ценный совет.
+worthwhile-1|zahmete değer|сто́ящий|Gezi gerçekten zahmete değerdi.|Поездка того стоила.
+practical-1|pratik|практи́ческий|Kurs pratik tavsiyeler veriyor.|Курс даёт практические советы.
+appropriate-1|uygun|надлежа́щий|Lütfen uygun kıyafetler giyin.|Пожалуйста, одевайтесь надлежащим образом.
+suitable-1|elverişli|подходя́щий|Bu oda küçük toplantılar için elverişli.|Эта комната подходит для небольших встреч.
+relevant-1|ilgili|соотве́тствующий|Lütfen tüm ilgili bilgileri ekleyin.|Укажите всю соответствующую информацию.
+related-1|bağlantılı|сопу́тствующий|Bilgisayar ve bağlantılı ürünler satıyoruz.|Мы продаём компьютеры и сопутствующие товары.
+independent-1|bağımsız|незави́симый|Bağımsız bir kitapçı.|Это независимый книжный магазин.
+separate-1|ayrı|отде́льный|Lütfen ayrı bir sayfa kullanın.|Используйте, пожалуйста, отдельный лист.
+separately-1|ayrıca|отде́льно|Piller ayrıca satılır.|Батарейки продаются отдельно.
+similar-1|benzer|похо́жий|İki plan çok benzer.|Два плана очень похожи.
+equal-1|eşit|ра́вный|Herkesin eşit şansı var.|У всех равные шансы.
+equivalent-1|eşdeğer|эквивале́нтный|On dolar yaklaşık bin beş yüz yene eşdeğer.|Десять долларов эквивалентны примерно полутора тысячам иен.
+comparable-1|kıyaslanabilir|сопостави́мый|Fiyatlar geçen yılla kıyaslanabilir.|Цены сопоставимы с прошлогодними.
+substantial-1|hatırı sayılır|соли́дный|Hatırı sayılır bir kâr elde ettik.|Мы получили солидную прибыль.
+considerable-1|epey|значи́тельный|Proje epey zaman aldı.|Проект занял значительное время.
+slight-1|hafif|небольшо́й|Satışlarda hafif bir artış oldu.|Был небольшой рост продаж.
+slightly-1|biraz|слегка́|Bu ay fiyatlar biraz arttı.|В этом месяце цены слегка выросли.
+moderate-1|ılımlı|уме́ренный|Ilımlı bir büyüme bekliyoruz.|Мы ожидаем умеренного роста.
+dramatic-1|çarpıcı|драмати́ческий|Fiyatlarda çarpıcı bir artış oldu.|Произошёл драматический рост цен.
+rapid-1|hızlı|стреми́тельный|Şehir hızlı bir büyüme yaşadı.|Город пережил стремительный рост.
+remarkable-1|dikkate değer|замеча́тельный|Dikkate değer bir ilerleme kaydetti.|Она добилась замечательного прогресса.
+outstanding-2|üstün|выдаю́щийся|Üstün hizmeti için ödül aldı.|Он получил награду за выдающуюся работу.
+exceptional-1|olağanüstü|исключи́тельный|Yemek olağanüstüydü.|Еда была исключительной.
+superior-1|daha üstün|превосходя́щий|Ürünlerimiz kalitede daha üstün.|Наша продукция превосходит по качеству.
+excessive-1|aşırı|чрезме́рный|Makinenin aşırı kullanımı ona zarar verebilir.|Чрезмерное использование может повредить машину.
+adequate-1|yeterli|надлежа́щий|Yeterli alanımız yok.|У нас нет надлежащего места.
+plenty-1|bol|мно́го|Bol vaktimiz var.|У нас много времени.
+numerous-1|çok sayıda|многочи́сленный|Çok sayıda şikâyet aldık.|Мы получили многочисленные жалобы.
+countless-1|sayısız|бессчётный|Uygulama sayısız kullanıcıya yardım etti.|Приложение помогло бессчётному числу пользователей.
+however-1|ancak|одна́ко|Plan iyi. Ancak pahalı.|План хороший. Однако он дорогой.
+therefore-1|bu nedenle|поэ́тому|Satışlar düştü. Bu nedenle maliyetleri kıstık.|Продажи упали. Поэтому мы сократили расходы.
+consequently-1|sonuç olarak|в результа́те|Tren gecikti. Sonuç olarak toplantıyı kaçırdım.|Поезд опоздал. В результате я пропустил совещание.
+moreover-1|üstelik|бо́лее того́|Otel ucuz. Üstelik istasyona yakın.|Отель дешёвый. Более того, он рядом с вокзалом.
+furthermore-1|ayrıca|кро́ме того́|Yazılım hızlı. Ayrıca kullanımı kolay.|Программа быстрая. Кроме того, она проста в использовании.
+otherwise-1|yoksa|ина́че|Lütfen acele edin. Yoksa geç kalacağız.|Поторопитесь, иначе мы опоздаем.
+meanwhile-1|bu arada|тем вре́менем|Bu arada lütfen bu formu doldurun.|Тем временем заполните, пожалуйста, эту форму.
+nevertheless-1|yine de|тем не ме́нее|Yağmur yağdı. Yine de birçok kişi geldi.|Шёл дождь. Тем не менее пришло много людей.
+accordingly-1|buna göre|соотве́тственно|Fiyatlar arttı ve bütçemizi buna göre değiştirdik.|Цены выросли, и мы соответственно изменили бюджет.
+currently-1|şu anda|в настоя́щее вре́мя|Pozisyon şu anda açık.|В настоящее время вакансия открыта.
+presently-1|şu an|сейча́с|Doktor şu an bir hastayla.|Врач сейчас у пациента.
+shortly-1|birazdan|вско́ре|Tren birazdan gelecek.|Поезд вскоре прибудет.
+eventually-1|sonunda|в конце́ концо́в|Sonunda bir çözüm bulduk.|В конце концов мы нашли решение.
+ultimately-1|nihayetinde|в коне́чном счёте|Nihayetinde karar sizin.|В конечном счёте решать вам.
+permanently-1|kalıcı olarak|навсегда́|Dükkân kalıcı olarak kapandı.|Магазин закрылся навсегда.
+mostly-1|çoğunlukla|в основно́м|Müşterilerimiz çoğunlukla gençler.|Наши клиенты в основном молодёжь.
+mainly-1|başlıca|гла́вным о́бразом|Başlıca ayakkabı satıyoruz.|Мы продаём главным образом обувь.
+primarily-1|öncelikle|преиму́щественно|Ürün öncelikle çocuklar için.|Продукт предназначен преимущественно для детей.
+largely-1|büyük ölçüde|в значи́тельной сте́пени|Proje büyük ölçüde başarılıydı.|Проект был в значительной степени успешным.
+particularly-1|bilhassa|осо́бенно|Bilhassa tatlıyı beğendim.|Мне особенно понравился десерт.
+especially-1|özellikle|в осо́бенности|Park özellikle hafta sonları kalabalık.|Парк полон людей, в особенности по выходным.
+specifically-1|özel olarak|специа́льно|Oda özel olarak toplantılar için tasarlandı.|Комната специально спроектирована для совещаний.
+relatively-1|nispeten|относи́тельно|Kira nispeten düşük.|Аренда относительно низкая.
+fairly-1|oldukça|дово́льно|Sınav oldukça kolaydı.|Тест был довольно лёгким.
+roughly-1|aşağı yukarı|приблизи́тельно|Aşağı yukarı elli kişi geldi.|Пришло приблизительно пятьдесят человек.
+completely-1|tamamen|по́лностью|Otel tamamen dolu.|Отель полностью забронирован.
+fully-1|tam|до конца́|Araba tam şarjlı.|Машина заряжена до конца.
+highly-1|son derece|высоко́|Son derece yetenekli.|Она высококвалифицированный специалист.
+strongly-1|kesinlikle|насто́йчиво|Erken rezervasyonu kesinlikle tavsiye ediyoruz.|Мы настойчиво рекомендуем бронировать заранее.
+easily-1|kolayca|легко́|Çevrimiçi kolayca rezervasyon yapabilirsiniz.|Можно легко забронировать онлайн.
+personally-1|bizzat|ли́чно|Genel müdür her işçiye bizzat teşekkür etti.|Генеральный директор лично поблагодарил каждого работника.
+publicly-1|kamuoyu önünde|публи́чно|Şirket kamuoyu önünde özür diledi.|Компания публично извинилась.
+officially-1|resmen|официа́льно|Mağaza pazartesi resmen açılıyor.|Магазин официально открывается в понедельник.
+regularly-1|düzenli olarak|регуля́рно|Makineleri düzenli olarak kontrol ediyoruz.|Мы регулярно проверяем машины.
+annually-1|yıllık|ежего́дно|Etkinlik her yıl düzenleniyor.|Мероприятие проводится ежегодно.
+aspect-1|yön|аспе́кт|Planın her yönünü konuştuk.|Мы обсудили каждый аспект плана.
+factor-1|etken|фа́ктор|Fiyat müşteriler için önemli bir etken.|Цена — ключевой фактор для клиентов.
+element-1|unsur|элеме́нт|Güven, işin önemli bir unsuru.|Доверие — важный элемент бизнеса.
+basis-1|esas|осно́ва|Haftalık esasta toplanıyoruz.|Мы встречаемся на еженедельной основе.
+measure-2|tedbir|ме́ра|Kazaları önlemek için tedbirler aldık.|Мы приняли меры для предотвращения аварий.
+approach-1|yaklaşım|подхо́д|Yeni bir yaklaşıma ihtiyacımız var.|Нам нужен новый подход.
+approach-2|yaklaşmak|приближа́ться|Tren istasyona yaklaşıyor.|Поезд приближается к станции.
+concept-1|konsept|конце́пция|Mağazanın konsepti basit.|Концепция магазина простая.
+theme-1|tema|те́ма|Bu yılki etkinliğin teması sağlık.|Тема мероприятия в этом году — здоровье.

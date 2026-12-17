@@ -7,7 +7,7 @@ import { FirstTip } from "@/components/tutorial/FirstTip";
 import { Chip, Hydrated, Panel, PopButton } from "@/components/ui";
 import { speak, unlockAudio } from "@/lib/fx/audio";
 import { isMastered, type SenseProgress } from "@/lib/srs";
-import { langInfo, POS_LABEL, SCORE_BANDS, type Lang, type ScoreBand, type WordSense } from "@/lib/types";
+import { bandLabel, langInfo, POS_LABEL, SCORE_BANDS, type Lang, type ScoreBand, type WordSense } from "@/lib/types";
 import { isWeak, MIN_WEAK, stars, weakWords } from "@/lib/weak";
 import { getWords } from "@/lib/words";
 import { usePlayMode } from "@/stores/playMode";
@@ -146,7 +146,6 @@ function WordBook() {
           className="rounded-xl border-2 border-slate-900 px-3 py-2 font-bold"
           data-testid="words-search"
         />
-        {lang === "en" && (
         <div className="flex flex-wrap gap-1.5">
           {SCORE_BANDS.map((b) => (
             <Chip
@@ -157,11 +156,10 @@ function WordBook() {
                 reset();
               }}
             >
-              {b}点
+              {bandLabel(b, lang)}
             </Chip>
           ))}
         </div>
-        )}
       </Panel>
 
       <p className="text-sm font-black text-white" data-testid="words-count">
@@ -311,7 +309,9 @@ function WordSheet({
         <p className="font-black">
           <span className="mr-1 rounded bg-slate-900 px-1 text-xs text-white">{POS_LABEL[w.pos]}</span>
           {w.ja}
-          {(w.lang ?? "en") === "en" && <span className="ml-2 text-xs text-slate-400">{w.band}点レベル</span>}
+          <span className="ml-2 text-xs text-slate-400">
+            {(w.lang ?? "en") === "en" ? `${w.band}点レベル` : bandLabel(w.band, w.lang)}
+          </span>
         </p>
         <div className="rounded-xl bg-yellow-50 p-3">
           <p className="font-bold">{w.example.en}</p>

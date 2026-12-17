@@ -1,0 +1,6 @@
+tantamount-1|eşdeğer|равноси́льный|Sessizlik onaya eşdeğerdir.|Молчание равносильно согласию.
+unscrupulous-1|vicdansız|недобросо́вестный|Vicdansız satıcılara dikkat edin.|Остерегайтесь недобросовестных продавцов.
+venerable-1|köklü|почте́нный|Köklü, eski bir otel.|Это почтенный старинный отель.
+wane-1|azalmak|угаса́ть|Ürüne ilgi azalmaya başladı.|Интерес к продукту начал угасать.
+wax-1|büyümek|возраста́ть|Etkisi zamanla büyüyecek.|Его влияние со временем будет возрастать.
+zealous-1|ateşli|ре́вностный|Planın ateşli bir destekçisi.|Она ревностная сторонница плана.

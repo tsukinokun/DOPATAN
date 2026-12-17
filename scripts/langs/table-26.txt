@@ -1,0 +1,150 @@
+discretionary-1|takdire bağlı|на усмотре́ние|İkramiyeler takdire bağlı.|Премии выплачиваются на усмотрение руководства.
+nonbinding-1|bağlayıcı olmayan|необяза́тельный|Anlaşma bağlayıcı değil.|Соглашение не имеет обязательной силы.
+irrevocable-1|geri alınamaz|безотзы́вный|Karar geri alınamaz.|Решение безотзывное.
+inalienable-1|devredilemez|неотъе́млемый|İfade özgürlüğü devredilemez bir hak.|Свобода слова — неотъемлемое право.
+null-1|geçersiz|недействи́тельный|Oylama geçersiz ilan edildi.|Голосование признали недействительным.
+cutthroat-1|acımasız|беспоща́дный|Havayolu sektörü acımasız.|В авиаотрасли беспощадная конкуренция.
+blue-chip-1|birinci sınıf|первокла́ссный|Birinci sınıf hisselere yatırım yapıyor.|Он вкладывает в первоклассные акции.
+in-the-black-1|kârda|в плю́се|Şirket yeniden kârda.|Компания снова в плюсе.
+in-the-red-1|zararda|в ми́нусе|Mağaza iki yıldır zararda.|Магазин уже два года в минусе.
+back-to-the-drawing-board-1|başa dönmek|начина́ть с нуля́|Plan başarısız oldu, başa dönüyoruz.|План провалился, начинаем с нуля.
+ballpark-figure-1|kabaca rakam|ориентиро́вочная ци́фра|Bana kabaca bir rakam verebilir misiniz?|Можете назвать ориентировочную цифру?
+cut-corners-1|işi baştan savmak|халту́рить|Güvenlikte asla işi baştan savmayız.|В вопросах безопасности мы никогда не халтурим.
+get-the-ball-rolling-1|işe koyulmak|сдви́нуть де́ло с ме́ста|Haydi işe koyulalım.|Давайте сдвинем дело с места.
+in-the-pipeline-1|hazırlık aşamasında|в рабо́те|Birkaç yeni ürün hazırlık aşamasında.|Несколько новых продуктов в работе.
+on-the-same-page-1|aynı fikirde|на одно́й волне́|Aynı fikirde olduğumuzdan emin olalım.|Давайте убедимся, что мы на одной волне.
+touch-and-go-1|riskli|на во́лоске|Bir süre durum riskliydi.|Какое-то время всё висело на волоске.
+up-in-the-air-1|belirsiz|под вопро́сом|Planlarımız hâlâ belirsiz.|Наши планы всё ещё под вопросом.
+autonomy-1|özerklik|автоно́мия|Ekiplerin burada çok özerkliği var.|У команд здесь большая автономия.
+autonomous-1|otonom|беспило́тный|Şirket otonom kamyonları test ediyor.|Компания испытывает беспилотные грузовики.
+conglomeration-1|yığışım|скопле́ние|Şehir küçük kasabaların bir yığışımı.|Город — скопление маленьких городков.
+deflation-1|deflasyon|дефля́ция|Ülke deflasyondan muzdaripti.|Страна страдала от дефляции.
+devaluation-1|devalüasyon|девальва́ция|Para biriminin devalüasyonu ithalatçılara zarar verdi.|Девальвация валюты ударила по импортёрам.
+egalitarian-1|eşitlikçi|эгалита́рный|Şirketin eşitlikçi bir kültürü var.|В компании эгалитарная культура.
+entitlement-1|hak|поло́женное|Tatil hakkınızı kontrol edin.|Проверьте, сколько отпуска вам положено.
+gentrification-1|soylulaştırma|джентрифика́ция|Soylulaştırma bölgede kiraları artırdı.|Джентрификация подняла арендную плату в районе.
+globalization-1|küreselleşme|глобализа́ция|Küreselleşme ekonomiyi değiştirdi.|Глобализация изменила экономику.
+hegemony-1|hegemonya|гегемо́ния|Firmanın pazar üzerinde hegemonyası var.|У фирмы гегемония на рынке.
+indigenous-1|yerli|коренно́й|Müze yerli sanatı sergiliyor.|Музей показывает искусство коренных народов.
+legislative-1|yasama|законода́тельный|Tasarı yasama sürecinden geçti.|Законопроект прошёл законодательную процедуру.
+macroeconomic-1|makroekonomik|макроэкономи́ческий|Makroekonomik eğilimler tüm işletmeleri etkiler.|Макроэкономические тенденции влияют на все компании.
+monetize-1|paraya çevirmek|монетизи́ровать|Uygulama kullanıcılarını paraya çevirmeyi planlıyor.|Приложение планирует монетизировать пользователей.
+oligopoly-1|oligopol|олигопо́лия|Pazar bir oligopol.|Рынок — олигополия.
+philanthropist-1|hayırsever|филантро́п|Bir hayırsever araziyi bağışladı.|Филантроп пожертвовал землю.
+protectionism-1|korumacılık|протекциони́зм|Korumacılık ticarete zarar verebilir.|Протекционизм может навредить торговле.
+quantitative-easing-1|parasal genişleme|коли́чественное смягче́ние|Merkez bankası parasal genişlemeye başladı.|Центробанк начал количественное смягчение.
+sanction-1|yaptırım|са́нкция|Ülke ticari yaptırımlarla karşı karşıya.|Страна столкнулась с торговыми санкциями.
+sanction-2|onaylamak|санкциони́ровать|Yönetim kurulu planı onayladı.|Правление санкционировало план.
+socioeconomic-1|sosyoekonomik|социа́льно-экономи́ческий|Sosyoekonomik faktörleri inceledik.|Мы изучили социально-экономические факторы.
+stagflation-1|stagflasyon|стагфля́ция|Ülke stagflasyonla karşılaştı.|Страна столкнулась со стагфляцией.
+subsistence-1|geçim|прожи́точный ми́нимум|Geçim düzeyinde bir gelirle yaşıyorlar.|Они живут на прожиточный минимум.
+tariff-barrier-1|gümrük duvarı|тамо́женный барье́р|Gümrük duvarları ithalatı sınırlıyor.|Таможенные барьеры ограничивают импорт.
+trade-deficit-1|dış ticaret açığı|дефици́т торго́вого бала́нса|Dış ticaret açığı geçen yıl büyüdü.|Дефицит торгового баланса вырос в прошлом году.
+trade-surplus-1|dış ticaret fazlası|профици́т торго́вого бала́нса|Japonya'nın ABD ile dış ticaret fazlası var.|У Японии профицит торгового баланса с США.
+urbanization-1|kentleşme|урбаниза́ция|Asya'da kentleşme hızla ilerliyor.|В Азии быстро идёт урбанизация.
+utilitarian-1|faydacı|утилита́рный|Binanın faydacı bir tasarımı var.|У здания утилитарный дизайн.
+welfare-1|refah|благосостоя́ние|Şirket çalışanların refahını önemsiyor.|Компания заботится о благосостоянии сотрудников.
+xenophobia-1|yabancı düşmanlığı|ксенофо́бия|Kampanya yabancı düşmanlığıyla mücadele ediyor.|Кампания борется с ксенофобией.
+attache-1|ataşe|атташе́|Paris'te ticaret ataşesi olarak çalışıyor.|Она работает торговым атташе в Париже.
+cubicle-1|bölme|каби́нка|Masası küçük bir bölmede.|Его стол в маленькой кабинке.
+docket-1|gündem|пове́стка дня|Bugün gündemde ne var?|Что сегодня на повестке дня?
+dossier-1|dosya|досье́|Polis onunla ilgili bir dosya tutuyor.|Полиция ведёт на него досье.
+errand-1|ayak işi|поруче́ние|Öğlen yapmam gereken bir ayak işi var.|В обед мне нужно выполнить поручение.
+excerpt-1|alıntı|вы́держка|İşte rapordan bir alıntı.|Вот выдержка из отчёта.
+glossary-1|sözlükçe|глосса́рий|Kılavuzun sonunda bir sözlükçe var.|В конце руководства есть глоссарий.
+handout-1|dağıtılan belge|разда́точный материа́л|Lütfen bir belge alın.|Возьмите, пожалуйста, раздаточный материал.
+itinerant-1|gezici|выездно́й|Gezici öğretmen olarak çalışıyor.|Он работает выездным учителем.
+letterhead-1|antetli kâğıt|фи́рменный бланк|Mektubu şirketin antetli kâğıdına basın.|Напечатайте письмо на фирменном бланке.
+logbook-1|kayıt defteri|журна́л|Saatlerinizi kayıt defterine yazın.|Записывайте часы в журнал.
+mailroom-1|posta odası|экспеди́ция|Paketler posta odasına teslim ediliyor.|Посылки доставляют в экспедицию.
+nameplate-1|isimlik|табли́чка с и́менем|Her kapıda bir isimlik var.|На каждой двери табличка с именем.
+pantry-1|çay ocağı|ку́хонька|Çay ocağında kahve var.|На кухоньке есть кофе.
+placard-1|döviz|плака́т|Protestocular döviz taşıdı.|Протестующие несли плакаты.
+plaque-1|plaket|па́мятная табли́чка|On yıllık hizmeti için bir plaket aldı.|Она получила памятную табличку за десять лет работы.
+podium-1|kürsü|трибу́на|Konuşmacı kürsüye çıktı.|Оратор поднялся на трибуну.
+lectern-1|okuma kürsüsü|пюпи́тр|Notlarını okuma kürsüsüne koydu.|Она положила записи на пюпитр.
+receptacle-1|kap|конте́йнер|Lütfen atıkları kaba atın.|Пожалуйста, выбрасывайте мусор в контейнер.
+roster-1|nöbet çizelgesi|гра́фик дежу́рств|Gelecek haftanın nöbet çizelgesine bakın.|Посмотрите график дежурств на следующую неделю.
+rotation-1|rotasyon|рота́ция|Personel rotasyonla çalışıyor.|Сотрудники работают по ротации.
+scaffold-1|iskele|леса́|İşçiler binanın etrafına iskele kurdu.|Рабочие возвели леса вокруг здания.
+stationery-1|kırtasiye|канцтова́ры|Ofis için daha fazla kırtasiye sipariş edin.|Закажите ещё канцтоваров для офиса.
+swatch-1|kumaş numunesi|образе́ц тка́ни|İşte bazı kumaş numuneleri.|Вот несколько образцов ткани.
+tabulate-1|tablolaştırmak|своди́ть в табли́цу|Lütfen anket sonuçlarını tablolaştırın.|Пожалуйста, сведите результаты опроса в таблицу.
+template-1|şablon|шабло́н|Raporunuz için bu şablonu kullanın.|Используйте этот шаблон для отчёта.
+thumbtack-1|raptiye|кно́пка|Duyuruyu raptiyelerle asın.|Повесьте объявление на кнопки.
+toner-1|toner|то́нер|Yazıcının toneri bitti.|В принтере закончился тонер.
+turnstile-1|turnike|турнике́т|Kartınızla turnikeden geçin.|Проходите через турникет по карте.
+upholstery-1|döşeme|оби́вка|Kanepenin deri döşemesi var.|У дивана кожаная обивка.
+vending-machine-1|otomat|торго́вый автома́т|Lobide bir otomat var.|В лобби есть торговый автомат.
+wheelbarrow-1|el arabası|та́чка|Bir işçi el arabası itiyor.|Рабочий толкает тачку.
+workstation-1|çalışma alanı|рабо́чее ме́сто|Lütfen çalışma alanınızı düzenli tutun.|Пожалуйста, поддерживайте порядок на рабочем месте.
+easel-1|şövale|мольбе́рт|Grafik şövalenin üzerinde.|График стоит на мольберте.
+awning-1|tente|наве́с|Kafenin yeşil bir tentesi var.|У кафе зелёный навес.
+canopy-1|gölgelik|тент|Öğle yemeğini bir gölgeliğin altında yedik.|Мы пообедали под тентом.
+trellis-1|kafes|шпале́ра|Güller kafes üzerinde büyüyor.|Розы растут на шпалере.
+wharf-1|rıhtım|при́стань|Tekneler rıhtıma bağlı.|Лодки пришвартованы у пристани.
+pier-1|iskele|пирс|İnsanlar iskeleden balık tutuyor.|Люди рыбачат с пирса.
+dock-1|liman|док|Gemi limanda.|Корабль стоит в доке.
+stack-up-1|birikmek|ска́пливаться|Siparişler birikmeye başladı.|Заказы начинают скапливаться.
+prop-1|dayamak|подпира́ть|Lütfen kapıyı açık tutacak şekilde dayayın.|Пожалуйста, подоприте дверь, чтобы она была открыта.
+mount-1|monte etmek|крепи́ть|Televizyon duvara monte edilmiş.|Телевизор закреплён на стене.
+drape-1|örtmek|накрыва́ть|Masaya bir örtü örtülmüş.|Стол накрыт тканью.
+sweep-up-1|süpürmek|сме́тать|Bir adam yaprakları süpürecek.|Мужчина сметёт листья.
+rake-1|tırmıklamak|сгреба́ть гра́блями|Bir bahçıvan yaprakları tırmıklıyor.|Садовник сгребает листья граблями.
+prune-1|budamak|обреза́ть|Bir işçi çalıları buduyor.|Рабочий обрезает кусты.
+hose-1|hortum|шланг|Bir kadın bitkileri hortumla suluyor.|Женщина поливает растения из шланга.
+mop-1|paspaslamak|мыть шва́брой|Bir adam yeri paspaslıyor.|Мужчина моет пол шваброй.
+polish-1|parlatmak|полирова́ть|Arabayı parlatıyor.|Он полирует машину.
+scrub-1|ovalamak|отдра́ивать|Lavaboyu ovalıyor.|Она отдраивает раковину.
+tidy-1|toplamak|наводи́ть поря́док|Lütfen ayrılmadan önce masanızı toplayın.|Пожалуйста, наведите порядок на столе перед уходом.
+unroll-1|açmak|развора́чивать|Bir afişi açıyor.|Он разворачивает плакат.
+stroll-1|gezinmek|прогу́ливаться|İnsanlar sahil boyunca geziniyor.|Люди прогуливаются вдоль пляжа.
+kneel-1|diz çökmek|станови́ться на коле́ни|Bir kadın boruyu onarmak için diz çökmüş.|Женщина встала на колени, чтобы починить трубу.
+crouch-1|çömelmek|присе́сть на ко́рточки|Bir adam arabanın yanına çömelmiş.|Мужчина присел на корточки рядом с машиной.
+gesture-1|el hareketiyle göstermek|ука́зывать же́стом|Konuşmacı el hareketiyle ekranı gösteriyor.|Докладчик жестом указывает на экран.
+point-at-1|işaret etmek|пока́зывать на|Bir haritayı işaret ediyor.|Она показывает на карту.
+greet-1|karşılamak|приве́тствовать|Ev sahibi misafirleri karşılıyor.|Хозяин приветствует гостей.
+lined-up-1|sıraya girmiş|вы́строившийся в о́чередь|İnsanlar tezgâhta sıraya girmiş.|Люди выстроились в очередь у стойки.
+unoccupied-1|boş|неза́нятый|Bazı koltuklar boş.|Некоторые места не заняты.
+deserted-1|ıssız|безлю́дный|Sokak ıssız.|Улица безлюдная.
+cluttered-1|dağınık|захламлённый|Masa kâğıtlarla dağınık.|Стол захламлён бумагами.
+stacked-1|üst üste konmuş|соста́вленный|Sandalyeler köşede üst üste konmuş.|Стулья составлены в углу.
+scattered-1|dağılmış|разбро́санный|Kâğıtlar yere dağılmış.|Бумаги разбросаны по полу.
+overlooking-1|bakan|с ви́дом на|Otelin denize bakan odaları var.|В отеле есть номера с видом на море.
+overlook-1|gözden kaçırmak|упуска́ть из ви́ду|Lütfen ayrıntıları gözden kaçırmayın.|Пожалуйста, не упускайте из виду детали.
+lavishly-1|gösterişli biçimde|пы́шно|Oda gösterişli biçimde dekore edilmişti.|Комната была пышно украшена.
+ornate-1|süslü|витиева́тый|Otelin süslü bir lobisi var.|В отеле витиеватое лобби.
+rustic-1|rustik|дереве́нский|Rustik bir kulübede kaldık.|Мы жили в деревенском домике.
+quaint-1|şirin|стари́нный|Şirin, küçük bir köy.|Это милая старинная деревушка.
+idyllic-1|pastoral|идилли́ческий|Otel pastoral bir ortamda.|Отель находится в идиллическом месте.
+bustling-1|hareketli|оживлённый|Pazar her zaman hareketli.|На рынке всегда оживлённо.
+tranquil-1|dingin|ти́хий|Bahçe dingin.|Сад тихий.
+serene-1|sakin|безмяте́жный|Göl sakin görünüyor.|Озеро выглядит безмятежным.
+abeyance-1|askı|подве́шенное состоя́ние|Plan gelecek yıla kadar askıda.|План в подвешенном состоянии до следующего года.
+acrimonious-1|sert|ожесточённый|Toplantı sertti.|Совещание было ожесточённым.
+adroit-1|maharetli|ло́вкий|Zor müşterilerle başa çıkmakta maharetli.|Она ловко справляется с трудными клиентами.
+bellwether-1|öncü gösterge|индика́тор|Şirket sektörün öncü göstergesi.|Компания — индикатор для всей отрасли.
+blatant-1|apaçık|вопию́щий|Apaçık bir hataydı.|Это была вопиющая ошибка.
+brevity-1|kısalık|кра́ткость|Lütfen raporunuzda kısalığı hedefleyin.|Стремитесь к краткости в отчёте.
+cajole-1|dil dökmek|уле́щивать|Müşteriye imzalatmak için dil döktü.|Он улестил клиента подписать договор.
+capricious-1|kaprisli|капри́зный|Piyasa kaprisli olabilir.|Рынок бывает капризным.
+conundrum-1|bilmece|головоло́мка|Fiyatlandırma gerçek bir bilmece.|Ценообразование — настоящая головоломка.
+copious-1|bol bol|обстоя́тельный|Bol bol not aldı.|Она делала обстоятельные записи.
+debacle-1|fiyasko|прова́л|Lansman bir fiyaskoydu.|Запуск обернулся провалом.
+deluge-1|sağanak|пото́к|E-posta sağanağına tutulduk.|Нас захлестнул поток писем.
+dichotomy-1|ikilik|дихото́мия|Fiyat ve kalite arasında bir ikilik var.|Между ценой и качеством существует дихотомия.
+ephemeral-1|fani|эфеме́рный|Çevrimiçi trendler genellikle fanidir.|Онлайн-тренды часто эфемерны.
+exigency-1|zaruret|тре́бование|İşin zaruretleri uzun mesai gerektiriyor.|Требования работы вынуждают трудиться подолгу.
+fortuitous-1|tesadüfi|случа́йный|Karşılaşmamız tesadüfiydi.|Наша встреча была случайной.
+hiatus-1|ara|переры́в|Program uzun bir aradan sonra döndü.|Шоу вернулось после долгого перерыва.
+impervious-1|geçirmez|непроница́емый|Kumaş su geçirmez.|Ткань непроницаема для воды.
+incongruous-1|uyumsuz|неуме́стный|Modern tabela eski binada uyumsuz görünüyor.|Современная вывеска неуместна на старом здании.
+innocuous-1|zararsız|безоби́дный|Zararsız bir soruydu.|Это был безобидный вопрос.
+myriad-1|sayısız|бесчи́сленный|Şehir sayısız cazibe sunuyor.|Город предлагает бесчисленные достопримечательности.
+obsequious-1|yaltakçı|подобостра́стный|Garson neredeyse yaltakçıydı.|Официант был почти подобострастным.
+paltry-1|üç kuruşluk|ничто́жный|Üç kuruşluk bir meblağ önerdiler.|Они предложили ничтожную сумму.
+plight-1|çile|бе́дственное положе́ние|Küçük çiftçilerin çilesi ciddi.|Бедственное положение мелких фермеров серьёзно.
+quandary-1|şaşkınlık|замеша́тельство|Ne yapacağımız konusunda şaşkınız.|Мы в замешательстве, что делать.
+rudimentary-1|temel düzeyde|элемента́рный|Temel düzeyde İspanyolca bilgim var.|У меня элементарные знания испанского.
+sporadically-1|ara sıra|споради́чески|Makine sadece ara sıra çalışıyor.|Машина работает лишь спорадически.
+superfluity-1|fazlalık|избы́ток|Seçenek fazlalığı var.|Существует избыток вариантов.
