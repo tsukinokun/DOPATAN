@@ -44,6 +44,22 @@ test.describe("choices", () => {
     await expect(page.getByTestId("score")).toHaveText("110");
   });
 
+  test("hints can be turned off in the settings", async ({ page }) => {
+    await page.goto("/settings");
+    await expect(page.getByTestId("toggle-hints")).toHaveAttribute("aria-checked", "true");
+    await page.getByTestId("toggle-hints").click();
+    await expect(page.getByTestId("toggle-hints")).toHaveAttribute("aria-checked", "false");
+    await page.reload();
+    await expect(page.getByTestId("toggle-hints")).toHaveAttribute("aria-checked", "false");
+    await start(page);
+    await expect(page.locator("[data-testid^=drop-]")).toHaveCount(4, { timeout: 10_000 });
+    await page.clock.fastForward(9500);
+    await expect(hiddenCards(page)).toHaveCount(0);
+    await expect(page.getByTestId("hint-badge")).toHaveCount(0);
+    await page.getByTestId("drop-correct").click();
+    await expect(page.getByTestId("score")).toHaveText("110");
+  });
+
   test("hints do not advance while paused", async ({ page }) => {
     await start(page);
     await expect(page.locator("[data-testid^=drop-]")).toHaveCount(4, { timeout: 10_000 });

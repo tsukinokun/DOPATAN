@@ -11,6 +11,8 @@ export type Settings = {
   vibration: boolean;
   /** 下の選択肢をタップしても答えられる(オフならスワイプだけ) */
   tapToAnswer: boolean;
+  /** 答えずに迷っていると、3秒ごとにヒントを出す */
+  hints: boolean;
   modes: QuestionMode[];
   /** 空なら全範囲 */
   bands: ScoreBand[];
@@ -30,6 +32,7 @@ export const DEFAULT_SETTINGS: Settings = {
   bgm: true,
   vibration: true,
   tapToAnswer: true,
+  hints: true,
   modes: [...QUESTION_MODES],
   bands: [],
   themes: [],

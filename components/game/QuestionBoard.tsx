@@ -22,6 +22,8 @@ type Props = {
   paused?: boolean;
   /** 下の選択肢をタップしても答えられる(設定でオフにできる) */
   tapToAnswer?: boolean;
+  /** 迷っているとヒントを出す(設定でオフにできる) */
+  hints?: boolean;
 };
 
 /**
@@ -36,6 +38,7 @@ export function QuestionBoard({
   onPickup,
   paused = false,
   tapToAnswer = true,
+  hints = true,
 }: Props) {
   const { target, options, mode, isIntro } = question;
   const targetRefs = useRef(new Map<string, HTMLElement>());
@@ -46,7 +49,7 @@ export function QuestionBoard({
   const locked = feedback !== null || paused;
   // 迷っているとヒント:3秒ごとにハズレが1枚ずつ消え、最後は正解だけ残る(リスニングは先に和訳)
   const max = maxHints(question);
-  const hintLevel = useHintLevel(max, !locked);
+  const hintLevel = useHintLevel(max, !locked && hints);
   const hidden = useMemo(() => hiddenOptions(question, hintLevel), [question, hintLevel]);
   const showJa = mode === "listening" && hintLevel >= 1;
 

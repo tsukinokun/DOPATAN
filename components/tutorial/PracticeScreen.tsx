@@ -29,6 +29,7 @@ export function PracticeScreen() {
   const level = useEffectLevel();
   const showJapanese = useSettings((s) => s.showJapanese);
   const tapToAnswer = useSettings((s) => s.tapToAnswer);
+  const hints = useSettings((s) => s.hints);
   const finishPractice = useTutorial((s) => s.finishPractice);
 
   const [index, setIndex] = useState(0);
@@ -215,6 +216,7 @@ export function PracticeScreen() {
             feedback={feedback}
             onAnswer={handleAnswer}
             onPickup={onPickup}
+            hints={hints}
           />
         )}
         {question && question.mode !== "spelling" && (
@@ -226,6 +228,7 @@ export function PracticeScreen() {
             onAnswer={handleAnswer}
             onPickup={onPickup}
             tapToAnswer={tapToAnswer}
+            hints={hints}
           />
         )}
 

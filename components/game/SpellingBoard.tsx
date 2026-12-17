@@ -20,13 +20,15 @@ type Props = {
   onPickup?: () => void;
   /** 一時停止中は操作を受け付けない */
   paused?: boolean;
+  /** 迷っているとヒントを出す(設定でオフにできる) */
+  hints?: boolean;
 };
 
 /**
  * 絵と日本語を見て、バラバラの文字をタップして英単語を作る。PC ではキーボードでも打てる。
  * 違う文字も枠に入り、⌫(Backspace)で1文字ずつ戻せる。全部の枠が埋まった時点で判定する。
  */
-export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPickup, paused = false }: Props) {
+export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPickup, paused = false, hints = true }: Props) {
   const word = question.target.word.toLowerCase();
   const tiles = useMemo(
     () => shuffle([...word].map((letter, i) => ({ letter, key: i })), Math.random),
@@ -39,7 +41,7 @@ export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPi
   /** 今まで入れた文字に間違いがあるか(あれば次の文字ではなく ⌫ を光らせる) */
   const offTrack = !word.startsWith(typed);
   // 3秒止まると、次に押す文字(間違いがあれば ⌫)が光る。光った位置の数をヒントの回数として数える
-  const hintNow = useHintLevel(1, !locked, typed.length) > 0;
+  const hintNow = useHintLevel(1, !locked && hints, typed.length) > 0;
   const hinted = useRef(new Set<number>());
   useEffect(() => {
     if (hintNow && !offTrack) hinted.current.add(typed.length);
