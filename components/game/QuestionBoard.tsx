@@ -40,6 +40,9 @@ export function QuestionBoard({
   const { target, options, mode, isIntro } = question;
   const targetRefs = useRef(new Map<string, HTMLElement>());
   const [hoverId, setHoverId] = useState<string | null>(null);
+  /** 指(マウス)で押している最中の選択肢。離すと決定、外へずらすとキャンセル */
+  const [pressingId, setPressingId] = useState<string | null>(null);
+  const [dragging, setDragging] = useState(false);
   const locked = feedback !== null || paused;
   // 迷っているとヒント:3秒ごとにハズレが1枚ずつ消え、最後は正解だけ残る(リスニングは先に和訳)
   const max = maxHints(question);
@@ -86,7 +89,7 @@ export function QuestionBoard({
       if (!feedback.correct && sense.id === target.id) return "reveal";
       return "idle";
     }
-    return hoverId === sense.id ? "hover" : "idle";
+    return hoverId === sense.id || pressingId === sense.id ? "hover" : "idle";
   };
 
   const sourceHidden = feedback?.correct === true;
@@ -112,6 +115,20 @@ export function QuestionBoard({
             </motion.span>
           )}
         </AnimatePresence>
+        {/* ドラッグ中は元の場所に「ここで離すとキャンセル」の枠を出す */}
+        <AnimatePresence>
+          {dragging && !locked && (
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0 }}
+              className="pointer-events-none absolute inset-y-0 left-1/2 flex w-48 -translate-x-1/2 items-start justify-center rounded-3xl border-[3px] border-dashed border-white/80 bg-white/10 pt-1"
+              data-testid="drag-cancel-zone"
+            >
+              <span className="rounded-full bg-slate-900/70 px-2 text-xs font-black text-white">↩ ここで離すとキャンセル</span>
+            </motion.div>
+          )}
+        </AnimatePresence>
         <motion.div
           key={question.step}
           data-testid="drag-source"
@@ -127,9 +144,13 @@ export function QuestionBoard({
               : { scale: 1, opacity: 1, y: 0 }
           }
           transition={{ type: "spring", stiffness: 500, damping: 22 }}
-          onDragStart={onPickup}
+          onDragStart={() => {
+            setDragging(true);
+            onPickup?.();
+          }}
           onDrag={(_, info) => setHoverId(hitTest(info))}
           onDragEnd={(_, info) => {
+            setDragging(false);
             setHoverId(null);
             const hit = hitTest(info);
             if (hit) answer(hit);
@@ -142,7 +163,15 @@ export function QuestionBoard({
           {mode === "wordToPicture" && <WordChip sense={target} />}
           {mode === "pictureToWord" && <PictureCard sense={target} showJapanese={showJapanese} size="lg" />}
           {mode === "listening" && <SpeakerChip ja={showJa ? target.ja : undefined} />}
-          {isIntro && !locked && <SwipeHint />}
+          {isIntro && !locked && !dragging && <SwipeHint />}
+          {dragging && !locked && !hoverId && (
+            <span
+              className="pointer-events-none absolute left-1/2 top-full mt-1 -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-900/80 px-2 text-xs font-black text-white"
+              data-testid="drag-release-cancel"
+            >
+              離すとキャンセル
+            </span>
+          )}
         </motion.div>
       </div>
 
@@ -163,7 +192,16 @@ export function QuestionBoard({
             }}
             data-testid={sense.id === target.id ? "drop-correct" : "drop-wrong"}
             // タップでも答えられる。少し指が動いただけなら反応し、大きく動かすと取り消しになる(スクロールやスワイプで誤って答えない)
-            onTap={canTap ? () => answer(sense.id) : undefined}
+            onTapStart={canTap ? () => setPressingId(sense.id) : undefined}
+            onTapCancel={() => setPressingId(null)}
+            onTap={
+              canTap
+                ? () => {
+                    setPressingId(null);
+                    answer(sense.id);
+                  }
+                : undefined
+            }
             whileTap={canTap ? { scale: 0.95 } : undefined}
             data-hinted={out ? "out" : undefined}
             role={tapToAnswer ? "button" : undefined}
@@ -191,6 +229,20 @@ export function QuestionBoard({
             ) : (
               <WordChip sense={sense} state={stateFor(sense)} />
             )}
+            <AnimatePresence>
+              {pressingId === sense.id && !locked && (
+                <motion.span
+                  initial={{ opacity: 0, y: 6, scale: 0.8 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ delay: 0.12 }}
+                  className="pointer-events-none absolute -top-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border-2 border-slate-900 bg-white px-2 text-[11px] font-black shadow"
+                  data-testid="press-hint"
+                >
+                  はなすと決定・ずらすとキャンセル
+                </motion.span>
+              )}
+            </AnimatePresence>
             {options.length > 1 && (
               <span className="pointer-events-none absolute bottom-1 right-2 hidden text-xs font-black text-slate-900/40 sm:block">
                 {i + 1}

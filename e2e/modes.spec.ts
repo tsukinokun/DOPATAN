@@ -31,10 +31,34 @@ test.describe("spelling", () => {
     await expect.poll(() => score(page)).toBeGreaterThan(0);
   });
 
-  test("a wrong letter fails and shows the answer", async ({ page }) => {
+  test("a wrong letter can be undone before the word is complete", async ({ page }) => {
     await start(page);
     await expect(page.getByTestId("spelling-board")).toBeVisible({ timeout: 10_000 });
+    await expect(page.getByTestId("spelling-undo")).toBeDisabled();
     await page.getByTestId("tile-u").click();
+    // 押した瞬間には判定しない
+    await expect(page.getByTestId("spelling-slots")).toHaveText("u");
+    await page.getByTestId("spelling-undo").click();
+    await expect(page.getByTestId("spelling-slots")).toHaveText("");
+    for (const letter of "budget") await page.getByTestId(`tile-${letter}`).click();
+    await expect.poll(() => score(page)).toBeGreaterThan(0);
+  });
+
+  test("Backspace undoes on a keyboard", async ({ page, isMobile }) => {
+    test.skip(isMobile, "PC only");
+    await start(page);
+    await expect(page.getByTestId("spelling-board")).toBeVisible({ timeout: 10_000 });
+    await page.keyboard.type("bud", { delay: 50 });
+    await page.keyboard.press("Backspace");
+    await expect(page.getByTestId("spelling-slots")).toHaveText("bu");
+    await page.keyboard.type("dget", { delay: 50 });
+    await expect.poll(() => score(page)).toBeGreaterThan(0);
+  });
+
+  test("filling every slot with a wrong spelling fails and shows the answer", async ({ page }) => {
+    await start(page);
+    await expect(page.getByTestId("spelling-board")).toBeVisible({ timeout: 10_000 });
+    for (const letter of "ubdget") await page.getByTestId(`tile-${letter}`).click();
     await expect(page.getByTestId("spelling-slots")).toHaveText("budget");
     expect(await score(page)).toBe(0);
   });
