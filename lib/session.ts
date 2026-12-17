@@ -29,9 +29,9 @@ export type SessionOptions = {
   maxLearning?: number;
 };
 
-/** つづり並べ替えに出せる単語(3〜10文字のアルファベットだけ) */
+/** つづり並べ替えに出せる単語(3〜10文字。英語のアルファベットと、トルコ語・ロシア語の文字だけ) */
 export function isSpellable(word: string): boolean {
-  return /^[a-z]{3,10}$/i.test(word);
+  return /^[a-zçğıöşüâîûа-яё]{3,10}$/iu.test(word);
 }
 
 /** その単語・その段階で出せる出題形式か */

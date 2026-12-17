@@ -71,14 +71,14 @@ export function PracticeScreen() {
   // 問題が出たら(やり直しのときも)音を鳴らす
   useEffect(() => {
     if (!question) return;
-    preloadVoice(question.target.word);
-    if (question.mode === "listening") speak(question.target.word);
+    preloadVoice(question.target.word, question.target.lang);
+    if (question.mode === "listening") speak(question.target.word, question.target.lang);
     if (!question.isIntro) return;
     later(() => setBanner({ text: "NEW!", sub: "新しい単語", className: "rainbow-text" }), 0);
     later(() => setBanner(null), 800);
     playSound(() => {
       sfx.intro();
-      speak(question.target.word);
+      speak(question.target.word, question.target.lang);
     });
   }, [later, playSound, question]);
 
@@ -105,7 +105,7 @@ export function PracticeScreen() {
         setCombo(nextCombo);
         playSound(() => {
           sfx.correct(nextCombo);
-          setTimeout(() => speak(question.target.word), 120);
+          setTimeout(() => speak(question.target.word, question.target.lang), 120);
         });
         vibrate(25);
         if (rect) {
@@ -118,7 +118,7 @@ export function PracticeScreen() {
         setWrongOnce(true);
         playSound(() => {
           sfx.wrong();
-          setTimeout(() => speak(question.target.word), 400);
+          setTimeout(() => speak(question.target.word, question.target.lang), 400);
         });
         vibrate([70, 40, 70]);
         // 正解を見せてから、同じ問題をもう一度

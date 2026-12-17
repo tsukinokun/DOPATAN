@@ -140,5 +140,7 @@ describe("question modes", () => {
     expect(isSpellable("résumé")).toBe(false);
     expect(isSpellable("approximately")).toBe(false);
     expect(isSpellable("go")).toBe(false);
+    expect(isSpellable("bütçe")).toBe(true);
+    expect(isSpellable("бюджет")).toBe(true);
   });
 });

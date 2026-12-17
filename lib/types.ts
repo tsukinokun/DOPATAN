@@ -1,5 +1,16 @@
 export type ScoreBand = 600 | 730 | 860 | 990;
 
+/** 学ぶ言語。英語以外は英単語の一部を訳したもの(絵・和訳は元の英単語と同じ) */
+export type Lang = "en" | "tr" | "ru";
+
+export const LANGS: { value: Lang; label: string; flag: string; speech: string }[] = [
+  { value: "en", label: "英語", flag: "🇬🇧", speech: "en-US" },
+  { value: "tr", label: "トルコ語", flag: "🇹🇷", speech: "tr-TR" },
+  { value: "ru", label: "ロシア語", flag: "🇷🇺", speech: "ru-RU" },
+];
+
+export const langInfo = (lang: Lang = "en") => LANGS.find((l) => l.value === lang)!;
+
 export const THEMES = {
   office: "オフィス",
   meeting: "会議",
@@ -40,6 +51,10 @@ export type WordSense = {
   derivatives: string[];
   /** 和訳が近い単語同士は同じ問題の選択肢に並べない */
   synonymGroup?: string;
+  /** 学ぶ言語(無ければ英語) */
+  lang?: Lang;
+  /** 絵を借りる元の英単語の ID(英語以外の単語) */
+  pictureId?: string;
 };
 
 export type QuestionMode = "wordToPicture" | "pictureToWord" | "listening" | "spelling";

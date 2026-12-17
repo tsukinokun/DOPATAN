@@ -1,9 +1,11 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import images from "@/data/images.json";
+import ruWords from "@/data/words/ru.json";
+import trWords from "@/data/words/tr.json";
 import { audioFileName } from "./fx/audio";
 import { ALL_WORDS } from "./testWords";
-import { POS_LABEL, SCORE_BANDS, THEMES } from "./types";
+import { POS_LABEL, SCORE_BANDS, THEMES, type WordSense } from "./types";
 
 /**
  * 単語データ(data/words/*.json)の検証。単語を増やすたびにここで間違いを見つける。
@@ -70,6 +72,44 @@ describe("word data", () => {
   it("has pronunciation audio for every word", () => {
     for (const w of ALL_WORDS) {
       expect(publicFile(`audio/${audioFileName(w.word)}.mp3`), `${w.word} の音声が無い。scripts/tts を実行する`).toBe(true);
+    }
+  });
+});
+
+describe("Turkish and Russian word data", () => {
+  const english = new Map(ALL_WORDS.map((w) => [w.id, w]));
+  const sets = [
+    { lang: "tr", words: trWords as WordSense[], letters: /^[a-zçğıöşüâîû]+$/ },
+    { lang: "ru", words: ruWords as WordSense[], letters: /^[а-яё]+$/ },
+  ] as const;
+
+  for (const { lang, words, letters } of sets) {
+    it(`${lang}: has at least 300 single words, each borrowing a picture from an English word`, () => {
+      expect(words.length).toBeGreaterThanOrEqual(300);
+      const ids = new Set<string>();
+      const spellings = new Set<string>();
+      for (const w of words) {
+        expect(w.lang, w.id).toBe(lang);
+        expect(w.id, w.id).toBe(`${lang}-${w.pictureId}`);
+        const base = english.get(w.pictureId!);
+        expect(base, w.id).toBeDefined();
+        // 絵を出せる(イラストか、絵文字の画像がある)
+        expect(illustrations.has(base!.id) || emojiMap[base!.emoji] !== undefined, w.id).toBe(true);
+        expect(w.ja, w.id).toBe(base!.ja);
+        expect(w.word, w.id).toMatch(letters);
+        expect(w.example.en.length, w.id).toBeGreaterThan(0);
+        expect(w.example.ja.length, w.id).toBeGreaterThan(0);
+        expect(ids.has(w.id), w.id).toBe(false);
+        expect(spellings.has(w.word), `${w.id} ${w.word}`).toBe(false);
+        ids.add(w.id);
+        spellings.add(w.word);
+      }
+    });
+  }
+
+  it("ru: the stressed reading matches the word without its accent marks", () => {
+    for (const w of ruWords as WordSense[]) {
+      expect(w.ipa.normalize("NFD").replace(/\u0301/g, "").normalize("NFC"), w.id).toBe(w.word);
     }
   });
 });

@@ -1,0 +1,272 @@
+breakfast-1|kahvaltı|за́втрак|Kahvaltı saat yedide.|Завтрак в семь часов.|朝食は7時です。
+dessert-1|tatlı|десе́рт|Tatlı olarak ne var?|Что есть на десерт?|デザートは何がありますか。
+soup-1|çorba|суп|Çorba çok sıcak.|Суп очень горячий.|スープがとても熱いです。
+salad-1|salata|сала́т|Bir salata istiyorum.|Я хочу салат.|サラダをお願いします。
+sandwich-1|sandviç|бутербро́д|Öğle yemeğinde sandviç yedim.|На обед я съел бутерброд.|昼にサンドイッチを食べました。
+pizza-1|pizza|пи́цца|Pizza sipariş edelim.|Давайте закажем пиццу.|ピザを頼みましょう。
+rice-1|pirinç|рис|Pirinç Asya'dan geliyor.|Рис привозят из Азии.|米はアジアから来ます。
+meat-1|et|мя́со|Et yemiyorum.|Я не ем мясо.|肉は食べません。
+fish-1|balık|ры́ба|Bu restoranın balığı çok taze.|Рыба в этом ресторане очень свежая.|このレストランの魚はとても新鮮です。
+chicken-1|tavuk|ку́рица|Tavuk mu balık mı?|Курица или рыба?|鶏肉にしますか、魚にしますか。
+egg-1|yumurta|яйцо́|Kahvaltıda yumurta yedim.|На завтрак я съел яйцо.|朝食に卵を食べました。
+cheese-1|peynir|сыр|Bu peynir çok lezzetli.|Этот сыр очень вкусный.|このチーズはとてもおいしいです。
+milk-1|süt|молоко́|Kahveme süt koyar mısın?|Добавишь молоко в мой кофе?|コーヒーに牛乳を入れてくれますか。
+tea-1|çay|чай|Çay mı kahve mi?|Чай или кофе?|紅茶にしますか、コーヒーにしますか。
+wine-1|şarap|вино́|Bir kadeh şarap alayım.|Мне бокал вина.|ワインを1杯ください。
+apple-1|elma|я́блоко|Her gün bir elma yiyorum.|Я ем одно яблоко в день.|毎日りんごを1個食べます。
+cake-1|pasta|торт|Doğum günü için pasta aldık.|Мы купили торт на день рождения.|誕生日にケーキを買いました。
+sugar-1|şeker|са́хар|Çayına şeker koyar mısın?|Тебе положить сахар в чай?|紅茶に砂糖を入れますか。
+salt-1|tuz|соль|Tuzu uzatır mısın?|Передай, пожалуйста, соль.|塩を取ってもらえますか。
+plate-1|tabak|таре́лка|Tabaklar mutfakta.|Тарелки на кухне.|皿は台所にあります。
+fork-1|çatal|ви́лка|Bir çatal daha alabilir miyim?|Можно ещё одну вилку?|フォークをもう1本もらえますか。
+pharmacy-1|eczane|апте́ка|Eczane köşede.|Аптека на углу.|薬局は角にあります。
+shirt-1|gömlek|руба́шка|Bu gömlek çok güzel.|Эта рубашка очень красивая.|このシャツはとても素敵です。
+jacket-1|ceket|ку́ртка|Ceketini al, hava soğuk.|Возьми куртку, на улице холодно.|上着を持っていって、寒いよ。
+hat-1|şapka|шля́па|Güneşte şapka tak.|На солнце надевай шляпу.|日差しの中では帽子をかぶって。
+dress-1|elbise|пла́тье|Bu elbiseyi deneyebilir miyim?|Можно примерить это платье?|このドレスを試着してもいいですか。
+wallet-1|cüzdan|кошелёк|Cüzdanımı evde unuttum.|Я забыл кошелёк дома.|財布を家に忘れました。
+basket-1|sepet|корзи́на|Ürünleri sepete koyun.|Положите товары в корзину.|品物をかごに入れてください。
+toy-1|oyuncak|игру́шка|Çocuk yeni oyuncağıyla oynuyor.|Ребёнок играет с новой игрушкой.|子どもが新しいおもちゃで遊んでいます。
+bicycle-1|bisiklet|велосипе́д|İşe bisikletle gidiyorum.|Я езжу на работу на велосипеде.|自転車で通勤しています。
+car-1|araba|автомоби́ль|Arabam garajda.|Мой автомобиль в гараже.|車は車庫にあります。
+plane-1|uçak|самолёт|Uçak saat beşte kalkıyor.|Самолёт вылетает в пять часов.|飛行機は5時に出発します。
+roof-1|çatı|кры́ша|Çatı yağmurda akıyor.|Крыша протекает во время дождя.|雨のとき屋根が漏れます。
+wall-1|duvar|стена́|Duvarda bir saat var.|На стене висят часы.|壁に時計があります。
+lamp-1|lamba|ла́мпа|Lambayı açar mısın?|Включишь лампу?|電気スタンドをつけてくれますか。
+bed-1|yatak|крова́ть|Odada büyük bir yatak var.|В номере большая кровать.|部屋には大きなベッドがあります。
+towel-1|havlu|полоте́нце|Temiz havlu var mı?|Есть чистое полотенце?|きれいなタオルはありますか。
+shower-1|duş|душ|Duş çalışmıyor.|Душ не работает.|シャワーが使えません。
+hammer-1|çekiç|молото́к|Çekici bana verir misin?|Дай мне, пожалуйста, молоток.|金づちを取ってくれますか。
+bucket-1|kova|ведро́|Kovaya su doldurun.|Наполните ведро водой.|バケツに水を入れてください。
+body-1|vücut|те́ло|Egzersiz vücut için iyi.|Упражнения полезны для тела.|運動は体に良いです。
+head-1|kafa|голова́|Kafam ağrıyor.|У меня болит голова.|頭が痛いです。
+hand-1|el|рука́|Ellerinizi yıkayın.|Мойте руки.|手を洗ってください。
+eye-1|göz|глаз|Gözüme bir şey kaçtı.|Мне что-то попало в глаз.|目に何か入りました。
+pain-1|ağrı|боль|Sırtımda ağrı var.|У меня боль в спине.|背中に痛みがあります。
+fever-1|ateş|жар|Ateşim var.|У меня жар.|熱があります。
+cough-1|öksürük|ка́шель|Öksürüğüm geçmiyor.|Кашель не проходит.|せきが治りません。
+snow-1|kar|снег|Dün çok kar yağdı.|Вчера шёл сильный снег.|昨日はたくさん雪が降りました。
+wind-1|rüzgar|ве́тер|Bugün rüzgar çok kuvvetli.|Сегодня очень сильный ветер.|今日は風がとても強いです。
+storm-1|fırtına|бу́ря|Fırtına yüzünden uçuş iptal oldu.|Рейс отменили из-за бури.|嵐で便が欠航しました。
+spring-1|ilkbahar|весна́|İlkbaharda çiçekler açar.|Весной цветут цветы.|春に花が咲きます。
+summer-1|yaz|ле́то|Yazın tatile çıkıyoruz.|Летом мы едем в отпуск.|夏に休暇を取ります。
+autumn-1|sonbahar|о́сень|Sonbaharda yapraklar düşer.|Осенью падают листья.|秋には葉が落ちます。
+winter-1|kış|зима́|Kışın burada çok soğuk.|Зимой здесь очень холодно.|冬はここはとても寒いです。
+second-1|saniye|секу́нда|Bir saniye bekleyin.|Подождите секунду.|1秒待ってください。
+baby-1|bebek|младе́нец|Bebek uyuyor.|Младенец спит.|赤ちゃんが寝ています。
+parent-1|ebeveyn|роди́тель|Ebeveynler toplantıya geldi.|Родители пришли на собрание.|親たちが会議に来ました。
+people-1|insanlar|лю́ди|Burada çok insan var.|Здесь много людей.|ここには人々がたくさんいます。
+person-1|kişi|челове́к|Masa dört kişilik.|Стол на четыре человека.|テーブルは4人用です。
+adult-1|yetişkin|взро́слый|Yetişkin bileti on avro.|Взрослый билет стоит десять евро.|大人の切符は10ユーロです。
+cafeteria-1|kafeterya|кафете́рий|Kafeteryada öğle yemeği yedik.|Мы пообедали в кафетерии.|社員食堂で昼食を食べました。
+gallery-1|galeri|галере́я|Galeri yeni bir sergi açtı.|Галерея открыла новую выставку.|画廊が新しい展示を始めました。
+hallway-1|koridor|коридо́р|Tuvalet koridorun sonunda.|Туалет в конце коридора.|お手洗いは廊下の突き当たりです。
+lobby-1|lobi|вестибю́ль|Lobide bekliyorum.|Я жду в вестибюле.|ロビーで待っています。
+guide-1|rehber|гид|Rehber bize müzeyi gezdirdi.|Гид показал нам музей.|案内人が博物館を案内してくれました。
+platform-1|peron|платфо́рма|Tren üçüncü perondan kalkıyor.|Поезд отходит с третьей платформы.|列車は3番ホームから出ます。
+container-1|konteyner|конте́йнер|Konteynerler limanda.|Контейнеры в порту.|コンテナは港にあります。
+material-1|malzeme|материа́л|Bu malzeme çok güçlü.|Этот материал очень прочный.|この材料はとても丈夫です。
+part-1|parça|дета́ль|Yeni bir parça sipariş ettik.|Мы заказали новую деталь.|新しい部品を注文しました。
+plant-2|bitki|расте́ние|Ofiste çok bitki var.|В офисе много растений.|事務所には植物がたくさんあります。
+design-1|tasarım|диза́йн|Yeni tasarımı beğendim.|Мне понравился новый дизайн.|新しいデザインが気に入りました。
+construction-1|inşaat|строи́тельство|İnşaat gelecek ay bitecek.|Строительство закончится в следующем месяце.|建設は来月終わります。
+location-1|konum|местоположе́ние|Konumunuzu gönderin.|Отправьте ваше местоположение.|場所を送ってください。
+cabinet-1|dolap|шкаф|Belgeler dolapta.|Документы в шкафу.|書類は戸棚にあります。
+energy-1|enerji|эне́ргия|Güneş enerjisi kullanıyoruz.|Мы используем солнечную энергию.|太陽エネルギーを使っています。
+season-1|mevsim|сезо́н|En sevdiğin mevsim hangisi?|Какой твой любимый сезон?|好きな季節はどれですか。
+future-1|gelecek|бу́дущее|Gelecekte yurt dışında çalışmak istiyorum.|В будущем я хочу работать за границей.|将来は海外で働きたいです。
+past-1|geçmiş|про́шлое|Geçmişi unutalım.|Давайте забудем прошлое.|過去は忘れましょう。
+partner-1|ortak|партнёр|Ortağımla yeni bir şirket kurdum.|Мы с партнёром открыли новую компанию.|共同経営者と新しい会社を作りました。
+deal-1|anlaşma|сде́лка|Bu iyi bir anlaşma.|Это хорошая сделка.|これは良い取引です。
+visit-2|ziyaret|визи́т|Ziyaretiniz için teşekkürler.|Спасибо за ваш визит.|ご訪問ありがとうございます。
+data-1|veri|да́нные|Verileri kontrol edelim.|Давайте проверим данные.|データを確認しましょう。
+detail-1|ayrıntı|подро́бность|Ayrıntıları e-postayla göndereceğim.|Подробности я пришлю по почте.|詳細はメールで送ります。
+title-1|başlık|заголо́вок|Makalenin başlığı ne?|Какой заголовок у статьи?|記事の題名は何ですか。
+policy-1|politika|поли́тика|Şirketin yeni politikası bu.|Это новая политика компании.|これが会社の新しい方針です。
+step-1|adım|шаг|İlk adım çok önemli.|Первый шаг очень важен.|最初の手順がとても大切です。
+method-1|yöntem|ме́тод|Yeni bir yöntem deneyelim.|Давайте попробуем новый метод.|新しい方法を試しましょう。
+system-1|sistem|систе́ма|Sistem şu anda çalışmıyor.|Система сейчас не работает.|システムは今動いていません。
+process-1|süreç|проце́сс|Bu süreç iki hafta sürüyor.|Этот процесс занимает две недели.|この手続きは2週間かかります。
+area-1|bölge|райо́н|Bu bölgede çok restoran var.|В этом районе много ресторанов.|この地域にはレストランが多いです。
+center-1|merkez|центр|Otel şehir merkezinde.|Отель в центре города.|ホテルは町の中心にあります。
+chance-1|şans|шанс|Bu büyük bir şans.|Это большой шанс.|これは大きな機会です。
+network-1|ağ|сеть|Ağa bağlanamıyorum.|Не могу подключиться к сети.|ネットワークにつながりません。
+user-1|kullanıcı|по́льзователь|Uygulamanın çok kullanıcısı var.|У приложения много пользователей.|このアプリには利用者が多いです。
+technology-1|teknoloji|техноло́гия|Yeni teknoloji işimizi kolaylaştırıyor.|Новая технология облегчает работу.|新しい技術で仕事が楽になります。
+device-1|cihaz|устро́йство|Bu cihazı nasıl açarım?|Как включить это устройство?|この機器はどう起動しますか。
+link-1|bağlantı|ссы́лка|Bağlantıya tıklayın.|Нажмите на ссылку.|リンクをクリックしてください。
+voice-1|ses|го́лос|Sesin çok güzel.|У тебя очень красивый голос.|あなたの声はとてもきれいです。
+note-1|not|запи́ска|Masanıza bir not bıraktım.|Я оставил записку на вашем столе.|机にメモを置きました。
+balance-1|bakiye|бала́нс|Hesap bakiyemi kontrol ettim.|Я проверил баланс счёта.|口座の残高を確認しました。
+amount-1|miktar|су́мма|Toplam miktar ne kadar?|Какая общая сумма?|合計金額はいくらですか。
+value-1|değer|сто́имость|Evin değeri arttı.|Стоимость дома выросла.|家の価値が上がりました。
+option-1|seçenek|вариа́нт|İki seçeneğimiz var.|У нас два варианта.|選択肢は2つあります。
+label-1|etiket|этике́тка|Etiketi okuyun lütfen.|Прочитайте, пожалуйста, этикетку.|ラベルを読んでください。
+sign-2|tabela|вы́веска|Tabelada mağazanın adı yazıyor.|На вывеске название магазина.|看板に店の名前が書いてあります。
+fair-1|fuar|я́рмарка|Fuar gelecek hafta açılıyor.|Ярмарка открывается на следующей неделе.|見本市は来週始まります。
+comment-1|yorum|коммента́рий|Yorumunuz için teşekkürler.|Спасибо за ваш комментарий.|コメントありがとうございます。
+expert-1|uzman|экспе́рт|Bir uzmana danışalım.|Давайте спросим эксперта.|専門家に相談しましょう。
+snack-1|atıştırmalık|заку́ска|Toplantıda atıştırmalık var.|На совещании есть закуски.|会議に軽食があります。
+tray-1|tepsi|подно́с|Garson tepsiyi getirdi.|Официант принёс поднос.|給仕係がお盆を持ってきました。
+napkin-1|peçete|салфе́тка|Bir peçete alabilir miyim?|Можно салфетку?|ナプキンをもらえますか。
+florist-1|çiçekçi|флори́ст|Çiçekçi güzel bir buket yaptı.|Флорист сделал красивый букет.|花屋がきれいな花束を作りました。
+jewelry-1|mücevher|украше́ние|Bu mücevher çok pahalı.|Это украшение очень дорогое.|この宝石はとても高いです。
+garage-1|garaj|гара́ж|Arabayı garaja koydum.|Я поставил машину в гараж.|車を車庫に入れました。
+yard-1|avlu|двор|Çocuklar avluda oynuyor.|Дети играют во дворе.|子どもたちが庭で遊んでいます。
+fence-1|çit|забо́р|Bahçenin etrafında bir çit var.|Вокруг сада есть забор.|庭の周りに柵があります。
+brush-1|fırça|щётка|Fırçayı rafa koydum.|Я положил щётку на полку.|ブラシを棚に置きました。
+ceiling-1|tavan|потоло́к|Tavan çok yüksek.|Потолок очень высокий.|天井がとても高いです。
+bathroom-1|banyo|ва́нная|Banyo koridorun sonunda.|Ванная в конце коридора.|浴室は廊下の突き当たりです。
+injury-1|yara|тра́вма|Yaram iyileşti.|Моя травма зажила.|けがが治りました。
+forecast-1|tahmin|прогно́з|Hava tahmini yağmur diyor.|Прогноз обещает дождь.|予報では雨です。
+noon-1|öğle|по́лдень|Öğleye kadar bitiririm.|Я закончу к полудню.|正午までに終わらせます。
+century-1|yüzyıl|век|Bu bina on dokuzuncu yüzyıldan.|Это здание девятнадцатого века.|この建物は19世紀のものです。
+half-1|yarı|полови́на|İşin yarısını bitirdim.|Я сделал половину работы.|仕事の半分を終えました。
+pair-1|çift|па́ра|Bir çift ayakkabı aldım.|Я купил пару обуви.|靴を1足買いました。
+opportunity-1|fırsat|возмо́жность|Bu harika bir fırsat.|Это прекрасная возможность.|これは素晴らしい機会です。
+course-1|kurs|курс|İngilizce kursuna gidiyorum.|Я хожу на курс английского.|英語の講座に通っています。
+class-1|sınıf|класс|Sınıfta yirmi öğrenci var.|В классе двадцать учеников.|教室には20人の生徒がいます。
+story-1|hikaye|исто́рия|Bu hikaye çok ilginç.|Эта история очень интересная.|この物語はとても面白いです。
+picture-1|resim|карти́на|Duvarda güzel bir resim var.|На стене красивая картина.|壁にきれいな絵があります。
+sale-1|satış|прода́жа|Biletler yarın satışa çıkıyor.|Билеты поступят в продажу завтра.|切符は明日販売開始です。
+stock-1|stok|запа́с|Bu ürün stokta yok.|Этого товара нет в запасе.|この製品は在庫がありません。
+total-1|toplam|ито́г|Toplam yüz lira.|Итого сто рублей.|合計は100です。
+fee-1|ücret|пла́та|Giriş ücreti yok.|Платы за вход нет.|入場料はかかりません。
+income-1|gelir|дохо́д|Gelirimiz bu yıl arttı.|Наш доход в этом году вырос.|今年は収入が増えました。
+loan-1|kredi|креди́т|Bankadan kredi aldık.|Мы взяли кредит в банке.|銀行からローンを借りました。
+number-1|numara|но́мер|Telefon numaranız nedir?|Какой у вас номер телефона?|電話番号は何番ですか。
+service-1|hizmet|услу́га|Bu hizmet ücretsiz.|Эта услуга бесплатная.|このサービスは無料です。
+complaint-1|şikayet|жа́лоба|Bir müşteriden şikayet geldi.|Пришла жалоба от клиента.|顧客から苦情が来ました。
+visitor-1|ziyaretçi|посети́тель|Müzede çok ziyaretçi var.|В музее много посетителей.|博物館には訪問者がたくさんいます。
+event-1|etkinlik|мероприя́тие|Etkinlik cumartesi günü.|Мероприятие в субботу.|イベントは土曜日です。
+contest-1|yarışma|ко́нкурс|Yarışmayı o kazandı.|Он выиграл конкурс.|彼がコンテストで優勝しました。
+copy-1|kopya|ко́пия|Bir kopya daha alabilir miyim?|Можно ещё одну копию?|もう1部もらえますか。
+tour-1|tur|экску́рсия|Tur saat onda başlıyor.|Экскурсия начинается в десять.|ツアーは10時に始まります。
+direction-1|yön|направле́ние|Yanlış yöne gittik.|Мы пошли в неправильном направлении.|間違った方向に行きました。
+light-1|ışık|свет|Işığı kapat lütfen.|Выключи, пожалуйста, свет.|照明を消してください。
+safety-1|güvenlik|безопа́сность|Güvenlik her şeyden önce gelir.|Безопасность прежде всего.|安全が第一です。
+property-1|mülk|недви́жимость|Bu mülk satılık.|Эта недвижимость продаётся.|この物件は売り出し中です。
+heat-1|ısı|тепло́|Isı odada kalmıyor.|Тепло не держится в комнате.|部屋の熱が逃げてしまいます。
+request-2|istek|про́сьба|İsteğinizi aldık.|Мы получили вашу просьбу.|ご依頼を受け付けました。
+period-1|dönem|пери́од|Bu dönemde çok meşgulüz.|В этот период мы очень заняты.|この期間はとても忙しいです。
+business-1|iş|би́знес|İşler iyi gidiyor.|Бизнес идёт хорошо.|商売は順調です。
+branch-1|şube|филиа́л|Yeni şubemiz Ankara'da.|Наш новый филиал в Казани.|新しい支店は地方都市にあります。
+notice-1|duyuru|объявле́ние|Duyuruyu okudunuz mu?|Вы прочитали объявление?|お知らせを読みましたか。
+presentation-1|sunum|презента́ция|Sunum çok iyiydi.|Презентация была очень хорошей.|発表はとても良かったです。
+seminar-1|seminer|семина́р|Seminer iki saat sürdü.|Семинар длился два часа.|セミナーは2時間でした。
+training-1|eğitim|обуче́ние|Yeni çalışanlar eğitim alıyor.|Новые сотрудники проходят обучение.|新入社員が研修を受けています。
+opinion-1|görüş|мне́ние|Görüşünüz nedir?|Каково ваше мнение?|あなたの意見は何ですか。
+result-1|sonuç|результа́т|Sonuçlar yarın açıklanacak.|Результаты объявят завтра.|結果は明日発表されます。
+career-1|kariyer|карье́ра|Kariyerimde yeni bir adım.|Это новый шаг в моей карьере.|キャリアの新しい一歩です。
+experience-1|deneyim|о́пыт|Bu işte deneyimim var.|У меня есть опыт в этой работе.|この仕事の経験があります。
+skill-1|beceri|на́вык|Bu iş için iletişim becerisi gerekli.|Для этой работы нужен навык общения.|この仕事にはコミュニケーションの技能が必要です。
+worker-1|işçi|рабо́чий|Fabrikada yüz işçi çalışıyor.|На заводе работает сто рабочих.|工場では100人の労働者が働いています。
+assistant-1|asistan|ассисте́нт|Asistanım randevuları ayarlıyor.|Мой ассистент назначает встречи.|助手が約束を調整しています。
+volunteer-1|gönüllü|волонтёр|Festivalde gönüllü olarak çalıştım.|Я работал волонтёром на фестивале.|祭りでボランティアをしました。
+shift-1|vardiya|сме́на|Vardiyam saat altıda bitiyor.|Моя смена заканчивается в шесть.|勤務は6時に終わります。
+item-1|eşya|предме́т|Kayıp eşyalar burada.|Потерянные предметы здесь.|落とし物はここにあります。
+brand-1|marka|бренд|Bu marka çok ünlü.|Этот бренд очень известный.|このブランドはとても有名です。
+candidate-1|aday|кандида́т|Üç aday mülakata geldi.|На собеседование пришли три кандидата.|3人の候補者が面接に来ました。
+survey-1|anket|опро́с|Kısa bir anketi doldurur musunuz?|Можете пройти короткий опрос?|短いアンケートに答えてもらえますか。
+competitor-1|rakip|конкуре́нт|Rakibimiz yeni bir ürün çıkardı.|Наш конкурент выпустил новый продукт.|競合他社が新製品を出しました。
+reception-1|resepsiyon|ресе́пшен|Anahtarı resepsiyona bırakın.|Оставьте ключ на ресепшене.|鍵は受付に預けてください。
+equipment-1|ekipman|обору́дование|Yeni ekipman geldi.|Пришло новое оборудование.|新しい設備が届きました。
+director-1|direktör|дире́ктор|Direktör raporu onayladı.|Директор одобрил отчёт.|責任者が報告書を承認しました。
+buy-1|almak|покупа́ть|Yeni bir bilgisayar almak istiyorum.|Я хочу купить новый компьютер.|新しいコンピューターを買いたいです。
+sell-1|satmak|продава́ть|Bu mağaza kitap satıyor.|Этот магазин продаёт книги.|この店は本を売っています。
+send-1|göndermek|отправля́ть|Belgeleri bugün göndereceğim.|Я отправлю документы сегодня.|今日書類を送ります。
+wait-1|beklemek|ждать|Burada bekleyin lütfen.|Подождите здесь, пожалуйста.|ここで待ってください。
+drive-1|sürmek|води́ть|Araba sürmeyi biliyor musun?|Ты умеешь водить машину?|車を運転できますか。
+arrive-1|varmak|прибыва́ть|Tren saat dokuzda varıyor.|Поезд прибывает в девять.|列車は9時に到着します。
+pay-2|ödemek|плати́ть|Kartla ödemek istiyorum.|Я хочу платить картой.|カードで支払いたいです。
+open-2|açmak|открыва́ть|Mağazayı saat onda açıyoruz.|Мы открываем магазин в десять.|10時に店を開けます。
+close-1|kapatmak|закрыва́ть|Kapıyı kapatmayı unutma.|Не забудь закрыть дверь.|ドアを閉めるのを忘れないで。
+write-1|yazmak|писа́ть|Bir e-posta yazıyorum.|Я пишу письмо.|メールを書いています。
+read-1|okumak|чита́ть|Raporu okudunuz mu?|Вы читали отчёт?|報告書を読みましたか。
+learn-1|öğrenmek|учи́ть|Türkçe öğrenmek istiyorum.|Я хочу учить русский язык.|外国語を学びたいです。
+teach-1|öğretmek|преподава́ть|Okulda matematik öğretiyor.|Он преподаёт математику в школе.|彼は学校で数学を教えています。
+speak-1|konuşmak|говори́ть|Daha yavaş konuşur musunuz?|Говорите, пожалуйста, медленнее.|もっとゆっくり話してもらえますか。
+listen-1|dinlemek|слу́шать|Beni dinler misin?|Ты меня слушаешь?|私の話を聞いてくれますか。
+watch-1|izlemek|смотре́ть|Akşam film izleyelim.|Давайте вечером посмотрим фильм.|晩に映画を見ましょう。
+ask-1|sormak|спра́шивать|Bir şey sormak istiyorum.|Я хочу кое-что спросить.|聞きたいことがあります。
+answer-1|cevaplamak|отвеча́ть|Soruyu cevaplayın lütfen.|Ответьте, пожалуйста, на вопрос.|質問に答えてください。
+start-1|başlamak|начина́ть|Toplantıya başlayalım.|Давайте начнём совещание.|会議を始めましょう。
+finish-1|bitirmek|зака́нчивать|İşi bugün bitirmeliyiz.|Мы должны закончить работу сегодня.|今日仕事を終えなければなりません。
+stop-1|durdurmak|остана́вливать|Makineyi durdurun.|Остановите машину.|機械を止めてください。
+choose-1|seçmek|выбира́ть|Bir renk seçin.|Выберите цвет.|色を選んでください。
+forget-1|unutmak|забыва́ть|Şifremi unuttum.|Я забыл пароль.|パスワードを忘れました。
+remember-1|hatırlamak|по́мнить|Onun adını hatırlıyor musun?|Ты помнишь его имя?|彼の名前を覚えていますか。
+understand-1|anlamak|понима́ть|Sizi anlamıyorum.|Я вас не понимаю.|おっしゃることがわかりません。
+think-1|düşünmek|ду́мать|Biraz düşünmem lazım.|Мне нужно немного подумать.|少し考える必要があります。
+know-1|bilmek|знать|Cevabı biliyorum.|Я знаю ответ.|答えを知っています。
+find-1|bulmak|находи́ть|Anahtarımı bulamıyorum.|Не могу найти ключ.|鍵が見つかりません。
+use-1|kullanmak|испо́льзовать|Bu yazıcıyı kullanabilir miyim?|Можно использовать этот принтер?|このプリンターを使ってもいいですか。
+carry-1|taşımak|носи́ть|Kutuları taşımama yardım et.|Помоги мне носить коробки.|箱を運ぶのを手伝って。
+bring-1|getirmek|приноси́ть|Yarın pasaportunuzu getirin.|Завтра приносите паспорт.|明日パスポートを持ってきてください。
+count-1|saymak|счита́ть|Parayı tekrar sayın.|Пересчитайте деньги ещё раз.|お金をもう一度数えてください。
+win-1|kazanmak|выи́грывать|Takımımız maçı kazandı.|Наша команда выиграла матч.|私たちのチームが試合に勝ちました。
+lose-1|kaybetmek|теря́ть|Biletimi kaybettim.|Я потерял билет.|切符をなくしました。
+clean-1|temizlemek|убира́ть|Odayı her gün temizliyorlar.|Номер убирают каждый день.|部屋は毎日掃除されます。
+paint-1|boyamak|кра́сить|Duvarları beyaza boyadık.|Мы покрасили стены в белый цвет.|壁を白く塗りました。
+fix-1|onarmak|чини́ть|Tamirci yazıcıyı onardı.|Мастер починил принтер.|技術者がプリンターを直しました。
+print-1|yazdırmak|печа́тать|Belgeyi yazdırabilir misiniz?|Можете напечатать документ?|書類を印刷してもらえますか。
+sign-1|imzalamak|подпи́сывать|Sözleşmeyi imzaladık.|Мы подписали договор.|契約書に署名しました。
+meet-1|buluşmak|встреча́ться|Saat beşte buluşalım.|Давайте встретимся в пять.|5時に会いましょう。
+celebrate-1|kutlamak|пра́здновать|Başarımızı kutlayalım.|Давайте отпразднуем наш успех.|成功を祝いましょう。
+worry-1|endişelenmek|волнова́ться|Endişelenme, her şey yolunda.|Не волнуйся, всё в порядке.|心配しないで、大丈夫です。
+want-1|istemek|хоте́ть|Ne yemek istersin?|Что ты хочешь съесть?|何を食べたいですか。
+grow-1|büyümek|расти́|Şirket hızla büyüyor.|Компания быстро растёт.|会社は急速に成長しています。
+measure-1|ölçmek|измеря́ть|Odanın boyutunu ölçtük.|Мы измерили размер комнаты.|部屋の大きさを測りました。
+lock-1|kilitlemek|запира́ть|Çıkarken kapıyı kilitleyin.|Уходя, запирайте дверь.|出るときはドアに鍵をかけてください。
+delete-1|silmek|удаля́ть|Bu dosyayı silmeyin.|Не удаляйте этот файл.|このファイルを削除しないでください。
+save-2|kaydetmek|сохраня́ть|Dosyayı kaydetmeyi unutma.|Не забудь сохранить файл.|ファイルを保存するのを忘れないで。
+connect-1|bağlamak|подключа́ть|Kabloyu bilgisayara bağlayın.|Подключите кабель к компьютеру.|ケーブルをコンピューターにつないでください。
+show-1|göstermek|пока́зывать|Size odanızı göstereyim.|Я покажу вам номер.|お部屋をご案内します。
+tell-1|anlatmak|расска́зывать|Bana her şeyi anlat.|Расскажи мне всё.|全部話して。
+prepare-1|hazırlamak|гото́вить|Sunumu hazırlıyorum.|Я готовлю презентацию.|発表の準備をしています。
+explain-1|açıklamak|объясня́ть|Bunu tekrar açıklar mısınız?|Можете объяснить это ещё раз?|もう一度説明してもらえますか。
+compare-1|karşılaştırmak|сра́внивать|Fiyatları karşılaştıralım.|Давайте сравним цены.|価格を比べましょう。
+try-1|denemek|про́бовать|Bu yemeği denemek istiyorum.|Я хочу попробовать это блюдо.|この料理を試してみたいです。
+keep-1|saklamak|храни́ть|Fişi saklayın.|Храните чек.|領収書を取っておいてください。
+move-1|taşınmak|переезжа́ть|Ofisimiz yeni binaya taşınıyor.|Наш офис переезжает в новое здание.|事務所が新しいビルに移転します。
+call-1|aramak|звони́ть|Seni yarın ararım.|Я позвоню тебе завтра.|明日電話するね。
+cheap-1|ucuz|дешёвый|Bu otel çok ucuz.|Этот отель очень дешёвый.|このホテルはとても安いです。
+expensive-1|pahalı|дорого́й|Bu restoran çok pahalı.|Этот ресторан очень дорогой.|このレストランはとても高いです。
+free-1|ücretsiz|беспла́тный|Giriş ücretsiz.|Вход бесплатный.|入場は無料です。
+new-1|yeni|но́вый|Yeni bir telefon aldım.|Я купил новый телефон.|新しい電話を買いました。
+old-1|eski|ста́рый|Bu bilgisayar çok eski.|Этот компьютер очень старый.|このコンピューターはとても古いです。
+heavy-1|ağır|тяжёлый|Bu kutu çok ağır.|Эта коробка очень тяжёлая.|この箱はとても重いです。
+light-2|hafif|лёгкий|Bu çanta çok hafif.|Эта сумка очень лёгкая.|このかばんはとても軽いです。
+difficult-1|zor|тру́дный|Bu soru çok zor.|Этот вопрос очень трудный.|この質問はとても難しいです。
+large-1|büyük|большо́й|Büyük bir oda istiyorum.|Я хочу большую комнату.|大きい部屋がいいです。
+small-1|küçük|ма́ленький|Oda biraz küçük.|Комната немного маленькая.|部屋は少し小さいです。
+full-1|dolu|по́лный|Otobüs çok dolu.|Автобус полный.|バスは満員です。
+empty-1|boş|пусто́й|Kutu boş.|Коробка пустая.|箱は空です。
+open-1|açık|откры́тый|Mağaza pazar günü açık.|Магазин открыт в воскресенье.|店は日曜日も開いています。
+closed-1|kapalı|закры́тый|Banka bugün kapalı.|Банк сегодня закрыт.|銀行は今日閉まっています。
+busy-1|meşgul|занято́й|Bugün çok meşgulüm.|Сегодня я очень занят.|今日はとても忙しいです。
+important-1|önemli|ва́жный|Bu toplantı çok önemli.|Это совещание очень важное.|この会議はとても重要です。
+fast-1|hızlı|бы́стрый|Bu tren çok hızlı.|Этот поезд очень быстрый.|この列車はとても速いです。
+slow-1|yavaş|ме́дленный|İnternet bugün çok yavaş.|Интернет сегодня очень медленный.|今日はインターネットがとても遅いです。
+quiet-1|sessiz|ти́хий|Bu oda çok sessiz.|Эта комната очень тихая.|この部屋はとても静かです。
+noisy-1|gürültülü|шу́мный|Sokak çok gürültülü.|Улица очень шумная.|通りがとても騒がしいです。
+dirty-1|kirli|гря́зный|Masa kirli.|Стол грязный.|テーブルが汚いです。
+clean-2|temiz|чи́стый|Oda çok temiz.|Комната очень чистая.|部屋はとても清潔です。
+dangerous-1|tehlikeli|опа́сный|Burada yüzmek tehlikeli.|Здесь плавать опасно.|ここで泳ぐのは危険です。
+safe-1|güvenli|безопа́сный|Bu bölge çok güvenli.|Этот район очень безопасный.|この地域はとても安全です。
+popular-1|popüler|популя́рный|Bu şarkı çok popüler.|Эта песня очень популярная.|この歌はとても人気があります。
+famous-1|ünlü|изве́стный|O ünlü bir yazar.|Он известный писатель.|彼は有名な作家です。
+happy-1|mutlu|счастли́вый|Bugün çok mutluyum.|Сегодня я очень счастлив.|今日はとてもうれしいです。
+good-1|iyi|хоро́ший|Bu iyi bir fikir.|Это хорошая мысль.|それは良い考えです。
+bad-1|kötü|плохо́й|Hava bugün kötü.|Сегодня плохая погода.|今日は天気が悪いです。
+late-1|geç|по́здний|Geç bir saatte geldi.|Он пришёл в поздний час.|彼は遅い時間に来ました。
+early-1|erken|ра́нний|Erken bir uçuşa bineceğim.|У меня ранний рейс.|早い便に乗ります。
+crowded-1|kalabalık|многолю́дный|Tren sabahları çok kalabalık.|Утром в поезде очень многолюдно.|朝の列車はとても混雑しています。
+broken-1|bozuk|сло́манный|Bu sandalye bozuk.|Этот стул сломанный.|この椅子は壊れています。
+modern-1|modern|совреме́нный|Ofisimiz çok modern.|Наш офис очень современный.|私たちの事務所はとても現代的です。
+simple-1|basit|просто́й|Kurallar çok basit.|Правила очень простые.|規則はとても単純です。
+ready-1|hazır|гото́вый|Yemek hazır.|Еда готова.|食事の準備ができました。
+interesting-1|ilginç|интере́сный|Bu makale çok ilginç.|Эта статья очень интересная.|この記事はとても面白いです。
+convenient-1|kullanışlı|удо́бный|Bu uygulama çok kullanışlı.|Это приложение очень удобное.|このアプリはとても便利です。
+special-1|özel|осо́бый|Bugün özel bir gün.|Сегодня особый день.|今日は特別な日です。
+urgent-1|acil|сро́чный|Bu çok acil bir konu.|Это очень срочный вопрос.|これはとても緊急の件です。

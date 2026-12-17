@@ -3,7 +3,7 @@
 import { motion, useAnimationControls } from "framer-motion";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Bgm, preloadVoice, sfx, speak, unlockAudio } from "@/lib/fx/audio";
+import { Bgm, canSpeak, preloadVoice, sfx, speak, unlockAudio } from "@/lib/fx/audio";
 import { burstConfetti, feverConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { applyLevelBonus } from "@/lib/economy/levelBonus";
 import { hintMultiplier, type HintUse } from "@/lib/hints";
@@ -13,7 +13,7 @@ import { pointsFor } from "@/lib/score";
 import { skinCopies, totalXp } from "@/lib/economy/ledger";
 import { SessionEngine, type Question } from "@/lib/session";
 import { MIN_WEAK, weakProgress, weakWords } from "@/lib/weak";
-import { filterScope, getWords } from "@/lib/words";
+import { getWords, wordsInScope } from "@/lib/words";
 import { usePlayMode } from "@/stores/playMode";
 import { useProgress, type AnswerLog } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
@@ -52,14 +52,17 @@ export function PlayScreen() {
     usePlayMode.getState().set("normal");
     const settings = useSettings.getState();
     const progress = useProgress.getState().progress;
-    const scope = filterScope(getWords(), settings.bands, settings.themes);
-    const weak = mode === "weak" ? weakWords(getWords(), progress) : [];
+    const { lang } = settings;
+    const scope = wordsInScope(lang, settings.bands, settings.themes);
+    const weak = mode === "weak" ? weakWords(getWords(lang), progress) : [];
     const useWeak = weak.length >= MIN_WEAK;
+    // 読み上げの声が無い言語ではリスニングを出さない(それしか選んでいなければ「単語 → 絵」にする)
+    const spoken = canSpeak(lang) ? settings.modes : settings.modes.filter((m) => m !== "listening");
     const engine = new SessionEngine({
-      allWords: getWords(),
+      allWords: getWords(lang),
       scope: useWeak ? weak : scope,
       progress: useWeak ? weakProgress(weak, progress) : progress,
-      modes: settings.modes,
+      modes: spoken.length > 0 ? spoken : ["wordToPicture"],
       now: Date.now(),
       rng: Math.random,
     });
@@ -116,14 +119,14 @@ export function PlayScreen() {
     (q: Question) => {
       setFeedback(null);
       setQuestion(q);
-      preloadVoice(q.target.word);
+      preloadVoice(q.target.word, q.target.lang);
       // リスニングは問題が出たらすぐ聞かせる(効果音の設定とは関係なく、聞かないと答えられないため)
-      if (q.mode === "listening") speak(q.target.word);
+      if (q.mode === "listening") speak(q.target.word, q.target.lang);
       if (q.isIntro) {
         showBanner({ text: "NEW!", sub: "新しい単語", className: "rainbow-text" }, 800);
         playSound(() => {
           sfx.intro();
-          speak(q.target.word);
+          speak(q.target.word, q.target.lang);
         });
       }
     },
@@ -252,7 +255,7 @@ export function PlayScreen() {
         stats.current.maxCombo = Math.max(stats.current.maxCombo, nextCombo);
         playSound(() => {
           sfx.correct(nextCombo);
-          setTimeout(() => speak(question.target.word), 120);
+          setTimeout(() => speak(question.target.word, question.target.lang), 120);
         });
         vibrate(25);
         if (rect) {
@@ -276,7 +279,7 @@ export function PlayScreen() {
         playSound(() => {
           sfx.wrong();
           // 間違えたときも、正解の単語の発音を聞かせる
-          setTimeout(() => speak(question.target.word), 400);
+          setTimeout(() => speak(question.target.word, question.target.lang), 400);
         });
         vibrate([70, 40, 70]);
         const amplitude = level === "max" ? 18 : level === "standard" ? 8 : 0;

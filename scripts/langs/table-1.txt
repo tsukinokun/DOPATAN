@@ -1,0 +1,114 @@
+# 英語ID|トルコ語|ロシア語(アクセント付き)|トルコ語の例文|ロシア語の例文|例文の和訳
+meeting-1|toplantı|совеща́ние|Toplantı saat onda başlıyor.|Совещание начинается в десять часов.|会議は10時に始まります。
+book-2|kitap|кни́га|Bu kitap çok ilginç.|Эта книга очень интересная.|この本はとても面白いです。
+order-1|sipariş|зака́з|Siparişiniz yarın gelecek.|Ваш заказ придёт завтра.|ご注文は明日届きます。
+receipt-1|fiş|чек|Fişi saklayın lütfen.|Сохраните, пожалуйста, чек.|領収書を保管してください。
+refund-1|iade|возвра́т|İade için fiş gerekli.|Для возврата нужен чек.|返金にはレシートが必要です。
+discount-1|indirim|ски́дка|Bugün yüzde on indirim var.|Сегодня скидка десять процентов.|今日は10%割引があります。
+customer-1|müşteri|клие́нт|Müşteri bir soru sordu.|Клиент задал вопрос.|顧客が質問をしました。
+employee-1|çalışan|сотру́дник|Yeni çalışan pazartesi başlıyor.|Новый сотрудник начинает в понедельник.|新しい従業員は月曜日から始めます。
+interview-1|mülakat|собесе́дование|Mülakat yarın sabah.|Собеседование завтра утром.|面接は明日の朝です。
+salary-1|maaş|зарпла́та|Maaşım ayın sonunda geliyor.|Зарплата приходит в конце месяца.|給料は月末に入ります。
+colleague-1|meslektaş|колле́га|Meslektaşım bana yardım etti.|Коллега мне помог.|同僚が手伝ってくれました。
+document-1|belge|докуме́нт|Bu belgeyi imzalayın.|Подпишите этот документ.|この書類に署名してください。
+budget-1|bütçe|бюдже́т|Bu yılın bütçesi küçük.|Бюджет в этом году небольшой.|今年の予算は少ないです。
+invoice-1|fatura|счёт|Faturayı e-postayla gönderdim.|Я отправил счёт по почте.|請求書をメールで送りました。
+profit-1|kâr|при́быль|Şirketin kârı arttı.|Прибыль компании выросла.|会社の利益が増えました。
+contract-1|sözleşme|догово́р|Sözleşmeyi dikkatle okuyun.|Внимательно прочитайте договор.|契約書をよく読んでください。
+luggage-1|bagaj|бага́ж|Bagajım çok ağır.|Мой багаж очень тяжёлый.|私の手荷物はとても重いです。
+warehouse-1|depo|склад|Ürünler depoda.|Товары на складе.|製品は倉庫にあります。
+delivery-1|teslimat|доста́вка|Teslimat ücretsiz.|Доставка бесплатная.|配達は無料です。
+office-1|ofis|о́фис|Ofisimiz ikinci katta.|Наш офис на втором этаже.|事務所は2階です。
+manager-1|müdür|ме́неджер|Müdür şu anda toplantıda.|Менеджер сейчас на совещании.|部長は今会議中です。
+president-1|başkan|президе́нт|Şirketin başkanı konuştu.|Президент компании выступил.|社長が話をしました。
+department-1|bölüm|отде́л|Hangi bölümde çalışıyorsunuz?|В каком отделе вы работаете?|どの部署で働いていますか。
+desk-1|masa|стол|Belge masanın üstünde.|Документ на столе.|書類は机の上にあります。
+file-1|dosya|па́пка|Dosyayı rafa koydum.|Я положил папку на полку.|ファイルを棚に置きました。
+message-1|mesaj|сообще́ние|Size bir mesaj var.|Вам сообщение.|あなたに伝言があります。
+phone-1|telefon|телефо́н|Telefonum çalıyor.|У меня звонит телефон.|電話が鳴っています。
+printer-1|yazıcı|при́нтер|Yazıcı yine bozuldu.|Принтер опять сломался.|プリンターがまた壊れました。
+computer-1|bilgisayar|компью́тер|Bilgisayarı kapatmayı unutmayın.|Не забудьте выключить компьютер.|コンピューターを切るのを忘れないで。
+password-1|şifre|паро́ль|Şifrenizi kimseye söylemeyin.|Никому не говорите свой пароль.|パスワードを誰にも言わないで。
+report-1|rapor|отчёт|Raporu cumaya kadar bitirin.|Закончите отчёт к пятнице.|報告書を金曜までに仕上げてください。
+plan-1|plan|план|Yeni bir planımız var.|У нас есть новый план.|新しい計画があります。
+project-1|proje|прое́кт|Bu proje çok önemli.|Этот проект очень важный.|この事業計画はとても重要です。
+task-1|görev|зада́ча|Bugünkü görevim zor.|Сегодня у меня трудная задача.|今日の仕事は難しいです。
+goal-1|hedef|цель|Hedefimiz satışları artırmak.|Наша цель — увеличить продажи.|目標は売上を伸ばすことです。
+team-1|takım|кома́нда|Takımımız çok iyi.|Наша команда очень хорошая.|私たちのチームはとても良いです。
+leader-1|lider|ли́дер|O takımın lideri.|Он лидер команды.|彼はチームのリーダーです。
+secretary-1|sekreter|секрета́рь|Sekreter randevuyu ayarladı.|Секретарь назначил встречу.|秘書が約束を手配しました。
+vacation-1|tatil|о́тпуск|Gelecek hafta tatildeyim.|На следующей неделе я в отпуске.|来週は休暇です。
+bonus-1|prim|пре́мия|Bu yıl prim aldık.|В этом году мы получили премию.|今年は賞与をもらいました。
+award-1|ödül|награ́да|Takım bir ödül kazandı.|Команда получила награду.|チームが賞を取りました。
+mistake-1|hata|оши́бка|Raporda bir hata var.|В отчёте есть ошибка.|報告書に誤りがあります。
+problem-1|sorun|пробле́ма|Sorun değil.|Это не проблема.|問題ありません。
+solution-1|çözüm|реше́ние|İyi bir çözüm bulduk.|Мы нашли хорошее решение.|良い解決策が見つかりました。
+price-1|fiyat|цена́|Fiyatı ne kadar?|Какая цена?|価格はいくらですか。
+store-1|mağaza|магази́н|Mağaza saat dokuzda açılıyor.|Магазин открывается в девять.|店は9時に開きます。
+cashier-1|kasiyer|касси́р|Kasiyere ödeme yapın.|Заплатите кассиру.|レジ係に支払ってください。
+cash-1|nakit|нали́чные|Nakit ödeyebilir miyim?|Можно заплатить наличными?|現金で払えますか。
+product-1|ürün|проду́кт|Bu ürün çok popüler.|Этот продукт очень популярный.|この製品はとても人気です。
+quality-1|kalite|ка́чество|Kalitesi çok iyi.|Качество очень хорошее.|品質はとても良いです。
+size-1|beden|разме́р|Daha büyük bir beden var mı?|Есть размер побольше?|もっと大きいサイズはありますか。
+coupon-1|kupon|купо́н|Bu kuponu kullanabilirsiniz.|Вы можете использовать этот купон.|この割引券が使えます。
+tax-1|vergi|нало́г|Fiyata vergi dahil.|Налог включён в цену.|価格に税金が含まれています。
+money-1|para|де́ньги|Yeterli param yok.|У меня мало денег.|お金が足りません。
+bank-1|banka|банк|Banka saat beşte kapanıyor.|Банк закрывается в пять.|銀行は5時に閉まります。
+market-1|pazar|ры́нок|Pazar hızla büyüyor.|Рынок быстро растёт.|市場は急速に伸びています。
+guest-1|misafir|гость|Otelde çok misafir var.|В отеле много гостей.|ホテルには宿泊客がたくさんいます。
+advertisement-1|reklam|рекла́ма|Reklamı gazetede gördüm.|Я видел рекламу в газете.|新聞で広告を見ました。
+sample-1|numune|образе́ц|Ücretsiz numune alabilirsiniz.|Вы можете взять бесплатный образец.|無料の見本をもらえます。
+catalog-1|katalog|катало́г|Yeni katalog geldi.|Пришёл новый каталог.|新しいカタログが届きました。
+package-1|paket|посы́лка|Size bir paket geldi.|Вам пришла посылка.|あなたに小包が届きました。
+address-1|adres|а́дрес|Adresinizi yazın lütfen.|Напишите, пожалуйста, ваш адрес.|住所を書いてください。
+form-1|form|бланк|Bu formu doldurun.|Заполните этот бланк.|この用紙に記入してください。
+signature-1|imza|по́дпись|Burada imzanız gerekli.|Здесь нужна ваша подпись.|ここに署名が必要です。
+trip-1|yolculuk|пое́здка|Yolculuk nasıldı?|Как прошла поездка?|旅行はどうでしたか。
+tourist-1|turist|тури́ст|Burada çok turist var.|Здесь много туристов.|ここには観光客がたくさんいます。
+airport-1|havalimanı|аэропо́рт|Havalimanına taksiyle gittim.|Я поехал в аэропорт на такси.|タクシーで空港へ行きました。
+flight-1|uçuş|рейс|Uçuşum bir saat gecikti.|Мой рейс задержали на час.|私の便は1時間遅れました。
+passenger-1|yolcu|пассажи́р|Yolcular uçağa biniyor.|Пассажиры садятся в самолёт.|乗客が飛行機に乗っています。
+ticket-1|bilet|биле́т|Biletinizi gösterin lütfen.|Покажите, пожалуйста, ваш билет.|切符を見せてください。
+departure-1|kalkış|отправле́ние|Kalkış saati değişti.|Время отправления изменилось.|出発時刻が変わりました。
+arrival-1|varış|прибы́тие|Varış saati akşam yedi.|Время прибытия — семь вечера.|到着は夜7時です。
+station-1|istasyon|ста́нция|İstasyon buraya yakın.|Станция недалеко отсюда.|駅はここから近いです。
+train-1|tren|по́езд|Tren on dakika gecikti.|Поезд опоздал на десять минут.|列車が10分遅れました。
+bus-1|otobüs|авто́бус|İşe otobüsle gidiyorum.|Я езжу на работу на автобусе.|バスで通勤しています。
+taxi-1|taksi|такси́|Bir taksi çağırır mısınız?|Вызовите, пожалуйста, такси.|タクシーを呼んでもらえますか。
+subway-1|metro|метро́|Metro en hızlı yol.|Метро — самый быстрый путь.|地下鉄が一番速いです。
+road-1|yol|доро́га|Yol bugün kapalı.|Дорога сегодня закрыта.|道路は今日通行止めです。
+street-1|sokak|у́лица|Mağaza bu sokakta.|Магазин на этой улице.|店はこの通りにあります。
+bridge-1|köprü|мост|Köprüyü geçin.|Перейдите мост.|橋を渡ってください。
+driver-1|sürücü|води́тель|Sürücü çok dikkatli.|Водитель очень осторожный.|運転手はとても慎重です。
+map-1|harita|ка́рта|Haritaya bakalım.|Давайте посмотрим на карту.|地図を見てみましょう。
+hotel-1|otel|оте́ль|Otel istasyonun yanında.|Отель рядом со станцией.|ホテルは駅の隣です。
+room-1|oda|ко́мната|Odam üçüncü katta.|Моя комната на третьем этаже.|私の部屋は3階です。
+reservation-1|rezervasyon|бро́нь|Rezervasyonum var.|У меня есть бронь.|予約しています。
+restaurant-1|restoran|рестора́н|Bu restoran çok popüler.|Этот ресторан очень популярный.|このレストランはとても人気です。
+menu-1|menü|меню́|Menüyü alabilir miyim?|Можно меню?|メニューをもらえますか。
+waiter-1|garson|официа́нт|Garson suyu getirdi.|Официант принёс воду.|給仕係が水を持ってきました。
+coffee-1|kahve|ко́фе|Bir kahve içelim.|Давайте выпьем кофе.|コーヒーを飲みましょう。
+museum-1|müze|музе́й|Müze pazartesi kapalı.|Музей закрыт по понедельникам.|博物館は月曜休みです。
+theater-1|tiyatro|теа́тр|Akşam tiyatroya gidiyoruz.|Вечером мы идём в театр.|夜は劇場へ行きます。
+concert-1|konser|конце́рт|Konser sekizde başlıyor.|Концерт начинается в восемь.|演奏会は8時に始まります。
+festival-1|festival|фестива́ль|Yazın bir festival var.|Летом будет фестиваль.|夏に祭りがあります。
+park-2|park|парк|Öğle arasında parkta yürüdüm.|В обед я гулял в парке.|昼休みに公園を歩きました。
+beach-1|plaj|пляж|Otel plaja çok yakın.|Отель очень близко к пляжу.|ホテルは海辺のすぐ近くです。
+library-1|kütüphane|библиоте́ка|Kütüphane çok sessiz.|В библиотеке очень тихо.|図書館はとても静かです。
+building-1|bina|зда́ние|Bu bina çok eski.|Это здание очень старое.|この建物はとても古いです。
+floor-1|kat|эта́ж|Toplantı odası beşinci katta.|Переговорная на пятом этаже.|会議室は5階です。
+elevator-1|asansör|лифт|Asansör çalışmıyor.|Лифт не работает.|エレベーターが動いていません。
+stairs-1|merdiven|ле́стница|Merdivenleri kullanın lütfen.|Пожалуйста, идите по лестнице.|階段を使ってください。
+entrance-1|giriş|вход|Giriş binanın önünde.|Вход перед зданием.|入口は建物の正面です。
+exit-1|çıkış|вы́ход|Çıkış nerede?|Где выход?|出口はどこですか。
+kitchen-1|mutfak|ку́хня|Mutfakta kahve var.|На кухне есть кофе.|給湯室にコーヒーがあります。
+window-1|pencere|окно́|Pencereyi açabilir miyim?|Можно открыть окно?|窓を開けてもいいですか。
+door-1|kapı|дверь|Kapıyı kapatın lütfen.|Закройте, пожалуйста, дверь.|ドアを閉めてください。
+key-1|anahtar|ключ|Anahtarımı kaybettim.|Я потерял ключ.|鍵をなくしました。
+weather-1|hava|пого́да|Bugün hava çok güzel.|Сегодня очень хорошая погода.|今日はとても良い天気です。
+rain-1|yağmur|дождь|Yarın yağmur bekleniyor.|Завтра ожидается дождь.|明日は雨の予報です。
+umbrella-1|şemsiye|зо́нт|Şemsiyeni unutma.|Не забудь зонт.|傘を忘れないで。
+passport-1|pasaport|па́спорт|Pasaportunuzu gösterin.|Покажите ваш паспорт.|パスポートを見せてください。
+seat-1|koltuk|ме́сто|Bu koltuk boş mu?|Это место свободно?|この座席は空いていますか。
+ship-1|gemi|кора́бль|Gemi limana geldi.|Корабль пришёл в порт.|船が港に着きました。
+port-1|liman|порт|Liman şehrin merkezine yakın.|Порт недалеко от центра города.|港は町の中心に近いです。

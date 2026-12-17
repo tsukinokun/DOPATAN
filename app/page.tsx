@@ -5,9 +5,9 @@ import Image from "next/image";
 import { useState } from "react";
 import { unlockAudio } from "@/lib/fx/audio";
 import { isDue, isMastered } from "@/lib/srs";
-import { SCORE_BANDS, THEMES, type ScoreBand, type Theme } from "@/lib/types";
+import { LANGS, SCORE_BANDS, THEMES, type Lang, type ScoreBand, type Theme } from "@/lib/types";
 import { MIN_WEAK, weakWords } from "@/lib/weak";
-import { filterScope, getWords } from "@/lib/words";
+import { getWords, wordsInScope } from "@/lib/words";
 import { CurrencyBar } from "@/components/economy/CurrencyBar";
 import { DailyMissions } from "@/components/economy/DailyMissions";
 import { LoginBonus } from "@/components/economy/LoginBonus";
@@ -34,14 +34,14 @@ function toggle<T>(list: readonly T[], value: T): T[] {
 }
 
 function Home() {
-  const { bands, themes, tapToAnswer, update } = useSettings();
+  const { bands, themes, tapToAnswer, lang, update } = useSettings();
   const { progress, bestScore, bestCombo } = useProgress();
-  const scope = filterScope(getWords(), bands, themes);
+  const scope = wordsInScope(lang, bands, themes);
   const [now] = useState(Date.now);
   const learned = scope.filter((w) => (progress[w.id]?.exposures ?? 0) > 0).length;
   const mastered = scope.filter((w) => isMastered(progress[w.id])).length;
   const due = scope.filter((w) => isDue(progress[w.id], now)).length;
-  const weak = weakWords(getWords(), progress).length;
+  const weak = weakWords(getWords(lang), progress).length;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-5 px-4 py-6">
@@ -65,6 +65,8 @@ function Home() {
 
       <CurrencyBar now={now} />
       <LevelBar />
+
+      <LangPicker lang={lang} onChange={(next) => update({ lang: next })} />
 
       <motion.div
         className="flex justify-center pt-2"
@@ -140,10 +142,11 @@ function Home() {
           <summary className="flex cursor-pointer items-center justify-between gap-2 font-black">
             <span>出題範囲</span>
             <span className="truncate text-sm text-slate-500" data-testid="scope-summary">
-              {scopeSummary(bands, themes)} ▼
+              {scopeSummary(lang === "en" ? bands : [], themes, lang)} ▼
             </span>
           </summary>
           <div className="mt-3 flex flex-col gap-3">
+            {lang === "en" && (
             <div className="flex flex-wrap gap-2">
               <Chip active={bands.length === 0} onClick={() => update({ bands: [] })}>
                 全スコア
@@ -154,6 +157,7 @@ function Home() {
                 </Chip>
               ))}
             </div>
+            )}
             <div className="flex flex-wrap gap-2">
               <Chip active={themes.length === 0} onClick={() => update({ themes: [] })}>
                 全テーマ
@@ -174,9 +178,32 @@ function Home() {
   );
 }
 
-/** 出題範囲の1行の要約(例:「600・730点 / 全テーマ」) */
-function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[]): string {
-  const b = bands.length === 0 ? "全スコア" : `${[...bands].sort().join("・")}点`;
+/** 学ぶ言語の切り替え。学習記録は言語ごとに別に残る */
+function LangPicker({ lang, onChange }: { lang: Lang; onChange: (lang: Lang) => void }) {
+  return (
+    <div className="-mb-2 flex justify-center gap-1.5" role="radiogroup" aria-label="学ぶ言語" data-testid="lang-picker">
+      {LANGS.map((l) => (
+        <button
+          key={l.value}
+          type="button"
+          role="radio"
+          aria-checked={lang === l.value}
+          onClick={() => onChange(l.value)}
+          data-testid={`lang-${l.value}`}
+          className={`rounded-full border-[3px] border-slate-900 px-3 py-1 text-sm font-black ${
+            lang === l.value ? "bg-slate-900 text-yellow-300" : "bg-white/90 text-slate-900"
+          }`}
+        >
+          {l.flag} {l.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/** 出題範囲の1行の要約(例:「600・730点 / 全テーマ」)。英語以外は点数帯が無い */
+function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[], lang: Lang): string {
+  const b = lang !== "en" ? "全単語" : bands.length === 0 ? "全スコア" : `${[...bands].sort().join("・")}点`;
   const t = themes.length === 0 ? "全テーマ" : themes.length <= 2 ? themes.map((x) => THEMES[x]).join("・") : `${themes.length}テーマ`;
   return `${b} / ${t}`;
 }

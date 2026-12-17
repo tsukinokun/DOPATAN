@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { sfx, speak } from "@/lib/fx/audio";
 import { burstConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { POS_LABEL } from "@/lib/types";
-import { getWords } from "@/lib/words";
+import { getAllWords } from "@/lib/words";
 import { RewardList } from "@/components/economy/RewardList";
 import { WordImage } from "@/components/game/cards";
 import { totalXp, type LedgerEvent } from "@/lib/economy/ledger";
@@ -46,7 +46,7 @@ function ResultView({ result }: { result: SessionResult }) {
   const total = result.correct + result.wrong;
   const accuracy = total === 0 ? 0 : Math.round((result.correct / total) * 100);
 
-  const byId = new Map(getWords().map((w) => [w.id, w]));
+  const byId = new Map(getAllWords().map((w) => [w.id, w]));
   // 単語ごとに、そのセッションで1回でも間違えたかをまとめる
   // 1回でもまちがえたら ❌、ヒントを見て正解しただけなら 💡、それ以外は ⭕
   const RANK = { ok: 0, hint: 1, miss: 2 } as const;
@@ -106,10 +106,10 @@ function ResultView({ result }: { result: SessionResult }) {
                     <span className={`text-xl font-black ${ok ? "text-slate-900" : "text-pink-600"}`}>
                       {mark === "ok" ? "⭕" : mark === "hint" ? "💡" : "❌"} {w.word}
                     </span>
-                    <span className="text-sm text-slate-500">{w.ipa}</span>
+                    {w.ipa && w.ipa !== w.word && <span className="text-sm text-slate-500">{w.ipa}</span>}
                     <button
                       type="button"
-                      onClick={() => speak(w.word)}
+                      onClick={() => speak(w.word, w.lang)}
                       aria-label={`${w.word} を再生`}
                       className="text-lg"
                     >

@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { appStorage } from "@/lib/storage";
-import { QUESTION_MODES, type EffectIntensity, type QuestionMode, type ScoreBand, type Theme } from "@/lib/types";
+import { QUESTION_MODES, type EffectIntensity, type Lang, type QuestionMode, type ScoreBand, type Theme } from "@/lib/types";
 
 export type Settings = {
   showJapanese: boolean;
@@ -14,6 +14,8 @@ export type Settings = {
   /** 答えずに迷っていると、3秒ごとにヒントを出す */
   hints: boolean;
   modes: QuestionMode[];
+  /** 学ぶ言語 */
+  lang: Lang;
   /** 空なら全範囲 */
   bands: ScoreBand[];
   themes: Theme[];
@@ -34,6 +36,7 @@ export const DEFAULT_SETTINGS: Settings = {
   tapToAnswer: true,
   hints: true,
   modes: [...QUESTION_MODES],
+  lang: "en",
   bands: [],
   themes: [],
   guestName: null,

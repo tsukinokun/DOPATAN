@@ -23,8 +23,8 @@ const INTENSITIES: { value: EffectIntensity; label: string }[] = [
 ];
 
 const MODES: { value: QuestionMode; label: string; note?: string }[] = [
-  { value: "wordToPicture", label: "英単語 → 絵" },
-  { value: "pictureToWord", label: "絵 → 英単語" },
+  { value: "wordToPicture", label: "単語 → 絵" },
+  { value: "pictureToWord", label: "絵 → 単語" },
   { value: "listening", label: "リスニング", note: "音を聞いて絵を選ぶ" },
   { value: "spelling", label: "つづり並べ替え", note: "覚えかけの単語で出題" },
 ];

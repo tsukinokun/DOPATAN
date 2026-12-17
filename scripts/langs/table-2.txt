@@ -1,0 +1,146 @@
+factory-1|fabrika|заво́д|Fabrika şehrin dışında.|Завод находится за городом.|工場は郊外にあります。
+machine-1|makine|маши́на|Bu makine çok gürültülü.|Эта машина очень шумная.|この機械はとてもうるさいです。
+tool-1|alet|инструме́нт|Bu aleti nasıl kullanırım?|Как пользоваться этим инструментом?|この道具はどう使いますか。
+truck-1|kamyon|грузови́к|Kamyon depoya geldi.|Грузовик приехал на склад.|トラックが倉庫に着きました。
+box-1|kutu|коро́бка|Kutuları buraya koyun.|Поставьте коробки сюда.|箱をここに置いてください。
+helmet-1|kask|ка́ска|Burada kask takın.|Здесь надевайте каску.|ここではヘルメットをかぶってください。
+gloves-1|eldiven|перча́тки|Eldivenlerimi unuttum.|Я забыл перчатки.|手袋を忘れました。
+engineer-1|mühendis|инжене́р|Mühendis makineyi kontrol etti.|Инженер проверил машину.|技術者が機械を点検しました。
+apartment-1|daire|кварти́ра|Yeni dairem çok güzel.|Моя новая квартира очень хорошая.|新しいアパートはとても素敵です。
+house-1|ev|дом|Evim istasyona yakın.|Мой дом рядом со станцией.|家は駅の近くです。
+rent-2|kira|аре́нда|Kira her ay artıyor.|Аренда растёт каждый месяц.|家賃が毎月上がっています。
+furniture-1|mobilya|ме́бель|Ofise yeni mobilya geldi.|В офис привезли новую мебель.|事務所に新しい家具が届きました。
+shelf-1|raf|по́лка|Kitaplar rafta.|Книги на полке.|本は棚にあります。
+trash-1|çöp|му́сор|Çöpü dışarı çıkarın.|Вынесите мусор.|ごみを出してください。
+electricity-1|elektrik|электри́чество|Elektrik kesildi.|Отключили электричество.|電気が止まりました。
+water-1|su|вода́|Bir bardak su alabilir miyim?|Можно стакан воды?|水を1杯もらえますか。
+temperature-1|sıcaklık|температу́ра|Bugün sıcaklık otuz derece.|Сегодня температура тридцать градусов.|今日の気温は30度です。
+weight-1|ağırlık|вес|Paketin ağırlığı iki kilo.|Вес посылки — два килограмма.|小包の重さは2キロです。
+invitation-1|davetiye|приглаше́ние|Düğün davetiyesi geldi.|Пришло приглашение на свадьбу.|結婚式の招待状が届きました。
+week-1|hafta|неде́ля|Gelecek hafta çok meşgulüm.|На следующей неделе я очень занят.|来週はとても忙しいです。
+month-1|ay|ме́сяц|Proje bir ay sürecek.|Проект займёт месяц.|事業計画は1か月かかります。
+year-1|yıl|год|Burada üç yıldır çalışıyorum.|Я работаю здесь три года.|ここで3年働いています。
+morning-1|sabah|у́тро|Sabah toplantımız var.|Утром у нас совещание.|朝に会議があります。
+evening-1|akşam|ве́чер|Akşam boş musun?|Ты свободен вечером?|晩は空いていますか。
+hour-1|saat|час|Toplantı bir saat sürdü.|Совещание длилось час.|会議は1時間かかりました。
+minute-1|dakika|мину́та|Beş dakika bekleyin lütfen.|Подождите, пожалуйста, пять минут.|5分待ってください。
+date-1|tarih|да́та|Bugünün tarihini yazın.|Напишите сегодняшнюю дату.|今日の日付を書いてください。
+company-1|şirket|компа́ния|Şirketimiz büyüyor.|Наша компания растёт.|私たちの会社は成長しています。
+industry-1|sanayi|промы́шленность|Bu şehirde sanayi gelişti.|В этом городе развита промышленность.|この町では産業が発達しました。
+owner-1|sahip|владе́лец|Restoranın sahibi çok nazik.|Владелец ресторана очень вежливый.|レストランの経営者はとても親切です。
+appointment-1|randevu|встре́ча|Saat üçte randevum var.|У меня встреча в три часа.|3時に面会の約束があります。
+video-1|video|ви́део|Bu videoyu izleyin.|Посмотрите это видео.|この動画を見てください。
+idea-1|fikir|иде́я|Bu iyi bir fikir.|Это хорошая идея.|それは良い考えです。
+question-1|soru|вопро́с|Bir sorum var.|У меня есть вопрос.|質問があります。
+answer-2|cevap|отве́т|Cevabınızı bekliyorum.|Жду вашего ответа.|お答えをお待ちしています。
+information-1|bilgi|информа́ция|Daha fazla bilgi için arayın.|Звоните за дополнительной информацией.|詳しい情報はお電話ください。
+list-1|liste|спи́сок|Alışveriş listesini yaptım.|Я составил список покупок.|買い物の一覧を作りました。
+graph-1|grafik|гра́фик|Grafik satışları gösteriyor.|График показывает продажи.|グラフは売上を示しています。
+page-1|sayfa|страни́ца|Beşinci sayfayı açın.|Откройте пятую страницу.|5ページを開いてください。
+example-1|örnek|приме́р|Bir örnek verebilir misiniz?|Можете привести пример?|例を挙げてもらえますか。
+reason-1|neden|причи́на|Gecikmenin nedeni ne?|Какая причина задержки?|遅れの理由は何ですか。
+name-1|isim|и́мя|İsminiz nedir?|Как ваше имя?|お名前は何ですか。
+rule-1|kural|пра́вило|Bu kurala uyun lütfen.|Соблюдайте это правило.|この規則を守ってください。
+manual-1|kılavuz|инстру́кция|Kılavuzu dikkatle okuyun.|Внимательно прочитайте инструкцию.|説明書をよく読んでください。
+boss-1|patron|нача́льник|Patronum bugün yok.|Начальника сегодня нет.|上司は今日いません。
+member-1|üye|член|Kulübün yeni üyesiyim.|Я новый член клуба.|私はクラブの新しい会員です。
+group-1|grup|гру́ппа|Grup otelde buluşacak.|Группа встретится в отеле.|団体はホテルで集合します。
+city-1|şehir|го́род|Bu şehir çok büyük.|Этот город очень большой.|この都市はとても大きいです。
+country-1|ülke|страна́|Hangi ülkeden geliyorsunuz?|Из какой вы страны?|どの国から来ましたか。
+corner-1|köşe|у́гол|Banka köşede.|Банк на углу.|銀行は角にあります。
+health-1|sağlık|здоро́вье|Sağlık her şeyden önemli.|Здоровье важнее всего.|健康が何より大切です。
+hospital-1|hastane|больни́ца|Hastane burada değil.|Больница не здесь.|病院はここではありません。
+doctor-1|doktor|врач|Doktora gitmelisin.|Тебе нужно сходить к врачу.|医者に行くべきです。
+nurse-1|hemşire|медсестра́|Hemşire çok nazik.|Медсестра очень добрая.|看護師はとても親切です。
+medicine-1|ilaç|лека́рство|Bu ilacı günde iki kez alın.|Принимайте это лекарство два раза в день.|この薬を1日2回飲んでください。
+dentist-1|dişçi|стомато́лог|Yarın dişçiye gidiyorum.|Завтра я иду к стоматологу.|明日歯医者に行きます。
+exercise-1|egzersiz|упражне́ние|Her sabah egzersiz yapıyorum.|Каждое утро я делаю упражнения.|毎朝運動をしています。
+sport-1|spor|спорт|En sevdiğin spor ne?|Какой твой любимый спорт?|好きなスポーツは何ですか。
+game-1|oyun|игра́|Oyun saat yedide başlıyor.|Игра начинается в семь.|試合は7時に始まります。
+food-1|yemek|еда́|Buranın yemekleri çok lezzetli.|Еда здесь очень вкусная.|ここの食べ物はとてもおいしいです。
+drink-1|içecek|напи́ток|İçecek ister misiniz?|Хотите напиток?|飲み物はいかがですか。
+fruit-1|meyve|фрукт|Her gün meyve yiyorum.|Я ем фрукты каждый день.|毎日果物を食べています。
+vegetable-1|sebze|о́вощ|Sebzeler çok taze.|Овощи очень свежие.|野菜はとても新鮮です。
+bread-1|ekmek|хлеб|Ekmek sıcak.|Хлеб тёплый.|パンが温かいです。
+bakery-1|fırın|пека́рня|Fırın sabah altıda açılıyor.|Пекарня открывается в шесть утра.|パン屋は朝6時に開きます。
+supermarket-1|süpermarket|суперма́ркет|Süpermarket evime yakın.|Супермаркет рядом с моим домом.|スーパーは家の近くです。
+clothes-1|kıyafet|оде́жда|Yeni kıyafetler aldım.|Я купил новую одежду.|新しい服を買いました。
+shoes-1|ayakkabı|о́бувь|Bu ayakkabılar çok rahat.|Эта обувь очень удобная.|この靴はとても楽です。
+bag-1|çanta|су́мка|Çantam nerede?|Где моя сумка?|私のかばんはどこですか。
+gift-1|hediye|пода́рок|Bu hediye senin için.|Этот подарок для тебя.|この贈り物はあなたにです。
+flower-1|çiçek|цвето́к|Masada güzel bir çiçek var.|На столе красивый цветок.|机にきれいな花があります。
+nature-1|doğa|приро́да|Doğada yürümeyi seviyorum.|Я люблю гулять на природе.|自然の中を歩くのが好きです。
+tree-1|ağaç|де́рево|Bahçede büyük bir ağaç var.|В саду большое дерево.|庭に大きな木があります。
+garden-1|bahçe|сад|Otelin güzel bir bahçesi var.|У отеля красивый сад.|ホテルには美しい庭があります。
+neighbor-1|komşu|сосе́д|Komşum çok kibar.|Мой сосед очень вежливый.|近所の人はとても礼儀正しいです。
+village-1|köy|дере́вня|Büyükannem bir köyde yaşıyor.|Бабушка живёт в деревне.|祖母は村に住んでいます。
+school-1|okul|шко́ла|Okul saat sekizde başlıyor.|Школа начинается в восемь.|学校は8時に始まります。
+university-1|üniversite|университе́т|Üniversitede ekonomi okudum.|Я изучал экономику в университете.|大学で経済を学びました。
+student-1|öğrenci|студе́нт|O bir üniversite öğrencisi.|Он студент университета.|彼は大学生です。
+lesson-1|ders|уро́к|Ders bir saat sürüyor.|Урок длится час.|授業は1時間です。
+teacher-1|öğretmen|учи́тель|Öğretmenimiz çok iyi.|Наш учитель очень хороший.|私たちの先生はとても良いです。
+newspaper-1|gazete|газе́та|Her sabah gazete okuyorum.|Каждое утро я читаю газету.|毎朝新聞を読みます。
+magazine-1|dergi|журна́л|Bu dergi çok popüler.|Этот журнал очень популярный.|この雑誌はとても人気です。
+news-1|haber|но́вости|Haberleri izledin mi?|Ты смотрел новости?|ニュースを見ましたか。
+radio-1|radyo|ра́дио|Radyoda müzik dinliyorum.|Я слушаю музыку по радио.|ラジオで音楽を聞いています。
+television-1|televizyon|телеви́зор|Televizyonu kapat lütfen.|Выключи, пожалуйста, телевизор.|テレビを消してください。
+movie-1|film|фильм|Dün akşam güzel bir film izledim.|Вчера вечером я смотрел хороший фильм.|昨晩良い映画を見ました。
+music-1|müzik|му́зыка|Müzik çok yüksek.|Музыка очень громкая.|音楽がとても大きいです。
+photo-1|fotoğraf|фотогра́фия|Bir fotoğraf çekebilir miyim?|Можно сделать фотографию?|写真を撮ってもいいですか。
+camera-1|kamera|фотоаппара́т|Yeni bir kamera aldım.|Я купил новый фотоаппарат.|新しいカメラを買いました。
+art-1|sanat|иску́сство|Modern sanatı seviyorum.|Я люблю современное искусство.|現代芸術が好きです。
+party-1|parti|вечери́нка|Cuma akşamı bir parti var.|В пятницу вечером вечеринка.|金曜の夜にパーティーがあります。
+wedding-1|düğün|сва́дьба|Düğün haziranda.|Свадьба в июне.|結婚式は6月です。
+family-1|aile|семья́|Ailem İstanbul'da yaşıyor.|Моя семья живёт в Москве.|家族は都会に住んでいます。
+friend-1|arkadaş|друг|O benim en iyi arkadaşım.|Он мой лучший друг.|彼は私の一番の友人です。
+child-1|çocuk|ребёнок|Çocuk parkta oynuyor.|Ребёнок играет в парке.|子どもが公園で遊んでいます。
+woman-1|kadın|же́нщина|Kapıda bir kadın bekliyor.|У двери ждёт женщина.|ドアのところで女性が待っています。
+man-1|adam|мужчи́на|O adam bizim müdürümüz.|Этот мужчина — наш менеджер.|あの男性は私たちの部長です。
+age-1|yaş|во́зраст|Yaş sınırı yok.|Ограничений по возрасту нет.|年齢制限はありません。
+life-1|hayat|жизнь|Şehirde hayat pahalı.|Жизнь в городе дорогая.|都会の生活はお金がかかります。
+world-1|dünya|мир|Dünyayı gezmek istiyorum.|Я хочу путешествовать по миру.|世界を旅したいです。
+language-1|dil|язы́к|Kaç dil konuşuyorsunuz?|На скольких языках вы говорите?|何か国語を話しますか。
+culture-1|kültür|культу́ра|Bu ülkenin kültürü çok zengin.|Культура этой страны очень богатая.|この国の文化はとても豊かです。
+police-1|polis|поли́ция|Polisi arayın!|Звоните в полицию!|警察を呼んでください。
+fire-1|yangın|пожа́р|Dün gece bir yangın çıktı.|Вчера ночью был пожар.|昨夜火事がありました。
+accident-1|kaza|ава́рия|Yolda bir kaza oldu.|На дороге была авария.|道路で事故がありました。
+internet-1|internet|интерне́т|İnternet çok yavaş.|Интернет очень медленный.|インターネットがとても遅いです。
+app-1|uygulama|приложе́ние|Bu uygulamayı indirin.|Скачайте это приложение.|このアプリをダウンロードしてください。
+laptop-1|laptop|ноутбу́к|Laptopumu toplantıya getirdim.|Я принёс ноутбук на совещание.|会議にノートパソコンを持ってきました。
+screen-1|ekran|экра́н|Ekrana bakın lütfen.|Посмотрите, пожалуйста, на экран.|画面を見てください。
+keyboard-1|klavye|клавиату́ра|Klavye çalışmıyor.|Клавиатура не работает.|キーボードが動きません。
+mouse-1|fare|мы́шь|Fare masanın üstünde.|Мышь на столе.|マウスは机の上にあります。
+battery-1|pil|батаре́йка|Pil bitti.|Батарейка села.|電池が切れました。
+cable-1|kablo|ка́бель|Bu kablo çok kısa.|Этот кабель слишком короткий.|このケーブルは短すぎます。
+microphone-1|mikrofon|микрофо́н|Mikrofon çalışıyor mu?|Микрофон работает?|マイクは使えますか。
+robot-1|robot|ро́бот|Fabrikada robotlar çalışıyor.|На заводе работают роботы.|工場ではロボットが働いています。
+letter-1|mektup|письмо́|Size bir mektup geldi.|Вам пришло письмо.|あなたに手紙が届きました。
+envelope-1|zarf|конве́рт|Mektubu zarfa koyun.|Положите письмо в конверт.|手紙を封筒に入れてください。
+stamp-1|pul|ма́рка|Zarfa pul yapıştırın.|Наклейте марку на конверт.|封筒に切手を貼ってください。
+notebook-1|defter|тетра́дь|Defterime not aldım.|Я записал это в тетрадь.|ノートにメモしました。
+pen-1|kalem|ру́чка|Kaleminizi ödünç alabilir miyim?|Можно взять вашу ручку?|ペンを借りてもいいですか。
+paper-1|kâğıt|бума́га|Yazıcıda kâğıt kalmadı.|В принтере закончилась бумага.|プリンターの紙が切れました。
+calendar-1|takvim|календа́рь|Tarihi takvime yazdım.|Я записал дату в календарь.|日付をカレンダーに書きました。
+glasses-1|gözlük|очки́|Gözlüğümü bulamıyorum.|Не могу найти очки.|眼鏡が見つかりません。
+bottle-1|şişe|буты́лка|Bir şişe su alayım.|Я возьму бутылку воды.|水を1本買います。
+cup-1|fincan|ча́шка|Bir fincan çay ister misiniz?|Хотите чашку чая?|お茶を1杯いかがですか。
+glass-1|bardak|стака́н|Bardak masada.|Стакан на столе.|グラスはテーブルにあります。
+color-1|renk|цвет|En sevdiğin renk ne?|Какой твой любимый цвет?|好きな色は何ですか。
+payment-1|ödeme|опла́та|Ödeme kartla yapılabilir.|Оплата возможна картой.|支払いはカードでできます。
+dollar-1|dolar|до́ллар|Bu on dolar.|Это стоит десять долларов.|これは10ドルです。
+advice-1|tavsiye|сове́т|Bir tavsiyeye ihtiyacım var.|Мне нужен совет.|助言が必要です。
+break-1|mola|переры́в|On dakika mola verelim.|Давайте сделаем перерыв на десять минут.|10分休憩しましょう。
+uniform-1|üniforma|унифо́рма|Çalışanlar üniforma giyiyor.|Сотрудники носят униформу.|従業員は制服を着ています。
+scissors-1|makas|но́жницы|Makas çekmecede.|Ножницы в ящике.|はさみは引き出しにあります。
+tape-1|bant|скотч|Kutuyu bantla kapattım.|Я заклеил коробку скотчем.|箱をテープで閉じました。
+poster-1|afiş|плака́т|Duvara bir afiş astık.|Мы повесили плакат на стену.|壁にポスターを貼りました。
+exhibition-1|sergi|вы́ставка|Sergi bir hafta sürecek.|Выставка продлится неделю.|展示会は1週間続きます。
+farm-1|çiftlik|фе́рма|Sebzeler çiftlikten geliyor.|Овощи привозят с фермы.|野菜は農場から来ます。
+lawyer-1|avukat|адвока́т|Avukatımla konuşmam lazım.|Мне нужно поговорить с адвокатом.|弁護士と話す必要があります。
+chef-1|şef|по́вар|Şef yeni bir yemek yaptı.|Повар приготовил новое блюдо.|料理長が新しい料理を作りました。
+pilot-1|pilot|пило́т|Pilot yolculara konuştu.|Пилот обратился к пассажирам.|操縦士が乗客に話しかけました。
+mechanic-1|tamirci|меха́ник|Tamirci arabayı kontrol etti.|Механик проверил машину.|整備士が車を点検しました。
+author-1|yazar|а́втор|Yazar yeni bir kitap yazdı.|Автор написал новую книгу.|著者が新しい本を書きました。
+artist-1|sanatçı|худо́жник|Sanatçının sergisi açıldı.|Открылась выставка художника.|芸術家の展示が始まりました。
+photographer-1|fotoğrafçı|фото́граф|Fotoğrafçı düğünde çalıştı.|Фотограф работал на свадьбе.|写真家が結婚式で働きました。
+reporter-1|muhabir|журнали́ст|Muhabir başkanla konuştu.|Журналист поговорил с президентом.|記者が社長と話しました。

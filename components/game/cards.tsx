@@ -28,8 +28,9 @@ const emojiFiles = images.emoji as Record<string, string>;
 
 /** 単語の絵。自分で描いた SVG → Fluent Emoji の SVG → 絵文字の文字、の順で使う */
 export function WordImage({ sense, size = "md" }: { sense: WordSense; size?: "md" | "lg" }) {
-  const src = illustrations.has(sense.id)
-    ? `/illustrations/${sense.id}.svg`
+  const pictureId = sense.pictureId ?? sense.id;
+  const src = illustrations.has(pictureId)
+    ? `/illustrations/${pictureId}.svg`
     : emojiFiles[sense.emoji]
       ? `/emoji/${emojiFiles[sense.emoji]}.svg`
       : null;

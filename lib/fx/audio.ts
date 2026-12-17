@@ -1,4 +1,5 @@
 import { skinOf, type SoundLook } from "@/lib/skins";
+import { langInfo, type Lang } from "@/lib/types";
 
 /**
  * 効果音と BGM を Web Audio API で合成する(素材ファイル不要)。
@@ -207,28 +208,44 @@ function loadVoice(word: string): Promise<AudioBuffer | null> {
   return buffer;
 }
 
-/** 次に出す単語の発音を先に読み込んでおく */
-export function preloadVoice(word: string): void {
-  void loadVoice(word);
+/** 次に出す単語の発音を先に読み込んでおく(音声ファイルがあるのは英語だけ) */
+export function preloadVoice(word: string, lang: Lang = "en"): void {
+  if (lang === "en") void loadVoice(word);
 }
 
-function speakWithBrowser(word: string): void {
+function speakWithBrowser(word: string, lang: Lang): void {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
   window.speechSynthesis.cancel();
   const utterance = new SpeechSynthesisUtterance(word);
-  utterance.lang = "en-US";
+  utterance.lang = langInfo(lang).speech;
   utterance.rate = 0.9;
   window.speechSynthesis.speak(utterance);
 }
 
 let currentVoice: AudioBufferSourceNode | null = null;
 
-/** 発音を再生する。音声ファイルが無い・読み込めないときはブラウザの読み上げを使う */
-export function speak(word: string): void {
+/**
+ * この言語を読み上げられるか。英語は音声ファイルがあるので常に読める。
+ * ほかの言語は端末の読み上げの声が必要。声の一覧がまだ読めないときは、読めるものとして扱う
+ */
+export function canSpeak(lang: Lang = "en"): boolean {
+  if (lang === "en") return true;
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
+  const voices = window.speechSynthesis.getVoices();
+  if (voices.length === 0) return true;
+  return voices.some((v) => v.lang.toLowerCase().startsWith(lang));
+}
+
+/** 発音を再生する。英語以外と、音声ファイルが無い・読み込めないときはブラウザの読み上げを使う */
+export function speak(word: string, lang: Lang = "en"): void {
+  if (lang !== "en") {
+    speakWithBrowser(word, lang);
+    return;
+  }
   void loadVoice(word).then((buffer) => {
     const a = audio();
     if (!buffer || !a) {
-      speakWithBrowser(word);
+      speakWithBrowser(word, lang);
       return;
     }
     currentVoice?.stop();
