@@ -65,6 +65,10 @@ function SettingsView() {
           <Toggle label="タップで答える" setting="tapToAnswer" settings={settings} testId="toggle-tap" />
           <p className="-mt-2 pb-2 text-xs text-slate-500">オフにすると、カードをスワイプして重ねたときだけ答えます。</p>
         </div>
+        <div className="py-1">
+          <Toggle label="迷うとヒントを出す" setting="hints" settings={settings} testId="toggle-hints" />
+          <p className="-mt-2 pb-2 text-xs text-slate-500">答えずに3秒たつと、ハズレが消えたり次の文字が光ったりします(点は減ります)。</p>
+        </div>
       </Panel>
 
       <Panel className="flex flex-col gap-2">

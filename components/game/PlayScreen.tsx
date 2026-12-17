@@ -42,6 +42,7 @@ export function PlayScreen() {
   const level = useEffectLevel();
   const showJapanese = useSettings((s) => s.showJapanese);
   const tapToAnswer = useSettings((s) => s.tapToAnswer);
+  const hints = useSettings((s) => s.hints);
   const recordAnswer = useProgress((s) => s.recordAnswer);
   const finishSession = useProgress((s) => s.finishSession);
 
@@ -333,6 +334,7 @@ export function PlayScreen() {
         {question && phase !== "countdown" && (
           <Board
             tapToAnswer={tapToAnswer}
+            hints={hints}
             key={question.step}
             question={question}
             showJapanese={showJapanese}

@@ -50,8 +50,8 @@ export const PRACTICE_STEPS: PracticeStep[] = [
     senseId: "desk-1",
     mode: "wordToPicture",
     choices: 2,
-    text: "下の絵をタップしても答えられるよ。「desk」はどっち?",
-    textNoTap: "上の単語を、合う絵に重ねよう。「desk」はどっち?",
+    text: "下の絵をタップしても答えられるよ。押したまま指をずらすとキャンセルできるよ。「desk」はどっち?",
+    textNoTap: "上の単語を、合う絵に重ねよう。絵の外で離すとキャンセルできるよ。「desk」はどっち?",
   },
   {
     kind: "question",
@@ -59,7 +59,7 @@ export const PRACTICE_STEPS: PracticeStep[] = [
     senseId: "email-1",
     mode: "wordToPicture",
     choices: 4,
-    text: "慣れてくると4択になるよ。迷ったら少し待つと💡ヒントでハズレが消えていくよ(点は減るよ)。",
+    text: "慣れてくると4択になるよ。迷ったら少し待つと💡ヒントでハズレが消えていくよ(点は減るよ。設定でオフにもできるよ)。",
   },
   {
     kind: "question",
@@ -83,7 +83,7 @@ export const PRACTICE_STEPS: PracticeStep[] = [
     senseId: "goal-1",
     mode: "spelling",
     choices: 1,
-    text: "つづり並べ替え。文字を順番にタップして、英単語を作ろう。",
+    text: "つづり並べ替え。文字を順番にタップして、英単語を作ろう。間違えたら ⌫ で戻せるよ。",
   },
   {
     kind: "talk",
