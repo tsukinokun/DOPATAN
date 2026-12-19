@@ -4,7 +4,8 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { Ticker } from "@/components/fx/Ticker";
 import { Panel } from "@/components/ui";
-import type { LedgerEvent } from "@/lib/economy/ledger";
+import type { LedgerEvent, TicketKind } from "@/lib/economy/ledger";
+import { TICKET_LABEL } from "@/lib/economy/tickets";
 import { sfx } from "@/lib/fx/audio";
 import { useEffectLevel } from "@/lib/fx/effects";
 import { useSettings } from "@/stores/settings";
@@ -16,7 +17,18 @@ function iconFor(e: LedgerEvent): string {
   if (e.id.startsWith("ach:")) return "🏆";
   if (e.id.startsWith("mission:")) return "🎯";
   if (e.id.startsWith("master:")) return "🎓";
+  if (e.id.startsWith("streak:")) return "🔥";
+  if (e.id.startsWith("freeze:")) return "🛡️";
   return "🎁";
+}
+
+/** チケットとお休み券(コイン・ジェムのあとに並べる) */
+export function extrasText(e: LedgerEvent): string {
+  const parts = Object.entries(e.tickets ?? {})
+    .filter(([, n]) => n > 0)
+    .map(([k, n]) => ` 🎫${TICKET_LABEL[k as TicketKind]}×${n}`);
+  if (e.freezes && e.freezes > 0) parts.push(` 🛡️お休み券×${e.freezes}`);
+  return parts.join("");
 }
 
 const sum = (events: LedgerEvent[], key: "coins" | "gems" | "xp") => events.reduce((n, e) => n + (e[key] ?? 0), 0);
@@ -95,7 +107,7 @@ export function RewardList({ events }: { events: LedgerEvent[] }) {
               initial={{ x: -30, opacity: 0, scale: 0.8 }}
               animate={{ x: 0, opacity: 1, scale: 1 }}
               transition={{ delay, type: "spring", stiffness: 500, damping: 20 }}
-              className="flex items-center justify-between gap-2 rounded-xl bg-yellow-50 px-3 py-1 text-sm font-black"
+              className="flex flex-wrap items-center justify-between gap-x-2 rounded-xl bg-yellow-50 px-3 py-1 text-sm font-black"
             >
               <span className="flex min-w-0 flex-col">
                 <span className="truncate">
@@ -110,10 +122,11 @@ export function RewardList({ events }: { events: LedgerEvent[] }) {
                   </PopAmount>
                 )}
               </span>
-              <span className="shrink-0">
+              <span className="ml-auto text-right">
                 <PopAmount delay={delay + 0.1}>
                   {e.coins ? `🪙+${e.coins}` : ""}
                   {e.gems ? `💎+${e.gems}` : ""}
+                  {extrasText(e)}
                 </PopAmount>
               </span>
             </motion.li>

@@ -20,6 +20,8 @@ export type LedgerEvent = {
   stats?: PlayStats;
   /** スキルチケットの増減 */
   tickets?: Tickets;
+  /** お休み券の増減(継続報酬でもらい、休んだ日に使う) */
+  freezes?: number;
   /** プレイ報酬のうち、スキン効果で増えた分(表示用) */
   bonusCoins?: number;
   bonusXp?: number;

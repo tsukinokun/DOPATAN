@@ -16,6 +16,7 @@ import type { FillPoint } from "@/lib/fx/fill";
 import { Hydrated, Panel, PopButton } from "@/components/ui";
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
+import { StreakPopup } from "@/components/economy/StreakPopup";
 import { useProgress, type SessionResult } from "@/stores/progress";
 import { FirstTip } from "@/components/tutorial/FirstTip";
 
@@ -43,6 +44,7 @@ function Result() {
 
 function ResultView({ result }: { result: SessionResult }) {
   const rewards = useWallet((s) => s.lastRewards);
+  const streakOpen = useWallet((s) => s.pendingStreak !== null);
   const total = result.correct + result.wrong;
   const accuracy = total === 0 ? 0 : Math.round((result.correct / total) * 100);
 
@@ -59,7 +61,9 @@ function ResultView({ result }: { result: SessionResult }) {
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-4 px-4 py-6">
-      <FirstTip id="result" delay={3500} />
+      {/* 継続ボーナスのポップアップを閉じてから、初回のヒントを出す */}
+      {!streakOpen && <FirstTip id="result" delay={3500} />}
+      <StreakPopup />
       <motion.h1
         initial={{ scale: 2, rotate: -10, opacity: 0 }}
         animate={{ scale: 1, rotate: -3, opacity: 1 }}

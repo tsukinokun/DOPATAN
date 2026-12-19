@@ -4,25 +4,39 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { Ticker } from "@/components/fx/Ticker";
 import { balance } from "@/lib/economy/ledger";
-import { currentStreak, dateKey } from "@/lib/economy/rewards";
+import { dateKey } from "@/lib/economy/rewards";
+import { playStreak } from "@/lib/economy/streak";
+import { StreakCalendar } from "./StreakPopup";
 import { useWallet } from "@/stores/wallet";
 
-/** コイン・ジェム・連続ログイン日数 */
+/** コイン・ジェムと、遊んだ日の連続(タップで継続ボーナスのカードを開く) */
 export function CurrencyBar({ now }: { now: number }) {
   const ledger = useWallet((s) => s.ledger);
-  const loginDates = useWallet((s) => s.loginDates);
   const { coins, gems } = balance(ledger);
-  const streak = currentStreak(loginDates, dateKey(now));
+  const { days, playedToday } = playStreak(ledger, dateKey(now));
+  const [open, setOpen] = useState(false);
 
   return (
     <div className="flex items-center gap-2">
       <Amount icon="🪙" value={coins} testId="coins" />
       <Amount icon="💎" value={gems} testId="gems" />
-      {streak > 0 && (
-        <span className="pop-border ml-auto rounded-full bg-orange-400 px-3 py-1 text-sm font-black text-white">
-          🔥 {streak}日連続
-        </span>
-      )}
+      <motion.button
+        type="button"
+        onClick={() => setOpen(true)}
+        data-testid="streak-chip"
+        aria-label={`${days}日継続。継続ボーナスを見る`}
+        animate={playedToday ? undefined : { rotate: [0, -4, 4, -4, 0] }}
+        transition={playedToday ? undefined : { duration: 0.6, repeat: Infinity, repeatDelay: 2.5 }}
+        className="pop-border relative ml-auto whitespace-nowrap rounded-full bg-orange-400 px-3 py-1 text-sm font-black text-white"
+      >
+        🔥 {days}日継続
+        {!playedToday && (
+          <span className="absolute -right-2 -top-3 rounded-full border-2 border-slate-900 bg-yellow-300 px-1.5 text-[10px] text-slate-900">
+            今日まだ!
+          </span>
+        )}
+      </motion.button>
+      <StreakCalendar open={open} onClose={() => setOpen(false)} now={now} />
     </div>
   );
 }

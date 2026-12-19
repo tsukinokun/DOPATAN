@@ -22,6 +22,7 @@ import {
   XP_CAP,
 } from "@/lib/economy/rewards";
 import { applyPercent, equippedPerks } from "@/lib/economy/perks";
+import { streakRewardEvents, type StreakInfo } from "@/lib/economy/streak";
 import { EMPTY_WALLET, type WalletData } from "@/lib/economy/walletData";
 import { presentEvent, type Present } from "@/lib/presents/presents";
 import { DEFAULT_SKINS, getSkin, MAX_SKIN_LEVEL, skinLevel, type SkinCategory } from "@/lib/skins";
@@ -38,6 +39,9 @@ type WalletStore = WalletData & {
   /** その日初めて開いたときにログインボーナスを受け取り、pendingBonus に入れる */
   checkIn: (now: number) => void;
   dismissBonus: () => void;
+  /** その日最初のプレイで受け取った継続報酬。結果画面のポップアップで見せる(同期しない) */
+  pendingStreak: (StreakInfo & { events: LedgerEvent[] }) | null;
+  dismissStreak: () => void;
   recordSession: (summary: SessionSummary, now: number) => LedgerEvent[];
   /** 通貨が足りなければ null */
   pull: (kind: GachaKind, count: 1 | 10, rng: () => number, now?: number) => GachaResult[] | null;
@@ -123,6 +127,7 @@ export const useWallet = create<WalletStore>()(
       ...EMPTY_WALLET,
       lastRewards: [],
       pendingBonus: null,
+      pendingStreak: null,
 
       checkIn: (now) => {
         const state = get();
@@ -142,6 +147,7 @@ export const useWallet = create<WalletStore>()(
       },
 
       dismissBonus: () => set({ pendingBonus: null }),
+      dismissStreak: () => set({ pendingStreak: null }),
 
       recordSession: (summary, now) => {
         const state = get();
@@ -173,9 +179,18 @@ export const useWallet = create<WalletStore>()(
           ...state.daily,
           [today]: addSessionToDaily(state.daily[today] ?? EMPTY_DAILY, summary),
         });
-        const next = { ...state, daily, ledger: withEvents(state.ledger, [sessionEvent]) };
-        const events = [sessionEvent, ...collectPending(next, now)];
-        set({ daily, ledger: withEvents(state.ledger, events), lastRewards: events });
+        const played = withEvents(state.ledger, [sessionEvent]);
+        // その日最初のプレイなら、お休み券を使って継続報酬を受け取る
+        const streak = streakRewardEvents(played, today, now);
+        const streakEvents = streak?.events ?? [];
+        const next = { ...state, daily, ledger: withEvents(played, streakEvents) };
+        const events = [sessionEvent, ...streakEvents, ...collectPending(next, now)];
+        set({
+          daily,
+          ledger: withEvents(state.ledger, events),
+          lastRewards: events,
+          ...(streak && { pendingStreak: { ...streak.info, events: streakEvents } }),
+        });
         return events;
       },
 

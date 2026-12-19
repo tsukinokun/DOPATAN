@@ -41,7 +41,7 @@ export function dateKey(time: number): string {
   return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 }
 
-function shiftDate(key: string, days: number): string {
+export function shiftDate(key: string, days: number): string {
   const [y, m, d] = key.split("-").map(Number);
   return dateKey(new Date(y, m - 1, d + days).getTime());
 }

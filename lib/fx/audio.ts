@@ -123,6 +123,13 @@ export const sfx = {
     play({ freq: a, duration: 0.05, type: "square", volume: 0.07 });
     play({ freq: b, duration: 0.08, type: "square", volume: 0.07, delay: 0.05 });
   },
+  /** ハンコを押す音(低い「ドン」と高い「キラッ」) */
+  stamp() {
+    play({ freq: 140, duration: 0.12, type: "square", volume: 0.2, slideTo: 60 });
+    [0, 7, 12].forEach((st, i) =>
+      play({ freq: semitone(1047, st), duration: 0.1, type: "triangle", volume: 0.12, delay: 0.1 + i * 0.05 }),
+    );
+  },
   coin() {
     play({ freq: 988, duration: 0.08, type: "square", volume: 0.12 });
     play({ freq: 1319, duration: 0.25, type: "square", volume: 0.12, delay: 0.08 });
