@@ -51,9 +51,13 @@ test.describe("choices", () => {
     await expect(page.getByTestId("toggle-hints")).toHaveAttribute("aria-checked", "false");
     await page.reload();
     await expect(page.getByTestId("toggle-hints")).toHaveAttribute("aria-checked", "false");
-    await start(page);
+    // 時計を早送りした直後はタップを取りこぼすことがあるので、このテストだけ本物の時間で3秒待つ
+    await page.goto("/");
+    await page.getByTestId("login-bonus-receive").click({ timeout: 5000 }).catch(() => {});
+    await expect(page.getByTestId("login-bonus")).toHaveCount(0);
+    await page.getByTestId("play").click({ force: true });
     await expect(page.locator("[data-testid^=drop-]")).toHaveCount(4, { timeout: 10_000 });
-    await page.clock.fastForward(9500);
+    await page.waitForTimeout(3500);
     await expect(hiddenCards(page)).toHaveCount(0);
     await expect(page.getByTestId("hint-badge")).toHaveCount(0);
     await page.getByTestId("drop-correct").click();

@@ -1,0 +1,151 @@
+# 英語ID|トルコ語|ロシア語|トルコ語例文|ロシア語例文 (和訳は元の英語の例文の和訳)
+conference-1|konferans|конфере́нция|Yıllık konferansta konuşacak.|Она выступит на ежегодной конференции.
+agenda-1|gündem|пове́стка|Toplantıdan önce gündemi kontrol edin.|Проверьте повестку перед совещанием.
+deadline-1|son tarih|сро́к|Raporun son tarihi cuma.|Срок сдачи отчёта — пятница.
+schedule-1|program|расписа́ние|Bu hafta programım dolu.|На этой неделе моё расписание заполнено.
+postpone-1|ertelemek|откла́дывать|Etkinlik gelecek aya ertelendi.|Мероприятие отложили до следующего месяца.
+delay-1|gecikme|заде́ржка|Gecikme için özür dileriz.|Приносим извинения за задержку.
+cancel-1|iptal etmek|отменя́ть|Rezervasyonumu iptal etmem gerekiyor.|Мне нужно отменить бронь.
+reserve-1|ayırtmak|резерви́ровать|Dört kişilik bir masa ayırttım.|Я зарезервировал столик на четверых.
+book-1|rezervasyon yapmak|брони́ровать|Londra'ya bir uçuş için rezervasyon yaptı.|Она забронировала рейс в Лондон.
+issue-1|mesele|вопро́с|Toplantıda birkaç meseleyi konuştuk.|На совещании мы обсудили несколько вопросов.
+purchase-1|satın almak|приобрета́ть|Biletleri internetten satın alabilirsiniz.|Билеты можно приобрести онлайн.
+client-1|müvekkil|зака́зчик|Yeni bir müşteriyle toplantımız var.|У нас встреча с новым заказчиком.
+staff-1|personel|персона́л|Tüm personel eğitime katılmalı.|Весь персонал должен пройти обучение.
+hire-1|işe almak|нанима́ть|Üç mühendis işe almayı planlıyoruz.|Мы планируем нанять трёх инженеров.
+applicant-1|başvuran|соиска́тель|Başvuranlar özgeçmiş göndermeli.|Соискатели должны прислать резюме.
+resume-1|özgeçmiş|резюме́|Özgeçmişinizi e-postaya ekleyin.|Приложите резюме к письму.
+promote-1|terfi ettirmek|повыша́ть|Müdürlüğe terfi ettirildi.|Его повысили до менеджера.
+retire-1|emekli olmak|уходи́ть на пе́нсию|Gelecek yıl emekli olacak.|В следующем году она уходит на пенсию.
+supervisor-1|amir|руководи́тель|Onay için amirinize sorun.|Обратитесь за одобрением к руководителю.
+submit-1|teslim etmek|подава́ть|Formu pazartesiye kadar teslim edin.|Подайте форму до понедельника.
+attach-1|eklemek|прикрепля́ть|Dosyayı ekledim.|Я прикрепил файл.
+copier-1|fotokopi makinesi|копи́р|Fotokopi makinesinde kâğıt bitti.|В копире закончилась бумага.
+supply-1|malzeme|канцтова́ры|Ofis malzemesi sipariş etmeliyiz.|Нам нужно заказать канцтовары.
+expense-1|masraf|расхо́д|Yol masraflarını şirket ödeyecek.|Командировочные расходы оплатит компания.
+account-1|hesap|счёт|Bir banka hesabı açtım.|Я открыл банковский счёт.
+invest-1|yatırım yapmak|инвести́ровать|Yeni ekipmana yatırım yaptılar.|Они инвестировали в новое оборудование.
+advertise-1|reklam yapmak|реклами́ровать|Sosyal medyada reklam yapıyoruz.|Мы рекламируемся в социальных сетях.
+launch-1|piyasaya sürmek|выпуска́ть|Şirket yeni bir telefon piyasaya sürecek.|Компания выпустит новый телефон.
+board-1|binmek|сади́ться|Yolcular artık uçağa binebilir.|Пассажиры могут садиться в самолёт.
+destination-1|varış noktası|пункт назначе́ния|Varış noktamıza ulaştık.|Мы прибыли в пункт назначения.
+fare-1|bilet ücreti|прое́зд|Otobüs bilet ücreti iki dolar.|Проезд в автобусе стоит два доллара.
+commute-1|işe gidip gelmek|е́здить на рабо́ту|İşe trenle gidip geliyorum.|Я езжу на работу на поезде.
+shipment-1|sevkiyat|па́ртия|Sevkiyat pazartesi gelecek.|Партия прибудет в понедельник.
+manufacture-1|üretmek|производи́ть|Şirket araba parçaları üretiyor.|Компания производит автозапчасти.
+facility-1|tesis|объе́кт|Yeni tesis mayısta açılıyor.|Новый объект открывается в мае.
+available-1|müsait|свобо́дный|Bay Lee bu öğleden sonra müsait mi?|Господин Ли свободен сегодня днём?
+approximately-1|yaklaşık|приблизи́тельно|Yolculuk yaklaşık iki saat sürüyor.|Поездка занимает приблизительно два часа.
+immediately-1|hemen|неме́дленно|Lütfen hemen cevap verin.|Пожалуйста, ответьте немедленно.
+approve-1|onaylamak|одобря́ть|Müdür bütçeyi onayladı.|Менеджер одобрил бюджет.
+division-1|birim|подразделе́ние|Pazarlama biriminin yeni bir başkanı var.|У отдела маркетинга новый руководитель.
+headquarters-1|genel merkez|головно́й о́фис|Genel merkezimiz Tokyo'da.|Наш головной офис в Токио.
+folder-1|klasör|скоросшива́тель|Fişleri mavi klasöre koyun.|Положите чеки в синий скоросшиватель.
+memo-1|not|служе́бная запи́ска|Not yeni kuralları açıklıyor.|Служебная записка объясняет новые правила.
+announcement-1|açıklama|заявле́ние|Genel müdür önemli bir açıklama yaptı.|Гендиректор сделал важное заявление.
+email-1|e-posta|электро́нное письмо́|Size sonra bir e-posta göndereceğim.|Я позже отправлю вам электронное письмо.
+update-1|güncellemek|обновля́ть|Satış rakamlarını güncelleyin lütfen.|Пожалуйста, обновите данные о продажах.
+review-1|gözden geçirmek|пересма́тривать|Bütçeyi yeniden gözden geçirmeliyiz.|Нам нужно снова пересмотреть бюджет.
+check-1|kontrol etmek|проверя́ть|Yazdırmadan önce rakamları kontrol edin.|Проверьте цифры перед печатью.
+confirm-1|onaylamak|подтвержда́ть|Rezervasyonunuzu e-postayla onaylayın.|Подтвердите бронь по электронной почте.
+inform-1|bilgilendirmek|информи́ровать|Değişikliklerden sizi bilgilendireceğiz.|Мы проинформируем вас об изменениях.
+notify-1|haber vermek|уведомля́ть|Geç kalırsanız bize haber verin.|Уведомите нас, если опаздываете.
+remind-1|hatırlatmak|напомина́ть|Bana toplantıyı hatırlatır mısın?|Напомни мне о совещании.
+discuss-1|görüşmek|обсужда́ть|Bunu bir sonraki toplantıda görüşelim.|Давайте обсудим это на следующем совещании.
+decide-1|karar vermek|реша́ть|İki kişi daha işe almaya karar verdik.|Мы решили нанять ещё двух человек.
+attend-1|katılmak|посеща́ть|Seminere yirmi kişi katıldı.|Семинар посетили двадцать человек.
+participate-1|yer almak|уча́ствовать|Tüm çalışanlar eğitimde yer almalı.|Все сотрудники должны участвовать в обучении.
+workshop-1|çalıştay|практи́кум|Yeni müdürler için bir çalıştay düzenledik.|Мы провели практикум для новых менеджеров.
+minutes-1|tutanak|протоко́л|Bugün tutanağı kim tutacak?|Кто сегодня ведёт протокол?
+chair-1|başkanlık etmek|председа́тельствовать|Toplantıya Bayan Lopez başkanlık edecek.|На совещании будет председательствовать госпожа Лопес.
+suggest-1|önermek|предлага́ть|Yeni bir tasarım önerdi.|Он предложил новый дизайн.
+propose-1|teklif etmek|выдвига́ть|Son tarihi değiştirmeyi teklif etti.|Она выдвинула идею перенести срок.
+agree-1|katılmak|соглаша́ться|Teklifinize katılıyoruz.|Мы согласны с вашим предложением.
+job-1|iş|рабо́та|Bir bankada iş buldu.|Он нашёл работу в банке.
+position-1|pozisyon|до́лжность|Editör pozisyonuna başvurdu.|Она подала заявку на должность редактора.
+qualified-1|nitelikli|квалифици́рованный|Nitelikli bir muhasebeci arıyoruz.|Мы ищем квалифицированного бухгалтера.
+apply-1|başvurmak|подава́ть зая́вку|İşe internetten başvurabilirsiniz.|Подать заявку на работу можно онлайн.
+employ-1|istihdam etmek|нанима́ть на рабо́ту|Fabrika üç yüz işçi istihdam ediyor.|На заводе работают триста человек.
+intern-1|stajyer|стажёр|Stajyer ankete yardım etti.|Стажёр помог с опросом.
+overtime-1|fazla mesai|сверхуро́чные|Raporu bitirmek için fazla mesai yaptı.|Она работала сверхурочно, чтобы закончить отчёт.
+leave-1|izin|о́тпуск по боле́зни|Bu hafta hastalık izninde.|На этой неделе она на больничном.
+leave-2|ayrılmak|отправля́ться|Tren dokuzda ayrılıyor.|Поезд отправляется в девять.
+wage-1|ücret|за́работная пла́та|Asgari ücret gelecek yıl artacak.|Минимальная заработная плата вырастет в следующем году.
+pay-1|maaş|опла́та труда́|Bu iş iyi maaş veriyor.|На этой работе хорошая оплата труда.
+benefit-1|yan hak|льго́та|Şirket iyi yan haklar sunuyor.|Компания предлагает хорошие льготы.
+quit-1|bırakmak|увольня́ться|Geçen ay işini bıraktı.|Он уволился в прошлом месяце.
+resign-1|istifa etmek|уходи́ть в отста́вку|Müdür kişisel nedenlerle istifa etti.|Менеджер ушёл в отставку по личным причинам.
+transfer-1|tayin etmek|переводи́ть|Osaka ofisine tayin edildi.|Её перевели в офис в Осаке.
+evaluate-1|değerlendirmek|оце́нивать|Müdürler personeli her yıl değerlendirir.|Менеджеры оценивают сотрудников каждый год.
+performance-1|performans|показа́тели|Bu yılki performansı mükemmeldi.|Её показатели в этом году были отличными.
+prize-1|ödül|приз|Kazanan bir ödül alacak.|Победитель получит приз.
+achieve-1|ulaşmak|достига́ть|Satış hedefimize ulaştık.|Мы достигли цели по продажам.
+responsible-1|sorumlu|отве́тственный|Bu projeden kim sorumlu?|Кто отвечает за этот проект?
+necessary-1|gerekli|необходи́мый|Gerekli belgeleri getirin lütfen.|Принесите, пожалуйста, необходимые документы.
+correct-1|doğru|пра́вильный|Bu adres doğru mu?|Этот адрес правильный?
+error-1|hata|сбой|Sistem bir hata mesajı gösterdi.|Система показала сообщение о сбое.
+solve-1|çözmek|реша́ть|Mühendis sorunu çözdü.|Инженер решил проблему.
+handle-1|ilgilenmek|занима́ться|Müşteri şikayetleriyle o ilgileniyor.|Она занимается жалобами клиентов.
+organize-1|düzenlemek|организо́вывать|Şirket pikniğini o düzenledi.|Она организовала корпоративный пикник.
+arrange-1|ayarlamak|устра́ивать|Sizin için bir taksi ayarlayacağım.|Я устрою для вас такси.
+cost-1|maliyet|сто́имость|Tamirin maliyeti yüksek.|Стоимость ремонта высокая.
+shop-1|dükkân|ла́вка|İstasyonun yanında bir kahve dükkânı var.|Рядом со станцией есть кофейная лавка.
+credit-card-1|kredi kartı|креди́тная ка́рта|Tüm büyük kredi kartlarını kabul ediyoruz.|Мы принимаем все основные кредитные карты.
+change-1|para üstü|сда́ча|Buyurun, para üstünüz.|Вот ваша сдача.
+change-2|değiştirmek|меня́ть|Toplantı saatini değiştirdik.|Мы поменяли время совещания.
+goods-1|mal|това́р|Mallar yarın teslim edilecek.|Товар доставят завтра.
+out-of-stock-1|stokta yok|нет в нали́чии|İstediğiniz yazıcı stokta yok.|Нужного вам принтера нет в наличии.
+offer-1|sunmak|предоставля́ть|Ücretsiz teslimat sunuyoruz.|Мы предоставляем бесплатную доставку.
+provide-1|sağlamak|обеспе́чивать|Otel ücretsiz kahvaltı sağlıyor.|Отель обеспечивает бесплатный завтрак.
+bill-1|hesap|счёт|Hesabı alabilir miyim?|Можно счёт, пожалуйста?
+charge-1|ücret|пла́та|Bu hizmet için ücret alınmıyor.|За эту услугу плата не взимается.
+charge-2|ücret almak|взима́ть пла́ту|Otel benden fazladan bir gece ücret aldı.|Отель взял с меня плату за лишнюю ночь.
+save-1|tasarruf etmek|эконо́мить|Birlikte çalışarak zaman tasarrufu yapabiliriz.|Работая вместе, мы можем сэкономить время.
+spend-1|harcamak|тра́тить|Reklama çok harcadık.|Мы много потратили на рекламу.
+earn-1|kazanmak|зараба́тывать|İyi bir maaş kazanıyor.|Она хорошо зарабатывает.
+sales-1|satışlar|объём прода́ж|Satışlar yüzde on arttı.|Объём продаж вырос на десять процентов.
+increase-1|artmak|увели́чиваться|Ziyaretçi sayısı arttı.|Число посетителей увеличилось.
+rise-1|yükselmek|расти́|Fiyatlar mayısta yine yükselebilir.|Цены могут снова вырасти в мае.
+decrease-1|azalmak|уменьша́ться|Değişiklikten sonra maliyetler azaldı.|После изменений расходы уменьшились.
+fall-1|düşmek|па́дать|Hisse fiyatı yine düşebilir.|Цена акций может снова упасть.
+report-2|bildirmek|сообща́ть|Sorunları bilgi işleme bildirin.|Сообщайте о любых проблемах в ИТ-отдел.
+percent-1|yüzde|проце́нт|Satışlar yüzde beş büyüdü.|Продажи выросли на пять процентов.
+customer-service-1|müşteri hizmetleri|слу́жба подде́ржки|Yardım için müşteri hizmetlerine başvurun.|За помощью обратитесь в службу поддержки.
+satisfied-1|memnun|дово́льный|Müşterilerin çoğu hizmetimizden memnun.|Большинство клиентов довольны нашим сервисом.
+return-1|iade etmek|возвраща́ть|Ürünü otuz gün içinde iade edebilirsiniz.|Товар можно вернуть в течение тридцати дней.
+exchange-1|değiştirmek|обме́нивать|Bu gömleği daha küçüğüyle değiştirebilir miyim?|Можно обменять эту рубашку на размер меньше?
+repair-1|tamir etmek|ремонти́ровать|Teknisyen fotokopi makinesini tamir etti.|Техник отремонтировал копир.
+ad-1|ilan|объявле́ние|İlan gelecek hafta televizyonda yayınlanacak.|Объявление покажут по телевизору на следующей неделе.
+campaign-1|kampanya|кампа́ния|Yeni kampanya nisanda başlıyor.|Новая кампания начинается в апреле.
+website-1|web sitesi|сайт|Web sitemizden sipariş verebilirsiniz.|Заказать можно на нашем сайте.
+online-1|çevrimiçi|онла́йн|Artık daha çok insan çevrimiçi alışveriş yapıyor.|Сейчас всё больше людей делают покупки онлайн.
+order-3|sipariş etmek|зака́зывать|Üç kutu kâğıt sipariş ettim.|Я заказал три коробки бумаги.
+deliver-1|teslim etmek|доставля́ть|Şehirdeki her adrese teslim ediyoruz.|Мы доставляем по любому адресу в городе.
+parcel-1|koli|бандеро́ль|Bu koli için imza atın lütfen.|Распишитесь, пожалуйста, за эту бандероль.
+mail-1|postalamak|отправля́ть по по́чте|Belgeleri dün postaladım.|Я отправил документы по почте вчера.
+receive-1|almak|получа́ть|Mesajımı aldınız mı?|Вы получили моё сообщение?
+fill-out-1|doldurmak|заполня́ть|Başvuru formunu doldurun lütfen.|Пожалуйста, заполните анкету.
+online-store-1|çevrimiçi mağaza|интерне́т-магази́н|Çevrimiçi mağazamız günün yirmi dört saati açık.|Наш интернет-магазин работает круглосуточно.
+opening-1|açılış|откры́тие|Büyük açılış cumartesi günü.|Торжественное открытие в субботу.
+hours-1|çalışma saatleri|часы́ рабо́ты|Çalışma saatlerimiz sabah dokuz ile akşam altı arası.|Наши часы работы — с девяти до шести.
+travel-1|seyahat etmek|путеше́ствовать|Her yıl Avrupa'ya seyahat ediyor.|Она каждый год путешествует по Европе.
+gate-1|kapı|вы́ход на поса́дку|Lütfen on ikinci kapıya gidin.|Пройдите к выходу на посадку номер двенадцать.
+depart-1|hareket etmek|отходи́ть|Otobüs her on beş dakikada bir hareket ediyor.|Автобус отходит каждые пятнадцать минут.
+traffic-1|trafik|движе́ние|Otoyolda yoğun trafik vardı.|На шоссе было плотное движение.
+park-1|park etmek|паркова́ться|Binanın önüne park edebilirsiniz.|Можно припарковаться перед зданием.
+parking-lot-1|otopark|парко́вка|Otopark mağazanın arkasında.|Парковка за магазином.
+stay-1|kalmak|остана́вливаться|Paris'te üç gün kalacağız.|Мы остановимся в Париже на три дня.
+check-in-1|giriş yapmak|регистри́роваться|Saat üçten sonra giriş yapabilirsiniz.|Зарегистрироваться можно после трёх часов.
+check-out-1|çıkış yapmak|выезжа́ть|Lütfen öğlene kadar çıkış yapın.|Пожалуйста, выезжайте до полудня.
+meal-1|öğün|блю́до|Yemekler fiyata dahil.|Питание включено в стоимость.
+lunch-1|öğle yemeği|обе́д|Yarın birlikte öğle yemeği yiyelim.|Давайте завтра пообедаем вместе.
+dinner-1|akşam yemeği|у́жин|Müşterilerimizle akşam yemeği yedik.|Мы поужинали с клиентами.
+dish-1|yemek|блю́до|Bu yemek burada çok popüler.|Это блюдо здесь очень популярно.
+conference-room-1|toplantı salonu|конфере́нц-зал|Toplantı salonu öğlene kadar dolu.|Конференц-зал занят до полудня.
+visa-1|vize|ви́за|Çalışma vizesine başvurdu.|Она подала документы на рабочую визу.
+abroad-1|yurt dışında|за грани́цу|İş için sık sık yurt dışına gidiyor.|Он часто ездит за границу по делам.
+local-1|yerel|ме́стный|Yerel bir rehber tuttuk.|Мы наняли местного гида.
+souvenir-1|hatıra|сувени́р|Meslektaşlarıma hatıra eşyaları aldım.|Я купил сувениры коллегам.
+schedule-2|planlamak|назнача́ть|Toplantı cuma gününe planlandı.|Совещание назначено на пятницу.
+timetable-1|tarife|расписа́ние движе́ния|Otobüs tarifesine internetten bakın.|Проверьте расписание автобусов онлайн.
+on-time-1|zamanında|во́время|Uçak zamanında indi.|Самолёт прилетел вовремя.

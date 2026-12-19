@@ -1,0 +1,150 @@
+motivated-1|istekli|целеустремлённый|İstekli insanlar arıyoruz.|Мы ищем целеустремлённых людей.
+dedicated-1|kendini adamış|пре́данный|Kendini işine adamış bir öğretmen.|Она преданный своему делу учитель.
+reliable-1|güvenilir|надёжный|Güvenilir bir çalışan.|Он надёжный работник.
+capable-1|yetenekli|спосо́бный|Çok yetenekli bir müdür.|Она очень способный менеджер.
+competent-1|yetkin|компете́нтный|Yetkin bir mühendise ihtiyacımız var.|Нам нужен компетентный инженер.
+skilled-1|kalifiye|квалифици́рованный|Fabrikanın kalifiye işçilere ihtiyacı var.|Заводу нужны квалифицированные рабочие.
+experienced-1|deneyimli|о́пытный|Deneyimli bir aşçı arıyoruz.|Мы ищем опытного повара.
+entry-level-1|başlangıç seviyesi|нача́льного у́ровня|Bu başlangıç seviyesi bir iş.|Это работа начального уровня.
+trainee-1|stajyer|стажёр|Stajyerler nisanda bize katılacak.|Стажёры присоединятся к нам в апреле.
+mentor-1|mentor|наста́вник|Her yeni çalışanın bir mentoru var.|У каждого нового сотрудника есть наставник.
+orientation-1|oryantasyon|вво́дный курс|Yeni personelin oryantasyonu dokuzda başlıyor.|Вводный курс для новых сотрудников начинается в девять.
+onboarding-1|işe alıştırma|адапта́ция|İşe alıştırma yaklaşık iki hafta sürüyor.|Адаптация занимает около двух недель.
+workload-1|iş yükü|нагру́зка|Bu ay iş yüküm ağır.|В этом месяце у меня большая нагрузка.
+sick-leave-1|hastalık izni|больни́чный|Bu hafta hastalık iznindeyim.|Он на больничном на этой неделе.
+paid-leave-1|ücretli izin|опла́чиваемый о́тпуск|Çalışanlar yirmi gün ücretli izin alıyor.|Сотрудникам положено двадцать дней оплачиваемого отпуска.
+absence-1|devamsızlık|отсу́тствие|Her devamsızlığı müdürünüze bildirin.|Сообщайте руководителю о любом отсутствии.
+absent-1|devamsız|отсу́тствующий|Toplantıda üç kişi yoktu.|Трое отсутствовали на совещании.
+attendance-1|katılım|посеща́емость|Seminere katılım yüksekti.|Посещаемость семинара была высокой.
+punctual-1|dakik|пунктуа́льный|Toplantıya dakik gelin lütfen.|Пожалуйста, будьте пунктуальны.
+retirement-1|emeklilik|вы́ход на пе́нсию|Emekliliği için bir parti verdik.|Мы устроили вечеринку по случаю его выхода на пенсию.
+resignation-1|istifa|увольне́ние по со́бственному жела́нию|İstifasını verdi.|Она подала заявление об увольнении по собственному желанию.
+successor-1|halef|прее́мник|Henüz halefini bulamadık.|Мы ещё не нашли ему преемника.
+replace-1|yerini almak|заменя́ть|Bayan Kim müdür olarak Bay Lee'nin yerini alacak.|Госпожа Ким заменит господина Ли на посту менеджера.
+replacement-1|yedek|заме́на|Size hemen yenisini göndereceğiz.|Мы сразу пришлём вам замену.
+logistics-1|lojistik|логи́стика|Lojistikte çalışıyor.|Он работает в логистике.
+freight-1|navlun|груз|Yük gemiyle gelecek.|Груз прибудет морем.
+cargo-1|kargo|гру́з на борту́|Kargo uçağa yüklendi.|Груз на борту самолёта уже погружен.
+courier-1|kurye|курье́р|Belgeler kuryeyle gönderildi.|Документы отправили с курьером.
+dispatch-1|sevk etmek|отправля́ть|Siparişiniz bugün sevk edilecek.|Ваш заказ отправят сегодня.
+tracking-number-1|takip numarası|трек-но́мер|Paketinizin takip numarası burada.|Вот трек-номер вашей посылки.
+track-1|takip etmek|отсле́живать|Siparişinizi çevrimiçi takip edebilirsiniz.|Заказ можно отслеживать онлайн.
+in-transit-1|yolda|в пути́|Paketiniz yolda.|Ваша посылка в пути.
+transport-1|taşımak|перевози́ть|Mallar kamyonla taşınıyor.|Товары перевозят на грузовиках.
+transportation-1|ulaşım|тра́нспорт|Burada toplu ulaşım çok rahat.|Общественный транспорт здесь очень удобный.
+distribution-1|dağıtım|распределе́ние|Yeni bir dağıtım merkezi açıyoruz.|Мы открываем новый распределительный центр.
+distribute-1|dağıtmak|раздава́ть|Broşürleri bu hafta sonu dağıtacağız.|Мы раздадим листовки в эти выходные.
+supply-chain-1|tedarik zinciri|цепо́чка поста́вок|Fırtına tedarik zincirimizi etkiledi.|Шторм повлиял на нашу цепочку поставок.
+shortage-1|eksiklik|нехва́тка|Parça eksikliği var.|Есть нехватка деталей.
+sufficient-1|yeterli|доста́точный|İndirim için yeterli stokumuz var.|У нас достаточно товара для распродажи.
+restock-1|yeniden stoklamak|пополня́ть|Rafları her gece yeniden dolduruyoruz.|Мы пополняем полки каждую ночь.
+backorder-1|bekleyen sipariş|предзака́з|Bu ürün bekleyen sipariş durumunda.|Этот товар доступен только под предзаказ.
+crate-1|kasa|я́щик|Şişeler kasalara paketlendi.|Бутылки упакованы в ящики.
+pallet-1|palet|поддо́н|Kutular paletlere istiflendi.|Коробки сложены на поддоны.
+forklift-1|forklift|автопогру́зчик|Forklifti sadece eğitimli personel kullanabilir.|Водить автопогрузчик может только обученный персонал.
+unload-1|boşaltmak|разгружа́ть|İşçiler kamyonu boşaltıyor.|Рабочие разгружают грузовик.
+fragile-1|kırılgan|хру́пкий|Bu kutuya dikkat edin, kırılgan.|Обращайтесь с коробкой осторожно, она хрупкая.
+damaged-1|hasarlı|повреждённый|Paket hasarlı geldi.|Посылка пришла повреждённой.
+damage-1|hasar|уще́рб|Fırtına çok hasara yol açtı.|Шторм нанёс большой ущерб.
+assembly-line-1|montaj hattı|сбо́рочная ли́ния|Arabalar montaj hattında ilerliyor.|Машины движутся по сборочной линии.
+component-1|bileşen|комплекту́ющая|Bileşenleri Almanya'dan alıyoruz.|Мы покупаем комплектующие в Германии.
+raw-material-1|hammadde|сырьё|Hammadde fiyatları arttı.|Цены на сырьё выросли.
+output-1|üretim|вы́пуск|Fabrika üretimini iki katına çıkardı.|Завод удвоил выпуск.
+capacity-1|kapasite|вмести́мость|Salonun kapasitesi beş yüz kişi.|Вместимость зала — пятьсот человек.
+operate-1|çalıştırmak|управля́ть|Bu makineyi sadece eğitimli personel çalıştırabilir.|Управлять этой машиной может только обученный персонал.
+operation-1|faaliyet|рабо́та|Yeni tesis mayısta faaliyete başlayacak.|Новый завод начнёт работу в мае.
+operator-1|operatör|опера́тор|Makine operatörü ayarları kontrol etti.|Оператор станка проверил настройки.
+automate-1|otomatikleştirmek|автоматизи́ровать|Paketleme sürecini otomatikleştirmeyi planlıyoruz.|Мы планируем автоматизировать упаковку.
+automatic-1|otomatik|автомати́ческий|Kapılar otomatik.|Двери автоматические.
+maintenance-1|bakım|техобслу́живание|Asansör bakım için kapalı.|Лифт закрыт на техобслуживание.
+maintain-1|korumak|подде́рживать|Yüksek kalite standartlarını koruyoruz.|Мы поддерживаем высокие стандарты качества.
+malfunction-1|arıza|сбой|Bir arıza üretim hattını durdurdu.|Сбой остановил производственную линию.
+breakdown-1|bozulma|поло́мка|Otoyolda arabamız bozuldu.|У нас была поломка на шоссе.
+out-of-order-1|arızalı|не рабо́тает|Fotokopi makinesi arızalı.|Копир не работает.
+upgrade-1|yükseltmek|модернизи́ровать|Tüm bilgisayarları yükselttik.|Мы модернизировали все компьютеры.
+standard-1|standart|станда́рт|Tüm ürünler güvenlik standartlarını karşılıyor.|Вся продукция соответствует стандартам безопасности.
+standard-2|standart|станда́ртный|Standart teslimat beş gün sürer.|Стандартная доставка занимает пять дней.
+quality-control-1|kalite kontrol|контро́ль ка́чества|Her ürün kalite kontrolden geçer.|Каждый товар проходит контроль качества.
+inspect-1|denetlemek|осма́тривать|Müfettiş makineleri her ay denetliyor.|Инспектор осматривает станки каждый месяц.
+inspector-1|müfettiş|инспе́ктор|Güvenlik müfettişi tesisi ziyaret etti.|Инспектор по технике безопасности посетил завод.
+flaw-1|kusur|изъя́н|Tasarımda bir kusur bulduk.|Мы нашли изъян в конструкции.
+fault-1|kabahat|вина́|Gecikme sizin kabahatiniz değildi.|Задержка была не по вашей вине.
+recall-1|geri çağırmak|отзыва́ть|Şirket on bin arabayı geri çağırdı.|Компания отозвала десять тысяч машин.
+durable-1|dayanıklı|про́чный|Bu botlar çok dayanıklı.|Эти ботинки очень прочные.
+precise-1|kesin|то́чный|Kesin ölçümlere ihtiyacımız var.|Нам нужны точные измерения.
+accurate-1|doğru|достове́рный|Verilerin doğru olduğundan emin olun.|Убедитесь, что данные достоверны.
+accuracy-1|doğruluk|то́чность|Raporun doğruluğunu kontrol edin.|Проверьте точность отчёта.
+consistent-1|tutarlı|стаби́льный|Tutarlı bir kalite sunuyoruz.|Мы предлагаем стабильное качество.
+hazardous-1|tehlikeli|опа́сный|Tehlikeli maddeler güvenle saklanmalı.|Опасные вещества нужно хранить надёжно.
+protective-1|koruyucu|защи́тный|Laboratuvarda koruyucu gözlük takın.|В лаборатории надевайте защитные очки.
+protect-1|korumak|защища́ть|Eldivenler ellerinizi korur.|Перчатки защищают руки.
+precaution-1|önlem|ме́ра предосторо́жности|Lütfen güvenlik önlemleri alın.|Пожалуйста, соблюдайте меры предосторожности.
+prevent-1|önlemek|предотвраща́ть|Düzenli kontroller kazaları önler.|Регулярные проверки предотвращают аварии.
+handle-2|kulp|ру́чка|Kapının kulpu kırık.|Ручка двери сломана.
+appliance-1|ev aleti|бытова́я те́хника|Mağaza mutfak aletleri satıyor.|Магазин продаёт кухонную бытовую технику.
+equipped-1|donanımlı|обору́дованный|Mutfak tam donanımlı.|Кухня полностью оборудована.
+laboratory-1|laboratuvar|лаборато́рия|Numuneler laboratuvara gönderildi.|Образцы отправили в лабораторию.
+research-1|araştırma|иссле́дование|Araştırmaya çok para harcıyoruz.|Мы много тратим на исследования.
+prototype-1|prototip|прототи́п|Mühendisler prototipi test etti.|Инженеры испытали прототип.
+innovative-1|yenilikçi|инновацио́нный|Yenilikçi ürünleriyle tanınıyorlar.|Они известны инновационной продукцией.
+innovation-1|yenilik|иннова́ция|Yenilik başarımızın anahtarı.|Инновации — ключ к нашему успеху.
+patent-1|patent|пате́нт|Bu tasarımın patenti şirkete ait.|Патент на эту конструкцию принадлежит компании.
+marketing-1|pazarlama|ма́ркетинг|Pazarlama bölümünün başında o var.|Она руководит отделом маркетинга.
+market-2|pazarlamak|продвига́ть|Ürün gençlere pazarlanıyor.|Продукт продвигают среди молодёжи.
+advertising-1|reklamcılık|рекла́ма|Reklama çok para harcıyoruz.|Мы много тратим на рекламу.
+commercial-1|reklam filmi|рекла́мный ро́лик|Yeni reklam filmi bu gece televizyonda yayınlanacak.|Новый рекламный ролик покажут по телевизору сегодня вечером.
+commercial-2|ticari|комме́рческий|Bölge ticari binalarla dolu.|Район полон коммерческих зданий.
+publicity-1|tanıtım|огла́ска|Etkinlik çok ilgi gördü.|Мероприятие получило широкую огласку.
+promotional-1|promosyon|промо́|Promosyon hediyeleri dağıtıyoruz.|Мы раздаём промо-подарки.
+endorse-1|desteklemek|реклами́ровать|Ünlü bir sporcu ayakkabıları destekliyor.|Знаменитый спортсмен рекламирует эти кроссовки.
+sponsor-1|sponsor|спо́нсор|Şirketimiz maratonun sponsoru.|Наша компания — спонсор марафона.
+target-1|hedef kitle|целева́я аудито́рия|Hedef kitlemiz genç aileler.|Наша целевая аудитория — молодые семьи.
+consumer-1|tüketici|потреби́тель|Tüketiciler daha ucuz ürünler istiyor.|Потребители хотят более дешёвых товаров.
+consume-1|tüketmek|потребля́ть|Bu makine daha az enerji tüketiyor.|Эта машина потребляет меньше энергии.
+demand-1|talep|спрос|Elektrikli arabalara talep artıyor.|Спрос на электромобили растёт.
+demand-2|talep etmek|тре́бовать|Müşteriler hızlı teslimat talep ediyor.|Клиенты требуют быстрой доставки.
+trend-1|trend|тенде́нция|Modadaki son trendleri takip ediyoruz.|Мы следим за последними тенденциями моды.
+market-share-1|pazar payı|до́ля ры́нка|Pazar payımızı yüzde yirmiye çıkardık.|Мы увеличили долю рынка до двадцати процентов.
+competition-1|rekabet|конкуре́нция|Bu pazarda güçlü bir rekabet var.|На этом рынке сильная конкуренция.
+compete-1|rekabet etmek|конкури́ровать|Daha büyük şirketlerle rekabet ediyoruz.|Мы конкурируем с более крупными компаниями.
+competitive-1|rekabetçi|конкурентоспосо́бный|Rekabetçi fiyatlar sunuyoruz.|Мы предлагаем конкурентоспособные цены.
+advantage-1|avantaj|преиму́щество|Ana avantajımız hızlı teslimat.|Наше главное преимущество — быстрая доставка.
+feature-1|özellik|фу́нкция|Bu telefonun birçok yeni özelliği var.|У этого телефона много новых функций.
+feature-2|yer vermek|расска́зывать|Dergi yeni mağazamıza yer veriyor.|Журнал рассказывает о нашем новом магазине.
+highlight-1|vurgulamak|выделя́ть|Rapor üç sorunu vurguluyor.|Отчёт выделяет три проблемы.
+emphasize-1|üzerinde durmak|подчёркивать|Güvenliğin önemi üzerinde durdu.|Она подчеркнула важность безопасности.
+unique-1|eşsiz|уника́льный|Otelin eşsiz bir tasarımı var.|У отеля уникальный дизайн.
+exclusive-1|özel|эксклюзи́вный|Üyeler özel teklifler alır.|Участники получают эксклюзивные предложения.
+limited-1|sınırlı|ограни́ченный|Bu teklif sınırlı bir süre için geçerli.|Это предложение действует ограниченное время.
+range-1|yelpaze|ассортиме́нт|Geniş bir ürün yelpazesi satıyoruz.|Мы продаём широкий ассортимент товаров.
+variety-1|çeşit|разнообра́зие|Kafe çeşit çeşit içecek sunuyor.|Кафе предлагает разнообразие напитков.
+various-1|çeşitli|разли́чный|Gömlekler çeşitli renklerde.|Рубашки бывают различных цветов.
+merchandise-1|mal|това́р|Tüm mallarda yüzde yirmi indirim.|На все товары скидка двадцать процентов.
+pricing-1|fiyatlandırma|ценообразова́ние|Fiyatlandırmamız basit ve net.|Наше ценообразование простое и понятное.
+price-2|fiyat biçmek|оце́нивать в|Yeni modele beş yüz dolar fiyat biçildi.|Новую модель оценили в пятьсот долларов.
+markdown-1|indirim|уце́нка|Yazlık giysilerde büyük indirimler var.|На летнюю одежду большая уценка.
+voucher-1|kupon|ва́учер|Bu kuponu tüm mağazalarımızda kullanabilirsiniz.|Этот ваучер можно использовать в любом нашем магазине.
+loyalty-1|sadakat|ве́рность|Sadakatleri için müşterilerimize teşekkür ederiz.|Благодарим клиентов за верность.
+loyal-1|sadık|постоя́нный|Birçok sadık müşterimiz var.|У нас много постоянных клиентов.
+satisfaction-1|memnuniyet|удовлетворённость|Müşteri memnuniyeti en önemli hedefimiz.|Удовлетворённость клиентов — наша главная цель.
+satisfy-1|memnun etmek|удовлетворя́ть|Müşterilerimizi memnun etmek için çok çalışıyoruz.|Мы стараемся удовлетворить наших клиентов.
+impress-1|etkilemek|впечатля́ть|Yeni tasarım müşteriyi etkiledi.|Новый дизайн впечатлил клиента.
+impressive-1|etkileyici|впечатля́ющий|Sonuçlar etkileyici.|Результаты впечатляющие.
+reputation-1|itibar|репута́ция|Restoranın iyi bir itibarı var.|У ресторана хорошая репутация.
+image-1|imaj|и́мидж|Marka imajımızı iyileştirmek istiyoruz.|Мы хотим улучшить имидж бренда.
+logo-1|logo|лого́тип|Şirket logosunu değiştirdi.|Компания сменила логотип.
+slogan-1|slogan|сло́ган|Akılda kalıcı bir slogana ihtiyacımız var.|Нам нужен запоминающийся слоган.
+sales-figures-1|satış rakamları|показа́тели прода́ж|Mayıs satış rakamları güçlüydü.|Показатели продаж за май были высокими.
+quota-1|kota|норма́тив|Satış kotasını erkenden doldurdu.|Она рано выполнила план продаж.
+prospective-1|olası|потенциа́льный|Olası bir müşteriyle görüştük.|Мы встретились с потенциальным клиентом.
+potential-1|potansiyel|возмо́жный|Potansiyel alıcılar arıyoruz.|Мы ищем возможных покупателей.
+pitch-1|satış konuşması|презента́ция|Harika bir satış konuşması yaptı.|Она провела отличную презентацию.
+persuade-1|ikna etmek|угова́ривать|Müşteriyi sözleşmeyi imzalamaya ikna ettik.|Мы уговорили клиента подписать договор.
+convince-1|inandırmak|убежда́ть|Bu planın işe yarayacağına inanıyorum.|Я убеждён, что этот план сработает.
+demonstrate-1|göstermek|демонстри́ровать|Personel yeni elektrik süpürgesini gösterecek.|Сотрудники продемонстрируют новый пылесос.
+demonstration-1|gösteri|демонстра́ция|Öğlen bir yemek gösterisi olacak.|В полдень будет кулинарная демонстрация.
+free-trial-1|ücretsiz deneme|беспла́тный про́бный пери́од|Otuz günlük ücretsiz denemeye kaydolun.|Оформите бесплатный пробный период на тридцать дней.
+subscription-1|abonelik|подпи́ска|Aboneliğiniz gelecek ay sona erecek.|Ваша подписка закончится в следующем месяце.
+subscriber-1|abone|подпи́счик|Derginin bir milyon abonesi var.|У журнала миллион подписчиков.
+newsletter-1|bülten|рассы́лка|Aylık bültenimize kaydolun.|Подпишитесь на нашу ежемесячную рассылку.
+press-release-1|basın bülteni|пресс-рели́з|Birleşme hakkında bir basın bülteni yayımladık.|Мы выпустили пресс-релиз о слиянии.

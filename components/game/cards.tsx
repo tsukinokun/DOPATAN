@@ -28,8 +28,9 @@ const emojiFiles = images.emoji as Record<string, string>;
 
 /** 単語の絵。自分で描いた SVG → Fluent Emoji の SVG → 絵文字の文字、の順で使う */
 export function WordImage({ sense, size = "md" }: { sense: WordSense; size?: "md" | "lg" }) {
-  const src = illustrations.has(sense.id)
-    ? `/illustrations/${sense.id}.svg`
+  const pictureId = sense.pictureId ?? sense.id;
+  const src = illustrations.has(pictureId)
+    ? `/illustrations/${pictureId}.svg`
     : emojiFiles[sense.emoji]
       ? `/emoji/${emojiFiles[sense.emoji]}.svg`
       : null;
@@ -89,16 +90,39 @@ export function PictureCard({
   );
 }
 
-/** 英単語のチップ。長い単語は途中で折り返さないよう文字を小さくする */
+/**
+ * 単語のチップ。熟語は語の切れ目で折り返し、いちばん長い語の長さで文字の大きさを決める。
+ * それでも入らない長い語(ロシア語など)は、はみ出さないよう語の途中で折り返す。
+ */
 export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: CardState }) {
-  const length = sense.word.length;
-  const size =
-    length > 12 ? "text-lg sm:text-2xl" : length > 9 ? "text-xl sm:text-2xl" : "text-2xl sm:text-3xl";
+  // キリル文字はラテン文字より幅が広いので、長さを多めに数える
+  const width = sense.lang === "ru" ? 1.25 : 1;
+  const longest = Math.max(...sense.word.split(/[ -]/).map((part) => part.length)) * width;
+  const total = sense.word.length * width;
+  // 熟語は行が増えるので、全体の長さでも小さくする
+  const step = Math.max(
+    longest > 13 ? 4 : longest > 11 ? 3 : longest > 9 ? 2 : longest > 7 ? 1 : 0,
+    total > 22 ? 3 : total > 16 ? 2 : total > 12 ? 1 : 0,
+  );
+  const size = [
+    "text-2xl sm:text-3xl",
+    "text-xl sm:text-3xl",
+    "text-lg sm:text-2xl",
+    "text-base sm:text-2xl",
+    "text-sm sm:text-xl",
+  ][step];
   return (
     <div
       className={`pop-border relative flex h-full w-full items-center justify-center rounded-3xl bg-white px-3 py-3 text-center transition-transform duration-150 ${STATE_RING[state]}`}
     >
-      <span className={`whitespace-nowrap font-black tracking-wide text-slate-900 ${size}`}>{sense.word}</span>
+      <span
+        lang={sense.lang ?? "en"}
+        className={`min-w-0 text-balance font-black leading-tight text-slate-900 [overflow-wrap:anywhere] hyphens-auto ${
+          step >= 2 ? "tracking-normal" : "tracking-wide"
+        } ${size}`}
+      >
+        {sense.word}
+      </span>
       {state === "reveal" && (
         <span className="absolute -top-4 rounded-full bg-lime-300 px-3 py-0.5 text-sm font-black text-slate-900 pop-border">
           正解

@@ -1,0 +1,150 @@
+line-1|kuyruk|о́чередь|Tezgâhta uzun bir kuyruk vardı.|У стойки была длинная очередь.
+counter-1|kontuar|сто́йка|Lütfen check-in kontuarına gidin.|Пройдите, пожалуйста, к стойке регистрации.
+window-seat-1|cam kenarı|ме́сто у окна́|Cam kenarı bir koltuk istiyorum lütfen.|Я бы хотел место у окна.
+rent-1|kiralamak|арендова́ть|Havalimanında bir araba kiraladık.|Мы арендовали машину в аэропорту.
+rental-1|kiralama|прока́т|Araba kiralama pakete dahil.|Прокат автомобиля входит в пакет.
+plant-1|tesis|заво́д|Şirket Vietnam'da yeni bir tesis kurdu.|Компания построила новый завод во Вьетнаме.
+produce-1|üretmek|выпуска́ть|Tesis günde beş yüz araba üretiyor.|Завод выпускает пятьсот машин в день.
+production-1|üretim|произво́дство|Üretim gelecek ay başlayacak.|Производство начнётся в следующем месяце.
+supplier-1|tedarikçi|поставщи́к|Geçen yıl tedarikçi değiştirdik.|В прошлом году мы сменили поставщика.
+supply-2|tedarik etmek|поставля́ть|Şirket okullara kâğıt tedarik ediyor.|Компания поставляет бумагу в школы.
+ship-2|kargolamak|отгружа́ть|Siparişinizi bugün kargolayacağız.|Мы отгрузим ваш заказ сегодня.
+load-1|yüklemek|грузи́ть|İşçiler kutuları kamyona yüklüyor.|Рабочие грузят коробки в грузовик.
+storage-1|depolama|хране́ние|Eski dosyalar depolamada.|Старые документы на хранении.
+store-2|depolamak|храни́ть|Yiyecekleri serin bir yerde depolayın.|Храните продукты в прохладном месте.
+order-form-1|sipariş formu|бланк зака́за|Sipariş formunu bize faksla gönderin.|Пришлите нам бланк заказа по факсу.
+check-2|kontrol|прове́рка|Makineler her hafta güvenlik kontrolünden geçiyor.|Оборудование проходит проверку безопасности каждую неделю.
+test-1|test etmek|тести́ровать|Her ürünü göndermeden önce test ediyoruz.|Мы тестируем каждый товар перед отправкой.
+develop-1|geliştirmek|разраба́тывать|Yeni bir uygulama geliştiriyoruz.|Мы разрабатываем новое приложение.
+technician-1|teknisyen|те́хник|Yazıcıyı tamir etmek için bir teknisyen gelecek.|Придёт техник, чтобы починить принтер.
+build-1|inşa etmek|стро́ить|Buraya yeni bir mağaza inşa etmeyi planlıyorlar.|Они планируют построить здесь новый магазин.
+site-1|şantiye|стро́йка|Ziyaretçiler şantiyede kask takmalı.|На стройке посетители должны носить каски.
+real-estate-1|emlak|недви́жимость|Bir emlak şirketinde çalışıyor.|Она работает в компании по недвижимости.
+table-1|masa|сто́лик|Belgeleri masaya koyun lütfen.|Положите документы на столик.
+recycle-1|geri dönüştürmek|перераба́тывать|Tüm kâğıtlarımızı geri dönüştürüyoruz.|Мы перерабатываем всю бумагу.
+power-1|elektrik|электроэне́ргия|Fırtına sırasında elektrik kesildi.|Во время бури отключилась электроэнергия.
+air-conditioner-1|klima|кондиционе́р|Klimayı açar mısınız?|Включите, пожалуйста, кондиционер.
+careful-1|dikkatli|осторо́жный|Bardağa dikkat edin lütfen.|Будьте осторожны со стаканом.
+quick-1|çabuk|бы́стрый|Hızlı cevabınız için teşekkürler.|Спасибо за быстрый ответ.
+easy-1|kolay|лёгкий|Formu doldurmak kolay.|Эту форму легко заполнить.
+complete-1|tamamlamak|заверша́ть|Proje zamanında tamamlandı.|Проект завершили вовремя.
+begin-1|başlamak|начина́ться|İndirim pazartesi başlıyor.|Распродажа начинается в понедельник.
+continue-1|devam etmek|продолжа́ть|Toplantıya öğle yemeğinden sonra devam edeceğiz.|Мы продолжим совещание после обеда.
+accept-1|kabul etmek|принима́ть|Teklifinizi kabul ediyoruz.|Мы принимаем ваше предложение.
+refuse-1|reddetmek|отка́зываться|Sözleşmeyi imzalamayı reddetti.|Она отказалась подписать договор.
+decline-1|geri çevirmek|отклоня́ть|Daveti kibarca geri çevirdi.|Он вежливо отклонил приглашение.
+invite-1|davet etmek|приглаша́ть|Tüm müşterilerimizi partiye davet ettik.|Мы пригласили всех клиентов на вечеринку.
+welcome-1|karşılamak|приве́тствовать|Yeni müdürümüzü karşılayalım.|Давайте поприветствуем нашего нового менеджера.
+introduce-1|tanıtmak|представля́ть|Yeni tasarımcımızı tanıtayım.|Позвольте представить нашего нового дизайнера.
+visit-1|ziyaret etmek|посеща́ть|Her yıl birçok turist kaleyi ziyaret ediyor.|Каждый год замок посещают много туристов.
+contact-1|iletişime geçmek|свя́зываться|Sorunuz olursa benimle iletişime geçin.|Свяжитесь со мной, если будут вопросы.
+reply-1|yanıtlamak|отвеча́ть|Lütfen cumaya kadar yanıtlayın.|Пожалуйста, ответьте до пятницы.
+request-1|talep etmek|запра́шивать|Daha fazla bilgi talep ettik.|Мы запросили дополнительную информацию.
+help-1|yardım etmek|помога́ть|Bu kutuları taşımama yardım eder misin?|Поможешь мне перенести эти коробки?
+assist-1|destek olmak|соде́йствовать|Planlamada müdüre destek oluyor.|Она содействует менеджеру в планировании.
+support-1|desteklemek|подде́рживать|Şirket yerel okulları destekliyor.|Компания поддерживает местные школы.
+share-1|paylaşmak|дели́ться|Dosyayı ekiple paylaşın lütfen.|Поделитесь, пожалуйста, файлом с командой.
+join-1|katılmak|вступа́ть|Şirkete 2020'de katıldı.|Она пришла в компанию в 2020 году.
+leave-3|bırakmak|оставля́ть|Ceketinizi buraya bırakabilirsiniz.|Можете оставить пальто здесь.
+take-1|almak|брать|Lütfen bir broşür alın.|Возьмите, пожалуйста, брошюру.
+hold-1|düzenlemek|проводи́ть|Salı günü bir toplantı düzenleyeceğiz.|Во вторник мы проведём совещание.
+host-1|ev sahipliği yapmak|принима́ть|Şirketimiz konferansa ev sahipliği yapacak.|Наша компания будет принимать конференцию.
+cancel-2|iptal etmek|отменя́ть|Konser yağmur yüzünden iptal edildi.|Концерт отменили из-за дождя.
+move-2|ertelemek|переноси́ть|Toplantıyı perşembeye alabilir miyiz?|Можно перенести совещание на четверг?
+need-1|ihtiyaç duymak|нужда́ться|Daha fazla sandalyeye ihtiyacımız var.|Нам нужно больше стульев.
+hope-1|ummak|наде́яться|Sizi yakında tekrar görmeyi umuyoruz.|Надеемся скоро увидеть вас снова.
+expect-1|beklemek|ожида́ть|Satışların artmasını bekliyoruz.|Мы ожидаем роста продаж.
+plan-2|planlamak|плани́ровать|Yeni bir mağaza açmayı planlıyoruz.|Мы планируем открыть новый магазин.
+turn-on-1|açmak|включа́ть|Projektörü açın lütfen.|Включите, пожалуйста, проектор.
+turn-off-1|kapatmak|выключа́ть|Toplantı sırasında telefonunuzu kapatın.|Выключайте телефон во время совещания.
+look-for-1|aramak|иска́ть|Lütfen kırmızı klasörü arayın.|Поищите, пожалуйста, красную папку.
+see-1|görmek|ви́деть|Yarın görüşürüz.|Увидимся завтра.
+talk-1|konuşmak|разгова́ривать|Bir dakika konuşabilir miyiz?|Можно с вами поговорить минутку?
+say-1|söylemek|сказа́ть|Müdür ne söyledi?|Что сказал менеджер?
+study-1|ders çalışmak|занима́ться|TOEIC sınavına çalışıyor.|Он готовится к экзамену TOEIC.
+practice-1|prova yapmak|репети́ровать|Sunumun provasını bir kez daha yapalım.|Давайте ещё раз отрепетируем презентацию.
+believe-1|inanmak|ве́рить|Ürünümüze inanıyoruz.|Мы верим в наш продукт.
+select-1|seçmek|выбира́ть|Lütfen bir koltuk seçin.|Пожалуйста, выберите место.
+calculate-1|hesaplamak|подсчи́тывать|Toplam maliyeti hesaplayın lütfen.|Подсчитайте, пожалуйста, общую стоимость.
+add-1|eklemek|добавля́ть|Adımı listeye ekleyin lütfen.|Добавьте, пожалуйста, моё имя в список.
+include-1|içermek|включа́ть в себя́|Fiyat kahvaltıyı içeriyor.|Цена включает завтрак.
+download-1|indirmek|скача́ть|Formu web sitemizden indirebilirsiniz.|Форму можно скачать на нашем сайте.
+install-1|kurmak|устана́вливать|Teknisyen yeni yazılımı kurdu.|Техник установил новую программу.
+set-up-1|hazırlamak|подгота́вливать|Odayı toplantı için hazırlar mısınız?|Можете подготовить комнату к совещанию?
+put-1|koymak|класть|Kutuları köşeye koyun lütfen.|Положите коробки в угол.
+place-1|vermek|оформля́ть|Sipariş vermek istiyorum.|Я хотел бы оформить заказ.
+improve-1|iyileştirmek|улучша́ть|Hizmetimizi iyileştirmek istiyoruz.|Мы хотим улучшить наш сервис.
+reduce-1|azaltmak|снижа́ть|Maliyetleri azaltmamız gerekiyor.|Нам нужно снизить расходы.
+cut-1|indirmek|сокраща́ть|Şirket fiyatlarını yüzde on indirdi.|Компания снизила цены на десять процентов.
+miss-1|kaçırmak|опа́здывать на|Son treni kaçırdım.|Я опоздал на последний поезд.
+catch-1|yetişmek|успева́ть на|Otobüse yetişmek için acele etmeliyiz.|Нужно спешить, чтобы успеть на автобус.
+hurry-1|acele etmek|спеши́ть|Acele edin, tren kalkıyor.|Спешите, поезд отправляется.
+return-2|dönmek|возвраща́ться|Pazartesi seyahatinden dönecek.|Он вернётся из поездки в понедельник.
+enter-1|girmek|вводи́ть|Şifrenizi girin lütfen.|Введите, пожалуйста, пароль.
+thank-1|teşekkür etmek|благодари́ть|Bugün geldiğiniz için teşekkür ederim.|Благодарю вас за то, что пришли сегодня.
+apologize-1|özür dilemek|извиня́ться|Verdiğimiz rahatsızlık için özür dileriz.|Приносим извинения за неудобства.
+well-known-1|tanınmış|изве́стный|Tanınmış bir tasarımcı.|Она известный дизайнер.
+excellent-1|mükemmel|превосхо́дный|Yemekler mükemmeldi.|Еда была превосходной.
+great-1|harika|отли́чный|Harika bir iş çıkardın.|Ты отлично поработал.
+best-1|en iyi|лу́чший|Burası şehrin en iyi oteli.|Это лучший отель в городе.
+favorite-1|en sevdiği|люби́мый|En sevdiğin restoran hangisi?|Какой твой любимый ресторан?
+pleased-1|memnun|рад|Yeni ürünümüzü duyurmaktan memnuniyet duyuyoruz.|Мы рады представить наш новый продукт.
+sorry-1|üzgün|винова́тый|Gecikme için üzgünüm.|Простите за задержку.
+glad-1|sevinçli|дово́лен|Gelebildiğine sevindim.|Я рад, что ты смог прийти.
+interested-1|ilgili|заинтересо́ванный|Bu teklifle ilgileniyor musunuz?|Вас интересует это предложение?
+tired-1|yorgun|уста́лый|Uzun uçuştan sonra yorgunum.|Я устал после долгого перелёта.
+sick-1|hasta|больно́й|Bugün hasta olduğunu bildirdi.|Сегодня он сообщил, что болен.
+healthy-1|sağlıklı|здоро́вый|Kafeterya sağlıklı yemekler sunuyor.|В столовой предлагают здоровую еду.
+friendly-1|güler yüzlü|приве́тливый|Personel çok güler yüzlü.|Персонал очень приветливый.
+kind-1|nazik|до́брый|Nazik sözleriniz için teşekkürler.|Спасибо за добрые слова.
+polite-1|kibar|ве́жливый|Her müşteriye kibar davranın.|Будьте вежливы с каждым клиентом.
+helpful-1|yararlı|поле́зный|Yararlı tavsiye için teşekkürler.|Спасибо за полезный совет.
+useful-1|işe yarar|приго́дный|Bu uygulama gezginler için çok işe yarar.|Это приложение очень пригодится путешественникам.
+possible-1|mümkün|возмо́жный|Lütfen mümkün olan en kısa sürede cevap verin.|Ответьте, пожалуйста, как можно скорее.
+impossible-1|imkânsız|невозмо́жный|Bugün bitirmek imkânsız.|Закончить сегодня невозможно.
+same-1|aynı|тот же|Aynı otelde kaldık.|Мы остановились в том же отеле.
+different-1|farklı|друго́й|Artık farklı bir planımız var.|Теперь у нас другой план.
+main-1|ana|гла́вный|Ana ofis New York'ta.|Главный офис в Нью-Йорке.
+whole-1|bütün|весь|Bütün ekip partiye geldi.|Вся команда пришла на вечеринку.
+other-1|başka|ино́й|Başka sorunuz var mı?|У вас есть иные вопросы?
+extra-1|ekstra|дополни́тельный|Oda servisi için ekstra ücret var.|За обслуживание в номере есть дополнительная плата.
+enough-1|yeterli|доста́точный|Yeterli sandalyemiz var mı?|У нас достаточно стульев?
+few-1|birkaç|немно́гие|Sadece birkaç kişi geldi.|Пришли лишь немногие.
+many-1|birçok|мно́гие|Birçok müşteri indirimi sordu.|Многие клиенты спрашивали о распродаже.
+each-1|her bir|ка́ждый|Her odada bir masa ve bir sandalye var.|В каждом номере есть стол и стул.
+every-1|her|вся́кий|Her pazartesi sabahı toplanıyoruz.|Мы собираемся всякий понедельник утром.
+next-1|sonraki|сле́дующий|Bir sonraki toplantı cuma günü.|Следующее совещание в пятницу.
+last-1|son|после́дний|Bunu son toplantıda konuştuk.|Мы обсуждали это на последнем совещании.
+first-1|ilk|пе́рвый|Bu benim Tokyo'ya ilk ziyaretim.|Это мой первый визит в Токио.
+final-1|nihai|оконча́тельный|Bu, raporun nihai hali.|Это окончательная версия отчёта.
+recent-1|yeni çıkan|неда́вний|Yeni çıkan makaleyi okudun mu?|Ты читал недавнюю статью?
+current-1|şimdiki|ны́нешний|Şimdiki adresiniz nedir?|Какой ваш нынешний адрес?
+daily-1|günlük|ежедне́вный|Günlük satış raporunu kontrol ediyor.|Она проверяет ежедневный отчёт о продажах.
+weekly-1|haftalık|еженеде́льный|Haftalık bir ekip toplantımız var.|У нас еженедельное совещание команды.
+monthly-1|aylık|ежеме́сячный|Aylık raporunuzu teslim edin lütfen.|Сдайте, пожалуйста, ежемесячный отчёт.
+annual-1|yıllık|ежего́дный|Yıllık toplantı haziranda yapılıyor.|Ежегодное собрание проходит в июне.
+today-1|bugün|сего́дня|Mağaza bugün kapalı.|Магазин сегодня закрыт.
+tomorrow-1|yarın|за́втра|Paket yarın gelecek.|Посылка придёт завтра.
+yesterday-1|dün|вчера́|Onu dün aradım.|Я позвонил ему вчера.
+tonight-1|bu gece|сего́дня ве́чером|Parti bu gece saat yedide.|Вечеринка сегодня вечером в семь.
+soon-1|yakında|ско́ро|Müdür yakında dönecek.|Менеджер скоро вернётся.
+later-1|sonra|по́зже|Seni sonra ararım.|Я позвоню тебе позже.
+now-1|şimdi|сейча́с|Mağaza şimdi açık.|Магазин сейчас открыт.
+already-1|zaten|уже́|E-postayı zaten gönderdim.|Я уже отправил письмо.
+still-1|hâlâ|всё ещё|Yazıcı hâlâ bozuk.|Принтер всё ещё сломан.
+again-1|tekrar|сно́ва|Lütfen daha sonra tekrar deneyin.|Пожалуйста, попробуйте снова позже.
+always-1|her zaman|всегда́|Her zaman erken gelir.|Она всегда приходит рано.
+usually-1|genellikle|обы́чно|Genellikle otobüse binerim.|Обычно я езжу на автобусе.
+often-1|sık sık|ча́сто|Sık sık geç saate kadar çalışır.|Он часто работает допоздна.
+sometimes-1|bazen|иногда́|Bazen öğle yemeğini dışarıda yeriz.|Иногда мы обедаем на улице.
+never-1|asla|никогда́|İşe asla geç kalmaz.|Он никогда не опаздывает на работу.
+only-1|sadece|то́лько|İndirim sadece üyeler için.|Скидка только для членов клуба.
+also-1|de|та́кже|Fransızca da konuşuyor.|Она также говорит по-французски.
+together-1|birlikte|вме́сте|Bu projede birlikte çalışalım.|Давайте работать над этим проектом вместе.
+quickly-1|çabucak|бы́стро|Lütfen çabucak cevap verin.|Пожалуйста, ответьте быстро.
+carefully-1|dikkatlice|внима́тельно|Sözleşmeyi dikkatlice okuyun.|Внимательно прочитайте договор.
+directly-1|doğrudan|напряму́ю|Müdürle doğrudan iletişime geçin.|Свяжитесь с менеджером напрямую.
+nearly-1|neredeyse|почти́|Proje neredeyse bitti.|Проект почти закончен.
+almost-1|hemen hemen|практи́чески|Toplantıya hemen hemen herkes geldi.|На совещание пришли практически все.
+weekend-1|hafta sonu|выходны́е|Mağaza hafta sonları kalabalık.|По выходным в магазине много людей.
+holiday-1|bayram|пра́здник|Ofis resmi bayramlarda kapalı.|В государственные праздники офис закрыт.

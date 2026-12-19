@@ -158,7 +158,7 @@ export function QuestionBoard({
             const hit = hitTest(info);
             if (hit) answer(hit);
           }}
-          onTap={mode === "listening" ? () => speak(target.word) : undefined}
+          onTap={mode === "listening" ? () => speak(target.word, target.lang) : undefined}
           className={`relative cursor-grab touch-none active:cursor-grabbing ${
             mode === "pictureToWord" ? "h-40 w-40" : "min-w-44"
           }`}

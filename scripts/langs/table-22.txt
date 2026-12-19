@@ -1,0 +1,150 @@
+humble-1|alçakgönüllü|скро́мный|Başarısı konusunda alçakgönüllü.|Она скромна в своих успехах.
+arrogant-1|kibirli|высокоме́рный|Kibirli tavrı müşteriyi üzdü.|Его высокомерное поведение расстроило клиента.
+considerate-1|düşünceli|чу́ткий|Lütfen başkalarına karşı düşünceli olun.|Пожалуйста, будьте чуткими к другим.
+indifferent-1|kayıtsız|равноду́шный|Bazı müşteriler fiyata kayıtsız.|Некоторые клиенты равнодушны к цене.
+reluctant-1|gönülsüz|неохо́тный|Değişime gönülsüzdü.|Он неохотно шёл на перемены.
+hesitant-1|tereddütlü|нереши́тельный|Teklifi kabul etmekte tereddütlüydü.|Она нерешительно отнеслась к предложению.
+apprehensive-1|endişeli|встрево́женный|Personel birleşme konusunda endişeli.|Сотрудники встревожены слиянием.
+anxious-1|sabırsız|жа́ждущий|Fikrinizi duymak için sabırsızlanıyoruz.|Мы с нетерпением ждём вашего мнения.
+content-1|halinden memnun|дово́льный|İşinden memnun.|Она довольна своей работой.
+elated-1|sevinçli|лику́ющий|Ekip habere çok sevindi.|Команда ликовала, узнав новость.
+dismayed-1|hayal kırıklığına uğramış|обескура́женный|Sonuçlar karşısında hayal kırıklığına uğradık.|Результаты нас обескуражили.
+overwhelmed-1|bunalmış|зава́ленный|İşten bunaldım.|Я завален работой.
+overwhelming-1|ezici|ошеломля́ющий|Tepki ezici oldu.|Отклик был ошеломляющим.
+unanimously-1|oybirliğiyle|единогла́сно|Plan oybirliğiyle onaylandı.|План утвердили единогласно.
+reportedly-1|bildirildiğine göre|по сообще́ниям|Bildirildiğine göre şirket satılık.|По сообщениям, компания продаётся.
+allegedly-1|iddiaya göre|я́кобы|İddiaya göre müdür parayı aldı.|Менеджер якобы взял деньги.
+arguably-1|tartışmasız|пожа́луй|Tartışmasız şehrin en iyi oteli.|Пожалуй, это лучший отель в городе.
+admittedly-1|kabul etmek gerekir ki|призна́ться|Kabul etmek gerekir ki fiyat yüksek.|Признаться, цена высокая.
+undoubtedly-1|şüphesiz|несомне́нно|Şüphesiz en iyi aday o.|Она, несомненно, лучший кандидат.
+inevitably-1|kaçınılmaz olarak|неизбе́жно|Fiyatlar kaçınılmaz olarak artacak.|Цены неизбежно вырастут.
+invariably-1|her zaman|неизме́нно|Tren her zaman gecikiyor.|Поезд неизменно опаздывает.
+seldom-1|nadiren|ре́дко|Nadiren toplantı kaçırır.|Он редко пропускает совещания.
+scarcely-1|neredeyse hiç|едва́|Yemek yemeye neredeyse hiç vaktimiz olmadı.|У нас едва хватило времени поесть.
+hardly-1|zar zor|едва́ ли|Konuşmacıyı zar zor duyabildim.|Я едва слышал докладчика.
+virtually-1|neredeyse|факти́чески|Proje neredeyse tamamlandı.|Проект фактически завершён.
+essentially-1|esasen|по су́ти|İki plan esasen aynı.|По сути, два плана одинаковые.
+notably-1|bilhassa|в осо́бенности|Satışlar arttı, bilhassa Asya'da.|Продажи выросли, в особенности в Азии.
+namely-1|yani|а и́менно|Tek bir sorunumuz var, yani para.|У нас одна проблема, а именно деньги.
+likewise-1|aynı şekilde|аналоги́чно|Aynı şekilde Avrupa'da da fiyatlar arttı.|Аналогично выросли цены в Европе.
+conversely-1|aksine|наоборо́т|Aksine Asya'da satışlar düştü.|Напротив, в Азии продажи упали.
+thereby-1|böylece|тем са́мым|Maliyetleri düşürdük, böylece kârı artırdık.|Мы сократили расходы и тем самым увеличили прибыль.
+hence-1|bu yüzden|отсю́да|Uçuş doluydu, bu yüzden gecikme oldu.|Рейс был полным, отсюда и задержка.
+thus-1|böylelikle|таки́м о́бразом|Satışlar arttı ve böylelikle kâr yükseldi.|Продажи выросли, и, таким образом, прибыль увеличилась.
+census-1|nüfus sayımı|пе́репись|Nüfus sayımı her on yılda bir yapılır.|Перепись проводится каждые десять лет.
+demographics-1|demografi|демогра́фия|Şehrin demografisi değişiyor.|Демография города меняется.
+unemployment-1|işsizlik|безрабо́тица|İşsizlik yüzde dörde düştü.|Безработица снизилась до четырёх процентов.
+minimum-wage-1|asgari ücret|минима́льная зарпла́та|Asgari ücret ekimde artacak.|Минимальная зарплата вырастет в октябре.
+cost-of-living-1|hayat pahalılığı|сто́имость жи́зни|Tokyo'da hayat pahalılığı yüksek.|Стоимость жизни в Токио высокая.
+standard-of-living-1|yaşam standardı|у́ровень жи́зни|Yaşam standardı iyileşti.|Уровень жизни повысился.
+gross-domestic-product-1|gayri safi yurt içi hasıla|валово́й вну́тренний проду́кт|Gayri safi yurt içi hasıla yüzde iki büyüdü.|Валовой внутренний продукт вырос на два процента.
+deregulation-1|serbestleştirme|дерегули́рование|Serbestleştirme uçak bileti fiyatlarını düşürdü.|Дерегулирование снизило цены на авиабилеты.
+privatize-1|özelleştirmek|приватизи́ровать|Hükümet demiryolunu özelleştirecek.|Правительство приватизирует железную дорогу.
+nationalize-1|millileştirmek|национализи́ровать|Ülke petrol sanayisini millileştirdi.|Страна национализировала нефтяную отрасль.
+scheme-1|program|програ́мма|Belediye bir bisiklet paylaşım programı başlattı.|Город запустил программу велопроката.
+lobby-2|lobi yapmak|лобби́ровать|Grup daha düşük vergiler için lobi yaptı.|Группа лоббировала снижение налогов.
+advocate-1|savunmak|выступа́ть за|Eşit ücreti savunuyor.|Она выступает за равную оплату.
+petition-1|dilekçe|пети́ция|Bin kişiden fazlası dilekçeyi imzaladı.|Петицию подписали более тысячи человек.
+referendum-1|referandum|рефере́ндум|Ülke bir referandum yapacak.|В стране пройдёт референдум.
+public-hearing-1|kamuya açık oturum|публи́чные слу́шания|Belediye plan hakkında kamuya açık bir oturum düzenleyecek.|Город проведёт публичные слушания по плану.
+town-hall-meeting-1|halk toplantısı|о́бщее собра́ние|Genel müdür personelle bir halk toplantısı yaptı.|Генеральный директор провёл общее собрание с сотрудниками.
+press-conference-1|basın toplantısı|пресс-конфере́нция|Belediye başkanı bir basın toplantısı düzenledi.|Мэр провёл пресс-конференцию.
+headline-1|manşet|заголо́вок|Haber dünyanın her yerinde manşet oldu.|Новость попала в заголовки по всему миру.
+editorial-1|başyazı|редакцио́нная статья́|Gazete konuyla ilgili bir başyazı yayımladı.|Газета опубликовала редакционную статью по этому вопросу.
+columnist-1|köşe yazarı|колумни́ст|Bir iş dergisinde köşe yazarı.|Она колумнист делового журнала.
+circulation-1|tiraj|тира́ж|Derginin tirajı elli bin.|Тираж журнала — пятьдесят тысяч.
+readership-1|okur kitlesi|чита́тельская аудито́рия|Gazetenin okur kitlesi büyüyor.|Читательская аудитория газеты растёт.
+viewership-1|izleyici sayısı|зри́тельская аудито́рия|Programın izleyici sayısı iki katına çıktı.|Зрительская аудитория шоу удвоилась.
+broadcaster-1|yayıncı|телерадиокомпа́ния|Yayıncı maçı canlı gösterecek.|Телерадиокомпания покажет игру в прямом эфире.
+syndicate-1|birden çok yerde yayımlamak|распространя́ть че́рез синдика́т|Köşe yazısı yüz gazetede yayımlanıyor.|Её колонку распространяют в ста газетах.
+publicist-1|halkla ilişkiler uzmanı|пиа́рщик|Oyuncunun halkla ilişkiler uzmanı soruları yanıtladı.|Пиарщик актёра ответил на вопросы.
+rumor-1|söylenti|слух|Bir birleşme söylentisi var.|Ходит слух о слиянии.
+speculation-1|spekülasyon|до́мыслы|Yeni genel müdür hakkında spekülasyonlar var.|Ходят домыслы о новом генеральном директоре.
+controversy-1|tartışma|поле́мика|Yeni reklam tartışmaya yol açtı.|Новая реклама вызвала полемику.
+controversial-1|tartışmalı|спо́рный|Tartışmalı bir karardı.|Это было спорное решение.
+scandal-1|skandal|сканда́л|Skandal şirketin imajına zarar verdi.|Скандал навредил имиджу компании.
+backlash-1|tepki|негати́вная реа́кция|Fiyat artışı tepkiye neden oldu.|Повышение цен вызвало негативную реакцию.
+boycott-1|boykot etmek|бойкоти́ровать|Bazı müşteriler markayı boykot etti.|Некоторые покупатели бойкотировали бренд.
+sponsorship-1|sponsorluk|спо́нсорство|Etkinlik için sponsorluk arıyoruz.|Мы ищем спонсорство для мероприятия.
+fundraising-1|bağış toplama|сбор средств|Bağış toplama etkinliği on bin dolar topladı.|Мероприятие по сбору средств собрало десять тысяч долларов.
+benevolent-1|hayırsever|благотвори́тельный|Öğrenciler için hayırsever bir fon yönetiyor.|Она руководит благотворительным фондом для студентов.
+humanitarian-1|insani|гуманита́рный|Grup insani yardım sağlıyor.|Группа оказывает гуманитарную помощь.
+aid-1|yardım|по́мощь|Ülke dış yardım aldı.|Страна получила иностранную помощь.
+relief-1|yardım malzemesi|по́мощь пострада́вшим|Şirket yardım malzemesi gönderdi.|Компания отправила помощь пострадавшим.
+grassroots-1|tabandan gelen|ни́зовой|Tabandan gelen bir hareket olarak başladı.|Это началось как низовое движение.
+civic-1|yurttaşlık|гражда́нский|Oy vermek bir yurttaşlık görevi.|Голосование — гражданский долг.
+municipality-1|belediye|муниципалите́т|Her belediye kendi kurallarını koyar.|Каждый муниципалитет устанавливает свои правила.
+bureaucracy-1|bürokrasi|бюрокра́тия|Çok fazla bürokrasi bizi yavaşlatıyor.|Слишком много бюрократии тормозит нас.
+red-tape-1|kırtasiyecilik|волоки́та|Çok fazla kırtasiyecilikle uğraşmak zorunda kaldık.|Нам пришлось столкнуться с большой волокитой.
+abbreviate-1|kısaltmak|сокраща́ть|Departman kelimesini kısaltabilirsiniz.|Слово «отдел» можно сократить.
+accessory-1|aksesuar|аксессуа́р|Mağaza telefon aksesuarları satıyor.|Магазин продаёт аксессуары для телефонов.
+acquaint-1|tanımak|ознакомля́ться|Lütfen kuralları tanıyın.|Пожалуйста, ознакомьтесь с правилами.
+affix-1|yapıştırmak|накле́ивать|Lütfen zarfa bir pul yapıştırın.|Пожалуйста, наклейте марку на конверт.
+amass-1|biriktirmek|ска́пливать|Büyük bir servet biriktirdi.|Он скопил большое состояние.
+apprise-1|haberdar etmek|уведомля́ть|Lütfen bizi her değişiklikten haberdar edin.|Пожалуйста, уведомляйте нас о любых изменениях.
+arbitrary-1|keyfi|произво́льный|Kurallar keyfi görünüyor.|Правила кажутся произвольными.
+archive-1|arşiv|архи́в|Eski raporlar arşivde saklanıyor.|Старые отчёты хранятся в архиве.
+attain-1|ulaşmak|достига́ть|Maraton koşma hedefine ulaştı.|Она достигла цели пробежать марафон.
+avid-1|tutkulu|завзя́тый|Tutkulu bir okur.|Он завзятый читатель.
+brisk-1|canlı|оживлённый|Tatil döneminde işler canlıydı.|В праздники торговля была оживлённой.
+commemorate-1|anmak|увекове́чивать|Heykel şehrin kurucusunu anıyor.|Статуя увековечивает основателя города.
+commensurate-1|orantılı|соразме́рный|Maaş deneyimle orantılı olacak.|Зарплата будет соразмерна опыту.
+complement-1|tamamlamak|дополня́ть|Şarap yemeği tamamlıyor.|Вино дополняет блюдо.
+comprise-1|kapsamak|включа́ть в себя́|Ekip beş mühendisten oluşuyor.|Команда включает в себя пять инженеров.
+culminate-1|doruğa ulaşmak|заверша́ться|Festival bir havai fişek gösterisiyle doruğa ulaşacak.|Фестиваль завершится фейерверком.
+dedicate-1|adamak|посвяща́ть|Hayatını öğretmenliğe adadı.|Она посвятила жизнь преподаванию.
+defer-1|ertelemek|отсро́чивать|Ödemeyi gelecek aya erteleyebilirsiniz.|Оплату можно отсрочить до следующего месяца.
+designate-1|belirlemek|отводи́ть|Bu alan sigara içmek için belirlendi.|Эта зона отведена для курения.
+detach-1|ayırmak|отрыва́ть|Lütfen formu ayırıp geri gönderin.|Пожалуйста, оторвите бланк и отправьте его обратно.
+eligibility-1|uygunluk|пра́во на уча́стие|Lütfen programa uygunluğunuzu kontrol edin.|Проверьте, есть ли у вас право на участие в программе.
+enclosed-1|ilişikte|прилага́емый|Lütfen ilişikteki formu inceleyin.|Пожалуйста, ознакомьтесь с прилагаемой формой.
+encompass-1|kapsamak|охва́тывать|Plan tüm departmanları kapsıyor.|План охватывает все отделы.
+entail-1|gerektirmek|влечь|İş çok seyahat gerektiriyor.|Работа влечёт за собой много поездок.
+fluctuation-1|dalgalanma|колеба́ние|Fiyatlarda büyük dalgalanmalar gördük.|Мы наблюдали сильные колебания цен.
+forthcoming-1|yakında çıkacak|предстоя́щий|Ayrıntılar yakında çıkacak raporda olacak.|Подробности будут в предстоящем отчёте.
+garner-1|toplamak|сниска́ть|Film harika eleştiriler topladı.|Фильм снискал прекрасные отзывы.
+impose-1|koymak|вводи́ть|Belediye yeni bir vergi koyacak.|Город введёт новый налог.
+incur-1|ödemek zorunda kalmak|понести́|Gecikme ücreti ödemek zorunda kalabilirsiniz.|Вы можете понести штраф за просрочку.
+instill-1|aşılamak|привива́ть|Yeni personele iyi alışkanlıklar aşılamak istiyoruz.|Мы хотим привить новым сотрудникам хорошие привычки.
+lapse-1|süresi dolmak|истека́ть|Sigortanızın süresinin dolmasına izin vermeyin.|Не допускайте, чтобы страховка истекла.
+lengthy-1|uzun|затяжно́й|Toplantı uzun sürdü.|Совещание было затяжным.
+mandate-2|zorunlu tutmak|предпи́сывать|Kanun güvenlik eğitimini zorunlu tutuyor.|Закон предписывает обучение технике безопасности.
+obligatory-1|mecburi|обяза́тельный|Katılım mecburi.|Присутствие обязательно.
+patronize-1|tercih etmek|быть клие́нтом|Mağazamızı tercih ettiğiniz için teşekkürler.|Спасибо, что вы клиент нашего магазина.
+periodically-1|periyodik olarak|периоди́чески|Makineler periyodik olarak kontrol ediliyor.|Машины периодически проверяют.
+pertain-1|ilgili olmak|относи́ться|Bu kurallar tüm personelle ilgili.|Эти правила относятся ко всем сотрудникам.
+prominent-1|tanınmış|ви́дный|Tanınmış bir avukat.|Она видный юрист.
+reciprocate-1|karşılık vermek|отвеча́ть взаи́мностью|İyiliğinize karşılık vermeyi umuyoruz.|Надеемся ответить взаимностью на вашу доброту.
+reimbursable-1|geri ödenebilir|возмеща́емый|Yol masrafları geri ödenebilir.|Транспортные расходы возмещаются.
+render-1|sunmak|ока́зывать|Sunulan hizmetler için teşekkürler.|Спасибо за оказанные услуги.
+solicitation-1|satış amaçlı ziyaret|навя́зывание услу́г|Binada satış amaçlı ziyaret yasak.|В здании запрещено навязывание услуг.
+supersede-1|yerine geçmek|заменя́ть собо́й|Bu sürüm önceki tüm sürümlerin yerine geçer.|Эта версия заменяет собой все предыдущие.
+surpass-1|geçmek|превосходи́ть|Satışlar beklentilerimizi geçti.|Продажи превзошли наши ожидания.
+utilize-1|faydalanmak|применя́ть|En son teknolojiden faydalanıyoruz.|Мы применяем новейшие технологии.
+vigorous-1|güçlü|энерги́чный|Şirket güçlü bir kampanya başlattı.|Компания начала энергичную кампанию.
+wholesaler-1|toptancı|опто́вик|Doğrudan toptancıdan alıyoruz.|Мы покупаем напрямую у оптовика.
+adverse-1|olumsuz|неблагоприя́тный|İlacın olumsuz bir etkisi yok.|У лекарства нет неблагоприятных эффектов.
+detrimental-1|zararlı|па́губный|Sigara sağlığa zararlı.|Курение пагубно для здоровья.
+conducive-1|elverişli|благоприя́тствующий|Sessiz oda çalışmaya elverişli.|Тихая комната благоприятствует учёбе.
+instrumental-1|etkili|сыгра́вший ключеву́ю роль|Anlaşmanın kapanmasında etkiliydi.|Она сыграла ключевую роль в заключении сделки.
+susceptible-1|yatkın|подве́рженный|Eski makineler arızaya yatkın.|Старые машины подвержены поломкам.
+vulnerable-1|savunmasız|уязви́мый|Sistem saldırıya karşı savunmasız.|Система уязвима для атак.
+immune-1|bağışık|невосприи́мчивый|Hiçbir şirket değişime bağışık değil.|Ни одна компания не застрахована от перемен.
+indicative-1|göstergesi|свиде́тельствующий|Artış güçlü talebin göstergesi.|Рост свидетельствует о высоком спросе.
+reminiscent-1|anımsatan|напомина́ющий|Otel eski bir şatoyu anımsatıyor.|Отель напоминает старинный замок.
+akin-1|benzer|сродни́|His sevince benzer.|Это чувство сродни радости.
+analogous-1|benzeşen|аналоги́чный|Durum geçen yıla benziyor.|Ситуация аналогична прошлогодней.
+disparate-1|birbirinden farklı|несопостави́мый|İki ekibin birbirinden farklı hedefleri var.|У двух команд несопоставимые цели.
+diverse-1|çeşitli|разнообра́зный|Çeşitli bir iş gücümüz var.|У нас разнообразный коллектив.
+homogeneous-1|homojen|одноро́дный|Karışım homojen olmalı.|Смесь должна быть однородной.
+uniform-2|tek tip|одина́ковый|Tüm kutular tek tip boyutta.|Все коробки одинакового размера.
+sporadic-1|ara sıra olan|споради́ческий|Ara sıra elektrik kesintileri oldu.|Были спорадические отключения электричества.
+intermittent-1|kesintili|перебо́йный|Kesintili internet sorunları yaşadık.|У нас были перебои с интернетом.
+perpetual-1|sürekli|ве́чный|Ofis sürekli bir değişim halinde.|Офис в состоянии вечных перемен.
+transient-1|geçici|преходя́щий|Sorun geçiciydi.|Проблема была преходящей.
+obsolescence-1|eskime|устарева́ние|Teknoloji hızla eskiyor.|Технологии быстро устаревают.
+redundant-1|gereksiz|сокращённый|Elli işçi işten çıkarıldı.|Пятьдесят работников попали под сокращение.
+superfluous-1|fazladan|ли́шний|Lütfen fazladan kelimeleri çıkarın.|Пожалуйста, уберите лишние слова.
+ample-1|bol|обши́рный|Bol park yeri var.|Есть обширная парковка.
+plentiful-1|bol miktarda|оби́льный|Şehirde bol miktarda iş var.|В городе обилие рабочих мест.
+meager-1|kıt|ску́дный|Kıt bir gelirle geçiniyor.|Он живёт на скудный доход.

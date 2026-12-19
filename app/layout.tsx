@@ -10,7 +10,8 @@ import "./globals.css";
 const rounded = M_PLUS_Rounded_1c({
   variable: "--font-rounded",
   weight: ["500", "800", "900"],
-  subsets: ["latin"],
+  // トルコ語(latin-ext)とロシア語(cyrillic)の文字も同じ字体で出す
+  subsets: ["latin", "latin-ext", "cyrillic"],
   display: "swap",
 });
 

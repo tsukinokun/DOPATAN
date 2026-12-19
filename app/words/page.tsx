@@ -7,11 +7,12 @@ import { FirstTip } from "@/components/tutorial/FirstTip";
 import { Chip, Hydrated, Panel, PopButton } from "@/components/ui";
 import { speak, unlockAudio } from "@/lib/fx/audio";
 import { isMastered, type SenseProgress } from "@/lib/srs";
-import { POS_LABEL, SCORE_BANDS, type ScoreBand, type WordSense } from "@/lib/types";
+import { bandLabel, langInfo, POS_LABEL, SCORE_BANDS, type Lang, type ScoreBand, type WordSense } from "@/lib/types";
 import { isWeak, MIN_WEAK, stars, weakWords } from "@/lib/weak";
 import { getWords } from "@/lib/words";
 import { usePlayMode } from "@/stores/playMode";
 import { useProgress } from "@/stores/progress";
+import { useSettings } from "@/stores/settings";
 
 export default function WordsPage() {
   return (
@@ -52,7 +53,8 @@ function matchesTab(tab: Tab, p: SenseProgress | undefined): boolean {
 function WordBook() {
   const router = useRouter();
   const progress = useProgress((s) => s.progress);
-  const words = getWords();
+  const lang = useSettings((s) => s.lang);
+  const words = getWords(lang);
   const [tab, setTab] = useState<Tab>("all");
   const [bands, setBands] = useState<ScoreBand[]>([]);
   const [query, setQuery] = useState("");
@@ -65,15 +67,15 @@ function WordBook() {
   const mastered = words.filter((w) => isMastered(progress[w.id])).length;
 
   const list = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = query.trim().toLocaleLowerCase(langInfo(lang).speech);
     const source = tab === "weak" ? weak : words;
     return source.filter(
       (w) =>
         matchesTab(tab, progress[w.id]) &&
         (bands.length === 0 || bands.includes(w.band)) &&
-        (q === "" || w.word.toLowerCase().includes(q) || w.ja.includes(q)),
+        (q === "" || w.word.toLocaleLowerCase(langInfo(lang).speech).includes(q) || w.ja.includes(q)),
     );
-  }, [bands, progress, query, tab, weak, words]);
+  }, [bands, lang, progress, query, tab, weak, words]);
 
   const startWeak = () => {
     unlockAudio();
@@ -90,6 +92,11 @@ function WordBook() {
           ←
         </PopButton>
         <h1 className="text-3xl font-black text-white text-stroke">📖 単語帳</h1>
+        {lang !== "en" && (
+          <span className="rounded-full border-2 border-slate-900 bg-white px-2 text-sm font-black" data-testid="words-lang">
+            {langInfo(lang).flag} {langInfo(lang).label}
+          </span>
+        )}
       </header>
 
       <Panel className="flex flex-col gap-3">
@@ -135,7 +142,7 @@ function WordBook() {
             setQuery(e.target.value);
             reset();
           }}
-          placeholder="🔍 英語か日本語で探す"
+          placeholder={`🔍 ${langInfo(lang).label}か日本語で探す`}
           className="rounded-xl border-2 border-slate-900 px-3 py-2 font-bold"
           data-testid="words-search"
         />
@@ -149,7 +156,7 @@ function WordBook() {
                 reset();
               }}
             >
-              {b}点
+              {bandLabel(b, lang)}
             </Chip>
           ))}
         </div>
@@ -202,7 +209,7 @@ function Stars({ progress }: { progress: SenseProgress | undefined }) {
   );
 }
 
-function SpeakButton({ word }: { word: string }) {
+function SpeakButton({ word, lang }: { word: string; lang?: Lang }) {
   return (
     <button
       type="button"
@@ -210,7 +217,7 @@ function SpeakButton({ word }: { word: string }) {
       onClick={(e) => {
         e.stopPropagation();
         unlockAudio();
-        speak(word);
+        speak(word, lang);
       }}
       className="pop-border grid h-9 w-9 shrink-0 place-items-center rounded-full bg-yellow-300 text-lg"
       data-testid="word-speak"
@@ -245,7 +252,7 @@ function WordRow({ word: w, progress, onOpen }: { word: WordSense; progress: Sen
             {isWeak(progress) && <span className="text-[10px] font-black text-pink-600">苦手</span>}
           </span>
         </div>
-        <SpeakButton word={w.word} />
+        <SpeakButton word={w.word} lang={w.lang} />
       </div>
     </li>
   );
@@ -295,14 +302,16 @@ function WordSheet({
           </span>
           <div className="flex min-w-0 flex-1 flex-col">
             <span className="text-3xl font-black leading-tight">{w.word}</span>
-            <span className="text-sm font-bold text-slate-500">{w.ipa}</span>
+            {w.ipa && w.ipa !== w.word && <span className="text-sm font-bold text-slate-500">{w.ipa}</span>}
           </div>
-          <SpeakButton word={w.word} />
+          <SpeakButton word={w.word} lang={w.lang} />
         </div>
         <p className="font-black">
           <span className="mr-1 rounded bg-slate-900 px-1 text-xs text-white">{POS_LABEL[w.pos]}</span>
           {w.ja}
-          <span className="ml-2 text-xs text-slate-400">{w.band}点レベル</span>
+          <span className="ml-2 text-xs text-slate-400">
+            {(w.lang ?? "en") === "en" ? `${w.band}点レベル` : bandLabel(w.band, w.lang)}
+          </span>
         </p>
         <div className="rounded-xl bg-yellow-50 p-3">
           <p className="font-bold">{w.example.en}</p>

@@ -1,0 +1,150 @@
+fire-2|kovmak|увольня́ть|Her gün geç kaldığı için kovuldu.|Его уволили за постоянные опоздания.
+office-hours-1|mesai saatleri|рабо́чие часы́|Lütfen bizi mesai saatlerinde arayın.|Звоните нам в рабочие часы.
+lunch-break-1|öğle arası|обе́денный переры́в|Bankaya genellikle öğle arasında giderim.|Обычно я хожу в банк в обеденный перерыв.
+day-off-1|izin günü|выходно́й|Cuma günü izin alıyorum.|В пятницу я беру выходной.
+full-time-1|tam zamanlı|на по́лный рабо́чий день|Tam zamanlı personel alıyoruz.|Мы нанимаем сотрудников на полный рабочий день.
+part-time-1|yarı zamanlı|на непо́лный рабо́чий день|Bir kafede yarı zamanlı çalışıyor.|Она работает в кафе неполный день.
+suit-1|takım elbise|костю́м|Mülakata takım elbise giydi.|Он надел костюм на собеседование.
+office-supply-1|kırtasiye|канцеля́рские принадле́жности|Her ay kırtasiye sipariş ediyoruz.|Каждый месяц мы заказываем канцелярские принадлежности.
+stapler-1|zımba|сте́плер|Masanda zımba var mı?|У тебя на столе есть степлер?
+sticker-1|çıkartma|накле́йка|Çocuklar ücretsiz çıkartma alıyor.|Дети получают бесплатную наклейку.
+flyer-1|el ilanı|листо́вка|İstasyonda el ilanı dağıttık.|Мы раздавали листовки на станции.
+booth-1|stant|сте́нд|Fuarda standımızı ziyaret edin.|Посетите наш стенд на выставке.
+trade-show-1|ticaret fuarı|отраслева́я вы́ставка|Yeni ürünlerimizi ticaret fuarında göstereceğiz.|Мы покажем новинки на отраслевой выставке.
+display-1|sergilemek|выставля́ть|Yeni ürünler girişin yanında sergileniyor.|Новинки выставлены у входа.
+display-2|vitrin|витри́на|Vitrin her ay değişiyor.|Витрина меняется каждый месяц.
+customer-review-1|müşteri yorumu|отзы́в покупа́теля|Ürünün müşteri yorumları harika.|У товара отличные отзывы покупателей.
+rating-1|derece|рейти́нг|Otelin beş yıldızlı derecesi var.|У отеля пятизвёздочный рейтинг.
+feedback-1|geri bildirim|обра́тная связь|Müşterilerimizden geri bildirim bekliyoruz.|Мы рады обратной связи от клиентов.
+questionnaire-1|anket formu|анке́та|Bu kısa anket formunu doldurun.|Заполните, пожалуйста, эту короткую анкету.
+result-2|sonuçlanmak|приводи́ть к|Değişiklik daha yüksek satışlarla sonuçlandı.|Изменение привело к росту продаж.
+grow-2|yetiştirmek|выра́щивать|Çiftlik organik sebze yetiştiriyor.|Ферма выращивает органические овощи.
+field-1|alan|о́бласть|Finans alanında uzman.|Она эксперт в области финансов.
+accountant-1|muhasebeci|бухга́лтер|Muhasebeci vergi formlarını hazırlıyor.|Бухгалтер готовит налоговые формы.
+designer-1|tasarımcı|диза́йнер|Tasarımcı bize üç logo gösterdi.|Дизайнер показал нам три логотипа.
+clerk-1|tezgâhtar|продаве́ц-консульта́нт|Tezgâhtar beden bulmama yardım etti.|Продавец-консультант помог мне подобрать размер.
+editor-1|editör|реда́ктор|Editör makaleyi kontrol etti.|Редактор проверил статью.
+receptionist-1|resepsiyonist|администра́тор|Resepsiyonist size ziyaretçi kartı verecek.|Администратор выдаст вам гостевой бейдж.
+salesperson-1|satış elemanı|продаве́ц|Satış elemanı özellikleri açıkladı.|Продавец объяснил характеристики.
+security-guard-1|güvenlik görevlisi|охра́нник|Kimliğinizi güvenlik görevlisine gösterin.|Покажите удостоверение охраннику.
+security-1|güvenlik önlemleri|охра́на|Havalimanında güvenlik önlemleri sıkı.|В аэропорту строгая охрана.
+juice-1|meyve suyu|сок|Kahvaltıya portakal suyu dahil.|К завтраку подаётся апельсиновый сок.
+cook-1|yemek yapmak|гото́вить еду́|Ailesi için yemek yapmayı seviyor.|Он любит готовить еду для семьи.
+bake-1|pişirmek|печь|Her sabah taze ekmek pişiriyoruz.|Каждое утро мы печём свежий хлеб.
+eat-1|yemek yemek|есть|Bu akşam nerede yemek yemek istersin?|Где ты хочешь поесть сегодня вечером?
+taste-1|tat|вкус|Çorbanın zengin bir tadı var.|У супа насыщенный вкус.
+serve-1|servis etmek|подава́ть|Öğle yemeği ana salonda servis ediliyor.|Обед подают в главном зале.
+waitress-1|kadın garson|официа́нтка|Kadın garson içeceklerimizi getirdi.|Официантка принесла наши напитки.
+cafe-1|kafe|кафе́|İstasyonun yanındaki kafede buluşalım.|Давайте встретимся в кафе у станции.
+bar-1|bar|бар|Otelin barı gece yarısına kadar açık.|Бар отеля открыт до полуночи.
+takeout-1|paket servis|еда́ на вы́нос|Paket servis ve eve teslimat yapıyoruz.|У нас есть еда на вынос и доставка.
+vegetarian-1|vejetaryen|вегетариа́нский|Vejetaryen yemekleriniz var mı?|У вас есть вегетарианские блюда?
+sweet-1|tatlı|сла́дкий|Bu pasta benim için fazla tatlı.|Этот торт для меня слишком сладкий.
+spicy-1|acı|о́стрый|Köri çok acı.|Карри очень острое.
+shopper-1|alışverişçi|покупа́тель|Alışveriş merkezi alışverişçilerle doluydu.|Торговый центр был полон покупателей.
+mall-1|alışveriş merkezi|торго́вый центр|Yeni alışveriş merkezi cumartesi açılıyor.|Новый торговый центр открывается в субботу.
+department-store-1|büyük mağaza|универма́г|Büyük bir mağazada çalışıyor.|Она работает в универмаге.
+bookstore-1|kitabevi|кни́жный магази́н|Bu rehberi bir kitabevinden aldım.|Я купил этот путеводитель в книжном магазине.
+try-on-1|denemek|примеря́ть|Ayakkabıları burada deneyebilirsiniz.|Обувь можно примерить здесь.
+fitting-room-1|deneme kabini|приме́рочная|Deneme kabinleri arkada.|Примерочные в глубине магазина.
+fit-1|olmak|подходи́ть по разме́ру|Bu pantolon bana olmuyor.|Эти брюки мне не подходят по размеру.
+pay-for-1|ödemek|плати́ть за|Bunu kartla ödeyebilir miyim?|Можно заплатить за это картой?
+cost-2|tutmak|сто́ить|Bu çanta ne kadar tutuyor?|Сколько стоит эта сумка?
+on-sale-1|indirimde|по ски́дке|Bu ayakkabılar bu hafta indirimde.|Эта обувь на этой неделе по скидке.
+half-price-1|yarı fiyat|полцены́|Tüm kışlık montlar yarı fiyatına.|Все зимние пальто за полцены.
+free-of-charge-1|bedava|беспла́тно|Teslimat bedava.|Доставка бесплатно.
+in-stock-1|stokta|в нали́чии|Bu model stokta var mı?|Эта модель есть в наличии?
+sell-out-1|tükenmek|распрода́ть|Biletler hızla tükenebilir.|Билеты могут быстро распродать.
+brand-new-1|yepyeni|соверше́нно но́вый|Araba yepyeni.|Машина совершенно новая.
+cart-1|alışveriş arabası|теле́жка|Lütfen alışveriş arabalarını girişe bırakın.|Верните, пожалуйста, тележки ко входу.
+checkout-1|ödeme noktası|ка́сса|Ödeme noktasında uzun bir kuyruk var.|На кассе длинная очередь.
+gift-card-1|hediye kartı|пода́рочная ка́рта|Hediye kartıyla ödeyebilirsiniz.|Можно оплатить подарочной картой.
+point-card-1|puan kartı|бо́нусная ка́рта|Puan kartınız var mı?|У вас есть бонусная карта?
+pet-1|evcil hayvan|дома́шнее живо́тное|Mağazaya evcil hayvan alınmıyor.|С домашними животными в магазин нельзя.
+boat-1|tekne|ло́дка|Adaya tekneyle gittik.|Мы поплыли на остров на лодке.
+home-1|ev|дом|Cuma günleri genellikle evden çalışırım.|По пятницам я обычно работаю из дома.
+sofa-1|kanepe|дива́н|Kanepeye oturun lütfen.|Присаживайтесь на диван.
+restroom-1|tuvalet|туале́т|Tuvaletler asansörün yanında.|Туалеты рядом с лифтом.
+ladder-1|seyyar merdiven|стремя́нка|Bir adam seyyar merdivene tırmanıyor.|Мужчина поднимается по стремянке.
+climb-1|tırmanmak|поднима́ться|Yarın dağa tırmanacağız.|Завтра мы поднимемся на гору.
+broom-1|süpürge|метла́|Bir adam süpürgeyle süpürüyor.|Мужчина подметает метлой.
+sweep-1|süpürmek|подмета́ть|Biri yeri süpürüyor.|Кто-то подметает пол.
+wash-1|yıkamak|мыть|Yemekten önce ellerinizi yıkayın.|Мойте руки перед едой.
+wipe-1|silmek|протира́ть|Masayı siliyor.|Она протирает стол.
+pile-1|yığın|сто́пка|Masada bir yığın kitap var.|На столе стопка книг.
+stack-1|üst üste koymak|скла́дывать в шта́бель|Kutular duvara dayalı üst üste konmuş.|Коробки сложены у стены.
+hang-1|asmak|ве́шать|Ceketinizi buraya asın.|Повесьте пальто здесь.
+lean-1|yaslanmak|прислоня́ться|Bir bisiklet duvara yaslanmış.|Велосипед прислонён к стене.
+face-1|bakmak|выходи́ть на|Otel denize bakıyor.|Отель выходит на море.
+arrange-2|dizmek|расставля́ть|Sandalyeler sıra sıra dizilmiş.|Стулья расставлены рядами.
+plant-3|dikmek|сажа́ть|Parka ağaç dikiyorlar.|Они сажают деревья в парке.
+water-2|sulamak|полива́ть|Bitkileri suluyor.|Она поливает растения.
+cold-2|soğuk algınlığı|просту́да|Soğuk algınlığı var, evde kalıyor.|У неё простуда, и она сидит дома.
+hurt-1|acımak|боле́ть|Sırtım acıyor.|У меня болит спина.
+medical-1|tıbbi|медици́нский|Tüm personelin tıbbi kontrolden geçmesi gerekiyor.|Все сотрудники должны пройти медицинский осмотр.
+checkup-1|sağlık kontrolü|медосмо́тр|Gelecek pazartesi sağlık kontrolüm var.|В следующий понедельник у меня медосмотр.
+sunny-1|güneşli|со́лнечный|Yarın hava güneşli olacak.|Завтра будет солнечно.
+cloudy-1|bulutlu|о́блачный|Bu sabah hava bulutlu.|Сегодня утром облачно.
+rainy-1|yağmurlu|дождли́вый|Yağmurlu mevsim haziranda başlıyor.|Сезон дождей начинается в июне.
+moment-1|an|моме́нт|Bir an bekleyin lütfen.|Подождите, пожалуйста, один момент.
+midnight-1|gece yarısı|по́лночь|Mağaza gece yarısına kadar açık.|Магазин открыт до полуночи.
+decade-1|on yıl|десятиле́тие|Şirket on yıldır büyüyor.|Компания растёт уже десятилетие.
+quarter-1|çeyrek|кварта́л|Satışlar üçüncü çeyrekte arttı.|Продажи выросли в третьем квартале.
+weekday-1|hafta içi|бу́дний день|Ofis hafta içi açık.|Офис открыт в будние дни.
+daytime-1|gündüz|дневно́е вре́мя|Lütfen bizi gündüz arayın.|Звоните нам в дневное время.
+yet-1|henüz|ещё|Paket henüz geldi mi?|Посылка ещё не пришла?
+recently-1|geçenlerde|неда́вно|Geçenlerde yeni bir ofise taşındık.|Недавно мы переехали в новый офис.
+finally-1|sonunda|наконе́ц|Proje sonunda bitti.|Проект наконец закончен.
+suddenly-1|aniden|вдруг|Işıklar aniden söndü.|Свет вдруг погас.
+ask-for-1|istemek|проси́ть|Gerekirse yardım isteyin.|Если нужно, просите помощи.
+call-back-1|geri aramak|перезва́нивать|On dakika içinde geri arayacağım.|Я перезвоню через десять минут.
+pick-up-1|teslim almak|забира́ть|Biletleri kontuardan teslim alacağım.|Я заберу билеты на стойке.
+drop-off-1|bırakmak|завози́ть|Paketi ön masaya bırakın lütfen.|Завезите, пожалуйста, посылку на ресепшен.
+hand-in-1|vermek|сдава́ть|Raporunuzu cumaya kadar verin.|Сдайте отчёт до пятницы.
+look-at-1|bakmak|смотре́ть на|Lütfen ekrana bakın.|Посмотрите, пожалуйста, на экран.
+look-into-1|araştırmak|разбира́ться|Sorunu araştıracağız.|Мы разберёмся с проблемой.
+find-out-1|öğrenmek|узнава́ть|Fiyatı sizin için öğreneyim.|Давайте я узнаю для вас цену.
+put-on-1|takmak|надева́ть|Girmeden önce kask takın.|Перед входом наденьте каску.
+take-off-1|kalkmak|взлета́ть|Uçak birazdan kalkacak.|Самолёт скоро взлетит.
+get-on-1|binmek|сади́ться в|Otobüse üçüncü kapıdan binin.|Садитесь в автобус у выхода номер три.
+get-off-1|inmek|выходи́ть|Trenden Merkez İstasyonu'nda inin.|Выходите из поезда на Центральной станции.
+go-ahead-1|devam etmek|приступа́ть|Sunumunuza devam edin lütfen.|Приступайте, пожалуйста, к презентации.
+give-out-1|dağıtmak|раздава́ть|Personel ücretsiz numune dağıtacak.|Персонал будет раздавать бесплатные образцы.
+hand-out-1|dağıtmak|раздава́ть|Gündemi dağıtın lütfen.|Раздайте, пожалуйста, повестку.
+sign-up-1|kaydolmak|подпи́сываться|Bültenimize bugün kaydolun.|Подпишитесь на нашу рассылку сегодня.
+fill-in-1|yazmak|впи́сывать|Adresinizi yazın lütfen.|Впишите, пожалуйста, ваш адрес.
+show-around-1|gezdirmek|проводи́ть экску́рсию|Size fabrikayı gezdireyim.|Я проведу для вас экскурсию по заводу.
+wake-up-1|uyanmak|просыпа́ться|Her gün altıda uyanırım.|Я просыпаюсь в шесть каждый день.
+get-up-1|kalkmak|встава́ть|Yarın erken kalkmam lazım.|Завтра мне нужно рано вставать.
+come-back-1|geri gelmek|возвраща́ться|Öğle yemeğinden sonra geri gelecek.|Он вернётся после обеда.
+go-out-1|dışarı çıkmak|выходи́ть|Öğle yemeği için dışarı çıkacak.|Она выйдет пообедать.
+sit-down-1|oturmak|сади́ться|Oturun ve rahatlayın.|Садитесь и отдыхайте.
+stand-1|ayakta durmak|стоя́ть|Bir kadın kürsüde duruyor.|Женщина стоит за трибуной.
+walk-1|yürümek|идти́ пешко́м|İstasyona yürümek beş dakika sürüyor.|До станции пять минут пешком.
+run-2|işlemek|ходи́ть|Trenler her on dakikada bir işliyor.|Поезда ходят каждые десять минут.
+ride-1|binmek|е́здить|İşe bisikletle gidiyorum.|Я езжу на работу на велосипеде.
+fly-1|uçmak|лете́ть|Gelecek hafta Paris'e uçacağız.|На следующей неделе мы летим в Париж.
+shut-1|kapamak|затворя́ть|Arkanızdan kapıyı kapayın.|Затворите за собой дверь.
+push-1|basmak|нажима́ть|Başlatmak için düğmeye basın.|Нажмите кнопку, чтобы начать.
+pull-1|çekmek|тяну́ть|Açmak için kapıyı çekin.|Чтобы открыть, потяните дверь.
+drop-1|düşürmek|роня́ть|Kutuyu düşürmemeye dikkat et.|Смотри не урони коробку.
+pass-1|uzatmak|передава́ть|Dosyayı bana uzatır mısın?|Передай мне, пожалуйста, папку.
+throw-away-1|atmak|выбра́сывать|Fişi atmayın.|Не выбрасывайте чек.
+fold-1|katlamak|скла́дывать|Mektubu üçe katlayın.|Сложите письмо втрое.
+wrap-1|paketlemek|завора́чивать|Bunu hediye olarak paketler misiniz?|Можете завернуть это как подарок?
+pack-1|toplamak|упако́вывать|Çantanı topladın mı?|Ты уже упаковал сумку?
+unpack-1|açmak|распако́вывать|Yeni sandalyeleri açmamız gerekiyor.|Нам нужно распаковать новые стулья.
+fill-1|doldurmak|наполня́ть|Arabayı iade etmeden önce depoyu doldurun.|Перед возвратом машины заправьте полный бак.
+empty-2|boşaltmak|опустоша́ть|Çöpü her gün boşaltın.|Опустошайте мусорное ведро каждый день.
+turn-1|dönmek|повора́чивать|Bir sonraki ışıktan sola dönün.|На следующем светофоре поверните налево.
+cross-1|karşıya geçmek|переходи́ть|Caddeyi ışıktan karşıya geçin.|Переходите улицу на светофоре.
+enjoy-1|keyfini çıkarmak|наслажда́ться|Konaklamanızın keyfini çıkarın.|Наслаждайтесь пребыванием.
+like-1|beğenmek|нра́виться|Bu restoranı beğeniyorum.|Мне нравится этот ресторан.
+love-1|bayılmak|обожа́ть|Müşterilerimiz yeni tasarıma bayılıyor.|Наши клиенты обожают новый дизайн.
+hate-1|nefret etmek|ненави́деть|Kuyrukta beklemekten nefret ederim.|Ненавижу стоять в очереди.
+feel-1|hissetmek|чу́вствовать|Bugün kendimi çok daha iyi hissediyorum.|Сегодня я чувствую себя гораздо лучше.
+smile-1|gülümsemek|улыба́ться|Personel müşterilere hep gülümser.|Персонал всегда улыбается клиентам.
+laugh-1|gülmek|смея́ться|Herkes onun şakasına güldü.|Все смеялись над его шуткой.
+cry-1|ağlamak|пла́кать|Bebek ağlamaya başladı.|Малыш начал плакать.
+sing-1|şarkı söylemek|петь|Partide şarkı söyleyecek.|Она будет петь на вечеринке.
+dance-1|dans etmek|танцева́ть|Festivalde birçok kişi dans etti.|На фестивале многие танцевали.

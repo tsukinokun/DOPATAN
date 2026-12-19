@@ -1,0 +1,150 @@
+undertaking-1|büyük iş|предприя́тие|Köprüyü inşa etmek büyük bir işti.|Строительство моста было огромным предприятием.
+feat-1|başarı|по́двиг|Zamanında bitirmek büyük bir başarıydı.|Закончить вовремя было настоящим подвигом.
+accolade-1|övgü|похвала́|Restoran birçok övgü aldı.|Ресторан получил много похвал.
+distinction-1|derece|отли́чие|Dereceyle mezun oldu.|Она окончила учёбу с отличием.
+caliber-1|kalibre|у́ровень|Yüksek kalibreli insanları işe alıyoruz.|Мы нанимаем людей высокого уровня.
+merit-1|meziyet|досто́инство|Her planın meziyetleri var.|У каждого плана есть свои достоинства.
+drawback-1|dezavantaj|недоста́ток|Ana dezavantajı maliyet.|Главный недостаток — стоимость.
+downside-1|olumsuz yan|ми́нус|Olumsuz yanı uzun yolculuk.|Минус — долгая дорога на работу.
+trade-off-1|ödünleşim|компроми́сс|Fiyat ve kalite arasında bir ödünleşim var.|Между ценой и качеством приходится искать компромисс.
+dilemma-1|ikilem|диле́мма|Zor bir ikilemle karşı karşıyayız.|Перед нами трудная дилемма.
+predicament-1|çıkmaz|затрудни́тельное положе́ние|Şirket bir çıkmazda.|Компания в затруднительном положении.
+turmoil-1|kargaşa|смяте́ние|Piyasa kargaşa içinde.|На рынке смятение.
+upheaval-1|altüst oluş|потрясе́ние|Birleşme büyük bir altüst oluşa neden oldu.|Слияние вызвало большое потрясение.
+crisis-1|kriz|кри́зис|Şirket mali krizi atlattı.|Компания пережила финансовый кризис.
+precedent-1|emsal|прецеде́нт|Bu davanın emsali yok.|У этого случая нет прецедента.
+anomaly-1|anomali|анома́лия|Veriler bir anomali gösterdi.|Данные показали аномалию.
+oversupply-1|arz fazlası|перепроизво́дство|Petrolde arz fazlası var.|Наблюдается перепроизводство нефти.
+scarcity-1|kıtlık|дефици́т|Su kıtlığı bir sorun.|Дефицит воды — проблема.
+abundance-1|bolluk|изоби́лие|Bölgede taze meyve bolluğu var.|В регионе изобилие свежих фруктов.
+influx-1|akın|наплы́в|Şehre turist akını oldu.|В город хлынул наплыв туристов.
+outflow-1|çıkış|отто́к|Büyük bir nakit çıkışı oldu.|Произошёл большой отток денежных средств.
+momentum-1|ivme|разго́н|Kampanya ivme kazanıyor.|Кампания набирает разгон.
+leverage-2|koz|ры́чаг давле́ния|Şirketin müzakerelerde çok kozu var.|У компании много рычагов давления на переговорах.
+clout-1|nüfuz|влия́ние|Büyük perakendecilerin çok nüfuzu var.|У крупных ритейлеров большое влияние.
+prestige-1|prestij|прести́ж|Ödül büyük prestij getiriyor.|Награда приносит большой престиж.
+goodwill-1|iyi niyet|расположе́ние|Ücretsiz etkinlik çok iyi niyet yarattı.|Бесплатное мероприятие вызвало большое расположение.
+patronage-1|teveccüh|покрови́тельство|Devam eden teveccühünüz için teşekkürler.|Благодарим за неизменное покровительство.
+synergy-1|sinerji|синерги́я|Birleşme şirketler arasında sinerji yarattı.|Слияние создало синергию между компаниями.
+consortium-1|konsorsiyum|консо́рциум|Bir banka konsorsiyumu projeyi finanse etti.|Консорциум банков профинансировал проект.
+cartel-1|kartel|карте́ль|Kartel petrol fiyatlarını kontrol ediyor.|Картель контролирует цены на нефть.
+incumbent-1|görevdeki kişi|де́йствующий глава́|Görevdeki kişi yeniden aday olacak.|Действующий глава снова будет баллотироваться.
+appointee-1|atanan kişi|назна́ченный|Atanan kişi gelecek hafta başlıyor.|Назначенный приступает к работе на следующей неделе.
+nominee-1|aday|номина́нт|Ödülün adayı.|Она номинант на премию.
+nominate-1|aday göstermek|номини́ровать|En iyi aktör dalında aday gösterildi.|Его номинировали как лучшего актёра.
+laureate-1|ödül sahibi|лауреа́т|Nobel ödülü sahibi.|Она нобелевский лауреат.
+commend-1|övmek|хвали́ть|Müdür onu işi için övdü.|Менеджер похвалил её за работу.
+compliment-1|iltifat etmek|де́лать комплиме́нт|Misafirler yemek için şefe iltifat etti.|Гости сделали шеф-повару комплимент за еду.
+applaud-1|alkışlamak|аплоди́ровать|Çabalarınızı alkışlıyoruz.|Мы аплодируем вашим усилиям.
+honor-1|onurlandırmak|чество́вать|Şirket onu bir ödülle onurlandırdı.|Компания чествовала её наградой.
+reprimand-1|azarlamak|де́лать вы́говор|Geç kaldığı için azarlandı.|Ему сделали выговор за опоздание.
+criticize-1|eleştirmek|критикова́ть|Plan birçok personel tarafından eleştirildi.|План раскритиковали многие сотрудники.
+scrutinize-1|mercek altına almak|изуча́ть|Denetçiler hesapları mercek altına aldı.|Аудиторы тщательно изучили счета.
+quantify-1|sayısallaştırmak|измеря́ть|Faydaları sayısallaştırmak zor.|Пользу трудно измерить.
+compute-1|hesaplamak|вычисля́ть|Yazılım vergiyi otomatik hesaplıyor.|Программа вычисляет налог автоматически.
+tally-1|saymak|подсчи́тывать|Oyları bu gece sayacağız.|Сегодня вечером подсчитаем голоса.
+aggregate-1|bir araya toplamak|агреги́ровать|Uygulama haberleri birçok kaynaktan bir araya topluyor.|Приложение агрегирует новости из многих источников.
+extrapolate-1|tahminde bulunmak|экстраполи́ровать|Bu verilerden gelecek satışlar hakkında tahminde bulunabiliriz.|По этим данным можно экстраполировать будущие продажи.
+envision-1|hayal etmek|представля́ть себе́|Kâğıtsız bir gelecek hayal ediyoruz.|Мы представляем себе будущее без бумаги.
+foresee-1|öngörmek|предви́деть|Sorunu kimse öngöremedi.|Никто не мог предвидеть проблему.
+devise-1|tasarlamak|разраба́тывать|Yeni bir sistem tasarladılar.|Они разработали новую систему.
+formulate-1|oluşturmak|формули́ровать|Yeni bir strateji oluşturmamız gerekiyor.|Нам нужно сформулировать новую стратегию.
+craft-2|özenle hazırlamak|тща́тельно составля́ть|Müşterilerimiz için özenle bir mesaj hazırladık.|Мы тщательно составили сообщение для клиентов.
+tailor-make-1|özel olarak hazırlamak|де́лать на зака́з|Her müşteri için özel turlar hazırlıyoruz.|Мы делаем туры на заказ для каждого клиента.
+refine-1|iyileştirmek|дораба́тывать|Tasarımı iyileştiriyoruz.|Мы дорабатываем дизайн.
+fine-tune-1|ince ayar yapmak|то́нко настра́ивать|Planda ince ayar yapmamız gerekiyor.|Нам нужно тонко настроить план.
+retrofit-1|sonradan donatmak|переоснаща́ть|Eski binaları güneş panelleriyle sonradan donatacağız.|Мы переоснастим старые здания солнечными панелями.
+dismantle-1|sökmek|демонти́ровать|İşçiler eski sahneyi sökecek.|Рабочие демонтируют старую сцену.
+erect-1|dikmek|воздвига́ть|Meydana bir heykel dikildi.|На площади воздвигли статую.
+relinquish-1|bırakmak|уступа́ть|Şirketin kontrolünü bıraktı.|Он уступил контроль над компанией.
+forfeit-1|kaybetmek|лиша́ться|İptal ederseniz depozitonuzu kaybedersiniz.|При отмене вы лишитесь залога.
+reclaim-1|geri almak|возвраща́ть|Vergiyi havalimanında geri alabilirsiniz.|Налог можно вернуть в аэропорту.
+salvage-1|kurtarmak|спаса́ть|Selden sonra stokun bir kısmını kurtardık.|После наводнения мы спасли часть товара.
+dwindle-1|azalmak|та́ять|Birikimlerimiz azalıyor.|Наши сбережения тают.
+diminish-1|azalmak|уменьша́ться|Risk azaldı.|Риск уменьшился.
+escalate-1|tırmanmak|обостря́ться|Anlaşmazlık tırmanabilir.|Спор может обостриться.
+intensify-1|yoğunlaşmak|уси́ливаться|Rekabet yoğunlaştı.|Конкуренция усилилась.
+proliferate-1|çoğalmak|разраста́ться|Çevrimiçi mağazalar çoğaldı.|Интернет-магазины разрослись.
+flourish-1|serpilmek|процвета́ть|Bu şehirde küçük işletmeler serpiliyor.|В этом городе процветает малый бизнес.
+prosper-1|zenginleşmek|богате́ть|Kasaba demiryolu geldikten sonra zenginleşti.|Город разбогател после прихода железной дороги.
+thrive-1|gelişmek|разви́ваться|İşletme gelişmeye devam ediyor.|Бизнес продолжает развиваться.
+falter-1|bocalamak|сдава́ть|Satışlar baharda bocalamaya başladı.|Весной продажи начали сдавать.
+stall-1|tıkanmak|заходи́ть в тупи́к|Görüşmeler fiyat yüzünden tıkandı.|Переговоры зашли в тупик из-за цены.
+collapse-1|çökmek|ру́шиться|Anlaşma son dakikada çöktü.|Сделка рухнула в последнюю минуту.
+rebound-1|toparlanmak|отска́кивать|Fiyatlar öğleden sonra toparlandı.|Днём цены отскочили.
+stabilize-1|istikrar kazanmak|стабилизи́роваться|Fiyatlar istikrar kazandı.|Цены стабилизировались.
+predominantly-1|ağırlıklı olarak|преиму́щественно|Müşterilerimiz ağırlıklı olarak genç.|Наши клиенты преимущественно молодые.
+substantially-1|büyük ölçüde|суще́ственно|Maliyetler büyük ölçüde arttı.|Затраты существенно выросли.
+considerably-1|epeyce|значи́тельно|Satışlar epeyce arttı.|Продажи значительно выросли.
+markedly-1|belirgin şekilde|заме́тно|Kalite belirgin şekilde iyileşti.|Качество заметно улучшилось.
+steadily-1|istikrarlı şekilde|неукло́нно|Satışlar istikrarlı şekilde büyüdü.|Продажи неуклонно росли.
+sharply-1|keskin şekilde|ре́зко|Fiyatlar keskin şekilde düştü.|Цены резко упали.
+drastically-1|radikal biçimde|радика́льно|Maliyetleri radikal biçimde düşürdük.|Мы радикально сократили расходы.
+inadvertently-1|yanlışlıkla|неча́янно|Dosyayı yanlışlıkla sildim.|Я нечаянно удалил файл.
+deliberately-1|kasten|наме́ренно|Veriler kasten değiştirildi.|Данные были намеренно изменены.
+tentatively-1|geçici olarak|предвари́тельно|Toplantı geçici olarak cumaya ayarlandı.|Совещание предварительно назначено на пятницу.
+provisionally-1|şimdilik|вре́менно|Tarih şimdilik ayrıldı.|Дата временно забронирована.
+concurrently-1|eş zamanlı olarak|паралле́льно|İki proje eş zamanlı olarak yürüyor.|Два проекта идут параллельно.
+simultaneously-1|aynı anda|одновре́менно|Etkinlik beş ülkede aynı anda yayınlandı.|Мероприятие транслировали одновременно в пяти странах.
+consecutively-1|sırayla|подря́д|Sayfalar sırayla numaralandırılmış.|Страницы пронумерованы подряд.
+consecutive-1|art arda|после́довательный|Satışlar art arda beş ay arttı.|Продажи росли пять месяцев подряд.
+complainant-1|şikâyetçi|зая́витель|Şikâyetçi para iadesi istedi.|Заявитель потребовал возврата денег.
+goodwill-gesture-1|iyi niyet jesti|жест до́брой во́ли|İyi niyet jesti olarak size bir kupon vereceğiz.|В качестве жеста доброй воли мы дадим вам ваучер.
+appease-1|yatıştırmak|умиротворя́ть|Müdür kızgın müşteriyi yatıştırmaya çalıştı.|Менеджер пытался умиротворить рассерженного клиента.
+placate-1|gönlünü almak|задо́брить|Müşterinin gönlünü almak için indirim önerdik.|Мы предложили скидку, чтобы задобрить клиента.
+pacify-1|sakinleştirmek|успока́ивать|Ağlayan çocuğu sakinleştirmeye çalıştı.|Она пыталась успокоить плачущего ребёнка.
+redress-1|tazmin|возмеще́ние вре́да|Müşteriler mahkemeler yoluyla tazmin isteyebilir.|Клиенты могут добиваться возмещения вреда через суд.
+recourse-1|başvuru yolu|вы́ход|İptal etmekten başka çaremiz yok.|У нас нет другого выхода, кроме отмены.
+discontinue-1|üretimini durdurmak|снима́ть с произво́дства|Bu modelin üretimi durduruldu.|Эту модель сняли с производства.
+out-of-print-1|baskısı tükenmiş|распро́данный тира́ж|Kitabın baskısı tükenmiş.|Тираж книги распродан.
+backlog-1|birikmiş iş|невы́полненные зака́зы|Birikmiş siparişlerimiz var.|У нас накопились невыполненные заказы.
+expedited-shipping-1|hızlı kargo|сро́чная доста́вка|Hızlı kargo on dolar.|Срочная доставка стоит десять долларов.
+loyalty-program-1|sadakat programı|програ́мма лоя́льности|Puan kazanmak için sadakat programımıza katılın.|Вступайте в нашу программу лояльности и копите баллы.
+redeem-1|kullanmak|обме́нивать|Puanlarınızı hediyelerle değiştirebilirsiniz.|Баллы можно обменять на подарки.
+expiration-date-1|son kullanma tarihi|срок де́йствия|Kuponun son kullanma tarihini kontrol edin.|Проверьте срок действия купона.
+nonrefundable-1|iade edilmez|невозвра́тный|Bilet iade edilmez.|Билет невозвратный.
+transferable-1|devredilebilir|передава́емый|Bu bilet devredilemez.|Этот билет нельзя передать другому лицу.
+extended-warranty-1|uzatılmış garanti|расши́ренная гара́нтия|Uzatılmış garanti ister misiniz?|Хотите расширенную гарантию?
+on-site-1|yerinde|на ме́сте|Yerinde onarım sunuyoruz.|Мы выполняем ремонт на месте.
+off-site-1|tesis dışında|вне офи́са|Dosyalar tesis dışında saklanıyor.|Файлы хранятся вне офиса.
+round-the-clock-1|yirmi dört saat|круглосу́точный|Yirmi dört saat destek sunuyoruz.|Мы предлагаем круглосуточную поддержку.
+attentiveness-1|özen|внима́тельность|Personelin özeni bizi etkiledi.|Нас впечатлила внимательность персонала.
+courtesy-call-1|nezaket ziyareti|визи́т ве́жливости|Satış temsilcisi bir nezaket ziyareti yaptı.|Торговый представитель нанёс визит вежливости.
+discreet-1|ketum|сде́ржанный|Lütfen bu konuda ketum olun.|Пожалуйста, будьте сдержанны в этом вопросе.
+discretion-1|takdir yetkisi|усмотре́ние|İadeler müdürün takdir yetkisinde.|Возврат денег — на усмотрение менеджера.
+impeccable-1|kusursuz|безупре́чный|Hizmet kusursuzdu.|Обслуживание было безупречным.
+flawless-1|hatasız|безоши́бочный|Sunum hatasızdı.|Презентация была безошибочной.
+superb-1|nefis|великоле́пный|Yemek nefisti.|Еда была великолепной.
+mediocre-1|vasat|посре́дственный|Yemek vasattı.|Еда была посредственной.
+subpar-1|standart altı|некондицио́нный|Standart altı malzeme aldık.|Нам прислали некондиционные материалы.
+unsatisfactory-1|tatmin edici olmayan|неудовлетвори́тельный|Sonuçlar tatmin edici değildi.|Результаты были неудовлетворительными.
+deficient-1|yetersiz|недоста́точный|Rapor ayrıntı açısından yetersizdi.|В отчёте было недостаточно деталей.
+inferior-1|daha kötü|уступа́ющий|Kopya orijinalden daha kötü.|Копия уступает оригиналу.
+craftsmanship-1|ustalık|мастерство́|Sandalye ince bir ustalık gösteriyor.|В стуле видно тонкое мастерство.
+workmanship-1|işçilik|ка́чество рабо́ты|İşçiliği beş yıl garanti ediyoruz.|Мы гарантируем качество работы пять лет.
+meticulously-1|titizlikle|скрупулёзно|Her saat titizlikle monte ediliyor.|Каждые часы собирают скрупулёзно.
+rigorous-1|sıkı|стро́гий|Tüm ürünler sıkı testlerden geçiyor.|Все продукты проходят строгие испытания.
+stringent-1|katı|жёсткий|Havalimanının katı güvenlik kuralları var.|В аэропорту жёсткие правила безопасности.
+lenient-1|hoşgörülü|мя́гкий|Yeni politika daha hoşgörülü.|Новая политика мягче.
+ambitious-1|iddialı|амбицио́зный|Şirketin iddialı planları var.|У компании амбициозные планы.
+assertive-1|iddialı|напо́ристый|İyi müzakereciler iddialıdır.|Хорошие переговорщики напористы.
+decisive-1|kararlı|реши́тельный|Kararlı bir lidere ihtiyacımız var.|Нам нужен решительный лидер.
+persistent-1|ısrarcı|насто́йчивый|Israrcıydı ve sonunda işi aldı.|Она была настойчивой и в итоге получила работу.
+perseverance-1|azim|упо́рство|Başarı azim gerektirir.|Успех требует упорства.
+tenacious-1|inatçı|це́пкий|İnatçı bir müzakereci.|Он цепкий переговорщик.
+proactive-1|proaktif|упрежда́ющий|Güvenliğe proaktif bir yaklaşıma ihtiyacımız var.|Нам нужен упреждающий подход к безопасности.
+pragmatic-1|pragmatik|прагмати́чный|Pragmatik bir çözüme ihtiyacımız var.|Нам нужно прагматичное решение.
+realistic-1|gerçekçi|реалисти́чный|Bu gerçekçi bir hedef mi?|Это реалистичная цель?
+idealistic-1|idealist|идеалисти́ческий|Plan fazla idealist.|План слишком идеалистический.
+optimistic-1|iyimser|оптимисти́чный|Gelecek yıl konusunda iyimseriz.|Мы оптимистично смотрим на следующий год.
+pessimistic-1|kötümser|пессимисти́чный|Analistler pazar konusunda kötümser.|Аналитики пессимистично оценивают рынок.
+skeptical-1|şüpheci|скепти́ческий|Bazı personel plan konusunda şüpheci.|Некоторые сотрудники настроены скептически к плану.
+cautious-1|temkinli|осторо́жный|Temkinli bir yaklaşım benimsiyoruz.|Мы придерживаемся осторожного подхода.
+prudent-1|akıllıca|благоразу́мный|Beklemek akıllıca olur.|Было бы благоразумно подождать.
+reckless-1|pervasız|безрассу́дный|Bu pervasız bir karardı.|Это было безрассудное решение.
+impulsive-1|dürtüsel|импульси́вный|Dürtüsel alışverişten kaçının.|Избегайте импульсивных покупок.
+punctilious-1|titiz|педанти́чный|Ayrıntılar konusunda titiz.|Он педантичен в деталях.
+amiable-1|sevimli|любе́зный|Yeni müdür sevimli.|Новый менеджер любезный.
+cordial-1|candan|раду́шный|Candan bir karşılama gördük.|Нас радушно встретили.
+congenial-1|hoş|прия́тный|Çalışmak için hoş bir yer.|Это приятное место для работы.
+approachable-1|ulaşılabilir|досту́пный|Müdürümüz çok ulaşılabilir.|Наш менеджер очень доступный в общении.

@@ -1,0 +1,150 @@
+ramification-1|yan sonuç|после́дствие|Kararın yan sonuçlarını düşünmeliyiz.|Мы должны учесть последствия решения.
+recompense-1|tazminat|компенса́ция|Kayıpları için tazminat aldılar.|Они получили компенсацию за убытки.
+repercussion-1|olumsuz yansıma|отголо́сок|Kararın ciddi olumsuz yansımaları oldu.|У решения были серьёзные отголоски.
+reprieve-1|erteleme|отсро́чка|Fabrika kapanmaktan bir erteleme aldı.|Завод получил отсрочку от закрытия.
+respite-1|soluklanma|переды́шка|Tatil bize kısa bir soluklanma sağladı.|Отпуск дал нам короткую передышку.
+retribution-1|misilleme|возме́здие|Çalışanlar şikâyet ederlerse misillemeden korkuyor.|Сотрудники боятся возмездия, если пожалуются.
+semblance-1|görünüm|подо́бие|Hayat bir nebze normale döndü.|Жизнь вернулась к какому-то подобию нормы.
+stalemate-1|kilitlenme|пат|Görüşmeler bir kilitlenmeyle sona erdi.|Переговоры закончились патом.
+impasse-1|açmaz|тупи́к|Müzakereler bir açmaza girdi.|Переговоры зашли в тупик.
+tenet-1|temel ilke|при́нцип|Dürüstlük şirketimizin temel ilkesi.|Честность — основной принцип нашей компании.
+trajectory-1|gidişat|траекто́рия|Şirket yükselen bir gidişatta.|Компания на восходящей траектории.
+vestige-1|kalıntı|оста́тки|Eski şehir surunun kalıntıları var.|Сохранились остатки старой городской стены.
+windfall-1|beklenmedik kazanç|неожи́данная при́быль|Şirket satıştan beklenmedik bir kazanç elde etti.|Компания получила неожиданную прибыль от продажи.
+zenith-1|zirve|зени́т|Şirket doksanlarda zirvesindeydi.|Компания была в зените в девяностых.
+pinnacle-1|doruk|верши́на|Kariyerinin doruğuna ulaştı.|Она достигла вершины карьеры.
+amortization-1|itfa|погаше́ние|İtfa süresi yirmi yıl.|Срок погашения — двадцать лет.
+arrears-1|gecikmiş borç|задо́лженность|Kiracının kira borcu gecikmiş.|У жильца задолженность по аренде.
+bailout-1|kurtarma paketi|спаса́тельный паке́т|Banka devletten kurtarma paketi aldı.|Банк получил от государства спасательный пакет.
+capital-gains-1|sermaye kazancı|при́быль от приро́ста капита́ла|Sermaye kazancı üzerinden vergi ödemeniz gerekiyor.|С прибыли от прироста капитала нужно платить налог.
+collusion-1|gizli anlaşma|сго́вор|Firmalar gizli anlaşmayla suçlandı.|Фирмы обвинили в сговоре.
+divestiture-1|elden çıkarma|прода́жа акти́вов|Birimin elden çıkarılması bir milyar dolar getirdi.|Продажа подразделения принесла миллиард долларов.
+divest-1|elden çıkarmak|продава́ть|Şirket otel işini elden çıkaracak.|Компания продаст гостиничный бизнес.
+escrow-1|emanet hesabı|эскро́у|Para kapanışa kadar emanet hesabında tutuluyor.|Деньги хранятся на эскроу до закрытия сделки.
+foreclosure-1|haciz|обраще́ние взыска́ния|Ev hacizle karşı karşıya.|На дом может быть обращено взыскание.
+garnish-1|haciz koymak|уде́рживать из зарпла́ты|Mahkeme maaşınıza haciz koyabilir.|Суд может удерживать долг из зарплаты.
+hedge-1|korunmak|страхова́ться|Yatırımcılar enflasyona karşı korunuyor.|Инвесторы страхуются от инфляции.
+indemnity-1|tazminat|возмеще́ние убы́тков|Sözleşme bir tazminat maddesi içeriyor.|Договор включает пункт о возмещении убытков.
+insolvency-1|ödeme aczi|неплатёжеспосо́бность|Şirket ödeme aczine yakın.|Компания на грани неплатёжеспособности.
+lien-1|ipotek hakkı|пра́во удержа́ния|Bankanın mülk üzerinde ipotek hakkı var.|У банка есть право удержания имущества.
+moratorium-1|moratoryum|морато́рий|Yeni inşaata moratoryum var.|Действует мораторий на новое строительство.
+nonpayment-1|ödememe|неупла́та|Hizmet ödememe nedeniyle kesildi.|Услугу отключили за неуплату.
+outlay-1|harcama|затра́ты|İlk harcama elli bin dolardı.|Первоначальные затраты составили пятьдесят тысяч долларов.
+payable-1|ödenecek|подлежа́щий упла́те|Tutar otuz gün içinde ödenecek.|Сумма подлежит уплате в течение тридцати дней.
+receivable-1|alacak|деби́торский|Ticari alacaklar bu çeyrekte arttı.|Дебиторская задолженность выросла в этом квартале.
+proceeds-1|hasılat|вы́ручка|Hasılat hayır kurumuna gidecek.|Выручка пойдёт на благотворительность.
+promissory-note-1|senet|про́стой ве́ксель|Bir senet imzaladı.|Он подписал простой вексель.
+restitution-1|iade|реститу́ция|Mahkeme mağdurlara iade emri verdi.|Суд постановил выплатить реституцию пострадавшим.
+solvency-1|ödeme gücü|платёжеспосо́бность|Yatırımcılar bankanın ödeme gücünü sorguladı.|Инвесторы усомнились в платёжеспособности банка.
+surcharge-1|ek ücret|допла́та|Tüm uçuşlarda yakıt ek ücreti var.|На всех рейсах есть топливная доплата.
+underwriter-1|sigortacı|андерра́йтер|Sigortacı poliçeyi onayladı.|Андеррайтер одобрил полис.
+write-off-2|zarar yazma|списа́ние|Batık kredi zarar yazıldı.|Безнадёжный кредит пошёл на списание.
+abrogate-1|feshetmek|упраздня́ть|Hükümet antlaşmayı feshetti.|Правительство упразднило договор.
+annul-1|iptal etmek|аннули́ровать|Mahkeme sözleşmeyi iptal etti.|Суд аннулировал договор.
+adjudication-1|yargı kararı|суде́бное реше́ние|Dava yargı kararı bekliyor.|Дело ожидает судебного решения.
+deposition-1|yeminli ifade|показа́ния под прися́гой|Tanık yeminli ifade verdi.|Свидетель дал показания под присягой.
+injunction-1|ihtiyati tedbir|суде́бный запре́т|Mahkeme satışa karşı ihtiyati tedbir kararı verdi.|Суд наложил запрет на продажу.
+litigant-1|dava tarafı|сторона́ проце́сса|Her iki dava tarafı da mahkemeye çıktı.|Обе стороны процесса явились в суд.
+subpoena-1|celpname|пове́стка в суд|Tanıklık etmek için bir celpname aldı.|Он получил повестку в суд для дачи показаний.
+tort-1|haksız fiil|дели́кт|Haksız fiil hukuku okuyor.|Она изучает деликтное право.
+covenant-1|taahhüt|кова́нт|Kredinin katı taahhütleri var.|У кредита строгие кованты.
+bylaw-1|tüzük|уста́в|Şirket tüzüğünü değiştirdi.|Компания изменила устав.
+proxy-1|vekâlet|дове́ренность|Vekâletle oy verebilirsiniz.|Голосовать можно по доверенности.
+ex-officio-1|re'sen|по до́лжности|Genel müdür komitenin re'sen üyesi.|Генеральный директор — член комитета по должности.
+albeit-1|her ne kadar|хотя́ и|Plan işe yaradı, her ne kadar yavaş olsa da.|План сработал, хотя и медленно.
+expressly-1|açıkça|кате́горически|Sigara içmek açıkça yasak.|Курение категорически запрещено.
+explicitly-1|açık açık|я́вно|Kurallar laboratuvarda telefonu açık açık yasaklıyor.|Правила явно запрещают телефоны в лаборатории.
+implicitly-1|zımnen|нея́вно|Plana zımnen razı oldu.|Он неявно согласился с планом.
+ostensibly-1|görünürde|я́кобы|Görünürde sağlık nedenleriyle ayrıldı.|Он ушёл якобы по состоянию здоровья.
+purportedly-1|güya|предположи́тельно|Mektubu güya genel müdür yazmış.|Письмо предположительно написал генеральный директор.
+inherently-1|doğası gereği|по свое́й приро́де|Yatırım doğası gereği risklidir.|Инвестиции по своей природе рискованны.
+intrinsically-1|özünde|неразры́вно|İki sorun özünde birbirine bağlı.|Две проблемы неразрывно связаны.
+incrementally-1|adım adım|постепе́нно|Fiyatlar adım adım arttı.|Цены постепенно росли.
+exponentially-1|katlanarak|в геометри́ческой прогре́ссии|Çevrimiçi satışlar katlanarak büyüdü.|Онлайн-продажи росли в геометрической прогрессии.
+commensurately-1|orantılı olarak|соразме́рно|Ücret deneyimle orantılı olarak artacak.|Зарплата будет расти соразмерно опыту.
+judiciously-1|akıllıca|разу́мно|Lütfen bütçeyi akıllıca kullanın.|Пожалуйста, расходуйте бюджет разумно.
+expeditiously-1|süratle|операти́вно|Talebinizi süratle ele alacağız.|Мы оперативно обработаем ваш запрос.
+heretofore-1|şimdiye dek|до сих по́р|Kural şimdiye dek bilinmeyen durumlara uygulanır.|Правило применяется к случаям, до сих пор неизвестным.
+thereafter-1|bunun ardından|по́сле э́того|İki bin on beşte katıldı ve kısa süre sonra terfi etti.|Он пришёл в две тысячи пятнадцатом и вскоре после этого получил повышение.
+henceforward-1|bundan sonra|отны́не|Bundan sonra tüm raporlar çevrimiçi olacak.|Отныне все отчёты будут онлайн.
+forthwith-1|derhal|неме́дленно|Emir derhal yürürlüğe girer.|Распоряжение вступает в силу немедленно.
+per-se-1|kendi başına|само́ по себе́|Fiyat kendi başına sorun değil.|Цена сама по себе не проблема.
+de-facto-1|fiilî|факти́ческий|Ekibin fiilî lideri o.|Она фактический лидер команды.
+bona-fide-1|gerçek|подли́нный|Bu gerçek bir teklif.|Это подлинное предложение.
+ad-hoc-1|geçici|специа́льный|Geçici bir komite kuruldu.|Создали специальный комитет.
+pro-rata-1|orantılı|пропорциона́льный|Ücretiniz orantılı olarak hesaplanacak.|Ваша плата будет рассчитана пропорционально.
+per-capita-1|kişi başına|на ду́шу населе́ния|Kişi başına gelir arttı.|Доход на душу населения вырос.
+status-quo-1|statüko|ста́тус-кво́|Bazı insanlar statükoyu tercih ediyor.|Некоторые предпочитают статус-кво.
+bottom-up-1|tabandan tavana|сни́зу вверх|Planlamada tabandan tavana bir yaklaşım kullanıyoruz.|Мы планируем по принципу снизу вверх.
+top-down-1|tepeden inme|све́рху вниз|Şirketin tepeden inme bir yönetim tarzı var.|В компании управление сверху вниз.
+across-the-board-1|genel|всео́бщий|Genel bir maaş artışı olacak.|Будет всеобщее повышение зарплат.
+far-reaching-1|geniş kapsamlı|далеко́ иду́щий|Değişikliklerin geniş kapsamlı etkileri olacak.|Изменения будут иметь далеко идущие последствия.
+long-standing-1|uzun süreli|многоле́тний|Onlarla uzun süreli bir ilişkimiz var.|У нас с ними многолетние отношения.
+time-honored-1|asırlık|освящённый века́ми|Sake yapmak için asırlık yöntemler kullanıyorlar.|Они делают сакэ освящёнными веками методами.
+labor-intensive-1|emek yoğun|трудоёмкий|Çiftçilik emek yoğun bir iş.|Сельское хозяйство — трудоёмкая работа.
+capital-intensive-1|sermaye yoğun|капиталоёмкий|Gemi inşası sermaye yoğundur.|Судостроение капиталоёмко.
+time-consuming-1|zaman alıcı|хлопо́тный|Süreç çok zaman alıcı.|Процесс очень хлопотный.
+cost-prohibitive-1|fahiş derecede pahalı|непоме́рно дорого́й|Onarımlar fahiş derecede pahalı.|Ремонт непомерно дорогой.
+self-explanatory-1|açıklamaya gerek olmayan|поня́тный без объясне́ний|Talimatlar açıklamaya gerek bırakmıyor.|Инструкция понятна без объяснений.
+well-versed-1|iyi bilen|сведу́щий|Vergi hukukunu iyi biliyor.|Она сведуща в налоговом праве.
+hands-on-1|uygulamalı|практи́ческий|Kurs uygulamalı deneyim sunuyor.|Курс даёт практический опыт.
+in-depth-1|derinlemesine|углублённый|Pazarın derinlemesine bir çalışmasını yaptık.|Мы провели углублённое исследование рынка.
+up-and-coming-1|yükselen|подаю́щий наде́жды|Yükselen bir tasarımcı.|Она подающий надежды дизайнер.
+affable-1|cana yakın|прия́тный в обще́нии|Yeni resepsiyonist cana yakın.|Новый администратор приятен в общении.
+gregarious-1|sosyal|общи́тельный|Sosyal bir satış elemanı.|Он общительный продавец.
+reticent-1|ağzı sıkı|сде́ржанный|Planları konusunda ağzı sıkı.|Она сдержанно говорит о своих планах.
+taciturn-1|suskun|молчали́вый|Suskun mühendis toplantılarda nadiren konuşur.|Молчаливый инженер редко говорит на совещаниях.
+candor-1|açık yüreklilik|открове́нность|Açık yürekliliğinizi takdir ediyorum.|Я ценю вашу откровенность.
+tact-1|incelik|такт|Durum incelik gerektiriyor.|Ситуация требует такта.
+aplomb-1|soğukkanlılık|самооблада́ние|Krizi soğukkanlılıkla yönetti.|Она справилась с кризисом с самообладанием.
+composure-1|sükûnet|споко́йствие|Mülakat sırasında sükûnetini korudu.|Он сохранял спокойствие на собеседовании.
+poise-1|kendinden eminlik|уве́ренность|Büyük bir kendinden eminlikle konuştu.|Она говорила с большой уверенностью.
+tenacity-1|sebat|насто́йчивость|Sebatı sözleşmeyi kazanmasına yardım etti.|Настойчивость помогла ей выиграть контракт.
+fortitude-1|metanet|сто́йкость|Hastalığı sırasında büyük metanet gösterdi.|Он проявил большую стойкость во время болезни.
+magnanimous-1|yüce gönüllü|великоду́шный|Zaferde yüce gönüllüydü.|Она была великодушна в победе.
+benevolence-1|iyilikseverlik|доброжела́тельность|Kurucu iyilikseverliğiyle tanınırdı.|Основательница была известна своей доброжелательностью.
+altruistic-1|özgeci|альтруисти́ческий|Özgeci güdüleri var.|У неё альтруистические мотивы.
+complacent-1|rehavete kapılmış|самодово́льный|Rehavete kapılamayız.|Мы не можем становиться самодовольными.
+apathetic-1|ilgisiz|апати́чный|Seçmenler ilgisiz görünüyor.|Избиратели кажутся апатичными.
+obstinate-1|dik kafalı|упря́мый|Fikrini değiştirmeyecek kadar dik kafalı.|Он слишком упрям, чтобы передумать.
+stubborn-1|inatçı|упо́рный|İnatçı leke çıkmadı.|Упорное пятно не отстирывалось.
+recalcitrant-1|dikbaşlı|непоко́рный|Müdür dikbaşlı bir çalışanla uğraştı.|Менеджер имел дело с непокорным сотрудником.
+belligerent-1|kavgacı|агресси́вный|Müşteri kavgacı oldu.|Клиент стал агрессивным.
+abrasive-1|sert|ре́зкий|Sert tavrı iş arkadaşlarını üzdü.|Его резкая манера расстраивала коллег.
+condescending-1|küçümseyici|снисходи́тельный|Lütfen müşterilere küçümseyici davranmayın.|Пожалуйста, не будьте снисходительны к клиентам.
+sycophant-1|dalkavuk|подхали́м|Patron dalkavuklarla çevriliydi.|Начальника окружали подхалимы.
+pragmatist-1|pragmatist|прагма́тик|O bir hayalperest değil, pragmatist.|Она прагматик, а не мечтатель.
+visionary-1|vizyoner|прови́дец|Kurucu gerçek bir vizyonerdi.|Основатель был настоящим провидцем.
+maverick-1|aykırı|бунта́рь|Sektörün aykırı ismi.|Он бунтарь в своей отрасли.
+novice-1|acemi|новичо́к|Kurs acemiler için tasarlandı.|Курс рассчитан на новичков.
+neophyte-1|yeni başlayan|неофи́т|Yeni başlayan biri olarak öğrenecek çok şeyi vardı.|Как неофиту, ему многому нужно было научиться.
+veteran-1|kıdemli|ветера́н|Otelcilik sektörünün kıdemlisi.|Она ветеран гостиничного бизнеса.
+connoisseur-1|uzman|знато́к|Şarap uzmanı.|Он знаток вин.
+aficionado-1|meraklı|люби́тель|Dükkân caz meraklılarını çekiyor.|Магазин привлекает любителей джаза.
+adversary-1|hasım|проти́вник|Mahkemede hasımdılar.|В суде они были противниками.
+protege-1|himaye edilen|протеже́|Ünlü şefin himayesindeydi.|Она была протеже знаменитого шеф-повара.
+confidant-1|sırdaş|дове́ренное лицо́|Genel müdürün yakın bir sırdaşı.|Он доверенное лицо генерального директора.
+envoy-1|elçi|посла́нник|Ülke görüşmelere bir elçi gönderdi.|Страна направила на переговоры посланника.
+emissary-1|ulak|эмисса́р|Genel müdür toplantıya bir ulak gönderdi.|Генеральный директор отправил на встречу эмиссара.
+abound-1|bol olmak|изоби́ловать|Bu pazarda fırsatlar bol.|Этот рынок изобилует возможностями.
+acquiesce-1|boyun eğmek|молча́ соглаша́ться|Yönetim kurulu plana boyun eğdi.|Правление молча согласилось с планом.
+allay-1|gidermek|рассе́ивать|Genel müdür işten çıkarma korkularını gidermeye çalıştı.|Генеральный директор пытался рассеять страхи насчёт сокращений.
+assuage-1|yatıştırmak|утоля́ть|Özür öfkelerini yatıştırmaya pek yetmedi.|Извинение мало утолило их гнев.
+belie-1|gizlemek|скрыва́ть|Sakin yüzü endişesini gizliyordu.|Её спокойное лицо скрывало тревогу.
+capitulate-1|teslim olmak|капитули́ровать|Şirket sonunda taleplere teslim oldu.|Компания в итоге капитулировала перед требованиями.
+castigate-1|yerden yere vurmak|разноси́ть|Eleştirmen yeni filmi yerden yere vurdu.|Критик разнёс новый фильм.
+coerce-1|zorlamak|принужда́ть|Kimse fazla mesaiye zorlanmamalı.|Никого нельзя принуждать к сверхурочной работе.
+consummate-1|tamamlamak|заключа́ть|Anlaşma geçen hafta tamamlandı.|Сделку заключили на прошлой неделе.
+debunk-1|çürütmek|разве́нчивать|Çalışma birkaç efsaneyi çürüttü.|Исследование развенчало несколько мифов.
+deem-1|addetmek|счита́ть|Plan fazla riskli addedildi.|План сочли слишком рискованным.
+deflect-1|savuşturmak|отводи́ть|Eleştirileri savuşturmaya çalıştı.|Он пытался отвести критику.
+deprecate-1|kötülemek|порица́ть|Yeni kuralları kötüledi.|Он порицал новые правила.
+disparage-1|karalamak|принижа́ть|Rakiplerimizi karalamayın.|Не принижайте наших конкурентов.
+dissuade-1|vazgeçirmek|отгова́ривать|Onu istifadan vazgeçirmeye çalıştık.|Мы пытались отговорить его от увольнения.
+embellish-1|süslemek|приукра́шивать|Hikâyelerini süsleme eğiliminde.|Он склонен приукрашивать свои истории.
+emanate-1|yayılmak|исходи́ть|Mutfaktan garip bir koku yayıldı.|Из кухни исходил странный запах.
+encapsulate-1|özetlemek|выража́ть|Slogan değerlerimizi özetliyor.|Слоган выражает наши ценности.
+enunciate-1|net telaffuz etmek|чётко произноси́ть|Lütfen net telaffuz edin.|Пожалуйста, произносите чётко.
+espouse-1|benimsemek|испове́довать|Şirket çevreci değerleri benimsiyor.|Компания исповедует экологические ценности.
+exemplify-1|örneklemek|олицетворя́ть|Çalışması değerlerimizi örnekliyor.|Её работа олицетворяет наши ценности.
+overdraft-1|hesaptan fazla çekme|овердра́фт|Hesaptan fazla çekme için ücret alınacak.|За овердрафт взимается комиссия.

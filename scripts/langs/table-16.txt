@@ -1,0 +1,150 @@
+compile-1|derlemek|составля́ть|Tedarikçilerin bir listesini derledik.|Мы составили список поставщиков.
+gather-1|toplanmak|собира́ться|Lütfen dokuzda lobide toplanın.|Пожалуйста, соберитесь в лобби в девять.
+collect-1|toplamak|собира́ть|Kullanılmış pilleri topluyoruz.|Мы собираем использованные батарейки.
+assemble-2|bir araya gelmek|сходи́ться|Personel salonda bir araya geldi.|Сотрудники сошлись в зале.
+combine-1|birleştirmek|сочета́ть|Tur gezmeyi ve alışverişi birleştiriyor.|Тур сочетает экскурсии и шопинг.
+divide-1|bölünmek|дели́ться|Lütfen dörder kişilik gruplara bölünün.|Пожалуйста, разделитесь на группы по четыре.
+separate-2|ayırmak|разделя́ть|Lütfen kâğıdı plastikten ayırın.|Пожалуйста, отделяйте бумагу от пластика.
+spread-1|yayılmak|распространя́ться|Haber hızla yayıldı.|Новость быстро распространилась.
+deliver-2|yapmak|выступа́ть с|Konferansta bir konuşma yapacak.|Она выступит с речью на конференции.
+punctually-1|tam saatinde|пунктуа́льно|Otobüs tam saat sekizde kalktı.|Автобус отправился пунктуально в восемь.
+timely-1|zamanlı|своевре́менный|Zamanlı cevabınız için teşekkürler.|Спасибо за своевременный ответ.
+immediate-1|acil|неме́дленный|Acil bir cevaba ihtiyacımız var.|Нам нужен немедленный ответ.
+anticipate-1|beklemek|ожида́ть|Yoğun bir yaz bekliyoruz.|Мы ожидаем напряжённого лета.
+predict-1|tahmin etmek|предска́зывать|Uzmanlar fiyatların artacağını tahmin ediyor.|Эксперты предсказывают рост цен.
+expected-1|beklenen|ожида́емый|Beklenen maliyet üç bin dolar.|Ожидаемая стоимость — три тысячи долларов.
+unexpected-1|beklenmedik|неожи́данный|Beklenmedik bir ziyaretçimiz oldu.|У нас был неожиданный гость.
+likely-1|muhtemel|вероя́тный|Bu öğleden sonra yağmur yağması muhtemel.|Сегодня днём вероятен дождь.
+unlikely-1|olası değil|маловероя́тный|Fiyatın düşmesi olası değil.|Снижение цены маловероятно.
+certain-1|emin|уве́ренный|Kabul edeceğinden eminim.|Я уверен, что она согласится.
+definite-1|kesin|определённый|Cumaya kadar kesin bir cevaba ihtiyacımız var.|Нам нужен определённый ответ до пятницы.
+definitely-1|kesinlikle|непреме́нно|Partiye kesinlikle geleceğim.|Я непременно приду на вечеринку.
+willing-1|gönüllü|гото́вый|İş için seyahat etmeye gönüllü müsünüz?|Вы готовы ездить в командировки?
+eager-1|hevesli|жа́ждущий|Yeni işine başlamaya hevesli.|Она жаждет начать новую работу.
+enthusiastic-1|coşkulu|восто́рженный|Seyirciler çok coşkuluydu.|Публика была в восторженном настроении.
+enthusiasm-1|heves|энтузиа́зм|Hevesiniz için teşekkürler.|Спасибо за ваш энтузиазм.
+confident-1|kendinden emin|уве́ренный в себе́|Mülakat konusunda kendimden eminim.|Я уверен в себе перед собеседованием.
+confidence-1|özgüven|уве́ренность|Eğitim ona daha fazla özgüven verdi.|Обучение придало ей уверенности.
+positive-1|olumlu|положи́тельный|Müşterilerden olumlu geri bildirim aldık.|Мы получили положительные отзывы от клиентов.
+negative-1|olumsuz|отрица́тельный|Fırtınanın satışlar üzerinde olumsuz etkisi oldu.|Шторм оказал отрицательное влияние на продажи.
+neutral-1|tarafsız|нейтра́льный|Toplantı tarafsız bir yerde yapılacak.|Встреча пройдёт на нейтральной территории.
+fair-2|adil|справедли́вый|Herkes adil bir şans almalı.|У каждого должен быть справедливый шанс.
+honest-1|dürüst|че́стный|Dürüst görüşünüz için teşekkürler.|Спасибо за честное мнение.
+generous-1|cömert|ще́дрый|Cömert hediyeniz için teşekkürler.|Спасибо за щедрый подарок.
+cooperative-1|yardımsever|отзы́вчивый|Personel çok yardımseverdi.|Сотрудники были очень отзывчивыми.
+knowledgeable-1|bilgili|зна́ющий|Personelimiz güler yüzlü ve bilgili.|Наши сотрудники дружелюбные и знающие.
+talented-1|yetenekli|тала́нтливый|Yetenekli bir tasarımcı.|Она талантливый дизайнер.
+creative-1|yaratıcı|тво́рческий|Yaratıcı fikirlere ihtiyacımız var.|Нам нужны творческие идеи.
+original-2|özgün|оригина́льный|Tasarımı çok özgün.|Её дизайн очень оригинальный.
+sophisticated-1|sofistike|изы́сканный|Otelin sofistike bir tasarımı var.|У отеля изысканный дизайн.
+elegant-1|zarif|элега́нтный|Restoran zarif ama pahalı değil.|Ресторан элегантный, но недорогой.
+luxurious-1|lüks|роско́шный|Lüks bir otelde kaldık.|Мы жили в роскошном отеле.
+luxury-1|lüks|ро́скошь|Mağaza lüks ürünler satıyor.|Магазин продаёт предметы роскоши.
+comfortable-1|rahat|удо́бный|Koltuklar çok rahat.|Кресла очень удобные.
+cozy-1|sıcacık|ую́тный|Kafe küçük ve sıcacık.|Кафе маленькое и уютное.
+crowd-1|kalabalık|толпа́|Meydanda büyük bir kalabalık toplandı.|На площади собралась большая толпа.
+vacant-lot-1|boş arsa|пусты́рь|Boş arsaya bir park yapacaklar.|На пустыре построят парк.
+spare-1|yedek|запасно́й|Yedek anahtarınız var mı?|У вас есть запасной ключ?
+alternate-1|iki haftada bir|чередую́щийся|İki cumada bir toplanıyoruz.|Мы встречаемся через пятницу.
+optional-1|isteğe bağlı|необяза́тельный|Fabrika turu isteğe bağlı.|Экскурсия по заводу необязательна.
+compulsory-1|mecburi|обяза́тельный|Güvenlik eğitimi tüm personel için mecburi.|Обучение технике безопасности обязательно для всех.
+required-1|gerekli|тре́буемый|Gezi için pasaport gerekli.|Для поездки требуется паспорт.
+preferred-1|tercih edilen|предпочти́тельный|Satış deneyimi tercih edilir.|Опыт в продажах предпочтителен.
+desired-1|istenen|жела́емый|Eğitim istenen etkiyi yarattı.|Обучение дало желаемый эффект.
+ideal-1|ideal|идеа́льный|Burası piknik için ideal bir yer.|Это идеальное место для пикника.
+perfect-1|kusursuz|превосхо́дный|Hava etkinlik için kusursuzdu.|Погода для мероприятия была превосходной.
+hospitality-1|misafirperverlik|гостеприи́мство|Nazik misafirperverliğiniz için teşekkürler.|Спасибо за ваше гостеприимство.
+respected-1|saygın|уважа́емый|Saygın bir doktor.|Он уважаемый врач.
+renowned-1|meşhur|сла́вящийся|Otel hizmetiyle meşhur.|Отель славится своим сервисом.
+prestigious-1|prestijli|прести́жный|Prestijli bir ödül kazandı.|Она получила престижную награду.
+leading-1|önde gelen|веду́щий|Önde gelen bir ayakkabı üreticisiyiz.|Мы ведущий производитель обуви.
+established-1|köklü|соли́дный|Köklü bir şirket.|Это солидная, давно существующая компания.
+growing-1|artan|расту́щий|Çevrimiçi derslere artan bir talep var.|Растёт спрос на онлайн-занятия.
+account-2|müşteri hesabı|клие́нт|Birkaç büyük müşteri hesabını yönetiyor.|Она ведёт нескольких крупных клиентов.
+quote-1|fiyat teklifi|расчёт сто́имости|Müteahhitten bir fiyat teklifi aldık.|Мы получили от подрядчика расчёт стоимости.
+reimburse-1|geri ödemek|возмеща́ть|Şirket yol masraflarınızı geri ödeyecek.|Компания возместит ваши расходы на поездку.
+audit-1|denetim|ауди́т|Yıllık denetim gelecek hafta başlıyor.|Ежегодный аудит начинается на следующей неделе.
+fiscal-1|mali|фина́нсовый|Satışlar geçen mali yılda arttı.|Продажи выросли в прошлом финансовом году.
+merger-1|birleşme|слия́ние|Birleşme bugün duyuruldu.|О слиянии объявили сегодня.
+mandatory-1|zorunlu|обяза́тельный|Katılım tüm personel için zorunlu.|Присутствие обязательно для всех сотрудников.
+eligible-1|hak sahibi|име́ющий пра́во|Tam zamanlı çalışanlar ikramiyeye hak sahibi.|Штатные сотрудники имеют право на премию.
+tentative-1|geçici|предвари́тельный|Tarih geçici.|Дата предварительная.
+implement-1|uygulamaya koymak|внедря́ть|Yeni politikayı nisanda uygulamaya koyacağız.|Мы внедрим новую политику в апреле.
+comply-1|uymak|соотве́тствовать|Tüm ürünler güvenlik kurallarına uyuyor.|Вся продукция соответствует правилам безопасности.
+complimentary-1|ikram|беспла́тный|Kahvaltı misafirlere ikram.|Завтрак для гостей бесплатный.
+exceed-1|aşmak|превыша́ть|Satışlar beklentilerimizi aştı.|Продажи превысили наши ожидания.
+enterprise-1|işletme|предприя́тие|Program küçük işletmeleri destekliyor.|Программа поддерживает малые предприятия.
+conglomerate-1|holding|конгломера́т|Firma büyük bir holdingin parçası.|Фирма входит в крупный конгломерат.
+venture-1|girişim|предприя́тие|Yeni girişim büyük bir başarıydı.|Новое предприятие имело большой успех.
+joint-venture-1|ortak girişim|совме́стное предприя́тие|İki firma Çin'de bir ortak girişim kurdu.|Две фирмы создали совместное предприятие в Китае.
+alliance-1|ittifak|алья́нс|Koreli bir havayoluyla ittifak kurduk.|Мы заключили альянс с корейской авиакомпанией.
+affiliate-1|iştirak|аффили́рованная компа́ния|Brezilya'daki iştirakimiz oradaki satışlarla ilgileniyor.|Наша аффилированная компания в Бразилии ведёт там продажи.
+stakeholder-1|paydaş|заинтересо́ванная сторона́|Karar vermeden önce tüm paydaşlarla görüştük.|Перед решением мы встретились со всеми заинтересованными сторонами.
+stake-1|pay|па́кет а́кций|Banka şirkette yüzde yirmi paya sahip.|Банку принадлежит двадцатипроцентный пакет акций компании.
+dividend-1|temettü|дивиде́нд|Hissedarlar temettü alacak.|Акционеры получат дивиденды.
+equity-1|öz sermaye|акционе́рный капита́л|Şirket öz sermaye yoluyla para topladı.|Компания привлекла деньги через акционерный капитал.
+portfolio-1|portfolyo|портфо́лио|Lütfen mülakata portfolyonuzu getirin.|Принесите, пожалуйста, портфолио на собеседование.
+valuation-1|değerleme|оце́нка|Şirketin değerlemesi keskin bir şekilde yükseldi.|Оценка компании резко выросла.
+appraise-1|değer biçmek|оце́нивать|Bir uzman tabloya değer biçecek.|Эксперт оценит картину.
+fiscal-year-1|mali yıl|фина́нсовый год|Mali yıl martta bitiyor.|Финансовый год заканчивается в марте.
+quarterly-1|üç aylık|кварта́льный|Üç aylık rapor yarın yayımlanacak.|Квартальный отчёт выйдет завтра.
+annual-report-1|yıllık rapor|годово́й отчёт|Yıllık rapor güçlü bir büyüme gösteriyor.|Годовой отчёт показывает сильный рост.
+turnover-1|devir hızı|теку́честь|Bu yıl personel devir hızı düştü.|В этом году текучесть кадров снизилась.
+margin-1|kâr marjı|ма́ржа|Kâr marjımız yüzde on.|Наша маржа — десять процентов.
+bottom-line-1|net kâr|чи́стая при́быль|Yeni sistem net kârımızı iyileştirdi.|Новая система увеличила нашу чистую прибыль.
+break-even-1|başa baş gelmek|выходи́ть в ноль|Gelecek yıl başa baş gelmeyi bekliyoruz.|Мы рассчитываем выйти в ноль в следующем году.
+downturn-1|durgunluk|спад|Birçok firma durgunluk sırasında iş kesti.|Многие фирмы сократили рабочие места во время спада.
+recession-1|resesyon|реце́ссия|Ülke resesyonda.|Страна в рецессии.
+recovery-1|toparlanma|восстановле́ние|Ekonomi toparlanma belirtileri gösteriyor.|Экономика показывает признаки восстановления.
+recover-1|toparlanmak|восстана́вливаться|Satışlar ikinci yarıda toparlandı.|Продажи восстановились во втором полугодии.
+boom-1|patlama|бум|Çevrimiçi alışverişte bir patlama var.|Сейчас бум онлайн-покупок.
+fluctuate-1|dalgalanmak|колеба́ться|Fiyatlar haftadan haftaya dalgalanıyor.|Цены колеблются от недели к неделе.
+volatile-1|oynak|неусто́йчивый|Borsa çok oynak.|Фондовый рынок очень неустойчив.
+plummet-1|çakılmak|ру́хнуть|Skandaldan sonra satışlar çakıldı.|После скандала продажи рухнули.
+plunge-1|dibe vurmak|обва́ливаться|Petrol fiyatları geçen ay dibe vurdu.|Цены на нефть обвалились в прошлом месяце.
+soar-1|fırlamak|взлета́ть|Eleştiriden sonra bilet satışları fırladı.|После рецензии продажи билетов взлетели.
+surge-1|patlamak|ре́зко расти́|Maske talebi patladı.|Спрос на маски резко вырос.
+outperform-1|geride bırakmak|опережа́ть|Yeni mağazamız diğerlerini geride bıraktı.|Наш новый магазин опередил остальные.
+outlook-1|görünüm|перспекти́вы|Gelecek yılın görünümü iyi.|Перспективы на следующий год хорошие.
+prospect-1|beklenti|перспекти́ва|Büyüme beklentileri mükemmel.|Перспективы роста отличные.
+feasible-1|yapılabilir|осуществи́мый|Plan mali açıdan yapılabilir mi?|План финансово осуществим?
+viable-1|uygulanabilir|жизнеспосо́бный|Uygulanabilir bir iş planına ihtiyacımız var.|Нам нужен жизнеспособный бизнес-план.
+contingency-1|olağanüstü durum|непредви́денный слу́чай|Kötü hava için bir olağanüstü durum planımız var.|У нас есть план на непредвиденный случай плохой погоды.
+benchmark-1|ölçüt|эта́лон|Bu ürün kalitede ölçüt.|Этот продукт — эталон качества.
+criterion-1|kriter|крите́рий|Bu iş için ana kriter deneyim.|Главный критерий для этой работы — опыт.
+metric-1|metrik|показа́тель|Müşteri memnuniyeti önemli bir metrik.|Удовлетворённость клиентов — ключевой показатель.
+leverage-1|kaldıraç olarak kullanmak|испо́льзовать|Yeni pazarlara girmek için markamızı kullanabiliriz.|Мы можем использовать наш бренд для выхода на новые рынки.
+capitalize-on-1|fırsata çevirmek|извлека́ть вы́году из|Bu trendi fırsata çevirmeliyiz.|Нам стоит извлечь выгоду из этой тенденции.
+diversify-1|çeşitlendirmek|диверсифици́ровать|Şirket ürünlerini çeşitlendirmeyi planlıyor.|Компания планирует диверсифицировать продукцию.
+downsize-1|küçülmek|сокраща́ть штат|Firma personelini küçültmek zorunda kaldı.|Фирме пришлось сократить штат.
+optimize-1|optimize etmek|оптимизи́ровать|Teslimat güzergâhlarını optimize ettik.|Мы оптимизировали маршруты доставки.
+revamp-1|elden geçirmek|обновля́ть|Web sitemizi elden geçiriyoruz.|Мы обновляем наш сайт.
+overhaul-1|köklü biçimde değiştirmek|перестра́ивать|Hükümet vergi sistemini köklü biçimde değiştirecek.|Правительство перестроит налоговую систему.
+phase-out-1|aşamalı olarak kaldırmak|постепе́нно упраздня́ть|Kâğıt biletleri aşamalı olarak kaldıracağız.|Мы постепенно упраздним бумажные билеты.
+roll-out-1|kullanıma sunmak|запуска́ть|Yeni hizmeti mayısta kullanıma sunacağız.|Мы запустим новую услугу в мае.
+spearhead-1|öncülük etmek|возглавля́ть|Yeni kampanyaya o öncülük edecek.|Она возглавит новую кампанию.
+pioneer-1|öncü|первопрохо́дец|Şirket güneş enerjisinde öncü.|Компания — первопроходец в солнечной энергетике.
+cutting-edge-1|son teknoloji|передово́й|Son teknoloji kullanıyorlar.|Они используют передовые технологии.
+state-of-the-art-1|en son model|са́мый совреме́нный|Hastanede en son model ekipman var.|В больнице самое современное оборудование.
+obsolete-1|demode|устаре́вший|Bu model artık demode.|Эта модель уже устарела.
+groundbreaking-1|çığır açan|нова́торский|Çalışma çığır açıcıydı.|Исследование было новаторским.
+breakthrough-1|atılım|проры́в|Bilim insanları pil tasarımında bir atılım yaptı.|Учёные совершили прорыв в конструкции батарей.
+competitive-edge-1|rekabet üstünlüğü|конкуре́нтное преиму́щество|Hızlı teslimat bize rekabet üstünlüğü sağlıyor.|Быстрая доставка даёт нам конкурентное преимущество.
+niche-1|niş|ни́ша|Şirket evcil hayvan mamasında bir niş buldu.|Компания нашла нишу в кормах для животных.
+saturated-1|doymuş|насы́щенный|Akıllı telefon pazarı doymuş.|Рынок смартфонов насыщен.
+penetrate-1|girmek|проника́ть|Asya pazarına girmeyi umuyoruz.|Мы надеемся проникнуть на азиатский рынок.
+monopoly-1|tekel|монопо́лия|Şirketin yerel pazarda tekeli var.|У компании монополия на местном рынке.
+merger-and-acquisition-1|birleşme ve satın alma|слия́ния и поглоще́ния|Birleşme ve satın almalar konusunda uzman.|Он эксперт по слияниям и поглощениям.
+takeover-1|devralma|захва́т|Yönetim kurulu devralma teklifini reddetti.|Правление отклонило предложение о захвате.
+bankrupt-1|iflas etmiş|обанкро́тившийся|Havayolu geçen yıl iflas etti.|Авиакомпания обанкротилась в прошлом году.
+insolvent-1|ödeme gücünü yitirmiş|неплатёжеспосо́бный|Şirketin ödeme gücünü yitirdiği açıklandı.|Компанию признали неплатёжеспособной.
+liquidate-1|tasfiye etmek|ликвиди́ровать|Firma varlıklarını tasfiye edecek.|Фирма ликвидирует свои активы.
+prerequisite-1|ön koşul|предпосы́лка|Diploma bu iş için bir ön koşul.|Диплом — обязательное условие для этой работы.
+proficient-1|usta|владе́ющий|Üç dilde usta.|Она свободно владеет тремя языками.
+proficiency-1|yeterlilik|владе́ние|Adaylar İngilizce yeterliliği göstermeli.|Кандидаты должны показать владение английским.
+adept-1|becerikli|уме́лый|Sorun çözmede becerikli.|Он умело решает проблемы.
+versatile-1|çok yönlü|разносторо́нний|Çok yönlü bir sanatçı.|Она разносторонняя исполнительница.
+resourceful-1|becerikli|изобрета́тельный|Becerikli bir müdüre ihtiyacımız var.|Нам нужен изобретательный менеджер.
+diligent-1|çalışkan|приле́жный|Çalışkan bir işçi.|Он прилежный работник.
+conscientious-1|vicdanlı|добросо́вестный|Vicdanlı bir çalışan.|Она добросовестная сотрудница.
+detail-oriented-1|detaycı|внима́тельный к дета́лям|Detaycı bir asistan arıyoruz.|Мы ищем ассистента, внимательного к деталям.

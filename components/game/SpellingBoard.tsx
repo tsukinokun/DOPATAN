@@ -8,6 +8,7 @@ import { PictureCard } from "./cards";
 import type { Feedback } from "./QuestionBoard";
 import { useHintLevel } from "./useHints";
 import type { HintUse } from "@/lib/hints";
+import { langInfo } from "@/lib/types";
 
 /** つづり並べ替えで間違えたときに onAnswer に渡す ID(正解の ID と一致しない) */
 export const WRONG_SPELLING = "__wrong_spelling__";
@@ -29,7 +30,9 @@ type Props = {
  * 違う文字も枠に入り、⌫(Backspace)で1文字ずつ戻せる。全部の枠が埋まった時点で判定する。
  */
 export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPickup, paused = false, hints = true }: Props) {
-  const word = question.target.word.toLowerCase();
+  // トルコ語の I/ı などに合わせて、その言語の決まりで小文字にする
+  const locale = langInfo(question.target.lang).speech;
+  const word = question.target.word.toLocaleLowerCase(locale);
   const tiles = useMemo(
     () => shuffle([...word].map((letter, i) => ({ letter, key: i })), Math.random),
     [word],
@@ -78,9 +81,9 @@ export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPi
         undo();
         return;
       }
-      if (e.key.length !== 1 || !/[a-z]/i.test(e.key)) return;
+      if (e.key.length !== 1 || !/\p{L}/u.test(e.key)) return;
       // 同じ文字が複数あるときは、まだ使っていないものから選ぶ。残っていない文字は無視する
-      const tile = tiles.find((t) => t.letter === e.key.toLowerCase() && !used.includes(t.key));
+      const tile = tiles.find((t) => t.letter === e.key.toLocaleLowerCase(locale) && !used.includes(t.key));
       if (tile) press(tile.key);
     };
     window.addEventListener("keydown", onKey);
