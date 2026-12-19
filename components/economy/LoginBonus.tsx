@@ -47,7 +47,7 @@ export function LoginBonus() {
             className="pop-border flex w-full max-w-sm flex-col items-center gap-3 rounded-3xl bg-white p-6 text-center"
           >
             <span className="rainbow-text text-3xl font-black">LOGIN BONUS!</span>
-            <span className="text-lg font-black">🔥 {bonus.streak}日連続ログイン</span>
+            <span className="text-lg font-black">📅 {bonus.streak}日連続ログイン</span>
             <motion.span
               className="text-7xl"
               animate={{ y: [0, -14, 0], rotate: [0, -8, 8, 0] }}

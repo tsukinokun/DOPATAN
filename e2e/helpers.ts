@@ -53,10 +53,24 @@ export async function openHome(page: Page) {
   await expect(page.getByTestId("login-bonus")).toHaveCount(0);
 }
 
-/** プレイが終わるとイベントの画面が出るので、進む演出を確かめてから結果画面へ進む */
-export async function passEventProgress(page: Page) {
+/**
+ * プレイが終わるとイベントの画面が出るので、進む演出を確かめてから結果画面へ進む。
+ * その日最初のプレイなら結果画面に継続ボーナスが出るので、受け取って閉じる。
+ */
+export async function passEventProgress(page: Page, { keepStreak = false } = {}) {
   await expect(page).toHaveURL(/\/event\/progress$/, { timeout: 10_000 });
   await expect(page.getByTestId("event-progress")).toBeVisible();
   await page.getByTestId("event-next").click();
   await expect(page).toHaveURL(/\/result$/, { timeout: 10_000 });
+  if (keepStreak) return;
+  await dismissStreak(page);
+}
+
+/** 継続ボーナスのポップアップが出ていれば受け取って閉じる */
+export async function dismissStreak(page: Page) {
+  await page
+    .getByTestId("streak-receive")
+    .click({ timeout: 2000 })
+    .catch(() => {});
+  await expect(page.getByTestId("streak-popup")).toHaveCount(0);
 }
