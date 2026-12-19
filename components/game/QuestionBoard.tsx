@@ -11,6 +11,9 @@ import { useHintLevel } from "./useHints";
 
 export type Feedback = { chosenId: string; correct: boolean };
 
+/** 選択肢を押してから、これ以上指を動かすとキャンセル(px) */
+const CANCEL_DISTANCE = 30;
+
 type Props = {
   question: Question;
   showJapanese: boolean;
@@ -43,8 +46,11 @@ export function QuestionBoard({
   const { target, options, mode, isIntro } = question;
   const targetRefs = useRef(new Map<string, HTMLElement>());
   const [hoverId, setHoverId] = useState<string | null>(null);
-  /** 指(マウス)で押している最中の選択肢。離すと決定、外へずらすとキャンセル */
+  /** 指(マウス)で押している最中の選択肢。離すと決定、ずらすとキャンセル */
   const [pressingId, setPressingId] = useState<string | null>(null);
+  /** ずらしてキャンセルになった選択肢(「キャンセル」と少しのあいだ見せる) */
+  const [canceledId, setCanceledId] = useState<string | null>(null);
+  const press = useRef<{ id: string; pointerId: number; x: number; y: number; canceled: boolean } | null>(null);
   const [dragging, setDragging] = useState(false);
   const locked = feedback !== null || paused;
   // 迷っているとヒント:3秒ごとにハズレが1枚ずつ消え、最後は正解だけ残る(リスニングは先に和訳)
@@ -72,6 +78,57 @@ export function QuestionBoard({
     [hidden, hintLevel, max, onAnswer],
   );
 
+  // 押している間は、指の位置(座標)で決定かキャンセルかを決める。
+  // スマホのタッチは押したカードに指が「捕まる」ので、離した場所の要素では判断できない
+  useEffect(() => {
+    if (!pressingId) return;
+    const current = () => press.current;
+    const cancel = () => {
+      const p = current();
+      if (!p || p.canceled) return;
+      p.canceled = true;
+      setCanceledId(p.id);
+    };
+    const onMove = (e: PointerEvent) => {
+      const p = current();
+      if (!p || e.pointerId !== p.pointerId || p.canceled) return;
+      const rect = targetRefs.current.get(p.id)?.getBoundingClientRect();
+      const outside =
+        !rect || e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom;
+      if (outside || Math.hypot(e.clientX - p.x, e.clientY - p.y) >= CANCEL_DISTANCE) cancel();
+    };
+    const onUp = (e: PointerEvent) => {
+      const p = current();
+      if (!p || e.pointerId !== p.pointerId) return;
+      onMove(e);
+      press.current = null;
+      setPressingId(null);
+      // 押している間に答えが決まった・一時停止した・次の問題になったときは答えない
+      if (!p.canceled && !locked && options.some((o) => o.id === p.id)) answer(p.id);
+    };
+    const onCancel = (e: PointerEvent) => {
+      const p = current();
+      if (!p || e.pointerId !== p.pointerId) return;
+      press.current = null;
+      setPressingId(null);
+    };
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+    window.addEventListener("pointercancel", onCancel);
+    return () => {
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onCancel);
+    };
+  }, [pressingId, answer, locked, options]);
+
+  // 「キャンセル」は少し見せてから消す
+  useEffect(() => {
+    if (!canceledId || pressingId) return;
+    const t = setTimeout(() => setCanceledId(null), 600);
+    return () => clearTimeout(t);
+  }, [canceledId, pressingId]);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (locked) return;
@@ -86,13 +143,16 @@ export function QuestionBoard({
     return () => window.removeEventListener("keydown", onKey);
   }, [answer, locked, options]);
 
+  /** 押していて、まだキャンセルになっていない */
+  const isPressed = (id: string) => pressingId === id && canceledId !== id && !locked;
+
   const stateFor = (sense: WordSense): CardState => {
     if (feedback) {
       if (sense.id === feedback.chosenId) return feedback.correct ? "correct" : "wrong";
       if (!feedback.correct && sense.id === target.id) return "reveal";
       return "idle";
     }
-    return hoverId === sense.id || pressingId === sense.id ? "hover" : "idle";
+    return hoverId === sense.id || isPressed(sense.id) ? "hover" : "idle";
   };
 
   const sourceHidden = feedback?.correct === true;
@@ -194,18 +254,17 @@ export function QuestionBoard({
               else targetRefs.current.delete(sense.id);
             }}
             data-testid={sense.id === target.id ? "drop-correct" : "drop-wrong"}
-            // タップでも答えられる。少し指が動いただけなら反応し、大きく動かすと取り消しになる(スクロールやスワイプで誤って答えない)
-            onTapStart={canTap ? () => setPressingId(sense.id) : undefined}
-            onTapCancel={() => setPressingId(null)}
-            onTap={
+            // タップでも答えられる。少しの手ブレなら答えになり、ずらすとキャンセル(離すまで戻らない)
+            onPointerDown={
               canTap
-                ? () => {
-                    setPressingId(null);
-                    answer(sense.id);
+                ? (e) => {
+                    if (!e.isPrimary || (e.pointerType === "mouse" && e.button !== 0)) return;
+                    press.current = { id: sense.id, pointerId: e.pointerId, x: e.clientX, y: e.clientY, canceled: false };
+                    setCanceledId(null);
+                    setPressingId(sense.id);
                   }
                 : undefined
             }
-            whileTap={canTap ? { scale: 0.95 } : undefined}
             data-hinted={out ? "out" : undefined}
             role={tapToAnswer ? "button" : undefined}
             aria-label={tapToAnswer ? `選択肢${i + 1}` : undefined}
@@ -216,10 +275,10 @@ export function QuestionBoard({
                 ? { scale: 1, opacity: 1, x: [0, -14, 14, -10, 10, 0] }
                 : out
                   ? { scale: 0.82, opacity: 0.15, x: 0, filter: "grayscale(1)" }
-                  : { scale: 1, opacity: 1, x: 0, filter: "grayscale(0)" }
+                  : { scale: isPressed(sense.id) ? 0.95 : 1, opacity: 1, x: 0, filter: "grayscale(0)" }
             }
             transition={{ delay: feedback ? 0 : i * 0.05, type: "spring", stiffness: 420, damping: 20 }}
-            className={`relative ${picturesBelow ? "aspect-square" : "h-24"} ${canTap ? "cursor-pointer" : ""} ${out ? "pointer-events-none" : ""}`}
+            className={`relative ${picturesBelow ? "aspect-square" : "h-24"} ${canTap ? "cursor-pointer touch-none select-none" : ""} ${out ? "pointer-events-none" : ""}`}
           >
             {picturesBelow ? (
               <PictureCard
@@ -233,16 +292,18 @@ export function QuestionBoard({
               <WordChip sense={sense} state={stateFor(sense)} />
             )}
             <AnimatePresence>
-              {pressingId === sense.id && !locked && (
+              {(pressingId === sense.id || canceledId === sense.id) && !locked && (
                 <motion.span
                   initial={{ opacity: 0, y: 6, scale: 0.8 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0 }}
-                  transition={{ delay: 0.12 }}
-                  className="pointer-events-none absolute -top-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border-2 border-slate-900 bg-white px-2 text-[11px] font-black shadow"
+                  transition={{ delay: canceledId === sense.id ? 0 : 0.12 }}
+                  className={`pointer-events-none absolute -top-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border-2 border-slate-900 px-2 text-[11px] font-black shadow ${
+                    canceledId === sense.id ? "bg-slate-900 text-white" : "bg-white"
+                  }`}
                   data-testid="press-hint"
                 >
-                  はなすと決定・ずらすとキャンセル
+                  {canceledId === sense.id ? "↩ キャンセル" : "はなすと決定・ずらすとキャンセル"}
                 </motion.span>
               )}
             </AnimatePresence>
