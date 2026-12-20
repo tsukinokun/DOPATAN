@@ -4,7 +4,7 @@ import type { Question } from "./session";
 import { ALL_WORDS } from "./testWords";
 
 const [a, b, c, d] = ALL_WORDS;
-const q = (mode: Question["mode"], options = [a, b, c, d]): Question => ({ step: 3, target: a, options, mode, isIntro: options.length === 1 });
+const q = (mode: Question["mode"], options = [a, b, c, d]): Question => ({ step: 3, target: a, options, mode, isIntro: options.length === 1, comeback: false });
 
 describe("hints", () => {
   it("halves the points per hint and leaves a tenth when only the answer is left", () => {

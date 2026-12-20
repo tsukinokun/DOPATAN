@@ -10,6 +10,7 @@ import { hintMultiplier, type HintUse } from "@/lib/hints";
 import { equippedPerks } from "@/lib/economy/perks";
 import { levelFromXp } from "@/lib/economy/rewards";
 import { pointsFor } from "@/lib/score";
+import { daysUntilReview } from "@/lib/srs";
 import { skinCopies, totalXp } from "@/lib/economy/ledger";
 import { SessionEngine, type Question } from "@/lib/session";
 import { MIN_WEAK, weakProgress, weakWords } from "@/lib/weak";
@@ -24,9 +25,24 @@ import { BigBanner, FeverOverlay, PauseDialog, ScorePopup } from "./Overlays";
 import { QuestionBoard, type Feedback } from "./QuestionBoard";
 import { SpellingBoard } from "./SpellingBoard";
 
-/** 出題形式に合った盤面 */
+/** 出題形式に合った盤面。忘れかけたマスター単語の復習には「久しぶり!」の印を付ける */
 function Board(props: React.ComponentProps<typeof QuestionBoard>) {
-  return props.question.mode === "spelling" ? <SpellingBoard {...props} /> : <QuestionBoard {...props} />;
+  const board = props.question.mode === "spelling" ? <SpellingBoard {...props} /> : <QuestionBoard {...props} />;
+  if (!props.question.comeback) return board;
+  return (
+    <div className="relative flex flex-1 flex-col">
+      <motion.span
+        initial={{ scale: 0, rotate: -20 }}
+        animate={{ scale: 1, rotate: -6 }}
+        transition={{ type: "spring", stiffness: 500, damping: 14 }}
+        className="pointer-events-none absolute left-3 top-1 z-10 rounded-full border-2 border-slate-900 bg-lime-200 px-2 text-xs font-black"
+        data-testid="comeback-badge"
+      >
+        🧠 久しぶり!
+      </motion.span>
+      {board}
+    </div>
+  );
 }
 
 export const SESSION_MS = 90 * 1000;
@@ -237,7 +253,7 @@ export function PlayScreen() {
       // ヒントを見て正解したときは、点は減らしてコンボは続ける。覚えたことにはせず、また近いうちに出す
       const hinted = correct && (hint?.used ?? 0) > 0;
       engine.answer(question, correct && !hinted);
-      recordAnswer(question.target.id, correct && !hinted);
+      const next = recordAnswer(question.target.id, !correct ? "wrong" : hinted ? "hinted" : "correct");
       stats.current.answers.push({ senseId: question.target.id, correct, ...(hinted ? { hinted } : {}) });
       setFeedback({ chosenId, correct });
 
@@ -268,7 +284,16 @@ export function PlayScreen() {
         }
         if (!question.isIntro && nextCombo > 0) {
           if (nextCombo % FEVER_EVERY === 0) startFever();
-          else if (nextCombo % 5 === 0) {
+          else if (question.comeback) {
+            // 忘れかけていたマスター単語を思い出せた
+            const days = daysUntilReview(next, Date.now());
+            showBanner(
+              hinted
+                ? { text: "思い出した!", sub: `次の復習は${days}日後`, className: "text-sky-200" }
+                : { text: "覚えてた!", sub: `次の復習は${days}日後`, className: "text-lime-300" },
+              1000,
+            );
+          } else if (nextCombo % 5 === 0) {
             showBanner({ text: `${nextCombo} COMBO!`, className: "text-yellow-300" }, 700);
             playSound(() => sfx.comboMilestone());
           }
@@ -276,6 +301,9 @@ export function PlayScreen() {
       } else {
         stats.current.wrong++;
         setCombo(0);
+        if (question.comeback) {
+          showBanner({ text: "おしい!", sub: `${daysUntilReview(next, Date.now()) || 1}日後にもう一度`, className: "text-pink-200" }, 1000);
+        }
         playSound(() => {
           sfx.wrong();
           // 間違えたときも、正解の単語の発音を聞かせる

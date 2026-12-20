@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
 import { unlockAudio } from "@/lib/fx/audio";
-import { isDue, isMastered } from "@/lib/srs";
+import { isDue, isForgetting, isMastered } from "@/lib/srs";
 import { allBandsLabel, bandLabel, LANGS, SCORE_BANDS, THEMES, type Lang, type ScoreBand, type Theme } from "@/lib/types";
 import { MIN_WEAK, weakWords } from "@/lib/weak";
 import { getWords, wordsInScope } from "@/lib/words";
@@ -41,6 +41,7 @@ function Home() {
   const learned = scope.filter((w) => (progress[w.id]?.exposures ?? 0) > 0).length;
   const mastered = scope.filter((w) => isMastered(progress[w.id])).length;
   const due = scope.filter((w) => isDue(progress[w.id], now)).length;
+  const forgetting = scope.filter((w) => isForgetting(progress[w.id], now)).length;
   const weak = weakWords(getWords(lang), progress).length;
 
   return (
@@ -87,6 +88,17 @@ function Home() {
       <p className="-mt-2 text-center text-sm font-black text-white">
         1回90秒・{tapToAnswer ? "スワイプかタップ" : "スワイプ"}で答えよう
       </p>
+
+      {forgetting > 0 && (
+        <motion.p
+          initial={{ scale: 0.8, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          className="pop-border mx-auto -mt-2 rounded-full bg-lime-200 px-4 py-1 text-center text-sm font-black"
+          data-testid="home-forgetting"
+        >
+          🧠 忘れかけの単語 {forgetting}語を復習しよう!
+        </motion.p>
+      )}
 
       {weak >= MIN_WEAK && (
         <div className="-mt-2 flex justify-center">

@@ -2,7 +2,7 @@ import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { appStorage } from "@/lib/storage";
 import type { LevelBonus } from "@/lib/economy/levelBonus";
-import { applyAnswer, type SenseProgress } from "@/lib/srs";
+import { applyAnswer, jitterFor, type AnswerResult, type SenseProgress } from "@/lib/srs";
 
 /** hinted:ヒントを見て正解した(結果画面で 💡 を出す) */
 export type AnswerLog = { senseId: string; correct: boolean; hinted?: boolean };
@@ -32,25 +32,25 @@ type ProgressStore = {
   bestScore: number;
   bestCombo: number;
   lastResult: SessionResult | null;
-  recordAnswer: (senseId: string, correct: boolean) => void;
+  /** 答えを記録して、新しい学習記録を返す */
+  recordAnswer: (senseId: string, result: AnswerResult) => SenseProgress;
   finishSession: (result: SessionResult) => void;
 };
 
 export const useProgress = create<ProgressStore>()(
   persist(
-    (set) => ({
+    (set, get) => ({
       progress: {},
       sessions: 0,
       bestScore: 0,
       bestCombo: 0,
       lastResult: null,
-      recordAnswer: (senseId, correct) =>
-        set((s) => ({
-          progress: {
-            ...s.progress,
-            [senseId]: applyAnswer(s.progress[senseId], correct, Date.now()),
-          },
-        })),
+      recordAnswer: (senseId, result) => {
+        const now = Date.now();
+        const next = applyAnswer(get().progress[senseId], result, now, jitterFor(senseId, now));
+        set((s) => ({ progress: { ...s.progress, [senseId]: next } }));
+        return next;
+      },
       finishSession: (result) =>
         set((s) => ({
           sessions: s.sessions + 1,

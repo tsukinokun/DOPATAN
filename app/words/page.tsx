@@ -258,6 +258,14 @@ function WordRow({ word: w, progress, onOpen }: { word: WordSense; progress: Sen
   );
 }
 
+/** マスターした単語も、次に復習する日(忘れかけた頃)を見せる */
+function nextReviewText(progress: SenseProgress, now: number): string {
+  if (!isMastered(progress)) return formatDue(progress.due, now);
+  if (progress.due <= now) return "マスター!(今が復習どき)";
+  const d = new Date(progress.due);
+  return `マスター!(${d.getMonth() + 1}/${d.getDate()})`;
+}
+
 const formatDue = (due: number, now: number) => {
   if (due <= now) return "今すぐ";
   const d = new Date(due);
@@ -339,7 +347,7 @@ function WordSheet({
           </div>
           <div className="flex flex-col">
             <span className="text-slate-500">次の復習</span>
-            <span>{learned ? (isMastered(progress) ? "マスター!" : formatDue(progress!.due, now)) : "まだ"}</span>
+            <span data-testid="word-next-review">{learned ? nextReviewText(progress!, now) : "まだ"}</span>
           </div>
         </div>
         <PopButton color="yellow" className="py-3" onClick={onClose} testId="word-sheet-close">
