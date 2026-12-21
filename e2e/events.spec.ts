@@ -77,3 +77,42 @@ test("a skill ticket adds a copy of an owned skin", async ({ page }) => {
   await expect(page.getByTestId("ticket-SR")).toHaveCount(0);
   await expect(card.getByTestId("ticket-open-bg-space")).toHaveCount(0);
 });
+
+/** すごろくの週(2026-10-26 から4週ごと)に時計を合わせ、直前のプレイのすごろくの演出を開く */
+async function openSugorokuProgress(page: Page) {
+  await page.clock.setSystemTime(new Date("2026-12-23T12:00:00+09:00"));
+  await seed(page, { plays: 3 });
+  await page.addInitScript(() => {
+    const raw = JSON.parse(localStorage.getItem("dopatan-wallet")!);
+    const last = raw.state.ledger["session:seed-2"];
+    if (raw.state.lastRewards.length === 0) {
+      raw.state.lastRewards = [last];
+      localStorage.setItem("dopatan-wallet", JSON.stringify(raw));
+    }
+  });
+  await page.goto("/event/progress");
+  await expect(page.getByTestId("event-progress")).toContainText("すごろく");
+}
+
+test("the sugoroku dice stop and show their faces before the token moves", async ({ page }) => {
+  await openSugorokuProgress(page);
+  const dice = page.getByTestId("sugoroku-dice");
+  const position = page.getByTestId("sugoroku-position");
+  await expect(dice).toContainText("🎲");
+  const start = await position.textContent();
+  await expect(dice).toContainText("マス!");
+  await expect(dice).not.toContainText("🎲");
+  await expect(position).not.toHaveText(start!);
+});
+
+test("tapping while the sugoroku dice roll shows the faces instead of leaving them spinning", async ({ page }) => {
+  await openSugorokuProgress(page);
+  const dice = page.getByTestId("sugoroku-dice");
+  await expect(dice).toContainText("🎲");
+  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+  await expect(dice).toContainText("マス!");
+  await expect(dice).not.toContainText("🎲");
+  await page.waitForTimeout(1500);
+  await expect(dice).not.toContainText("🎲");
+  await expect(page.getByTestId("event-next")).toHaveText("次へ ▶");
+});
