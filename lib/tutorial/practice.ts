@@ -126,5 +126,5 @@ export function practiceQuestion(
   const rng = seededRng(7 + key);
   const pool = words.filter((w) => w.band === target.band);
   const options = step.choices === 1 ? [target] : shuffle([target, ...pickDistractors(target, pool, step.choices - 1, rng)], rng);
-  return { step: key, target, options, mode: step.mode, isIntro: step.mode !== "spelling" && step.choices === 1 };
+  return { step: key, target, options, mode: step.mode, isIntro: step.mode !== "spelling" && step.choices === 1, comeback: false };
 }

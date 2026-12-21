@@ -117,6 +117,8 @@ export function SugorokuBoard({ state, step, skip = false, onDone }: BoardProps<
   );
   const shown = instant ? state.position : pos;
   const shownDice = instant && step ? step.dice : dice;
+  // 演出が途中で打ち切られたら、回っているサイコロやバナーは残さない
+  const spinning = rolling && !instant;
   const rows = Math.ceil(BOARD / COLS);
   const rewardSquares = new Set(
     [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, BOARD].map((n) => milestoneSquare(n === BOARD ? "goal" : `sq${n}`)),
@@ -127,7 +129,7 @@ export function SugorokuBoard({ state, step, skip = false, onDone }: BoardProps<
     <div className="flex flex-col items-center gap-3">
       {step && (
         <div className="flex h-16 items-center gap-2 text-6xl" data-testid="sugoroku-dice">
-          {rolling
+          {spinning
             ? step.dice.map((_, i) => (
                 <motion.span key={i} animate={{ rotate: [0, 360], y: [0, -14, 0] }} transition={{ duration: 0.3, repeat: Infinity }}>
                   🎲
@@ -138,7 +140,7 @@ export function SugorokuBoard({ state, step, skip = false, onDone }: BoardProps<
                   {DICE_FACES[d - 1]}
                 </motion.span>
               ))}
-          {shownDice && !rolling && (
+          {shownDice && !spinning && (
             <span className="ml-2 text-2xl font-black text-white text-stroke">{shownDice.reduce((a, b) => a + b, 0)}マス!</span>
           )}
         </div>
@@ -175,7 +177,7 @@ export function SugorokuBoard({ state, step, skip = false, onDone }: BoardProps<
           </motion.div>
         </div>
         <AnimatePresence>
-          {banner && (
+          {banner && !instant && (
             <motion.div
               className="absolute inset-x-0 top-1/3 z-20 text-center text-3xl font-black text-yellow-300 text-stroke-lg"
               initial={{ scale: 0 }}

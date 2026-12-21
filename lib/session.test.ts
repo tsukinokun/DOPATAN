@@ -69,7 +69,7 @@ describe("SessionEngine", () => {
   it("starts with due reviews when the learner has history", () => {
     const progress: Record<string, SenseProgress> = {};
     for (const w of WORDS.slice(0, 5)) {
-      progress[w.id] = { ...applyAnswer(applyAnswer(undefined, true, -1e9), true, -1e9) };
+      progress[w.id] = { ...applyAnswer(applyAnswer(undefined, "correct", -1e9), "correct", -1e9) };
     }
     const questions = run(() => true, 6, progress);
     const reviewed = questions.filter((q) => progress[q.target.id]);
@@ -84,9 +84,9 @@ describe("srs", () => {
   });
 
   it("resets the box on a wrong answer", () => {
-    let p = applyAnswer(undefined, true, 0);
-    p = applyAnswer(p, true, 0);
-    p = applyAnswer(p, false, 0);
+    let p = applyAnswer(undefined, "correct", 0);
+    p = applyAnswer(p, "correct", 0);
+    p = applyAnswer(p, "wrong", 0);
     expect(p.box).toBe(1);
     expect(p.wrong).toBe(1);
   });

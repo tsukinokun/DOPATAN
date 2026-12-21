@@ -1,6 +1,6 @@
 import { pickDistractors } from "./distractors";
 import { shuffle, type Rng } from "./random";
-import { choiceCountFor, isDue, type SenseProgress } from "./srs";
+import { choiceCountFor, isDue, isForgetting, overdueRatio, type SenseProgress } from "./srs";
 import type { QuestionMode, WordSense } from "./types";
 
 export type Question = {
@@ -12,6 +12,8 @@ export type Question = {
   mode: QuestionMode;
   /** 新しい単語の紹介(カード1枚) */
   isIntro: boolean;
+  /** マスターした単語の、忘れかけた頃の復習(そのプレイで最初に出たときだけ) */
+  comeback: boolean;
 };
 
 type Pending = { senseId: string; readyAt: number };
@@ -44,6 +46,8 @@ export function modeFits(mode: QuestionMode, target: WordSense, exposures: numbe
 const RAMP_EXPOSURES = 3;
 /** 再出題までに挟む問題数 */
 const REQUEUE_GAP = 2;
+/** 復習がこれ以上たまっていたら、新しい単語を減らす(2問に1問 → 3問に1問) */
+const MANY_REVIEWS = 10;
 
 /**
  * 1回のプレイ(90秒)の出題順を決める。
@@ -53,6 +57,8 @@ export class SessionEngine {
   private step = 0;
   private pending: Pending[] = [];
   private reviews: string[];
+  /** 忘れかけのマスター単語(まだこのプレイで出していないもの) */
+  private comebacks: Set<string>;
   private newWords: string[];
   private exposures = new Map<string, number>();
   private introducedWords = new Set<string>();
@@ -66,10 +72,12 @@ export class SessionEngine {
     this.byId = new Map(allWords.map((w) => [w.id, w]));
     for (const [id, p] of Object.entries(progress)) this.exposures.set(id, p.exposures);
 
+    // 予定日を大きく過ぎた(間隔に対して)ものから復習する
     this.reviews = scope
       .filter((w) => isDue(progress[w.id], now))
-      .sort((a, b) => progress[a.id].due - progress[b.id].due)
+      .sort((a, b) => overdueRatio(progress[b.id], now) - overdueRatio(progress[a.id], now))
       .map((w) => w.id);
+    this.comebacks = new Set(this.reviews.filter((id) => isForgetting(progress[id], now)));
     // 簡単なスコア帯から順に、同じ帯の中はランダムに紹介する
     this.newWords = shuffle(
       scope.filter((w) => !progress[w.id] || progress[w.id].exposures === 0),
@@ -100,7 +108,8 @@ export class SessionEngine {
     if (ready) return ready;
 
     const canIntroduce = this.pending.length < this.opts.maxLearning && this.hasNewWord();
-    if (canIntroduce && (this.reviews.length === 0 || this.step % 2 === 0)) {
+    const every = this.reviews.length >= MANY_REVIEWS ? 3 : 2;
+    if (canIntroduce && (this.reviews.length === 0 || this.step % every === 0)) {
       return this.takeNewWord()!;
     }
     const review = this.takeFrom(this.reviews);
@@ -175,6 +184,7 @@ export class SessionEngine {
       options: shuffle([target, ...distractors], rng),
       mode,
       isIntro,
+      comeback: this.comebacks.delete(target.id),
     };
   }
 }
