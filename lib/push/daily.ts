@@ -1,4 +1,5 @@
 import { eventAt, EVENTS } from "@/lib/events";
+import { seasonAt } from "@/lib/events/season";
 import { safeInternalPath } from "@/lib/news/news";
 
 export type PushSubscriptionRow = { endpoint: string; p256dh: string; auth: string; userId: string | null };
@@ -35,12 +36,27 @@ export function eventMessage(now: number): PushMessage | null {
       };
 }
 
+/** 季節イベントの通知(初日は開始、最終日は今日まで) */
+export function seasonMessage(now: number): PushMessage | null {
+  const s = seasonAt(now);
+  if (!s) return null;
+  const day = (t: number) => new Date(t + JST_OFFSET).toISOString().slice(0, 10);
+  if (day(now) === day(s.start)) {
+    return { title: `${s.rules.emoji} 期間限定「${s.rules.name}」が始まったよ!`, body: s.rules.tagline, url: "/season", tag: `season-start:${s.id}` };
+  }
+  if (day(now) === day(s.end - 1)) {
+    return { title: `⏰ 期間限定「${s.rules.name}」は今日まで!`, body: "限定スキンをゲットしよう。報酬の受け取りも忘れずに!", url: "/season", tag: `season-end:${s.id}` };
+  }
+  return null;
+}
+
 /**
  * 毎朝7時に送る通知を、端末ごとに決める。1つの端末には1日1通まで(いくつもあればまとめる)。
  * イベントとお知らせは全員に、プレゼントは全員向けなら全員・個別ならその人の端末にだけ送る。
  */
 export function dailyPushes(now: number, batch: PushBatch): { subscription: PushSubscriptionRow; message: PushMessage }[] {
   const event = eventMessage(now);
+  const season = seasonMessage(now);
   const news: PushMessage[] = batch.announcements.map((a) => ({
     title: `📢 ${a.title}`,
     body: clip(a.body),
@@ -51,7 +67,7 @@ export function dailyPushes(now: number, batch: PushBatch): { subscription: Push
     const gifts: PushMessage[] = batch.presents
       .filter((p) => p.userId === null || p.userId === subscription.userId)
       .map((p) => ({ title: "🎁 プレゼントが届いています", body: p.title, url: "/presents", tag: `present:${p.id}` }));
-    const items = [...(event ? [event] : []), ...news, ...gifts];
+    const items = [...(season ? [season] : []), ...(event ? [event] : []), ...news, ...gifts];
     if (items.length === 0) return [];
     const message: PushMessage =
       items.length === 1
@@ -59,7 +75,7 @@ export function dailyPushes(now: number, batch: PushBatch): { subscription: Push
         : {
             title: `DOPATAN からのお知らせが${items.length}件あります`,
             body: clip(items.map((m) => m.title).join(" / "), 120),
-            url: event ? event.url : news.length > 0 ? "/news" : "/presents",
+            url: season ? season.url : event ? event.url : news.length > 0 ? "/news" : "/presents",
             tag: `daily:${new Date(now + JST_OFFSET).toISOString().slice(0, 10)}`,
           };
     return [{ subscription, message }];

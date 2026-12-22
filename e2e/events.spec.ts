@@ -116,3 +116,38 @@ test("tapping while the sugoroku dice roll shows the faces instead of leaving th
   await expect(dice).not.toContainText("🎲");
   await expect(page.getByTestId("event-next")).toHaveText("次へ ▶");
 });
+
+test("the christmas event runs next to the weekly event and its tree grows after a play", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2026-12-23T12:00:00+09:00"));
+  // 7回の調子のいいプレイ = 21個。20個の背景が届いている
+  await seed(page, { plays: 7 });
+  await page.goto("/");
+  await expect(page.getByTestId("season-banner")).toContainText("ツリーを飾ろう");
+  await expect(page.getByTestId("season-banner-progress")).toContainText("21 / 50 個");
+  await expect(page.getByTestId("event-banner")).toContainText("すごろく");
+
+  await page.getByTestId("season-banner").click();
+  await expect(page.getByTestId("season-title")).toContainText("ツリーを飾ろう");
+  await expect(page.getByTestId("tree-count")).toHaveText("21 / 50 個");
+  await expect(page.getByTestId("tree-star")).toHaveAttribute("data-complete", "false");
+  await expect(page.getByText("聖なる夜").first()).toBeVisible();
+
+  await page.goto("/presents");
+  await expect(page.getByText(/ツリーを飾ろう:2段目まで飾る/)).toBeVisible();
+});
+
+test("the christmas progress shows after a play during the season", async ({ page }) => {
+  await openSugorokuProgress(page);
+  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+  await expect(page.getByTestId("season-gained")).toContainText("+3個(9/50)");
+});
+
+test("the christmas event is gone after 12/28", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2026-12-30T12:00:00+09:00"));
+  await seed(page, { plays: 1 });
+  await page.goto("/");
+  await expect(page.getByTestId("event-banner")).toBeVisible();
+  await expect(page.getByTestId("season-banner")).toHaveCount(0);
+  await page.goto("/season");
+  await expect(page.getByTestId("season-closed")).toBeVisible();
+});

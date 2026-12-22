@@ -73,6 +73,7 @@ export const SKINS: readonly Skin[] = [
 
   { id: "ev-sugoroku", perk: "coins", limited: true, category: "background", rarity: "SSR", name: "すごろく盤", description: "イベント「すごろく」の完走記念", look: { from: "#1d976c", via: "#93f9b9", to: "#f9d423", pattern: "repeating-conic-gradient(#ffffff40 0 25%, transparent 0 50%) 0 0 / 44px 44px" } },
   { id: "ev-stamp", perk: "xp", limited: true, category: "background", rarity: "SSR", name: "スタンプ帳", description: "イベント「スタンプラリー」の完走記念", look: { from: "#f6d365", via: "#fda085", to: "#fff1eb", pattern: "radial-gradient(circle, transparent 9px, #e1112277 10px, #e1112277 12px, transparent 13px) 0 0 / 48px 48px" } },
+  { id: "ev-xmas-bg", perk: "xp", limited: true, category: "background", rarity: "SSR", name: "聖なる夜", description: "雪がふる聖夜", look: { from: "#0b1d51", via: "#14532d", to: "#1e3a8a", pattern: "radial-gradient(#ffffffdd 2px, transparent 2.5px) 0 0 / 34px 34px, radial-gradient(#ffffff88 1.5px, transparent 2px) 17px 17px / 34px 34px" } },
 
   // 正解エフェクト
   { id: "fx-default", category: "effect", rarity: "N", name: "カラフル紙吹雪", description: "いつもの紙吹雪", look: { colors: ["#ff3d7f", "#ffd23f", "#3ee6c1", "#7b5cff", "#2ec5ff"] } },
@@ -94,6 +95,7 @@ export const SKINS: readonly Skin[] = [
   { id: "fx-penguin", perk: "combo", category: "effect", rarity: "SR", name: "ペンギン", description: "氷の上をすべって連打", look: { colors: ["#2ec5ff", "#ffffff", "#1e293b"], emojis: ["🐧", "❄️", "🐟"] } },
   { id: "fx-panda", perk: "score", category: "effect", rarity: "SSR", name: "パンダ", description: "笹とパンダが降ってくる", look: { colors: ["#ffffff", "#1e293b", "#3ee6c1"], emojis: ["🐼", "🎋", "✨"] } },
   { id: "ev-bingo", perk: "score", limited: true, category: "effect", rarity: "SSR", name: "ビンゴボール", description: "イベント「ビンゴ」の完走記念", look: { colors: ["#ff3d7f", "#ffd23f", "#2ec5ff"], emojis: ["🎱", "🔢", "🎉"] } },
+  { id: "ev-xmas-fx", perk: "coins", limited: true, category: "effect", rarity: "SSR", name: "メリークリスマス", description: "ツリーとプレゼントが舞う", look: { colors: ["#e11d48", "#16a34a", "#facc15"], emojis: ["🎄", "🎁", "⭐"] } },
 
   // 効果音
   { id: "snd-default", category: "sound", rarity: "N", name: "ピコピコ", description: "いつもの音", look: { wave: "square", pitch: 1, original: true } },
@@ -109,6 +111,7 @@ export const SKINS: readonly Skin[] = [
   { id: "snd-galaxy", perk: "coins", category: "sound", rarity: "SSR", name: "ギャラクシー", description: "宇宙に響くキラキラ音", look: { wave: "sine", pitch: 1.5, layer: "sawtooth", sparkle: true } },
   { id: "snd-chick", perk: "xp", category: "sound", rarity: "N", name: "ひよこ", description: "ぴよぴよ高い音", look: { wave: "sine", pitch: 2.5, sparkle: true } },
   { id: "ev-boss", perk: "combo", limited: true, category: "sound", rarity: "SSR", name: "ボスの咆哮", description: "イベント「ボスバトル」の完走記念", look: { wave: "sawtooth", pitch: 0.6, layer: "square", sparkle: true } },
+  { id: "ev-xmas-snd", perk: "combo", limited: true, category: "sound", rarity: "SSR", name: "ジングルベル", description: "鈴の音が鳴りひびく", look: { wave: "triangle", pitch: 2, sparkle: true } },
 ];
 
 export const DEFAULT_SKINS: Record<SkinCategory, string> = {

@@ -11,6 +11,8 @@ import { SkinCard } from "@/components/skins/SkinCard";
 import { Hydrated } from "@/components/ui";
 import { skinCopies } from "@/lib/economy/ledger";
 import { eventAt, EVENTS, playsOfWeek, simulate } from "@/lib/events";
+import { seasonAt, seasonPlays, simulateSeason } from "@/lib/events/season";
+import type { Milestone } from "@/lib/events/types";
 import { sfx } from "@/lib/fx/audio";
 import { feverConfetti, useEffectLevel } from "@/lib/fx/effects";
 import { getSkin } from "@/lib/skins";
@@ -41,7 +43,21 @@ function snapshot() {
   const rules = EVENTS[ev.id];
   const milestones = new Map(rules.milestones(ev.week).map((m) => [m.id, m]));
   const fresh = after.run.reached.filter((id) => !had.has(id)).map((id) => milestones.get(id)!);
-  return { ev, rules, after, step: after.run.details[index], fresh, copies: skinCopies(ledger) };
+  return { ev, rules, after, step: after.run.details[index], fresh, copies: skinCopies(ledger), season: seasonSnapshot(ledger, session) };
+}
+
+/** 同じプレイで、季節イベント(期間中だけ)がどう進んだか */
+function seasonSnapshot(ledger: ReturnType<typeof useWallet.getState>["ledger"], session: { id: string; at: number }) {
+  const season = seasonAt(session.at);
+  if (!season) return null;
+  const plays = seasonPlays(ledger, season);
+  const index = plays.findIndex((p) => p.id === session.id);
+  if (index < 0) return null;
+  const had = new Set(simulateSeason(season, plays.slice(0, index)).reached);
+  const after = simulateSeason(season, plays.slice(0, index + 1));
+  const milestones = new Map(season.rules.milestones(season.id).map((m) => [m.id, m]));
+  const fresh: Milestone[] = after.reached.filter((id) => !had.has(id)).map((id) => milestones.get(id)!);
+  return { season, step: after.details[index], fresh };
 }
 
 function Progress() {
@@ -63,7 +79,7 @@ function Progress() {
   }, [data, done, final, level]);
 
   if (!data) return null;
-  const { ev, rules, after, step, fresh, copies } = data;
+  const { ev, rules, after, step, fresh, copies, season } = data;
   const limited = final ? getSkin(rules.limitedSkin) : undefined;
 
   return (
@@ -115,6 +131,8 @@ function Progress() {
         )}
       </AnimatePresence>
 
+      {done && season && <SeasonResult {...season} copies={copies} />}
+
       {final && done && (
         <motion.span
           className="rainbow-text text-4xl font-black"
@@ -137,5 +155,48 @@ function Progress() {
         {done ? "次へ ▶" : "スキップ ▶"}
       </button>
     </main>
+  );
+}
+
+/** 季節イベントの進み具合(オーナメントの数と、新しく届いた報酬) */
+function SeasonResult({
+  season,
+  step,
+  fresh,
+  copies,
+}: NonNullable<ReturnType<typeof seasonSnapshot>> & { copies: Map<string, number> }) {
+  const skins = fresh.flatMap((m) => {
+    const skin = m.reward.skin ? getSkin(m.reward.skin) : undefined;
+    return skin ? [skin] : [];
+  });
+  return (
+    <motion.div
+      className={`pop-border flex w-full max-w-sm flex-col gap-2 rounded-3xl bg-gradient-to-r ${season.rules.color} p-3`}
+      initial={{ y: 30, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ type: "spring", stiffness: 300, damping: 18, delay: 0.3 }}
+      data-testid="season-progress"
+    >
+      <div className="flex items-center justify-between gap-2 font-black text-white text-stroke">
+        <span>
+          {season.rules.emoji} {season.rules.name}
+        </span>
+        <span data-testid="season-gained">
+          +{step.gained}個({step.to}/{season.rules.progress({ ornaments: step.to }, season.id).max})
+        </span>
+      </div>
+      {step.doubled && <span className="text-xs font-black text-white text-stroke">🎅 クリスマス当日は2倍!</span>}
+      {fresh.map((m) => (
+        <div key={m.id} className="flex flex-col gap-1 rounded-xl bg-white/90 px-2 py-1.5">
+          <span className="text-sm font-black">🎁 {m.label}</span>
+          <RewardChips {...m.reward} small />
+        </div>
+      ))}
+      {skins.map((skin) => (
+        <div key={skin.id} className="mx-auto w-32">
+          <SkinCard skin={skin} copies={(copies.get(skin.id) ?? 0) || undefined} />
+        </div>
+      ))}
+    </motion.div>
   );
 }

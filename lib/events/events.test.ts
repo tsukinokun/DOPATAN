@@ -7,7 +7,9 @@ import { getSkin, SKINS } from "@/lib/skins";
 import { ANCHOR_MISSION, bingo, cardFor, CELLS, completedLines, SINGLE_MISSIONS, TOTAL_MISSIONS } from "./bingo";
 import { boss, bossAt, TOTAL_HP } from "./boss";
 import { eventAt, eventPresents, EVENTS, playsOfWeek, simulate } from "./index";
+import { SEASON_EVENTS, seasonAt, seasonPlays, seasonPresents, simulateSeason } from "./season";
 import { stamp, stampsOf } from "./stamp";
+import { isChristmasDay, ornamentsOf, TOTAL_ORNAMENTS, tree } from "./tree";
 import { BOARD, diceCount, sugoroku } from "./sugoroku";
 import { runEvent, type EventId, type Play } from "./types";
 import { eventForWeek, timeLeftLabel, weekKey, weekStart } from "./week";
@@ -202,7 +204,7 @@ describe("tickets", () => {
 describe("limited skins and missions", () => {
   it("keeps limited skins out of the gacha", () => {
     const limited = SKINS.filter((s) => s.limited).map((s) => s.id);
-    expect(limited).toHaveLength(4);
+    expect(limited).toHaveLength(7);
     for (const kind of ["normal", "rare"] as const) {
       for (const { skin } of skinRates(kind)) expect(limited).not.toContain(skin.id);
     }
@@ -210,5 +212,62 @@ describe("limited skins and missions", () => {
 
   it("has no daily mission that can get stuck", () => {
     expect(MISSIONS.map((m) => m.id)).not.toContain("new5");
+  });
+});
+
+describe("christmas season", () => {
+  const XMAS_START = Date.parse("2026-12-22T00:00:00+09:00");
+  const at = (iso: string, stats: PlayStats = GREAT): Play => ({ id: `session:${iso}`, at: Date.parse(iso), stats });
+  const toLedger = (ps: Play[]): Ledger =>
+    Object.fromEntries(ps.map((p) => [p.id, { id: p.id, at: p.at, label: "play", stats: p.stats } as LedgerEvent]));
+
+  it("is open only from 12/22 to 12/28 in Japan", () => {
+    expect(seasonAt(Date.parse("2026-12-21T23:59:59+09:00"))).toBeNull();
+    expect(seasonAt(XMAS_START)?.id).toBe("xmas2026");
+    expect(seasonAt(Date.parse("2026-12-28T23:59:59+09:00"))?.id).toBe("xmas2026");
+    expect(seasonAt(Date.parse("2026-12-29T00:00:00+09:00"))).toBeNull();
+  });
+
+  it("counts ornaments by score and accuracy, doubled on Christmas Day", () => {
+    const low: PlayStats = { score: 3000, correct: 5, wrong: 6, maxCombo: 2, fevers: 0, newWords: 0 };
+    expect(ornamentsOf(low, Date.parse("2026-12-23T12:00:00+09:00"))).toBe(1);
+    expect(ornamentsOf(TYPICAL, Date.parse("2026-12-23T12:00:00+09:00"))).toBe(2);
+    expect(ornamentsOf(GREAT, Date.parse("2026-12-23T12:00:00+09:00"))).toBe(3);
+    expect(ornamentsOf(GREAT, Date.parse("2026-12-25T00:00:00+09:00"))).toBe(6);
+    expect(ornamentsOf(GREAT, Date.parse("2026-12-25T23:59:59+09:00"))).toBe(6);
+    expect(ornamentsOf(GREAT, Date.parse("2026-12-26T00:00:00+09:00"))).toBe(3);
+    expect(isChristmasDay(Date.parse("2026-12-24T23:00:00Z"))).toBe(true);
+  });
+
+  it("ignores plays outside the season and gives the three skins at 20, 40 and 50", () => {
+    const s = SEASON_EVENTS[0];
+    const ps = [
+      at("2026-12-21T23:00:00+09:00"),
+      ...Array.from({ length: 17 }, (_, i) => at(`2026-12-23T${String(i + 1).padStart(2, "0")}:00:00+09:00`)),
+      at("2026-12-29T01:00:00+09:00"),
+    ];
+    const run = simulateSeason(s, seasonPlays(toLedger(ps), s));
+    expect(run.state.ornaments).toBe(TOTAL_ORNAMENTS);
+    const skins = tree.milestones(s.id).filter((m) => m.reward.skin);
+    expect(skins.map((m) => [m.id, m.reward.skin])).toEqual([
+      ["t20", "ev-xmas-bg"],
+      ["t40", "ev-xmas-fx"],
+      ["t50", "ev-xmas-snd"],
+    ]);
+    expect(run.reached).toContain("t50");
+    for (const id of s.skins) expect(getSkin(id)?.limited).toBe(true);
+  });
+
+  it("delivers presents until 7 days after the end, separately from the weekly event", () => {
+    const ledger = toLedger(Array.from({ length: 7 }, (_, i) => at(`2026-12-23T1${i}:00:00+09:00`)));
+    const during = seasonPresents(ledger, Date.parse("2026-12-24T12:00:00+09:00"));
+    expect(during.map((p) => p.id)).toContain("xmas2026:t20");
+    expect(during.find((p) => p.id === "xmas2026:t20")?.skin).toBe("ev-xmas-bg");
+    expect(during[0].expiresAt).toBe(Date.parse("2027-01-05T00:00:00+09:00"));
+    expect(seasonPresents(ledger, Date.parse("2027-01-04T12:00:00+09:00")).length).toBe(during.length);
+    expect(seasonPresents(ledger, Date.parse("2027-01-05T00:00:00+09:00"))).toEqual([]);
+    const weekly = eventPresents(ledger, Date.parse("2026-12-24T12:00:00+09:00")).map((p) => p.id);
+    expect(weekly.some((id) => id.startsWith("xmas2026:"))).toBe(false);
+    expect(eventAt(Date.parse("2026-12-24T12:00:00+09:00")).id).toBe("sugoroku");
   });
 });
