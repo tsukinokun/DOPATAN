@@ -9,6 +9,7 @@ test("the news button shows unread news and clears it after reading", async ({ p
   // 今週のイベントの開始と、手書きのお知らせが出る
   await expect(page.getByTestId("news-list")).toContainText("今週のイベント");
   await expect(page.getByTestId("news-list")).toContainText("お知らせ欄と通知ができました");
+  await expect(page.getByTestId("news-list")).toContainText("新スキン9種とスキンのレベル上限アップ!");
   await expect(page.getByTestId("news-list").getByText("NEW").first()).toBeVisible();
   // テスト環境には VAPID の鍵が無いので、通知は準備中と出る
   await expect(page.getByTestId("push-card")).toHaveAttribute("data-status", "not-configured");

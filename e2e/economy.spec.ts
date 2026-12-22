@@ -77,7 +77,7 @@ test("a gacha pull spends coins and adds a skin", async ({ page }) => {
   expect(coins).toBeLessThanOrEqual(5000 - 900 + 9 * 20);
   expect(coins).toBeGreaterThanOrEqual(5000 - 900);
   await page.goto("/collection");
-  await expect(page.getByText(/^\d+ \/ 43 種類を集めた$/)).not.toHaveText("3 / 43 種類を集めた");
+  await expect(page.getByText(/^\d+ \/ 52 種類を集めた$/)).not.toHaveText("3 / 52 種類を集めた");
 });
 
 test("equipping a background changes the page background", async ({ page }) => {
@@ -110,6 +110,19 @@ test("duplicates level up a skin and equipped perks are summed", async ({ page }
   await expect(page.getByTestId("equipped-perks")).toContainText("🪙 コイン +18%");
 });
 
+test("a skin goes past the old Lv.5 up to Lv.10", async ({ page }) => {
+  // bg-gold を17枚(前の上限 Lv.5 の11枚より6枚多い)持っている状態
+  const ledger: Record<string, unknown> = {};
+  for (let i = 0; i < 17; i++) ledger[`g${i}`] = { id: `g${i}`, at: 0, label: "", skin: "bg-gold" };
+  await seedWallet(page, ledger);
+  await page.goto("/collection");
+  const card = page.getByTestId("skin-bg-gold");
+  await expect(card.getByTestId("level-badge")).toHaveText("Lv.6");
+  await expect(card.getByTestId("perk-text")).toHaveText("🪙 コイン +39%");
+  await expect(card.getByTestId("level-progress")).toContainText("Lv.6→7");
+  await expect(card.getByTestId("level-progress-count")).toHaveText("1/6");
+});
+
 test("the collection splits skins into category tabs", async ({ page }) => {
   await seedWallet(page);
   await page.goto("/collection");
@@ -120,5 +133,5 @@ test("the collection splits skins into category tabs", async ({ page }) => {
   await expect(page.getByTestId("skin-bg-default")).toHaveCount(0);
   await page.getByTestId("skin-tab-sound").click();
   await expect(page.getByTestId("skin-snd-default")).toBeVisible();
-  await expect(page.getByTestId("skin-tab-sound")).toContainText("1/12");
+  await expect(page.getByTestId("skin-tab-sound")).toContainText("1/13");
 });
