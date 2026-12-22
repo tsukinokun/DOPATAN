@@ -77,7 +77,7 @@ test("a gacha pull spends coins and adds a skin", async ({ page }) => {
   expect(coins).toBeLessThanOrEqual(5000 - 900 + 9 * 20);
   expect(coins).toBeGreaterThanOrEqual(5000 - 900);
   await page.goto("/collection");
-  await expect(page.getByText(/^\d+ \/ 43 種類を集めた$/)).not.toHaveText("3 / 43 種類を集めた");
+  await expect(page.getByText(/^\d+ \/ 52 種類を集めた$/)).not.toHaveText("3 / 52 種類を集めた");
 });
 
 test("equipping a background changes the page background", async ({ page }) => {
