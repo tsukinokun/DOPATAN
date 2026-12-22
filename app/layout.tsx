@@ -15,9 +15,20 @@ const rounded = M_PLUS_Rounded_1c({
   display: "swap",
 });
 
+const TITLE = "DOPATAN | スワイプでTOEIC英単語";
+const DESCRIPTION = "派手な演出で脳汁ドバドバ。スワイプで覚えるTOEIC英単語アプリ。";
+/** SNS のカードの画像は絶対 URL が要る。Vercel では本番のドメインを使う */
+const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "https://dopatan.vercel.app";
+
 export const metadata: Metadata = {
-  title: "DOPATAN | スワイプでTOEIC英単語",
-  description: "派手な演出で脳汁ドバドバ。スワイプで覚えるTOEIC英単語アプリ。",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  // 画像は app/opengraph-image.png(招待リンクは app/invite/[code]/opengraph-image.png)
+  openGraph: { type: "website", siteName: "DOPATAN", locale: "ja_JP", title: TITLE, description: DESCRIPTION },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
   applicationName: "DOPATAN",
   appleWebApp: { capable: true, title: "DOPATAN", statusBarStyle: "black-translucent" },
   icons: {

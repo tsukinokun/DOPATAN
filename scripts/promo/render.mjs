@@ -1,4 +1,4 @@
-// X(旧Twitter)用の告知画像を作る: node scripts/promo/render.mjs
+// X(旧Twitter)用の告知画像と、SNS で共有したときのカード画像(OGP)を作る: node scripts/promo/render.mjs
 //
 // スキンの色・模様・絵文字は lib/skins.ts から読むので、アプリの見た目とそろう。
 // 1200×675(X のタイムラインで切れない 16:9)の PNG を promo/ に書き出す。
@@ -7,6 +7,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { LEVEL_COPIES, MAX_SKIN_LEVEL, PERK_LABEL, perkPercent, SKINS } from "../../lib/skins.ts";
 
+const INVITE_GEMS = Number(/INVITE_GEMS = (\d+)/.exec(readFileSync(new URL("../../lib/social/rewards.ts", import.meta.url), "utf8"))[1]);
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright");
 
@@ -18,11 +19,11 @@ const RARITY_COLOR = { N: "#e2e8f0", R: "#7dd3fc", SR: "#c4b5fd", SSR: "linear-g
 const SOUND_EMOJI = { "snd-chick": "🐤🔊", "ev-xmas-snd": "🔔🎶" };
 const CATEGORY = { background: "背景", effect: "エフェクト", sound: "効果音" };
 
-const page = (body, bg = "linear-gradient(135deg, #7b2ff7, #f107a3 55%, #ff9a3c)") => `<!doctype html><html lang="ja"><head><meta charset="utf-8">
+const page = (body, bg = "linear-gradient(135deg, #7b2ff7, #f107a3 55%, #ff9a3c)", height = 675) => `<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800;900&display=block" rel="stylesheet">
 <style>
   * { box-sizing: border-box; margin: 0; }
-  body { width: 1200px; height: 675px; overflow: hidden; font-family: "M PLUS Rounded 1c", "Noto Color Emoji", sans-serif; font-weight: 900; color: #1a1033;
+  body { width: 1200px; height: ${height}px; overflow: hidden; font-family: "M PLUS Rounded 1c", "Noto Color Emoji", sans-serif; font-weight: 900; color: #1a1033;
     background: ${bg}; position: relative; }
   body::before { content: ""; position: absolute; inset: 0; background: radial-gradient(#ffffff33 2px, transparent 2px) 0 0 / 28px 28px; }
   .wrap { position: relative; height: 100%; padding: 28px 48px; display: flex; flex-direction: column; }
@@ -165,21 +166,64 @@ const xmasSkinsHtml = page(`
   </div>
   <div class="sub" style="margin-top:16px;text-align:center">50個飾ってツリーを完成させよう!12/28(月)まで</div>`, XMAS_BG);
 
+// SNS で共有したときのカード(1200×630)
+const swipeCard = `<div style="position:relative;width:380px;display:flex;flex-direction:column;align-items:center;gap:26px">
+  <div class="pop" style="width:300px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:6px;transform:rotate(-6deg) translateX(-20px)">
+    <span style="font-size:52px">negotiate</span>
+  </div>
+  <span class="emoji" style="position:absolute;left:250px;top:70px;font-size:64px">👆</span>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;font-size:28px;text-align:center">
+    <span class="pop" style="padding:16px 0;background:#3ee6c1">交渉する ✨</span>
+    <span class="pop" style="padding:16px 0">出席する</span>
+    <span class="pop" style="padding:16px 0">延期する</span>
+    <span class="pop" style="padding:16px 0">承認する</span>
+  </div>
+  <span class="emoji" style="position:absolute;right:-30px;top:-50px;font-size:80px;transform:rotate(14deg)">🔥</span>
+</div>`;
+const ogHtml = page(`
+  <div style="height:100%;display:flex;align-items:center;gap:56px;padding:0 20px">
+    <div style="flex:1;display:flex;flex-direction:column;gap:22px">
+      <img src="${logo}" style="width:470px">
+      <span class="title" style="font-size:60px">スワイプで<br>TOEIC英単語</span>
+      <span class="sub" style="font-size:30px">派手な演出で脳汁ドバドバ<span class="emoji">🧠💥</span></span>
+      <div style="display:flex;gap:12px;font-size:24px">
+        <span class="pop" style="padding:4px 16px;background:#ffd23f">無料</span>
+        <span class="pop" style="padding:4px 16px">ガチャ・イベント</span>
+        <span class="pop" style="padding:4px 16px">忘却曲線で復習</span>
+      </div>
+    </div>
+    ${swipeCard}
+  </div>`, undefined, 630);
+const inviteHtml = page(`
+  <div style="height:100%;display:flex;align-items:center;gap:56px;padding:0 20px">
+    <div style="flex:1;display:flex;flex-direction:column;gap:22px">
+      <img src="${logo}" style="width:400px">
+      <span class="title" style="font-size:62px"><span class="emoji">💌</span> 招待が<br>届きました!</span>
+      <span class="pop" style="align-self:flex-start;padding:10px 22px;font-size:30px;white-space:nowrap;background:#ffd23f">参加すると <span class="emoji">💎</span>ジェム${INVITE_GEMS}個 プレゼント</span>
+      <span class="sub" style="font-size:28px">スワイプで覚えるTOEIC英単語アプリ</span>
+    </div>
+    ${swipeCard}
+  </div>`, undefined, 630);
+
 // CHROMIUM_PATH があればそのブラウザを使う(e2e と同じ)
 const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
 const tab = await browser.newPage({ viewport: { width: 1200, height: 675 }, deviceScaleFactor: 1 });
+// [名前, HTML, 書き出し先, 高さ]
 const ALL = [
   ["2026-12-new-skins", skinsHtml],
   ["2026-12-skin-level10", levelHtml],
   ["2026-12-xmas-event", xmasEventHtml],
   ["2026-12-xmas-skins", xmasSkinsHtml],
+  ["og", ogHtml, "app/opengraph-image.png", 630],
+  ["og-invite", inviteHtml, "app/invite/[code]/opengraph-image.png", 630],
 ];
 // 名前を渡すとその画像だけ作る(例: node scripts/promo/render.mjs 2026-12-xmas-event)
 const only = process.argv.slice(2);
-for (const [name, html] of ALL.filter(([name]) => only.length === 0 || only.includes(name))) {
+for (const [name, html, out = `promo/${name}.png`, height = 675] of ALL.filter(([name]) => only.length === 0 || only.includes(name))) {
+  await tab.setViewportSize({ width: 1200, height });
   await tab.setContent(html, { waitUntil: "networkidle" });
   await tab.evaluate(() => document.fonts.ready);
-  await tab.screenshot({ path: join(ROOT, "promo", `${name}.png`) });
-  console.log(`promo/${name}.png`);
+  await tab.screenshot({ path: join(ROOT, out) });
+  console.log(out);
 }
 await browser.close();
