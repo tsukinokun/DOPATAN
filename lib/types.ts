@@ -26,17 +26,25 @@ export type Theme = keyof typeof THEMES;
 
 export const SCORE_BANDS: ScoreBand[] = [600, 730, 860, 990];
 
+/** 英語以外の言語の4段階の名前(600=入門 … 990=上級) */
+export const LEVEL_NAMES = ["入門", "初級", "中級", "上級"] as const;
+
 /**
- * 難しさの区分の表示名。英語は TOEIC の点数帯、それ以外の言語は同じ区分を「レベル1〜4」と呼ぶ
- * (トルコ語・ロシア語の単語は英単語の訳なので、区分は元の英単語のものを使う)。
+ * 難しさの区分の表示名。英語は TOEIC の点数帯。
+ * それ以外の言語では、同じ値(600〜990)が、その言語でよく使われる順に分けた4段階(入門〜上級)を表す。
  */
 export function bandLabel(band: ScoreBand, lang: Lang = "en"): string {
-  return lang === "en" ? `${band}点` : `レベル${SCORE_BANDS.indexOf(band) + 1}`;
+  return lang === "en" ? `${band}点` : LEVEL_NAMES[SCORE_BANDS.indexOf(band)];
 }
 
 /** 区分を全部選んだときの表示名 */
 export function allBandsLabel(lang: Lang = "en"): string {
   return lang === "en" ? "全スコア" : "全レベル";
+}
+
+/** 区分全体の呼び方(言語を選ぶシートで添える) */
+export function bandRangeLabel(lang: Lang): string {
+  return lang === "en" ? "TOEIC 600〜990点" : `${LEVEL_NAMES[0]}〜${LEVEL_NAMES[LEVEL_NAMES.length - 1]}`;
 }
 
 export type PartOfSpeech = "noun" | "verb" | "adjective" | "adverb";

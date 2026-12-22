@@ -21,20 +21,26 @@ async function onlyReviewIn(page: Page, ids: string[], due: string) {
 
 const score = async (page: Page) => Number((await page.getByTestId("score").textContent())!.replace(/,/g, ""));
 
+const LABELS = { en: "🇬🇧英語を学習中", tr: "🇹🇷トルコ語を学習中", ru: "🇷🇺ロシア語を学習中" };
+
+/** ホーム上部の国のボタンを押し、下から出るシートで言語を選ぶ */
 async function pickLang(page: Page, lang: "en" | "tr" | "ru") {
+  await page.getByTestId("lang-button").click();
+  await expect(page.getByTestId("lang-sheet")).toBeVisible();
   await page.getByTestId(`lang-${lang}`).click();
-  await expect(page.getByTestId(`lang-${lang}`)).toHaveAttribute("aria-checked", "true");
+  await expect(page.getByTestId("lang-sheet")).toHaveCount(0);
+  await expect(page.getByTestId("lang-button")).toHaveText(new RegExp(LABELS[lang]));
 }
 
 test("Turkish can be chosen on the home screen and played", async ({ page }) => {
   await useModes(page, ["wordToPicture"]);
   await onlyReviewIn(page, tr.map((w) => w.id), "tr-budget-1");
   await openHome(page);
-  await expect(page.getByTestId("lang-en")).toHaveAttribute("aria-checked", "true");
+  await expect(page.getByTestId("lang-button")).toHaveText(/英語を学習中/);
   await pickLang(page, "tr");
   // リロードしても選んだ言語のまま
   await page.reload();
-  await expect(page.getByTestId("lang-tr")).toHaveAttribute("aria-checked", "true");
+  await expect(page.getByTestId("lang-button")).toHaveText(/トルコ語を学習中/);
   await page.getByTestId("play").click({ force: true });
   await expect(page.getByTestId("drag-source")).toHaveText(/bütçe/, { timeout: 10_000 });
   await page.getByTestId("drop-correct").click();
@@ -63,9 +69,9 @@ test("the word book shows only the chosen language, and English progress stays",
   await expect(page.getByTestId("words-count")).toHaveText(`${tr.filter((w) => w.word.includes("bütçe")).length}語`);
   await page.getByTestId("words-search").fill("budget");
   await expect(page.getByTestId("words-count")).toHaveText("0語");
-  // レベルで絞れる(英語の 600点 にあたるのがレベル1)
+  // その言語でよく使う順に分けたレベルで絞れる
   await page.getByTestId("words-search").fill("");
-  await page.getByRole("button", { name: "レベル1" }).click();
+  await page.getByRole("button", { name: "入門", exact: true }).click();
   await expect(page.getByTestId("words-count")).toHaveText(`${tr.filter((w) => w.band === 600).length.toLocaleString()}語`);
   await page.goto("/");
   await pickLang(page, "en");
@@ -75,15 +81,33 @@ test("the word book shows only the chosen language, and English progress stays",
   await expect(page.getByTestId("words-count")).not.toHaveText("0語");
 });
 
-test("Turkish and Russian can be narrowed by level on the home screen", async ({ page }) => {
+test("Turkish and Russian are narrowed by their own levels, remembered per language", async ({ page }) => {
   await openHome(page);
+  // 英語は TOEIC の点数帯で選ぶ
+  await page.getByTestId("scope").locator("summary").click();
+  await page.getByRole("button", { name: "860点" }).click();
+  await expect(page.getByTestId("scope-summary")).toContainText("860点 / 全テーマ");
+
+  // シートには、国ごとの区分の呼び方が添えてある
+  await page.getByTestId("lang-button").click();
+  await expect(page.getByTestId("lang-en")).toContainText("TOEIC 600〜990点");
+  await expect(page.getByTestId("lang-ru")).toContainText("入門〜上級");
+  await expect(page.getByTestId("lang-en")).toHaveAttribute("aria-checked", "true");
+  // 背景を押すと閉じる
+  await page.getByTestId("lang-sheet").click({ position: { x: 10, y: 10 } });
+  await expect(page.getByTestId("lang-sheet")).toHaveCount(0);
+
+  // ロシア語は別の範囲(はじめは全部)で、入門〜上級で選ぶ
   await pickLang(page, "ru");
   await expect(page.getByTestId("scope-summary")).toContainText("全レベル / 全テーマ");
-  await page.getByTestId("scope").locator("summary").click();
-  await page.getByRole("button", { name: "レベル2" }).click();
-  await page.getByRole("button", { name: "レベル1" }).click();
-  await expect(page.getByTestId("scope-summary")).toContainText("レベル1・2 / 全テーマ");
-  // 英語に戻すと同じ選択が点数帯で表示される
+  // 出題範囲は開いたまま
+  await page.getByRole("button", { name: "初級", exact: true }).click();
+  await page.getByRole("button", { name: "入門", exact: true }).click();
+  await expect(page.getByTestId("scope-summary")).toContainText("入門・初級 / 全テーマ");
+
+  // 英語に戻すと英語の範囲、ロシア語に戻すとロシア語の範囲
   await pickLang(page, "en");
-  await expect(page.getByTestId("scope-summary")).toContainText("600・730点 / 全テーマ");
+  await expect(page.getByTestId("scope-summary")).toContainText("860点 / 全テーマ");
+  await pickLang(page, "ru");
+  await expect(page.getByTestId("scope-summary")).toContainText("入門・初級 / 全テーマ");
 });

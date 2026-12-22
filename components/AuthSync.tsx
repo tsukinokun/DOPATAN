@@ -9,7 +9,7 @@ import { getSupabase } from "@/lib/supabase/client";
 import { useAuth } from "@/stores/auth";
 import { useStoresHydrated } from "@/stores/hydration";
 import { useProgress } from "@/stores/progress";
-import { DEFAULT_SETTINGS, useSettings, type Settings } from "@/stores/settings";
+import { DEFAULT_SETTINGS, migrateSettings, useSettings, type Settings } from "@/stores/settings";
 import { EMPTY_WALLET } from "@/lib/economy/walletData";
 import { useWallet, walletSnapshot } from "@/stores/wallet";
 
@@ -20,18 +20,22 @@ type CloudSettings = Omit<Settings, "guestName">;
 
 function snapshot(): SyncedData<CloudSettings> {
   const { progress, sessions, bestScore, bestCombo } = useProgress.getState();
-  const { showJapanese, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes } = useSettings.getState();
+  const { showJapanese, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes, scopes } = useSettings.getState();
   return {
     progress,
     stats: { sessions, bestScore, bestCombo },
-    settings: { showJapanese, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes },
+    settings: { showJapanese, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes, scopes },
     wallet: walletSnapshot(),
   };
 }
 
 function apply(data: SyncedData<CloudSettings>) {
   useProgress.setState({ progress: data.progress, ...data.stats });
-  if (data.settings) useSettings.setState({ ...DEFAULT_SETTINGS, ...data.settings, guestName: useSettings.getState().guestName });
+  if (data.settings) {
+    // 言語ごとの出題範囲(scopes)が無いのは、それより前に保存した設定
+    const settings = data.settings.scopes ? data.settings : migrateSettings({ ...data.settings }, 1);
+    useSettings.setState({ ...DEFAULT_SETTINGS, ...settings, guestName: useSettings.getState().guestName });
+  }
   if (data.wallet) useWallet.setState(data.wallet);
 }
 

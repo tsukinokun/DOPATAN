@@ -5,7 +5,8 @@
 // 例文の和訳が空欄なら、元の英単語の例文の和訳を使う(例文は英語の例文を訳したもの)。
 // 同じつづりの単語が別の意味で何度出てもよい(英語と同じく、意味ごとに1枚のカード)。
 //
-// 絵・和訳・テーマ・レベルは元の英単語から写す。ID は「tr-budget-1」のように言語を前に付ける。
+// 絵・和訳・テーマは元の英単語から写す。レベル(band)は、その言語でのよく使われる順に分けたもの
+// (scripts/lang-levels.py が作る scripts/langs/levels.json。600=入門・730=初級・860=中級・990=上級)。ID は「tr-budget-1」のように言語を前に付ける。
 // 出力: data/words/tr.json と data/words/ru.json(何度実行しても同じ結果になる)
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -20,6 +21,7 @@ const LETTERS = { tr: /^[a-zçğıöşüâîûİ]+(?:[ '-][a-zçğıöşüâîû
 const plain = (s) => s.normalize("NFD").replace(/\u0301/g, "").normalize("NFC");
 
 const dir = join(ROOT, "scripts", "langs");
+const levels = JSON.parse(readFileSync(join(dir, "levels.json"), "utf8"));
 const rows = readdirSync(dir)
   .filter((f) => /^table-\d+\.txt$/.test(f))
   .sort()
@@ -41,19 +43,20 @@ for (const { line, where } of rows) {
   for (const [lang, word] of [["tr", tr], ["ru", ru]]) {
     if (!LETTERS[lang].test(word)) errors.push(`${where}: ${lang}「${word}」に使えない文字があります(小文字)`);
   }
-  const common = {
+  // 新しい単語でまだレベルが無ければ、いったん英単語のレベルを使う(lang-levels.py をもう一度実行する)
+  const common = (lang) => ({
     pos: base.pos,
     ja: base.ja,
-    band: base.band,
+    band: levels[`${lang}-${id}`] ?? base.band,
     theme: base.theme,
     emoji: base.emoji,
     derivatives: [],
     ...(base.synonymGroup ? { synonymGroup: base.synonymGroup } : {}),
     pictureId: id,
-  };
+  });
   const ja = exJa || base.example.ja;
-  out.tr.push({ id: `tr-${id}`, word: tr, lang: "tr", ...common, ipa: "", example: { en: exTr, ja } });
-  out.ru.push({ id: `ru-${id}`, word: ru, lang: "ru", ...common, ipa: ruStressed, example: { en: exRu, ja } });
+  out.tr.push({ id: `tr-${id}`, word: tr, lang: "tr", ...common("tr"), ipa: "", example: { en: exTr, ja } });
+  out.ru.push({ id: `ru-${id}`, word: ru, lang: "ru", ...common("ru"), ipa: ruStressed, example: { en: exRu, ja } });
 }
 
 // 英語のデータと同じ並び(レベル順)にそろえる

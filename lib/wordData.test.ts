@@ -84,8 +84,22 @@ describe("Turkish and Russian word data", () => {
     { lang: "ru", words: ruWords as WordSense[], letters: /^[а-яё]+(?:[ '-][а-яё]+)*$/ },
   ] as const;
 
+  for (const { lang, words } of sets) {
+    it(`${lang}: is split into its own four levels, in the same proportions as English`, () => {
+      for (const band of SCORE_BANDS) {
+        const english = ALL_WORDS.filter((w) => w.band === band).length;
+        const own = words.filter((w) => w.band === band).length;
+        expect(Math.abs(own - (english * words.length) / ALL_WORDS.length), `${lang} ${band}`).toBeLessThanOrEqual(1);
+      }
+      expect(words.every((w) => SCORE_BANDS.includes(w.band)), lang).toBe(true);
+      // 英単語の点数帯を写しただけではない
+      const english = new Map(ALL_WORDS.map((w) => [w.id, w.band]));
+      expect(words.some((w) => w.band !== english.get(w.pictureId!)), lang).toBe(true);
+    });
+  }
+
   for (const { lang, words, letters } of sets) {
-    it(`${lang}: translates every English word, borrowing its picture, level and theme`, () => {
+    it(`${lang}: translates every English word, borrowing its picture and theme`, () => {
       expect(words.length).toBe(ALL_WORDS.length);
       // 英語と同じく、意味の違う同じつづりは別のカードになってよい(選択肢には並べない)
       const ids = new Set<string>();
@@ -97,7 +111,6 @@ describe("Turkish and Russian word data", () => {
         // 絵を出せる(イラストか、絵文字の画像がある)
         expect(illustrations.has(base!.id) || emojiMap[base!.emoji] !== undefined, w.id).toBe(true);
         expect(w.ja, w.id).toBe(base!.ja);
-        expect(w.band, w.id).toBe(base!.band);
         expect(w.theme, w.id).toBe(base!.theme);
         expect(w.word, w.id).toMatch(letters);
         expect(w.example.en.length, w.id).toBeGreaterThan(0);
