@@ -6,7 +6,9 @@ const DESCRIPTION = `招待リンクから参加すると💎ジェム${INVITE_G
 
 /** 招待リンクを SNS で共有したときのカード(ページはクライアントなので、ここで付ける) */
 export const metadata: Metadata = {
-  title: TITLE,
+  // 招待リンクは人ごとに違うので、検索には出さない(SNS のカードには出る)
+  robots: { index: false },
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   openGraph: { type: "website", siteName: "DOPATAN", locale: "ja_JP", title: TITLE, description: DESCRIPTION },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },

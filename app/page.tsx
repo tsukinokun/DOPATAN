@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
@@ -184,6 +185,10 @@ function Home() {
           </div>
         </details>
       </Panel>
+
+      <Link href="/about" className="self-center text-xs font-black text-white/80 underline" data-testid="open-about">
+        DOPATAN について
+      </Link>
 
       <LoginBonus />
       <SocialNotices />

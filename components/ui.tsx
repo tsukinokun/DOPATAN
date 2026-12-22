@@ -10,8 +10,12 @@ export function Hydrated({ children }: { children: ReactNode }) {
   const hydrated = useStoresHydrated();
   if (!hydrated) {
     return (
-      <div className="grid min-h-dvh place-items-center">
+      <div className="flex min-h-dvh flex-col items-center justify-center gap-6">
         <span className="animate-bounce text-5xl">⚡</span>
+        {/* 読み込み前の HTML からも紹介ページへたどれるように(検索エンジン向け) */}
+        <Link href="/about" className="text-xs font-black text-white/60 underline">
+          DOPATAN について
+        </Link>
       </div>
     );
   }
