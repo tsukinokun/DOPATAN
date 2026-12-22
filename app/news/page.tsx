@@ -88,7 +88,7 @@ function NewsCard({ news: n, unread }: { news: News; unread: boolean }) {
         )}
         {safeInternalPath(n.link) && (
           <PopButton href={safeInternalPath(n.link)!} color="yellow" className="px-3 py-1 text-sm">
-            {n.link === "/event" ? "イベントを見る ▶" : "ひらく ▶"}
+            {n.link === "/event" || n.link === "/season" ? "イベントを見る ▶" : "ひらく ▶"}
           </PopButton>
         )}
       </div>

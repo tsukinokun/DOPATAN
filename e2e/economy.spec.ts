@@ -77,7 +77,7 @@ test("a gacha pull spends coins and adds a skin", async ({ page }) => {
   expect(coins).toBeLessThanOrEqual(5000 - 900 + 9 * 20);
   expect(coins).toBeGreaterThanOrEqual(5000 - 900);
   await page.goto("/collection");
-  await expect(page.getByText(/^\d+ \/ 52 種類を集めた$/)).not.toHaveText("3 / 52 種類を集めた");
+  await expect(page.getByText(/^\d+ \/ 55 種類を集めた$/)).not.toHaveText("3 / 55 種類を集めた");
 });
 
 test("equipping a background changes the page background", async ({ page }) => {
@@ -133,5 +133,5 @@ test("the collection splits skins into category tabs", async ({ page }) => {
   await expect(page.getByTestId("skin-bg-default")).toHaveCount(0);
   await page.getByTestId("skin-tab-sound").click();
   await expect(page.getByTestId("skin-snd-default")).toBeVisible();
-  await expect(page.getByTestId("skin-tab-sound")).toContainText("1/13");
+  await expect(page.getByTestId("skin-tab-sound")).toContainText("1/14");
 });

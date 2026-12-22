@@ -8,6 +8,7 @@ import { useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { cardFor, CELLS, completedLines, LINES, SIZE, type BingoState, type BingoStep } from "@/lib/events/bingo";
 import { BOSSES, bossAt, TOTAL_HP, type BossState, type BossStep } from "@/lib/events/boss";
 import { PAGE_SIZE, PAGES, TOTAL_STAMPS, type StampState, type StampStep } from "@/lib/events/stamp";
+import { TIER_SIZE, TOTAL_ORNAMENTS, type TreeState, type TreeStep } from "@/lib/events/tree";
 import {
   BOARD,
   FORWARD_SQUARES,
@@ -446,6 +447,93 @@ export function StampBook({ state, step, skip = false, onDone }: BoardProps<Stam
           })}
         </motion.div>
       </AnimatePresence>
+    </div>
+  );
+}
+
+/** ツリーの段(上から)。下の段から順に飾っていく。合計は TOTAL_ORNAMENTS */
+const TREE_ROWS = [1, 2, 3, 4, 5, 5, 6, 7, 8, 9];
+const ORNAMENTS = ["🔴", "🟡", "🔵", "🎁", "🔔", "🟣", "🍬", "🧦"];
+
+/** 下の段の左から数えた番号(1始まり)を、上から何段目の何番目かに対応させる */
+function treeSlots(): number[][] {
+  const rows: number[][] = [];
+  let n = 1;
+  for (let r = TREE_ROWS.length - 1; r >= 0; r--) {
+    rows[r] = Array.from({ length: TREE_ROWS[r] }, () => n++);
+  }
+  return rows;
+}
+const SLOTS = treeSlots();
+
+export function TreeBoard({ state, step, skip = false, onDone }: Omit<BoardProps<TreeState, TreeStep>, "week">) {
+  const [count, setCount] = useState(step ? step.from : state.ornaments);
+  const instant = useSequence(
+    step && step.to > step.from
+      ? async (alive) => {
+          await wait(400);
+          for (let n = step.from + 1; n <= step.to; n++) {
+            if (!alive()) return;
+            setCount(n);
+            playSound(() => sfx.correct(3));
+            vibrate(25);
+            await wait(n % TIER_SIZE === 0 ? 900 : 380);
+          }
+        }
+      : null,
+    skip,
+    onDone,
+  );
+  const shown = instant ? state.ornaments : count;
+  const complete = shown >= TOTAL_ORNAMENTS;
+  const fresh = (n: number) => !instant && step !== undefined && n > step.from;
+  return (
+    <div className="pop-border flex w-full max-w-sm flex-col items-center gap-1 rounded-3xl bg-gradient-to-b from-indigo-950 to-sky-900 p-3">
+      <div className="flex w-full items-center justify-between font-black text-white">
+        <span>🎄 {Math.min(5, Math.floor(shown / TIER_SIZE) + 1)}段目</span>
+        <span className="text-sm text-sky-200" data-testid="tree-count">
+          {shown} / {TOTAL_ORNAMENTS} 個
+        </span>
+      </div>
+      {step?.doubled && (
+        <span className="rounded-full bg-red-500 px-3 py-0.5 text-xs font-black text-white">🎅 クリスマス当日は2倍!</span>
+      )}
+      <motion.span
+        className={`text-4xl ${complete ? "" : "opacity-30 grayscale"}`}
+        animate={complete ? { scale: [1, 1.25, 1], rotate: [0, 15, 0] } : undefined}
+        transition={{ duration: 1.2, repeat: Infinity }}
+        data-testid="tree-star"
+        data-complete={complete}
+      >
+        ⭐
+      </motion.span>
+      <div className="relative -mt-2 flex flex-col items-center gap-0.5">
+        <div
+          className="absolute inset-x-0 -top-1 bottom-0 bg-gradient-to-b from-emerald-500 to-emerald-800"
+          style={{ clipPath: "polygon(50% 0, 100% 100%, 0 100%)" }}
+          aria-hidden
+        />
+        {SLOTS.map((row, r) => (
+          <div key={r} className="relative flex gap-0.5">
+            {row.map((n) => (
+              <div key={n} className="relative grid h-7 w-7 place-items-center">
+                <span className="h-2 w-2 rounded-full bg-emerald-950/40" />
+                {n <= shown && (
+                  <motion.span
+                    className="absolute inset-0 grid place-items-center text-xl"
+                    initial={fresh(n) ? { scale: 2.5, y: -30, opacity: 0 } : false}
+                    animate={{ scale: 1, y: 0, opacity: 1 }}
+                    transition={{ type: "spring", stiffness: 500, damping: 14 }}
+                  >
+                    {ORNAMENTS[(n - 1) % ORNAMENTS.length]}
+                  </motion.span>
+                )}
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+      <div className="h-5 w-10 rounded-b-md bg-amber-800" aria-hidden />
     </div>
   );
 }

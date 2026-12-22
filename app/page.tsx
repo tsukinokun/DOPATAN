@@ -12,6 +12,7 @@ import { CurrencyBar } from "@/components/economy/CurrencyBar";
 import { DailyMissions } from "@/components/economy/DailyMissions";
 import { LoginBonus } from "@/components/economy/LoginBonus";
 import { EventBanner } from "@/components/events/EventBanner";
+import { SeasonBanner } from "@/components/events/SeasonBanner";
 import { LangButton } from "@/components/LangSheet";
 import { useNewsList } from "@/components/news/useNewsList";
 import { usePendingPresents } from "@/components/presents/usePresents";
@@ -118,6 +119,7 @@ function Home() {
         </div>
       )}
 
+      <SeasonBanner />
       <EventBanner />
 
       <div className="grid grid-cols-2 gap-3">

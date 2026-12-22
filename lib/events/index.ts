@@ -31,9 +31,13 @@ export function simulate(id: EventId, plays: readonly Play[], week: string): Any
 
 export const rulesOf = (id: EventId) => EVENTS[id] as EventRules<unknown, unknown>;
 
-/** その週のプレイ(成績つきのプレイ報酬だけ)。時刻順、同じ時刻なら ID 順 */
+/** その週のプレイ */
 export function playsOfWeek(ledger: Ledger, start: number): Play[] {
-  const end = start + WEEK_MS;
+  return playsBetween(ledger, start, start + WEEK_MS);
+}
+
+/** start 以上 end 未満のプレイ(成績つきのプレイ報酬だけ)。時刻順、同じ時刻なら ID 順 */
+export function playsBetween(ledger: Ledger, start: number, end: number): Play[] {
   return Object.values(ledger)
     .filter((e) => e.id.startsWith("session:") && e.stats && e.at >= start && e.at < end)
     .map((e) => ({ id: e.id, at: e.at, stats: e.stats! }))
