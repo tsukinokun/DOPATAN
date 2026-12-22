@@ -65,6 +65,12 @@ export const SKINS: readonly Skin[] = [
   { id: "bg-aurora", perk: "combo", category: "background", rarity: "SR", name: "オーロラ", description: "夜空にゆらめく光", look: { from: "#0b1d3a", via: "#00c9a7", to: "#845ec2", pattern: dots("#ffffff88") } },
   { id: "bg-rainbow", perk: "score", category: "background", rarity: "SSR", name: "虹の橋", description: "七色の向こう側へ", look: { from: "#ff3d7f", via: "#ffd23f", to: "#2ec5ff", pattern: "repeating-linear-gradient(120deg, #ffffff33 0 14px, transparent 14px 28px)" } },
 
+  // 食べ物と動物(2026年12月)
+  { id: "bg-pancake", perk: "coins", category: "background", rarity: "N", name: "パンケーキ", description: "ふわふわメープル", look: { from: "#c0792a", via: "#f2c46d", to: "#fff1c9", pattern: dots("#fff7a8cc") } },
+  { id: "bg-strawberry", perk: "xp", category: "background", rarity: "R", name: "いちごミルク", description: "あまずっぱいピンク", look: { from: "#ff5f8f", via: "#ffb3c8", to: "#fff5f7", pattern: "radial-gradient(ellipse 2px 3px, #fff3b0 98%, transparent) 0 0 / 18px 18px" } },
+  { id: "bg-jungle", perk: "combo", category: "background", rarity: "SR", name: "ジャングル", description: "葉っぱの奥で何かが鳴く", look: { from: "#0b3d20", via: "#1e8449", to: "#a3e635", pattern: "repeating-linear-gradient(60deg, #ffffff1f 0 10px, transparent 10px 26px), repeating-linear-gradient(-60deg, #00000022 0 8px, transparent 8px 30px)" } },
+  { id: "bg-sweets", perk: "score", category: "background", rarity: "SSR", name: "スイーツ王国", description: "ケーキの城へようこそ", look: { from: "#ff8fcf", via: "#9be7ff", to: "#fff4c2", pattern: "repeating-linear-gradient(135deg, #ffffff66 0 12px, transparent 12px 24px), radial-gradient(#ff3d7f 2px, transparent 2px) 0 0 / 30px 30px" } },
+
   { id: "ev-sugoroku", perk: "coins", limited: true, category: "background", rarity: "SSR", name: "すごろく盤", description: "イベント「すごろく」の完走記念", look: { from: "#1d976c", via: "#93f9b9", to: "#f9d423", pattern: "repeating-conic-gradient(#ffffff40 0 25%, transparent 0 50%) 0 0 / 44px 44px" } },
   { id: "ev-stamp", perk: "xp", limited: true, category: "background", rarity: "SSR", name: "スタンプ帳", description: "イベント「スタンプラリー」の完走記念", look: { from: "#f6d365", via: "#fda085", to: "#fff1eb", pattern: "radial-gradient(circle, transparent 9px, #e1112277 10px, #e1112277 12px, transparent 13px) 0 0 / 48px 48px" } },
 
@@ -83,6 +89,10 @@ export const SKINS: readonly Skin[] = [
   { id: "fx-thunder", perk: "score", category: "effect", rarity: "R", name: "雷", description: "ひらめきが落ちる", look: { colors: ["#ffd23f", "#2ec5ff"], emojis: ["⚡"] } },
   { id: "fx-rocket", perk: "xp", category: "effect", rarity: "SR", name: "ロケット", description: "スコアが打ち上がる", look: { colors: ["#ff512f", "#ffffff", "#2ec5ff"], emojis: ["🚀", "💫"] } },
   { id: "fx-meteor", perk: "combo", category: "effect", rarity: "SSR", name: "流星群", description: "願いを3回言う前に正解", look: { colors: ["#fff3b0", "#7b5cff", "#2ec5ff"], emojis: ["🌠", "☄️", "✨"] } },
+  { id: "fx-ramen", perk: "coins", category: "effect", rarity: "N", name: "ラーメン", description: "正解で替え玉", look: { colors: ["#f2c46d", "#ff8f6b", "#ffffff"], emojis: ["🍜", "🍥"] } },
+  { id: "fx-cats", perk: "xp", category: "effect", rarity: "R", name: "ネコ", description: "にゃーんと正解", look: { colors: ["#ffb86b", "#ffffff", "#ff8fab"], emojis: ["🐱", "😺", "🐾"] } },
+  { id: "fx-penguin", perk: "combo", category: "effect", rarity: "SR", name: "ペンギン", description: "氷の上をすべって連打", look: { colors: ["#2ec5ff", "#ffffff", "#1e293b"], emojis: ["🐧", "❄️", "🐟"] } },
+  { id: "fx-panda", perk: "score", category: "effect", rarity: "SSR", name: "パンダ", description: "笹とパンダが降ってくる", look: { colors: ["#ffffff", "#1e293b", "#3ee6c1"], emojis: ["🐼", "🎋", "✨"] } },
   { id: "ev-bingo", perk: "score", limited: true, category: "effect", rarity: "SSR", name: "ビンゴボール", description: "イベント「ビンゴ」の完走記念", look: { colors: ["#ff3d7f", "#ffd23f", "#2ec5ff"], emojis: ["🎱", "🔢", "🎉"] } },
 
   // 効果音
@@ -97,6 +107,7 @@ export const SKINS: readonly Skin[] = [
   { id: "snd-taiko", perk: "coins", category: "sound", rarity: "R", name: "和太鼓", description: "ドドンと低い音", look: { wave: "triangle", pitch: 0.5, layer: "sine" } },
   { id: "snd-synth", perk: "score", category: "sound", rarity: "SR", name: "シンセ", description: "分厚いシンセの音", look: { wave: "sawtooth", pitch: 1, layer: "triangle" } },
   { id: "snd-galaxy", perk: "coins", category: "sound", rarity: "SSR", name: "ギャラクシー", description: "宇宙に響くキラキラ音", look: { wave: "sine", pitch: 1.5, layer: "sawtooth", sparkle: true } },
+  { id: "snd-chick", perk: "xp", category: "sound", rarity: "N", name: "ひよこ", description: "ぴよぴよ高い音", look: { wave: "sine", pitch: 2.5, sparkle: true } },
   { id: "ev-boss", perk: "combo", limited: true, category: "sound", rarity: "SSR", name: "ボスの咆哮", description: "イベント「ボスバトル」の完走記念", look: { wave: "sawtooth", pitch: 0.6, layer: "square", sparkle: true } },
 ];
 
@@ -121,9 +132,9 @@ export function skinOf<C extends SkinCategory>(category: C, id: string | undefin
 
 // ---- レベルと効果 ----
 
-export const MAX_SKIN_LEVEL = 5;
+export const MAX_SKIN_LEVEL = 10;
 /** そのレベルになるのに必要な合計枚数(Lv1, Lv2, …)。上のレベルほど必要なかぶりが増える */
-export const LEVEL_COPIES = [1, 2, 4, 7, 11] as const;
+export const LEVEL_COPIES = [1, 2, 4, 7, 11, 16, 22, 29, 37, 46] as const;
 
 /** 持っている枚数からレベルを出す(持っていなければ 0) */
 export function skinLevel(copies: number): number {
@@ -150,8 +161,13 @@ export function levelProgress(copies: number): { have: number; need: number } | 
 /** Lv1 での効果の大きさ(%) */
 export const PERK_BASE: Record<Rarity, number> = { N: 3, R: 5, SR: 8, SSR: 12 };
 
-/** そのレベルでの効果の大きさ(%)。1レベル上がるごとに Lv1 の半分ずつ増える */
+/**
+ * そのレベルでの効果の大きさ(%)。Lv.5 までは1レベルごとに Lv1 の半分ずつ、
+ * Lv.6 からは Lv1 の4分の1ずつ増える(Lv.5 で3倍、Lv.10 で4.25倍)
+ */
 export function perkPercent(skin: Skin, level: number): number {
   if (!skin.perk || level <= 0) return 0;
-  return Math.round(PERK_BASE[skin.rarity] * (1 + 0.5 * (Math.min(level, MAX_SKIN_LEVEL) - 1)));
+  const lv = Math.min(level, MAX_SKIN_LEVEL);
+  const scale = lv <= 5 ? 1 + 0.5 * (lv - 1) : 3 + 0.25 * (lv - 5);
+  return Math.round(PERK_BASE[skin.rarity] * scale);
 }

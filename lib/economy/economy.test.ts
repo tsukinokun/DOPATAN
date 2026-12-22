@@ -249,11 +249,16 @@ describe("recentDays", () => {
 
 describe("skin levels and perks", () => {
   it("needs more duplicates for each higher level", () => {
-    expect([0, 1, 2, 3, 4, 6, 7, 10, 11, 99].map(skinLevel)).toEqual([0, 1, 2, 2, 3, 3, 4, 4, 5, 5]);
+    expect([0, 1, 2, 3, 4, 6, 7, 10, 11, 15, 16, 22, 29, 37, 45, 46, 99].map(skinLevel)).toEqual([
+      0, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 7, 8, 9, 9, 10, 10,
+    ]);
+    expect(MAX_SKIN_LEVEL).toBe(10);
     expect(copiesToNext(1)).toBe(1);
     expect(copiesToNext(2)).toBe(2);
     expect(copiesToNext(7)).toBe(4);
-    expect(copiesToNext(11)).toBeNull();
+    expect(copiesToNext(11)).toBe(5);
+    expect(copiesToNext(37)).toBe(9);
+    expect(copiesToNext(46)).toBeNull();
     const steps = LEVEL_COPIES.slice(1).map((n, i) => n - LEVEL_COPIES[i]);
     for (let i = 1; i < steps.length; i++) expect(steps[i]).toBeGreaterThan(steps[i - 1]);
   });
@@ -266,7 +271,10 @@ describe("skin levels and perks", () => {
     expect(levelProgress(4)).toEqual({ have: 0, need: 3 });
     expect(levelProgress(7)).toEqual({ have: 0, need: 4 });
     expect(levelProgress(10)).toEqual({ have: 3, need: 4 });
-    expect(levelProgress(11)).toBeNull();
+    expect(levelProgress(11)).toEqual({ have: 0, need: 5 });
+    expect(levelProgress(12)).toEqual({ have: 1, need: 5 });
+    expect(levelProgress(45)).toEqual({ have: 8, need: 9 });
+    expect(levelProgress(46)).toBeNull();
   });
 
   it("counts copies from the ledger", () => {
@@ -288,11 +296,25 @@ describe("skin levels and perks", () => {
     for (const kind of PERK_KINDS) expect(SKINS.some((s) => s.perk === kind)).toBe(true);
   });
 
+  it("puts the food and animal skins into the gacha", () => {
+    const fresh = ["bg-pancake", "bg-strawberry", "bg-jungle", "bg-sweets", "fx-ramen", "fx-cats", "fx-penguin", "fx-panda", "snd-chick"];
+    for (const id of fresh) {
+      const skin = SKINS.find((s) => s.id === id);
+      expect(skin, id).toBeDefined();
+      expect(skin!.limited, id).toBeUndefined();
+    }
+  });
+
   it("grows perks with level", () => {
     const gold = skinOf("background", "bg-gold");
     expect(perkPercent(gold, 0)).toBe(0);
     expect(perkPercent(gold, 1)).toBe(12);
     expect(perkPercent(gold, 5)).toBe(36);
+    // Lv.6 からは伸びが半分
+    expect(perkPercent(gold, 6)).toBe(39);
+    expect(perkPercent(gold, 10)).toBe(51);
+    expect(perkPercent(gold, 99)).toBe(51);
+    expect(perkPercent(skinOf("background", "bg-mint"), 10)).toBe(13);
     expect(perkPercent(skinOf("background", undefined), 5)).toBe(0);
   });
 
