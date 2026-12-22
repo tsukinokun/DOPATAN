@@ -1,0 +1,102 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { useState } from "react";
+import { useEffectLevel } from "@/lib/fx/effects";
+import { isMastered } from "@/lib/srs";
+import { bandRangeLabel, langInfo, LANGS, type Lang } from "@/lib/types";
+import { getWords } from "@/lib/words";
+import { useProgress } from "@/stores/progress";
+import { useSettings } from "@/stores/settings";
+
+/** ホーム上部の「今学んでいる国」のボタン。押すと、下から出るシートでほかの国を選べる */
+export function LangButton() {
+  const lang = useSettings((s) => s.lang);
+  const [open, setOpen] = useState(false);
+  const info = langInfo(lang);
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-haspopup="dialog"
+        data-testid="lang-button"
+        className="pop-border mx-auto flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-sm font-black"
+      >
+        <span className="text-lg leading-none">{info.flag}</span>
+        {info.label}を学習中
+        <span className="text-xs text-slate-500">▼</span>
+      </button>
+      {open && <LangSheet current={lang} onClose={() => setOpen(false)} />}
+    </>
+  );
+}
+
+function LangSheet({ current, onClose }: { current: Lang; onClose: () => void }) {
+  const quick = useEffectLevel() === "low";
+  const progress = useProgress((s) => s.progress);
+  const setLang = useSettings((s) => s.setLang);
+  return (
+    <motion.div
+      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-900/60"
+      initial={quick ? false : { opacity: 0 }}
+      animate={{ opacity: 1 }}
+      onClick={onClose}
+      data-testid="lang-sheet"
+    >
+      <motion.div
+        role="dialog"
+        aria-label="学ぶ国を選ぶ"
+        initial={quick ? false : { y: "100%" }}
+        animate={{ y: 0 }}
+        transition={{ type: "spring", stiffness: 380, damping: 32 }}
+        onClick={(e) => e.stopPropagation()}
+        className="pop-border flex w-full max-w-xl flex-col gap-2 rounded-t-3xl bg-white px-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3"
+      >
+        <span className="mx-auto h-1.5 w-12 rounded-full bg-slate-300" />
+        <div className="flex items-center justify-between">
+          <span className="text-lg font-black">学ぶ国を選ぶ</span>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="閉じる"
+            data-testid="lang-sheet-close"
+            className="grid h-9 w-9 place-items-center rounded-full text-xl font-black text-slate-500"
+          >
+            ✕
+          </button>
+        </div>
+        <div className="flex flex-col gap-2" role="radiogroup" aria-label="学ぶ言語">
+          {LANGS.map((l) => {
+            const active = l.value === current;
+            const mastered = getWords(l.value).filter((w) => isMastered(progress[w.id])).length;
+            return (
+              <button
+                key={l.value}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                onClick={() => {
+                  setLang(l.value);
+                  onClose();
+                }}
+                data-testid={`lang-${l.value}`}
+                className={`flex items-center gap-3 rounded-2xl border-[3px] border-slate-900 px-3 py-2.5 text-left ${
+                  active ? "bg-yellow-200" : "bg-white"
+                }`}
+              >
+                <span className="text-4xl leading-none">{l.flag}</span>
+                <span className="flex min-w-0 flex-1 flex-col">
+                  <span className="text-lg font-black">{l.label}</span>
+                  <span className="text-xs font-black text-slate-500">{bandRangeLabel(l.value)}</span>
+                  <span className="text-xs font-black text-slate-500">マスター {mastered}語</span>
+                </span>
+                {active && <span className="text-2xl font-black text-emerald-500">✓</span>}
+              </button>
+            );
+          })}
+        </div>
+      </motion.div>
+    </motion.div>
+  );
+}

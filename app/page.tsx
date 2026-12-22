@@ -5,13 +5,14 @@ import Image from "next/image";
 import { useState } from "react";
 import { unlockAudio } from "@/lib/fx/audio";
 import { isDue, isForgetting, isMastered } from "@/lib/srs";
-import { allBandsLabel, bandLabel, LANGS, SCORE_BANDS, THEMES, type Lang, type ScoreBand, type Theme } from "@/lib/types";
+import { allBandsLabel, bandLabel, SCORE_BANDS, THEMES, type Lang, type ScoreBand, type Theme } from "@/lib/types";
 import { MIN_WEAK, weakWords } from "@/lib/weak";
 import { getWords, wordsInScope } from "@/lib/words";
 import { CurrencyBar } from "@/components/economy/CurrencyBar";
 import { DailyMissions } from "@/components/economy/DailyMissions";
 import { LoginBonus } from "@/components/economy/LoginBonus";
 import { EventBanner } from "@/components/events/EventBanner";
+import { LangButton } from "@/components/LangSheet";
 import { useNewsList } from "@/components/news/useNewsList";
 import { usePendingPresents } from "@/components/presents/usePresents";
 import { LevelBar, SocialNotices } from "@/components/social/common";
@@ -64,10 +65,10 @@ function Home() {
         </div>
       </header>
 
+      <LangButton />
+
       <CurrencyBar now={now} />
       <LevelBar />
-
-      <LangPicker lang={lang} onChange={(next) => update({ lang: next })} />
 
       <motion.div
         className="flex justify-center pt-2"
@@ -188,30 +189,7 @@ function Home() {
   );
 }
 
-/** 学ぶ言語の切り替え。学習記録は言語ごとに別に残る */
-function LangPicker({ lang, onChange }: { lang: Lang; onChange: (lang: Lang) => void }) {
-  return (
-    <div className="-mb-2 flex justify-center gap-1.5" role="radiogroup" aria-label="学ぶ言語" data-testid="lang-picker">
-      {LANGS.map((l) => (
-        <button
-          key={l.value}
-          type="button"
-          role="radio"
-          aria-checked={lang === l.value}
-          onClick={() => onChange(l.value)}
-          data-testid={`lang-${l.value}`}
-          className={`whitespace-nowrap rounded-full border-[3px] border-slate-900 px-2.5 py-1 text-sm font-black ${
-            lang === l.value ? "bg-slate-900 text-yellow-300" : "bg-white/90 text-slate-900"
-          }`}
-        >
-          {l.flag} {l.label}
-        </button>
-      ))}
-    </div>
-  );
-}
-
-/** 出題範囲の1行の要約(例:「600・730点 / 全テーマ」「レベル1・2 / 全テーマ」) */
+/** 出題範囲の1行の要約(例:「600・730点 / 全テーマ」「入門・初級 / 全テーマ」) */
 function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[], lang: Lang): string {
   const sorted = [...bands].sort();
   const b =
@@ -219,7 +197,7 @@ function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[], lan
       ? allBandsLabel(lang)
       : lang === "en"
         ? `${sorted.join("・")}点`
-        : `レベル${sorted.map((x) => SCORE_BANDS.indexOf(x) + 1).join("・")}`;
+        : sorted.map((x) => bandLabel(x, lang)).join("・");
   const t = themes.length === 0 ? "全テーマ" : themes.length <= 2 ? themes.map((x) => THEMES[x]).join("・") : `${themes.length}テーマ`;
   return `${b} / ${t}`;
 }
