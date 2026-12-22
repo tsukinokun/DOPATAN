@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { Hydrated, Panel, PopButton } from "@/components/ui";
 import { PushCard } from "@/components/news/PushCard";
 import type { EffectIntensity, QuestionMode } from "@/lib/types";
@@ -133,6 +134,10 @@ function SettingsView() {
           学習記録をリセット
         </button>
       </Panel>
+
+      <Link href="/about" className="self-center text-xs font-black text-white/80 underline">
+        DOPATAN について
+      </Link>
     </main>
   );
 }
