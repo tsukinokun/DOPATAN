@@ -8,7 +8,7 @@ break-room-1|sala de descanso|Hay café en la sala de descanso.|휴게실|휴게
 locker-1|taquilla|Puede dejar su bolso en una taquilla.|사물함|가방은 사물함에 두셔도 됩니다.|储物柜|您可以把包放在储物柜里。
 storeroom-1|trastero|Las sillas de sobra están en el trastero.|창고|여분의 의자는 창고에 있습니다.|储藏间|多余的椅子在储藏间里。
 basement-1|sótano|El aparcamiento está en el sótano.|지하|주차장은 지하에 있습니다.|地下室|停车场在地下室。
-ground-floor-1|planta baja|La cafetería está en la planta baja.|1층|카페는 1층에 있습니다.|一楼|咖啡馆在一楼。
+ground-floor-1|planta baja|La cafetería está en la planta baja.|일층|카페는 1층에 있습니다.|一楼|咖啡馆在一楼。
 rooftop-1|azotea|El hotel tiene un bar en la azotea.|옥상|그 호텔에는 옥상 바가 있습니다.|屋顶露台|酒店有一个屋顶露台酒吧。
 balcony-1|balcón|Todas las habitaciones tienen balcón.|발코니|모든 방에 발코니가 있습니다.|阳台|每个房间都有阳台。
 patio-1|terraza|Almorzamos en la terraza.|테라스|테라스에서 점심을 먹었습니다.|露台|我们在露台上吃了午饭。

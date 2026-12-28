@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+counterpart-1|homólogo|Ella se reunió con su homóloga en París.|상대역|그녀는 파리에서 상대측 담당자와 만났습니다.|对口人员|她在巴黎会见了对方的对口人员。
+acquaintance-1|conocido de años|Él es un viejo conocido mío.|지인|그는 제 오랜 지인입니다.|熟人|他是我的老熟人。
+patron-1|usuario habitual|La biblioteca está abierta a todos los usuarios.|이용객|도서관은 모든 이용객에게 열려 있습니다.|读者|图书馆向所有读者开放。
+clientele-1|clientela fija|La tienda tiene una clientela fiel.|단골손님|그 가게에는 충성스러운 단골손님이 있습니다.|顾客群|这家店有一批忠实的顾客群。
+occupant-1|ocupante|Los ocupantes del edificio fueron evacuados.|거주자|건물 거주자들이 대피했습니다.|住户|大楼里的住户都被疏散了。
+spokesperson-1|portavoz|Un portavoz de la empresa hizo una declaración.|대변인|회사 대변인이 성명을 발표했습니다.|发言人|公司发言人发表了声明。
+correspondent-1|corresponsal|Ella es corresponsal en Londres.|특파원|그녀는 런던 특파원입니다.|驻外记者|她是驻伦敦的记者。
+laborer-1|jornalero|La granja contrata jornaleros en verano.|노동자|그 농장은 여름에 노동자를 고용합니다.|劳工|农场夏天雇用劳工。
+labor-1|mano de obra|Los costes de mano de obra están subiendo.|노동력|인건비가 오르고 있습니다.|人工|人工成本在上涨。
+payroll-1|nómina|El departamento de nómina paga al personal cada mes.|급여 지급|급여 담당 부서는 매달 직원에게 급여를 지급합니다.|工资发放|工资部每月给员工发工资。
+paycheck-1|sueldo|Cobro el sueldo el viernes.|월급|저는 금요일에 월급을 받습니다.|工资单|我星期五领工资。
+expense-report-1|informe de gastos|Presente su informe de gastos antes del lunes.|경비 보고서|월요일까지 경비 보고서를 제출해 주세요.|报销单|请在星期一之前提交报销单。
+budget-2|presupuestar|Presupuestamos cinco mil dólares para la fiesta.|예산을 세우다|파티 예산으로 5천 달러를 잡았습니다.|编预算|我们为聚会编了五千美元的预算。
+quotation-1|cotización|Envíenos una cotización para el trabajo.|견적서|그 작업에 대한 견적서를 보내 주세요.|报价单|请给我们发一份这项工作的报价单。
+purchase-order-1|orden de compra|Firme la orden de compra, por favor.|구매 주문서|구매 주문서에 서명해 주세요.|采购订单|请在采购订单上签字。
+bid-1|oferta de licitación|Tres empresas presentaron ofertas para el proyecto.|입찰|세 회사가 그 프로젝트에 입찰했습니다.|投标|有三家公司为这个项目投标。
+auction-1|subasta|El cuadro se vendió en una subasta.|경매|그 그림은 경매에서 팔렸습니다.|拍卖|这幅画在拍卖会上卖出了。
+sum-1|suma|Pagaron una gran suma por el terreno.|액수|그들은 그 땅에 큰 액수를 지불했습니다.|一笔钱|他们花了一大笔钱买那块地。
+portion-1|ración|Las raciones en este restaurante son grandes.|분량|이 식당은 음식 양이 많습니다.|份量|这家餐厅的份量很大。
+proportion-1|proporción|Una gran proporción de nuestras ventas es en línea.|비율|우리 매출의 큰 비율이 온라인입니다.|比例|我们很大比例的销售额来自网上。
+percentage-1|porcentaje|¿Qué porcentaje del personal trabaja desde casa?|백분율|직원 중 몇 퍼센트가 재택근무를 하나요?|百分比|有百分之多少的员工在家办公?
+ratio-1|relación|La relación entre hombres y mujeres es igual.|비|남녀 비가 같습니다.|比率|男女比率相同。
+dimension-1|dimensiones|¿Cuáles son las dimensiones de la caja?|치수|상자 치수가 어떻게 되나요?|尺寸|这个箱子的尺寸是多少?
+length-1|longitud|El puente tiene quinientos metros de longitud.|길이|그 다리는 길이가 500미터입니다.|长度|这座桥长五百米。
+volume-1|volumen|El volumen de pedidos se ha duplicado.|물량|주문 물량이 두 배로 늘었습니다.|数量规模|订单量翻了一番。
+version-1|versión|Descargue la última versión, por favor.|버전|최신 버전을 내려받으세요.|版本号|请下载最新版本。
+model-1|modelo|Este es el modelo más nuevo.|모델|이것이 가장 새로운 모델입니다.|型号|这是最新的型号。
+category-1|categoría|Ella ganó el premio en la categoría de diseño.|부문|그녀는 디자인 부문에서 상을 받았습니다.|类别|她在设计类别中获奖。
+sector-1|sector|Él trabaja en el sector público.|부문 분야|그는 공공 부문에서 일합니다.|部门领域|他在公共部门工作。
+scope-1|alcance|Eso está fuera del alcance de este proyecto.|범위 영역|그것은 이 프로젝트의 범위를 벗어납니다.|范围|那超出了这个项目的范围。
+extent-1|magnitud|No conocemos la magnitud de los daños.|정도|피해 정도를 알지 못합니다.|程度|我们不知道损失的程度。
+outcome-1|desenlace|Estamos contentos con el desenlace.|결말|결과에 만족합니다.|结局|我们对结果很满意。
+finding-1|hallazgo|Los hallazgos del estudio se publicarán.|조사 결과|연구 조사 결과가 발표될 것입니다.|调查结果|研究的调查结果将会公布。
+evidence-1|prueba|No hay pruebas de un problema.|증거|문제가 있다는 증거는 없습니다.|证据|没有证据表明存在问题。
+fact-1|hecho|Compruebe los hechos antes de escribir.|사실|글을 쓰기 전에 사실을 확인하세요.|事实|写之前请核实事实。
+description-1|descripción|Escriba una breve descripción del producto.|설명|제품에 대한 짧은 설명을 써 주세요.|描述|请写一段简短的产品描述。
+describe-1|describir|¿Puede describir el problema?|묘사하다|문제를 설명해 주시겠어요?|描述一下|您能描述一下问题吗?
+explanation-1|explicación|Gracias por la explicación tan clara.|해설|명확한 설명 감사합니다.|解释|谢谢你清楚的解释。
+definition-1|definición|¿Cuál es la definición de esta palabra?|정의|이 단어의 정의가 뭔가요?|定义|这个词的定义是什么?
+term-1|plazo de vigencia|El contrato tiene un plazo de vigencia de dos años.|기간 조건|그 계약은 기간이 2년입니다.|期限|合同期限为两年。
+duration-1|duración|Permanezcan sentados durante toda la duración del vuelo.|지속 기간|비행하는 동안 내내 자리에 앉아 계세요.|整个期间|飞行期间请一直坐在座位上。
+interval-1|intervalo|Los autobuses pasan a intervalos de diez minutos.|간격|버스는 10분 간격으로 운행합니다.|间隔|公交车每隔十分钟一班。
+frequency-1|frecuencia|Aumentamos la frecuencia de los trenes.|빈도|열차 운행 빈도를 늘렸습니다.|频率|我们增加了火车的班次频率。
+sequence-1|secuencia|Ponga las páginas en secuencia.|차례|페이지를 차례대로 놓아 주세요.|次序|请把页面按次序排好。
+priority-seating-1|asientos preferentes|Ceda los asientos preferentes a quien los necesite.|노약자석|노약자석은 필요한 분께 양보해 주세요.|爱心座位|请把爱心座位让给需要的人。
+access-code-1|código de acceso|Introduzca el código de acceso para abrir la puerta.|출입 코드|문을 열려면 출입 코드를 입력하세요.|门禁密码|请输入门禁密码开门。
+identification-1|identificación|Muestre una identificación con foto.|신원 확인|사진이 있는 신분증을 보여 주세요.|身份证明|请出示带照片的身份证明。
+initials-1|iniciales|Escriba sus iniciales en cada página.|이니셜|각 페이지에 이니셜을 써 주세요.|姓名首字母|请在每页写上您的姓名首字母。
+authorization-1|autorización|Necesita autorización para entrar en esta sala.|허가|이 방에 들어가려면 허가가 필요합니다.|授权许可|进入这个房间需要授权许可。
+approval-1|aprobación|El plan necesita la aprobación del gerente.|승인|그 계획에는 관리자의 승인이 필요합니다.|批准|这个计划需要经理批准。
+consent-1|consentimiento|Necesitamos su consentimiento por escrito.|동의|서면 동의가 필요합니다.|同意书|我们需要您的书面同意。
+permission-1|permiso para fotos|Necesita permiso para sacar fotos aquí.|허락|여기서 사진을 찍으려면 허락이 필요합니다.|许可|在这里拍照需要许可。
+accompany-1|acompañar|Un guía acompañará al grupo.|동행하다|가이드가 일행과 동행할 것입니다.|陪同|一名导游将陪同这个团。
+attachment-1|archivo adjunto|No pude abrir el archivo adjunto.|첨부 파일|첨부 파일을 열 수 없었습니다.|附件文件|我打不开附件。
+assure-1|asegurar a alguien|Le aseguro que el trabajo se hará a tiempo.|장담하다|일이 제때 끝날 것이라고 장담합니다.|向您保证|我向您保证工作会按时完成。
+reassure-1|tranquilizar|El médico tranquilizó al paciente.|안심시키다|의사가 환자를 안심시켰습니다.|安慰|医生安慰了病人。
+clarify-1|aclarar|¿Puede aclarar su pregunta?|명확히 하다|질문을 명확히 해 주시겠어요?|澄清|您能澄清一下您的问题吗?
+interpret-1|interpretar|Ella interpretará para los visitantes.|통역하다|그녀가 방문객을 위해 통역할 것입니다.|口译|她将为访客做口译。
+translate-1|traducir|Traduzca esta carta al japonés, por favor.|번역하다|이 편지를 일본어로 번역해 주세요.|翻译|请把这封信翻译成日语。
+mention-1|mencionar|Él mencionó el nuevo proyecto en la reunión.|언급하다|그는 회의에서 새 프로젝트를 언급했습니다.|提到|他在会上提到了新项目。
+refer-1|consultar el manual|Consulte el manual para más detalles.|참고하다|자세한 내용은 설명서를 참고하세요.|参阅|详情请参阅手册。
+state-1|afirmar|El informe afirma que las ventas han subido.|명시하다|보고서에는 매출이 올랐다고 명시되어 있습니다.|指出数据|报告指出销售额上升了。
+express-1|expresar|Queremos expresar nuestro agradecimiento.|표현하다|감사의 마음을 표현하고 싶습니다.|表达|我们想表达谢意。
+announce-1|anunciar|La empresa anunciará sus resultados hoy.|발표하다|그 회사는 오늘 실적을 발표합니다.|宣布|公司今天将宣布业绩。
+alert-1|avisar|La aplicación le avisará cuando su pedido se envíe.|알리다|주문 상품이 발송되면 앱이 알려 드립니다.|提醒|订单发货时应用会提醒您。
+warn-1|advertir|El letrero advierte a los conductores que reduzcan la velocidad.|경고하다|표지판이 운전자에게 속도를 줄이라고 경고합니다.|警告|标志警告司机减速。
+warning-1|advertencia|Lea la advertencia de la etiqueta.|경고문|라벨의 경고문을 읽어 주세요.|警示|请阅读标签上的警示。
+advise-1|aconsejar|Le aconsejamos reservar con antelación.|권하다|일찍 예약하시기를 권합니다.|建议您|我们建议您提前预订。
+instruct-1|indicar a alguien|El gerente nos indicó que esperáramos.|지시하다|부장님이 기다리라고 지시했습니다.|指示|经理指示我们等待。
+oblige-1|obligar|El personal está obligado a llevar uniforme.|의무를 지우다|직원은 제복을 입어야 할 의무가 있습니다.|规定必须|员工按规定必须穿制服。
+prohibit-1|prohibir|Está prohibido fumar en el edificio.|금지하다|건물 안에서는 흡연이 금지되어 있습니다.|禁止|楼内禁止吸烟。
+forbid-1|vedar|Las normas vedan comer en el laboratorio.|금하다|규칙상 실험실에서 음식을 먹는 것은 금합니다.|不准|规定不准在实验室吃东西。
+restrict-1|restringir|El acceso a esta zona está restringido.|제한되다|이 구역은 출입이 제한되어 있습니다.|限制|这个区域限制进入。
+limit-1|limitar|Limite su charla a diez minutos.|제한하다|발표는 10분으로 제한해 주세요.|限定|请把讲话限定在十分钟内。
+fulfill-1|tramitar|Tramitamos los pedidos en veinticuatro horas.|처리 완료하다|주문은 24시간 안에 처리합니다.|履行|我们在二十四小时内处理订单。
+meet-2|cumplir|Debemos cumplir el plazo.|맞추다|마감을 맞춰야 합니다.|赶上期限|我们必须赶在期限前完成。
+process-2|procesar|Su pedido se está procesando.|처리하다|주문이 처리되고 있습니다.|处理中|您的订单正在处理中。
+sort-1|clasificar|Clasifique el correo por departamento.|분류하다|우편물을 부서별로 분류해 주세요.|分拣|请按部门分拣邮件。
+categorize-1|catalogar|Los libros están catalogados por tema.|범주화하다|책은 주제별로 분류되어 있습니다.|归类|书按主题归类。
+weigh-1|pesar|El paquete pesa dos kilos.|무게가 나가다|소포는 2킬로그램이 나갑니다.|重达|包裹重两公斤。
+lift-1|levantar|No levante cajas pesadas solo.|들어 올리다|무거운 상자를 혼자 들어 올리지 마세요.|抬起|请不要一个人抬重箱子。
+pour-1|servir agua|El camarero está sirviendo agua.|따르다|웨이터가 물을 따르고 있습니다.|倒|服务员正在倒水。
+stir-1|remover|Remueva la sopa despacio.|젓다|수프를 천천히 저으세요.|搅拌|慢慢搅拌汤。
+slice-1|rebanar|Él está rebanando pan.|얇게 썰다|그는 빵을 얇게 썰고 있습니다.|切片|他正在切面包片。
+chop-1|picar|Pique las cebollas, por favor.|다지다|양파를 다져 주세요.|切碎|请把洋葱切碎。
+heat-2|calentar|Caliente el horno antes de hornear.|데우다|굽기 전에 오븐을 데우세요.|预热|烘烤前请先预热烤箱。
+taste-2|probar vino|¿Quiere probar el vino?|맛보다|와인을 맛보시겠어요?|尝|您要尝尝这款葡萄酒吗?
+represent-2|significar|La línea azul significa las ventas.|나타내다 선으로|파란 선은 매출을 나타냅니다.|代表数据|蓝线代表销售额。
+symbolize-1|simbolizar|El logotipo simboliza la paz.|상징하다|그 로고는 평화를 상징합니다.|象征|这个标志象征和平。
+reflect-1|reflejar|El precio refleja la alta calidad.|반영하다|가격은 높은 품질을 반영합니다.|反映|价格反映了高品质。
+illustrate-1|ilustrar|El gráfico ilustra la subida de las ventas.|보여 주다|그래프는 매출 증가를 보여 줍니다.|说明|图表说明了销售额的增长。
+compile-1|recopilar|Recopilamos una lista de proveedores.|정리해 만들다|공급업체 목록을 정리해 만들었습니다.|汇编|我们汇编了一份供应商名单。
+gather-1|reunirse en|Reúnanse en el vestíbulo a las nueve.|모이다|9시에 로비로 모여 주세요.|集合|请九点在大堂集合。
+collect-1|recolectar|Recolectamos pilas usadas.|수거하다|사용한 건전지를 수거합니다.|收集|我们收集废旧电池。
+assemble-2|congregarse|El personal se congregó en el salón.|집합하다|직원들이 홀에 집합했습니다.|聚集|员工们聚集在大厅里。
+combine-1|combinar|La excursión combina turismo y compras.|결합하다|그 투어는 관광과 쇼핑을 결합합니다.|结合|这条线路结合了观光和购物。
+divide-1|dividir|Divídanse en grupos de cuatro.|나누다|네 명씩 조를 나눠 주세요.|分成|请分成四人一组。
+separate-2|separar|Separe el papel del plástico.|분리하다|종이와 플라스틱을 분리해 주세요.|分开|请把纸和塑料分开。
+spread-1|difundirse|La noticia se difundió rápido.|퍼지다|그 소식은 빠르게 퍼졌습니다.|传开|消息很快传开了。
+deliver-2|pronunciar|Ella pronunciará un discurso en la conferencia.|하다 연설을|그녀는 회의에서 연설을 할 것입니다.|发表|她将在大会上发表演讲。
+punctually-1|con puntualidad|El autobús salió con puntualidad a las ocho.|시간을 지켜|버스는 8시 정각에 출발했습니다.|准点|公交车八点准点出发。
+timely-1|oportuno|Gracias por su respuesta oportuna.|시기적절한|시기적절한 답변 감사합니다.|适时|感谢您适时的回复。
+immediate-1|inmediata|Necesitamos una respuesta inmediata.|즉시의|즉시 답변이 필요합니다.|立即|我们需要立即得到答复。
+anticipate-1|anticipar|Anticipamos un verano ajetreado.|예상하다 바쁠 것으로|바쁜 여름이 될 것으로 예상합니다.|预料|我们预料今年夏天会很忙。
+predict-1|predecir|Los expertos predicen que los precios subirán.|예언하다|전문가들은 가격이 오를 것이라고 예측합니다.|预言|专家预言价格会上涨。
+expected-1|previsto|El coste previsto es de tres mil dólares.|예상되는|예상 비용은 3천 달러입니다.|预计的|预计费用为三千美元。
+unexpected-1|inesperado|Tuvimos una visita inesperada.|예상치 못한|예상치 못한 손님이 왔습니다.|意外|我们来了一位意外的访客。
+likely-1|probable|Es probable que llueva esta tarde.|가능성 있는|오늘 오후에 비가 올 가능성이 높습니다.|很可能|今天下午很可能会下雨。
+unlikely-1|improbable|Es improbable que el precio baje.|가능성 낮은|가격이 내릴 가능성은 낮습니다.|不太可能|价格不太可能下降。
+certain-1|cierto|Estoy cierto de que ella estará de acuerdo.|확신하는|그녀가 동의할 거라고 확신합니다.|肯定|我肯定她会同意的。
+definite-1|definido|Necesitamos una respuesta definida antes del viernes.|확정된|금요일까지 확정된 답이 필요합니다.|确切|我们需要在星期五前得到确切答复。
+definitely-1|sin duda|Sin duda iré a la fiesta.|틀림없이|파티에 틀림없이 가겠습니다.|一定|我一定会去参加聚会。
+willing-1|dispuesto|¿Está dispuesto a viajar por trabajo?|기꺼이 하는|업무상 출장을 기꺼이 가실 수 있나요?|愿意|您愿意为工作出差吗?
+eager-1|ansioso|Ella está ansiosa por empezar su nuevo trabajo.|간절한|그녀는 새 일을 시작하기를 간절히 바랍니다.|渴望|她渴望开始新工作。
+enthusiastic-1|entusiasta|El público estaba muy entusiasta.|열광적인|관객들이 아주 열광적이었습니다.|热情的|观众非常热情。
+enthusiasm-1|entusiasmo|Gracias por tu entusiasmo.|열정|열정에 감사드립니다.|热情|谢谢你的热情。
+confident-1|confiado|Estoy confiado respecto a la entrevista.|자신 있는|면접에 자신이 있습니다.|有信心|我对面试很有信心。
+confidence-1|confianza en sí|La formación le dio más confianza.|자신감|교육 덕분에 그녀는 자신감이 더 생겼습니다.|信心|培训让她更有信心了。
+positive-1|positivo|Recibimos comentarios positivos de los clientes.|긍정적인|고객들에게서 긍정적인 피드백을 받았습니다.|正面|我们收到了顾客的正面反馈。
+negative-1|negativo|La tormenta tuvo un efecto negativo en las ventas.|부정적인|폭풍이 매출에 부정적인 영향을 미쳤습니다.|负面|暴风雨对销售产生了负面影响。
+neutral-1|neutral|La reunión se celebrará en un lugar neutral.|중립적인|회의는 중립적인 장소에서 열립니다.|中立|会议将在一个中立的地点举行。
+fair-2|justo|Todos deberían tener una oportunidad justa.|공정한|모두가 공정한 기회를 얻어야 합니다.|公平|每个人都应该有公平的机会。
+honest-1|honesto|Gracias por tu opinión honesta.|정직한|솔직한 의견 감사합니다.|诚实|谢谢你诚实的意见。
+generous-1|generoso|Gracias por tu generoso regalo.|너그러운|후한 선물 감사합니다.|慷慨|谢谢你慷慨的礼物。
+cooperative-1|colaborador|El personal fue muy colaborador.|협조적인|직원들이 아주 협조적이었습니다.|合作的|工作人员非常配合。
+knowledgeable-1|entendido|Nuestro personal es amable y entendido.|박식한|저희 직원들은 친절하고 박식합니다.|知识渊博|我们的员工友好且知识渊博。
+talented-1|talentoso|Ella es una diseñadora talentosa.|재능 있는|그녀는 재능 있는 디자이너입니다.|有才华|她是一位有才华的设计师。
+creative-1|creativo|Necesitamos ideas creativas.|창의적인|창의적인 아이디어가 필요합니다.|有创意|我们需要有创意的想法。
+original-2|original de idea|Su diseño es muy original.|독창적인|그녀의 디자인은 아주 독창적입니다.|原创|她的设计很有原创性。
+sophisticated-1|sofisticado|El hotel tiene un diseño sofisticado.|세련된|그 호텔은 디자인이 세련되었습니다.|精致|这家酒店的设计很精致。
+elegant-1|elegante|El restaurante es elegante pero no caro.|우아한|그 식당은 우아하지만 비싸지 않습니다.|优雅|这家餐厅很优雅,但不贵。
+luxurious-1|lujoso|Nos alojamos en un hotel lujoso.|호화로운|우리는 호화로운 호텔에 묵었습니다.|豪华|我们住在一家豪华酒店。
+luxury-1|lujo|La tienda vende artículos de lujo.|사치품|그 가게는 명품을 팝니다.|奢侈品|这家店卖奢侈品。
+comfortable-1|cómodo|Los asientos son muy cómodos.|편안한|좌석이 아주 편안합니다.|舒适|座位非常舒适。
+cozy-1|acogedor|La cafetería es pequeña y acogedora.|아늑한|그 카페는 작고 아늑합니다.|温馨|这家咖啡馆小而温馨。
+crowd-1|multitud|Una gran multitud se reunió en la plaza.|군중|광장에 많은 군중이 모였습니다.|人群|广场上聚集了一大群人。
+vacant-lot-1|solar|Construirán un parque en el solar.|공터|그 공터에 공원을 지을 것입니다.|空地|他们将在空地上建一个公园。
+spare-1|de repuesto|¿Tienes una llave de repuesto?|여분의|여분의 열쇠가 있어요?|备用|你有备用钥匙吗?
+alternate-1|alterno|Nos reunimos en viernes alternos.|격주의|우리는 격주 금요일마다 모입니다.|隔周|我们隔周星期五开会。
+optional-1|opcional|La visita a la fábrica es opcional.|선택적인|공장 견학은 선택 사항입니다.|可选|参观工厂是可选的。
+compulsory-1|obligatorio|La formación en seguridad es obligatoria para todo el personal.|의무적인|안전 교육은 모든 직원에게 의무입니다.|必修|安全培训是全体员工的必修课。
+required-1|requerido|Se requiere pasaporte para el viaje.|필수의|이 여행에는 여권이 필수입니다.|必需|这次旅行需要护照。
+preferred-1|preferible|Es preferible tener experiencia en ventas.|우대되는|영업 경력자 우대합니다.|优先考虑|有销售经验者优先。
+desired-1|deseado|La formación tuvo el efecto deseado.|원하던|교육은 원하던 효과를 거두었습니다.|预期的|培训达到了预期的效果。
+ideal-1|ideal|Este es un lugar ideal para un pícnic.|이상적인|이곳은 소풍하기에 이상적인 장소입니다.|理想|这是野餐的理想地点。
+perfect-1|perfecto|El tiempo fue perfecto para el evento.|완벽한|행사하기에 날씨가 완벽했습니다.|完美|天气对这次活动来说很完美。
+hospitality-1|hospitalidad|Gracias por su amable hospitalidad.|환대|따뜻한 환대에 감사드립니다.|款待|感谢您的盛情款待。
+respected-1|respetado|Él es un médico respetado.|존경받는|그는 존경받는 의사입니다.|受人尊敬|他是一位受人尊敬的医生。
+renowned-1|renombrado|El hotel es renombrado por su servicio.|명성 있는|그 호텔은 서비스로 명성이 높습니다.|闻名|这家酒店以服务闻名。
+prestigious-1|prestigioso|Ella ganó un premio prestigioso.|권위 있는|그녀는 권위 있는 상을 받았습니다.|享有盛誉|她获得了一个享有盛誉的奖项。
+leading-1|líder|Somos un fabricante líder de calzado.|선도적인|저희는 선도적인 신발 제조업체입니다.|领先|我们是一家领先的制鞋企业。
+established-1|consolidado|Es una empresa consolidada.|자리 잡은|그곳은 확고히 자리 잡은 회사입니다.|老牌|这是一家老牌公司。
+growing-1|creciente|Hay una demanda creciente de clases en línea.|늘어나는|온라인 수업에 대한 수요가 늘어나고 있습니다.|日益增长|网络课程的需求日益增长。
+account-2|cuenta de cliente|Ella gestiona varias cuentas grandes.|거래처|그녀는 큰 거래처 여러 곳을 관리합니다.|客户账户|她管理着几个大客户。
+quote-1|presupuesto de obra|Recibimos un presupuesto del contratista.|견적가|시공업체에서 견적가를 받았습니다.|报价|我们收到了承包商的报价。
+reimburse-1|reembolsar gastos|La empresa le reembolsará los gastos de viaje.|변제하다|회사가 출장비를 변제해 드립니다.|报销费用|公司将为你报销差旅费。
+audit-1|auditoría|La auditoría anual empieza la próxima semana.|감사|연례 감사가 다음 주에 시작됩니다.|审计|年度审计下周开始。
+fiscal-1|fiscal|Las ventas subieron en el último año fiscal.|회계 연도의|지난 회계 연도에 매출이 올랐습니다.|财政|上一财政年度销售额上升了。
+merger-1|fusión|La fusión se anunció hoy.|합병|오늘 합병이 발표되었습니다.|合并案|合并案今天宣布了。
+mandatory-1|preceptivo|La asistencia es preceptiva para todo el personal.|강제적인|모든 직원은 반드시 참석해야 합니다.|强制性|全体员工必须参加。
