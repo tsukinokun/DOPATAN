@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+emergency-exit-1|salida de emergencia|No bloquee las salidas de emergencia.|비상구|비상구를 막지 마세요.|紧急出口|请不要堵住紧急出口。
+staircase-1|escalera|Hay una escalera al final del pasillo.|계단|복도 끝에 계단이 있습니다.|楼梯|走廊尽头有楼梯。
+escalator-1|escalera mecánica|Tome la escalera mecánica hasta la tercera planta.|에스컬레이터|에스컬레이터를 타고 3층으로 가세요.|自动扶梯|请乘自动扶梯到三楼。
+corridor-1|pasillo central|Los aseos están al final del pasillo central.|복도|화장실은 복도 끝에 있습니다.|走廊|洗手间在走廊尽头。
+lounge-1|sala de espera|Espere en la sala de espera, por favor.|라운지|라운지에서 기다려 주세요.|休息厅|请在休息厅等候。
+break-room-1|sala de descanso|Hay café en la sala de descanso.|휴게실|휴게실에 커피가 있습니다.|茶水间|茶水间里有咖啡。
+locker-1|taquilla|Puede dejar su bolso en una taquilla.|사물함|가방은 사물함에 두셔도 됩니다.|储物柜|您可以把包放在储物柜里。
+storeroom-1|trastero|Las sillas de sobra están en el trastero.|창고|여분의 의자는 창고에 있습니다.|储藏间|多余的椅子在储藏间里。
+basement-1|sótano|El aparcamiento está en el sótano.|지하|주차장은 지하에 있습니다.|地下室|停车场在地下室。
+ground-floor-1|planta baja|La cafetería está en la planta baja.|1층|카페는 1층에 있습니다.|一楼|咖啡馆在一楼。
+rooftop-1|azotea|El hotel tiene un bar en la azotea.|옥상|그 호텔에는 옥상 바가 있습니다.|屋顶露台|酒店有一个屋顶露台酒吧。
+balcony-1|balcón|Todas las habitaciones tienen balcón.|발코니|모든 방에 발코니가 있습니다.|阳台|每个房间都有阳台。
+patio-1|terraza|Almorzamos en la terraza.|테라스|테라스에서 점심을 먹었습니다.|露台|我们在露台上吃了午饭。
+courtyard-1|patio interior|Hay una fuente en el patio interior.|안뜰|안뜰에 분수가 있습니다.|庭院|庭院里有一个喷泉。
+fountain-1|fuente|Los niños juegan cerca de la fuente.|분수|아이들이 분수 근처에서 놀고 있습니다.|喷泉|孩子们在喷泉旁边玩。
+statue-1|estatua|Hay una estatua frente al ayuntamiento.|동상|시청 앞에 동상이 있습니다.|雕像|市政厅前有一座雕像。
+bench-1|banco|Un hombre está sentado en un banco.|벤치|한 남자가 벤치에 앉아 있습니다.|长椅|一个男人坐在长椅上。
+lawn-1|césped|Un jardinero corta el césped.|잔디밭|정원사가 잔디를 깎고 있습니다.|草坪|一名园丁正在修剪草坪。
+gardener-1|jardinero|El jardinero está podando los arbustos.|정원사|정원사가 덤불을 다듬고 있습니다.|园丁|园丁正在修剪灌木。
+landscaping-1|paisajismo|El paisajismo alrededor del edificio es precioso.|조경|건물 주변 조경이 아름답습니다.|园林绿化|大楼周围的园林绿化很漂亮。
+mow-1|segar|Tenemos que segar la hierba este fin de semana.|깎다|이번 주말에 풀을 깎아야 합니다.|割草|我们这个周末得割草。
+trim-1|podar|Están podando los árboles.|다듬다|나무를 다듬고 있습니다.|修剪|他们正在修剪树木。
+pave-1|pavimentar|La ciudad pavimentará la calle el próximo mes.|포장하다|시에서 다음 달에 도로를 포장합니다.|铺路|市政府下个月要铺这条路。
+paved-1|pavimentado|El camino está pavimentado.|포장된|그 길은 포장되어 있습니다.|铺好的|这条小路是铺好的。
+pillar-1|pilar|El techo se apoya en pilares de piedra.|기둥|지붕은 돌기둥이 받치고 있습니다.|柱子|屋顶由石柱子支撑。
+railing-1|barandilla|Agárrese a la barandilla, por favor.|난간|난간을 잡아 주세요.|栏杆|请扶好栏杆。
+doorway-1|umbral|Un hombre está de pie en el umbral.|출입구|한 남자가 출입구에 서 있습니다.|门口|一个男人站在门口。
+shelving-1|estanterías|Instalamos estanterías nuevas en la tienda.|선반 시설|매장에 새 선반을 설치했습니다.|货架|我们在店里安装了新货架。
+drawer-1|cajón|Las llaves están en el cajón de arriba.|서랍|열쇠는 맨 위 서랍에 있습니다.|抽屉|钥匙在最上面的抽屉里。
+cupboard-1|armario|Las tazas están en el armario.|찬장|컵은 찬장에 있습니다.|橱柜|杯子在橱柜里。
+carpet-1|alfombra|Están limpiando la alfombra.|카펫|카펫을 청소하고 있습니다.|地毯|他们正在清洁地毯。
+curtain-1|cortina|Cierre las cortinas, por favor.|커튼|커튼을 쳐 주세요.|窗帘|请拉上窗帘。
+lighting-1|iluminación|La iluminación de esta sala es demasiado oscura.|조명|이 방은 조명이 너무 어둡습니다.|照明|这个房间的照明太暗了。
+inconvenience-1|molestia|Pedimos disculpas por cualquier molestia.|불편|불편을 드려 죄송합니다.|不便|给您带来的不便,我们深表歉意。
+inconvenient-1|inoportuno|¿Le resulta inoportuna esta hora?|불편한|이 시간이 불편하신가요?|不方便|这个时间您不方便吗?
+apology-1|disculpa|Acepte nuestras disculpas por el retraso.|사과|지연에 대해 사과드립니다.|歉意|对于延误,请接受我们的歉意。
+complain-1|quejarse|Varios huéspedes se quejaron del ruido.|불평하다|몇몇 손님이 소음에 대해 불평했습니다.|投诉|几位客人投诉了噪音问题。
+dissatisfied-1|insatisfecho|Lamentamos que haya quedado insatisfecho con nuestro servicio.|불만족한|저희 서비스에 불만족하셨다니 죄송합니다.|不满意|很抱歉您对我们的服务不满意。
+frustrated-1|frustrado|Los clientes están frustrados por la larga espera.|답답한|고객들은 오랜 대기에 답답해하고 있습니다.|沮丧|顾客们因为等待太久而感到沮丧。
+compensate-1|indemnizar|Le indemnizaremos por los daños.|보상하다|피해를 보상해 드리겠습니다.|赔偿|我们会赔偿您的损失。
+return-policy-1|política de devolución|Lea nuestra política de devolución.|반품 정책|반품 정책을 읽어 주세요.|退货政策|请阅读我们的退货政策。
+proof-of-purchase-1|comprobante de compra|Traiga el comprobante de compra.|구매 증빙|구매 증빙을 가져오세요.|购物凭证|请带上购物凭证。
+store-credit-1|saldo en tienda|Podemos darle saldo en tienda en lugar de efectivo.|적립금|현금 대신 적립금으로 드릴 수 있습니다.|店内积分|我们可以用店内积分代替现金。
+troubleshoot-1|solucionar problemas|Nuestro personal le ayudará a solucionar el problema.|문제를 해결하다|직원이 문제 해결을 도와드릴 수 있습니다.|排除故障|我们的员工可以帮您排除故障。
+technical-support-1|soporte técnico|Llame al soporte técnico.|기술 지원|기술 지원팀에 전화하세요.|技术支持|请致电技术支持。
+help-desk-1|mesa de ayuda|La mesa de ayuda está abierta las veinticuatro horas.|안내 데스크|안내 데스크는 24시간 운영됩니다.|服务台|服务台二十四小时开放。
+hotline-1|línea de atención|Llame a nuestra línea de atención al cliente.|상담 전화|도움이 필요하면 고객 상담 전화로 연락하세요.|热线|请拨打我们的客户热线寻求帮助。
+toll-free-1|gratuito de llamada|Llame a nuestro número gratuito.|수신자 부담의|수신자 부담 번호로 전화하세요.|免费电话|请拨打我们的免费电话。
+on-hold-1|en espera|Estuve en espera veinte minutos.|대기 중인|20분 동안 대기 중이었습니다.|等待接听|我等待接听等了二十分钟。
+hold-2|esperar al teléfono|Espere mientras le transfiero la llamada.|기다리다|연결해 드릴 동안 끊지 말고 기다려 주세요.|别挂断|请别挂断,我帮您转接。
+transfer-2|transferir|Le transfiero al departamento de ventas.|돌려 주다|영업부로 전화를 돌려 드리겠습니다.|转接|我帮您转接到销售部。
+put-through-1|pasar la llamada|La operadora le pasará la llamada.|연결하다|교환원이 전화를 연결해 드릴 것입니다.|接通|接线员会帮您接通电话。
+get-back-to-1|volver a contactar|Volveré a contactarle mañana.|나중에 연락하다|내일 다시 연락드리겠습니다.|回复您|我明天回复您。
+reach-1|localizar|Puede localizarme en este número.|연락이 닿다|이 번호로 저에게 연락하실 수 있습니다.|联系到|您可以打这个号码联系到我。
+assistance-1|asistencia|Avísenos si necesita asistencia.|지원|도움이 필요하시면 알려 주세요.|协助服务|如需协助请告诉我们。
+accommodate-1|dar cabida|La sala puede dar cabida a trescientas personas.|수용하다|그 홀은 300명을 수용할 수 있습니다.|容纳|大厅可以容纳三百人。
+preference-1|preferencia|¿Tiene alguna preferencia de asiento?|선호|선호하는 좌석이 있으세요?|偏好|您对座位有什么偏好吗?
+prefer-1|preferir|Prefiero un asiento de ventanilla.|선호하다|저는 창가 좌석을 선호합니다.|更喜欢|我更喜欢靠窗的座位。
+convenience-1|conveniencia|Responda cuando le venga bien.|편의|편하실 때 답장해 주세요.|方便时|请在您方便时回复。
+courtesy-1|cortesía|El hotel ofrece un autobús de cortesía.|호의|그 호텔은 무료 버스를 제공합니다.|礼遇|酒店提供免费接送巴士。
+courteous-1|cortés|El personal fue muy cortés.|정중한|직원들이 아주 정중했습니다.|彬彬有礼|工作人员非常彬彬有礼。
+attentive-1|atento|Los camareros fueron muy atentos.|세심한|종업원들이 아주 세심했습니다.|周到|服务员非常周到。
+patient-1|paciente|Gracias por ser paciente.|참을성 있는|참고 기다려 주셔서 감사합니다.|耐心的|谢谢你这么耐心。
+patience-1|paciencia|Gracias por su paciencia.|인내|기다려 주셔서 감사합니다.|耐心|感谢您的耐心。
+appreciate-1|apreciar|Aprecio tu ayuda.|고맙게 여기다|도와주셔서 고맙게 생각합니다.|感激|我很感激你的帮助。
+grateful-1|agradecido|Estamos agradecidos por su apoyo.|감사하는|여러분의 지원에 감사하고 있습니다.|感谢地|我们非常感谢您的支持。
+sincerely-1|sinceramente|Pedimos sinceramente disculpas por el error.|진심으로|오류에 대해 진심으로 사과드립니다.|诚恳地|我们为这个错误诚恳地道歉。
+regret-1|lamentar|Lamentamos informarle de que el evento se ha cancelado.|유감스럽게 생각하다|행사가 취소되었음을 알려 드리게 되어 유감입니다.|遗憾|我们很遗憾地通知您,活动已取消。
+unfortunately-1|desafortunadamente|Desafortunadamente, el artículo está agotado.|안타깝게도|안타깝게도 그 상품은 품절입니다.|不巧|不巧的是,这件商品已经卖完了。
+fortunately-1|afortunadamente|Afortunadamente, nadie resultó herido.|다행히|다행히 아무도 다치지 않았습니다.|幸好|幸好没有人受伤。
+apparently-1|al parecer|Al parecer, el tren va con retraso.|듣자 하니|듣자 하니 기차가 지연된다고 합니다.|看来|看来火车晚点了。
+obviously-1|obviamente|Obviamente, necesitamos más personal.|분명히|분명히 직원이 더 필요합니다.|显然|显然我们需要更多人手。
+incorrect-1|incorrecto|La dirección de la etiqueta es incorrecta.|잘못된|라벨의 주소가 잘못되었습니다.|不正确|标签上的地址不正确。
+missing-1|que falta|Falta un artículo en mi pedido.|빠진|제 주문에서 물건 하나가 빠졌습니다.|缺少|我的订单里缺少一件商品。
+misplace-1|extraviar|Creo que he extraviado mis llaves.|어디 뒀는지 잊다|열쇠를 어디 뒀는지 잊어버린 것 같습니다.|放错地方|我好像把钥匙放错地方了。
+lost-and-found-1|objetos perdidos|Consulte en objetos perdidos.|분실물 보관소|분실물 보관소를 확인해 보세요.|失物招领处|请去失物招领处看看。
+lost-1|perdido|Nos perdimos de camino al hotel.|길을 잃은|호텔로 가는 길에 길을 잃었습니다.|迷路|我们在去酒店的路上迷路了。
+retrieve-1|recuperar|Puede recuperar su bolso en recepción.|되찾다|프런트에서 가방을 되찾으실 수 있습니다.|取回|您可以在前台取回您的包。
+investigate-1|indagar|Indagaremos la causa del problema.|규명하다|문제의 원인을 규명하겠습니다.|调查原因|我们会调查问题的原因。
+cause-1|causa|La causa del incendio es desconocida.|원인|화재 원인은 알려지지 않았습니다.|起因|火灾的起因不明。
+cause-2|causar|La tormenta causó largos retrasos.|일으키다|폭풍이 긴 지연을 일으켰습니다.|造成|暴风雨造成了长时间的延误。
+affect-1|afectar|La huelga afectó a muchos vuelos.|영향을 미치다|파업이 많은 항공편에 영향을 미쳤습니다.|影响|罢工影响了很多航班。
+impact-1|impacto|La nueva carretera tuvo un gran impacto en el tráfico.|영향력|새 도로는 교통에 큰 영향을 주었습니다.|冲击|新公路对交通产生了很大冲击。
+effect-1|efecto|Las nuevas normas entrarán en vigor en mayo.|효력|새 규칙은 5월부터 효력이 생깁니다.|生效|新规定将于五月生效。
+effective-1|eficaz|El nuevo anuncio fue muy eficaz.|효과적인|새 광고는 아주 효과적이었습니다.|有效果|新广告非常有效果。
+consequence-1|consecuencia|Debemos pensar en las consecuencias.|결과|결과를 생각해야 합니다.|后果|我们必须考虑后果。
+temporary-1|temporal|Es solo un problema temporal.|일시적인|이것은 일시적인 문제일 뿐입니다.|临时|这只是一个临时问题。
+permanent-1|fijo|Ella consiguió un empleo fijo.|정규의|그녀는 정규직 일자리를 얻었습니다.|长期|她得到了一份长期工作。
+interrupt-1|interrumpir|Perdón por interrumpir, pero tiene una llamada.|방해하다|방해해서 죄송하지만 전화가 왔습니다.|打断|抱歉打断一下,您有电话。
+disruption-1|interrupción|La nieve provocó interrupciones en el servicio de trenes.|차질|눈 때문에 열차 운행에 차질이 생겼습니다.|中断|大雪导致火车服务中断。
+suspend-1|suspender servicio|El servicio de trenes se suspendió por la tormenta.|중단하다|폭풍으로 열차 운행이 중단되었습니다.|暂停|火车服务因暴风雨暂停。
+resume-2|reanudar|El servicio se reanudará a mediodía.|재개하다|운행은 정오에 재개됩니다.|恢复|服务将于中午恢复。
+restore-1|restablecer|La electricidad se restableció tras dos horas.|복구하다|두 시간 후 전기가 복구되었습니다.|恢复供电|两个小时后恢复供电了。
+power-outage-1|apagón|El apagón duró una hora.|정전|정전은 한 시간 동안 이어졌습니다.|停电|停电持续了一个小时。
+inclement-weather-1|mal tiempo|El partido se canceló por el mal tiempo.|악천후|악천후로 경기가 취소되었습니다.|恶劣天气|比赛因恶劣天气取消了。
+alternative-1|alternativa|¿Hay alguna alternativa a conducir?|대안|운전 말고 다른 대안이 있나요?|替代方案|除了开车还有别的替代方案吗?
+acquire-1|adquirir|La empresa adquirió a un pequeño rival.|인수하다|그 회사는 작은 경쟁사를 인수했습니다.|收购|公司收购了一家小竞争对手。
+acquisition-1|adquisición|La adquisición se completó en mayo.|인수|인수는 5월에 완료되었습니다.|收购案|收购案于五月完成。
+merge-1|fusionarse|Los dos bancos se fusionarán el próximo año.|합병하다|두 은행은 내년에 합병합니다.|合并|两家银行明年将合并。
+establish-1|establecer|La empresa se estableció en mil novecientos noventa.|설립하다|그 회사는 1990년에 설립되었습니다.|创立|公司创立于一九九〇年。
+found-1|fundar|Él fundó la empresa hace veinte años.|창립하다|그는 20년 전에 회사를 창립했습니다.|创办|他二十年前创办了这家公司。
+founder-1|fundador|El fundador todavía trabaja en la empresa.|창립자|창립자는 아직 회사에서 일합니다.|创始人|创始人仍在公司工作。
+generate-1|generar|La nueva tienda generará más ventas.|창출하다|새 매장은 더 많은 매출을 창출할 것입니다.|带来|新店将带来更多销售额。
+boost-1|impulsar|La campaña publicitaria impulsó las ventas.|끌어올리다|광고 캠페인이 매출을 끌어올렸습니다.|推动|广告宣传推动了销售。
+enhance-1|realzar|Las nuevas luces realzan el aspecto de la tienda.|돋보이게 하다|새 조명이 매장을 돋보이게 합니다.|提升|新灯光提升了商店的外观。
+strengthen-1|fortalecer|Queremos fortalecer nuestra marca.|강화하다|브랜드를 강화하고 싶습니다.|加强|我们想加强我们的品牌。
+maximize-1|maximizar|Queremos maximizar los beneficios.|극대화하다|이익을 극대화하고 싶습니다.|最大化|我们想使利润最大化。
+minimize-1|minimizar|Debemos minimizar el riesgo.|최소화하다|위험을 최소화해야 합니다.|最小化|我们必须把风险降到最低。
+eliminate-1|eliminar|El nuevo sistema eliminará los errores.|없애다|새 시스템이 오류를 없앨 것입니다.|消除|新系统将消除错误。
+simplify-1|simplificar|Simplificamos el proceso de pedidos.|간소화하다|주문 절차를 간소화했습니다.|简化|我们简化了订购流程。
+streamline-1|racionalizar|Queremos racionalizar nuestras operaciones.|효율화하다|업무를 효율화하고 싶습니다.|精简|我们想精简业务流程。
+adjust-1|ajustar|Ajuste el volumen, por favor.|조절하다|음량을 조절해 주세요.|调节|请调节一下音量。
+adapt-1|adaptarse|Debemos adaptarnos al mercado cambiante.|적응하다|변화하는 시장에 적응해야 합니다.|适应|我们必须适应不断变化的市场。
+convert-1|convertir|La vieja fábrica se convirtió en apartamentos.|개조하다|낡은 공장이 아파트로 개조되었습니다.|改造|旧工厂被改造成了公寓。
+transform-1|transformar|Internet transformó nuestra forma de comprar.|변화시키다|인터넷은 우리가 쇼핑하는 방식을 변화시켰습니다.|改变|互联网改变了我们的购物方式。
+reorganize-1|reorganizar|Reorganizamos el equipo de ventas.|재편성하다|영업팀을 재편성했습니다.|重组|我们重组了销售团队。
+restructure-1|reestructurar|La empresa está reestructurando su negocio.|구조 조정하다|그 회사는 사업을 구조 조정하고 있습니다.|调整结构|公司正在调整业务结构。
+outsource-1|externalizar|Externalizamos nuestro trabajo de contabilidad.|외주를 주다|회계 업무는 외주를 주고 있습니다.|外包|我们把会计工作外包了。
+monitor-1|monitorear|Monitoreamos la temperatura cada hora.|모니터링하다|매시간 온도를 모니터링합니다.|监测|我们每小时监测一次温度。
+examine-1|examinar|El médico examinó al paciente.|진찰하다|의사가 환자를 진찰했습니다.|检查身体|医生给病人做了检查。
+verify-1|verificar|Verifique su dirección de correo electrónico.|확인하다|이메일 주소를 확인해 주세요.|验证|请验证您的电子邮箱地址。
+ensure-1|asegurarse|Asegúrese de que todas las puertas estén cerradas con llave.|확실히 하다|모든 문이 잠겼는지 확실히 해 주세요.|确保|请确保所有门都锁好了。
+guarantee-1|garantizar|Garantizamos la entrega en dos días.|보장하다|이틀 내 배송을 보장합니다.|保证|我们保证两天内送达。
+determine-1|determinar|Tenemos que determinar la causa.|밝혀내다|원인을 밝혀내야 합니다.|确定|我们需要确定原因。
+indicate-1|indicar|La encuesta indica que los clientes están contentos.|나타내다|설문 조사는 고객들이 만족하고 있음을 나타냅니다.|表明|调查表明顾客很满意。
+reveal-1|revelar datos|El estudio reveló algunos datos sorprendentes.|드러내다|그 연구는 몇 가지 놀라운 사실을 드러냈습니다.|揭示|这项研究揭示了一些惊人的事实。
+identify-1|identificar|Identificamos el problema rápidamente.|파악하다|문제를 빨리 파악했습니다.|找出|我们很快找出了问题。
+allocate-1|destinar|Destinamos más dinero a la formación.|배분하다|교육에 더 많은 돈을 배분했습니다.|拨款|我们为培训拨了更多款项。
+obtain-1|obtener|Primero debe obtener un permiso.|얻다|먼저 허가를 얻어야 합니다.|获得|您必须先获得许可。
+gain-2|ganar clientes|Ganamos muchos clientes nuevos.|확보하다|새 고객을 많이 확보했습니다.|赢得客户|我们赢得了很多新客户。
+secure-1|asegurar|Aseguramos la financiación del proyecto.|마련하다|프로젝트 자금을 마련했습니다.|争取到|我们为项目争取到了资金。
+retain-1|retener|Queremos retener a nuestros mejores empleados.|붙잡아 두다|우수한 직원을 붙잡아 두고 싶습니다.|留住|我们想留住最优秀的员工。
+pursue-1|perseguir|Ella quiere perseguir una carrera en derecho.|추구하다|그녀는 법조계 경력을 추구하고 싶어 합니다.|追求|她想从事法律方面的职业。
+seek-1|buscar personal|Buscamos un nuevo gerente.|구하다|새 관리자를 구하고 있습니다.|寻找|我们正在寻找一位新经理。
+undergo-1|someterse|El edificio se someterá a reparaciones.|받다|그 건물은 수리를 받을 것입니다.|进行|这栋楼将进行维修。
+conduct-1|realizar|Realizamos una encuesta a nuestros clientes.|실시하다|고객 대상 설문 조사를 실시했습니다.|开展|我们对顾客开展了一项调查。
+carry-out-1|llevar a cabo|Los trabajadores llevarán a cabo las reparaciones.|수행하다|작업자들이 수리를 수행할 것입니다.|执行|工人们将执行维修工作。
+perform-1|actuar|La banda actuará esta noche.|공연하다|밴드가 오늘 밤 공연합니다.|表演|乐队今晚演出。
+execute-1|ejecutar|Debemos ejecutar el plan con cuidado.|실행하다|계획을 신중하게 실행해야 합니다.|实施|我们必须谨慎地实施计划。
+undertake-1|emprender|Emprenderemos el proyecto el próximo año.|착수하다|내년에 그 프로젝트에 착수할 것입니다.|承担|我们明年将承担这个项目。
+initiate-1|iniciar|La empresa inició un nuevo programa.|개시하다|그 회사는 새 프로그램을 개시했습니다.|启动|公司启动了一个新项目。
+commence-1|dar comienzo|La ceremonia dará comienzo a mediodía.|시작되다|의식은 정오에 시작됩니다.|开始举行|仪式将于中午开始。
+conclude-1|concluir|La reunión concluyó a las cinco.|마치다|회의는 5시에 마쳤습니다.|结束|会议五点结束。
+conclusion-1|conclusión|Llegamos a una conclusión tras una larga charla.|결론|긴 대화 끝에 결론에 도달했습니다.|结论|经过长时间的讨论,我们得出了结论。
+emerge-1|surgir|Están surgiendo nuevos mercados en Asia.|부상하다|아시아에서 새로운 시장이 부상하고 있습니다.|兴起|亚洲正在兴起新的市场。
+occur-1|ocurrir|El accidente ocurrió a mediodía.|발생하다|사고는 정오에 발생했습니다.|发生|事故发生在中午。
+arise-1|presentarse|Pueden presentarse problemas durante la mudanza.|생기다|이사 중에 문제가 생길 수 있습니다.|出现|搬家时可能会出现问题。
+remain-1|permanecer|Permanezcan sentados, por favor.|그대로 있다|자리에 그대로 앉아 계세요.|保持|请保持坐姿。
+last-2|durar|La reunión durará una hora aproximadamente.|지속되다|회의는 약 한 시간 동안 지속됩니다.|持续|会议将持续大约一个小时。
+consist-1|constar|El equipo consta de cinco miembros.|구성되다|그 팀은 다섯 명으로 구성되어 있습니다.|由组成|团队由五名成员组成。
+involve-1|implicar|El trabajo implica viajar mucho.|수반하다|그 일은 출장을 많이 수반합니다.|涉及|这份工作涉及大量出差。
+rely-1|confiar|Puede confiar en nuestro servicio.|의지하다|저희 서비스를 믿고 의지하셔도 됩니다.|依靠|您可以依靠我们的服务。
+depend-1|depender|El precio depende del tamaño.|달려 있다|가격은 크기에 달려 있습니다.|取决于|价格取决于尺寸。
+benefit-2|beneficiarse|Todos se beneficiarán del nuevo sistema.|혜택을 받다|모두가 새 시스템의 혜택을 받을 것입니다.|受益|每个人都将从新系统中受益。
+qualify-1|tener derecho|Usted tiene derecho a un descuento.|자격이 되다|할인받을 자격이 되십니다.|有资格|您有资格享受折扣。
+deserve-1|merecer|Te mereces un descanso.|받을 만하다|당신은 쉴 자격이 있습니다.|值得休息|你应该好好休息一下。
+encourage-1|animar|Animamos al personal a tomar descansos.|권장하다|직원들에게 휴식을 권장합니다.|鼓励|我们鼓励员工适当休息。
+urge-1|instar|Le instamos a reservar con antelación.|촉구하다|일찍 예약하시기를 강력히 권합니다.|敦促|我们敦促您尽早预订。
+additional-1|suplementario|No hay ningún cargo suplementario.|부가적인|추가 요금은 없습니다.|附加|没有附加费用。
+entire-1|todo el|Todo el personal asistió a la fiesta.|전|전 직원이 파티에 참석했습니다.|全体|全体员工都参加了聚会。

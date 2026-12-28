@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+facilitate-1|moderar el debate|Ella moderará el debate.|진행하다|그녀가 토론을 진행할 것입니다.|主持讨论|她将主持讨论。
+moderator-1|moderador|El moderador presentó a los ponentes.|사회자|사회자가 연사들을 소개했습니다.|主持人|主持人介绍了演讲者。
+keynote-speech-1|discurso principal|El discurso principal empieza a las diez.|기조연설|기조연설은 10시에 시작합니다.|主旨演讲|主旨演讲十点开始。
+session-1|sesión|La sesión de la mañana termina a mediodía.|세션|오전 세션은 정오에 끝납니다.|场次|上午的场次中午结束。
+brainstorm-1|hacer una lluvia de ideas|Hagamos una lluvia de ideas para la campaña.|아이디어를 모으다|캠페인 아이디어를 모아 봅시다.|集思广益|我们为这次宣传活动集思广益吧。
+input-1|aportación|Gracias por su aportación.|조언|조언해 주셔서 감사합니다.|意见|谢谢你的意见。
+suggestion-1|sugerencia|¿Tiene alguna sugerencia?|제안|제안할 것이 있나요?|建议方案|您有什么建议吗?
+objection-1|objeción|¿Hay alguna objeción al plan?|이의|그 계획에 이의가 있나요?|异议|对这个计划有异议吗?
+object-1|oponerse|Nadie se opuso a las nuevas normas.|반대하다|아무도 새 규칙에 반대하지 않았습니다.|反对|没有人反对新规定。
+vote-1|votar|La junta votará el plan mañana.|투표하다|이사회는 내일 그 계획에 투표합니다.|投票|董事会明天将对计划投票。
+unanimous-1|unánime|La decisión fue unánime.|만장일치의|결정은 만장일치였습니다.|一致|这个决定是一致通过的。
+majority-1|mayoría|La mayoría del personal estuvo de acuerdo.|다수|직원 다수가 동의했습니다.|多数|多数员工都同意了。
+priority-1|prioridad|La seguridad es nuestra máxima prioridad.|우선 사항|안전이 우리의 최우선 사항입니다.|优先事项|安全是我们的首要优先事项。
+prioritize-1|priorizar|Tenemos que priorizar las solicitudes de los clientes.|우선시하다|고객 요청을 우선시해야 합니다.|优先处理|我们需要优先处理客户的要求。
+objective-1|objetivo|El objetivo principal es reducir costes.|목표|주요 목표는 비용 절감입니다.|目标任务|主要目标是降低成本。
+aim-1|finalidad|La finalidad del programa es formar líderes.|취지|그 프로그램의 취지는 리더 양성입니다.|宗旨|这个项目的宗旨是培养领导者。
+strategy-1|estrategia|Necesitamos una nueva estrategia de marketing.|전략|새로운 마케팅 전략이 필요합니다.|战略|我们需要新的营销战略。
+initiative-1|iniciativa|La empresa lanzó una iniciativa ecológica.|계획|그 회사는 친환경 계획을 시작했습니다.|倡议|公司发起了一项环保倡议。
+phase-1|fase|La primera fase del proyecto está completa.|단계|프로젝트의 첫 단계가 끝났습니다.|阶段|项目的第一阶段已经完成。
+milestone-1|hito|Llegar al millón de usuarios fue un hito.|이정표|사용자 백만 명 달성은 하나의 이정표였습니다.|里程碑|用户突破一百万是一个里程碑。
+progress-1|progreso|Estamos haciendo buenos progresos.|진척|일이 잘 진척되고 있습니다.|进展|我们进展顺利。
+status-1|estado del pedido|¿Puede comprobar el estado de mi pedido?|진행 상황|제 주문의 진행 상황을 확인해 주시겠어요?|状态|您能查一下我订单的状态吗?
+on-schedule-1|según lo previsto|El proyecto va según lo previsto.|예정대로|프로젝트는 예정대로 진행되고 있습니다.|按计划|项目按计划进行。
+behind-schedule-1|con retraso|La construcción va con retraso.|예정보다 늦은|공사가 예정보다 늦어지고 있습니다.|进度落后|施工进度落后了。
+reschedule-1|reprogramar|¿Podemos reprogramar la reunión?|일정을 변경하다|회의 일정을 변경할 수 있을까요?|重新安排|我们能重新安排会议时间吗?
+call-off-1|suspender el partido|Puede que suspendan el partido por la lluvia.|취소하다|비 때문에 경기를 취소할지도 모릅니다.|取消比赛|他们可能因为下雨取消比赛。
+put-off-1|aplazar|Tuvimos que aplazar el lanzamiento.|미루다|출시를 미뤄야 했습니다.|推迟|我们不得不推迟发布。
+convene-1|convocar|El comité se convocará el próximo lunes.|소집하다|위원회는 다음 주 월요일에 소집됩니다.|召集|委员会将于下周一召开会议。
+convention-1|congreso|El centro de congresos tiene capacidad para cinco mil personas.|컨벤션|컨벤션 센터는 5천 명을 수용할 수 있습니다.|会展|会展中心可容纳五千人。
+venue-1|lugar del evento|El lugar de la fiesta ha cambiado.|행사장|파티 행사장이 바뀌었습니다.|场地|聚会的场地换了。
+registration-1|inscripción|La inscripción abre a las ocho y media.|등록|등록은 8시 30분에 시작합니다.|报到|报到八点半开始。
+register-1|registrarse|Regístrese en línea antes del viernes.|등록하다|금요일까지 온라인으로 등록하세요.|注册|请在星期五之前在网上注册。
+admission-1|entrada al museo|La entrada es gratis para los niños.|입장|어린이는 무료 입장입니다.|入场|儿童免费入场。
+admit-1|admitir|Esta entrada admite a una persona.|입장시키다|이 표로 한 사람이 입장할 수 있습니다.|准许进入|这张票限一人入场。
+refreshments-1|refrigerio|Se servirá un refrigerio después de la charla.|다과|강연 후에 다과가 제공됩니다.|茶点|讲座后会提供茶点。
+catering-1|servicio de catering|El servicio de catering del evento fue excelente.|출장 요리|행사의 출장 요리가 훌륭했습니다.|餐饮服务|活动的餐饮服务非常好。
+cater-1|ofrecer catering|Ofrecemos catering para bodas y fiestas.|음식을 제공하다|결혼식과 파티에 음식을 제공합니다.|承办酒席|我们承办婚礼和聚会酒席。
+banquet-1|banquete|El banquete de premios es el viernes por la noche.|연회|시상식 연회는 금요일 밤입니다.|宴会|颁奖宴会在星期五晚上。
+ceremony-1|ceremonia|La ceremonia de apertura empieza a las diez.|의식|개막식은 10시에 시작합니다.|仪式|开幕仪式十点开始。
+organizer-1|organizador|Los organizadores esperan trescientos invitados.|주최자|주최자들은 300명의 손님을 예상합니다.|组织者|组织者预计有三百位客人。
+coordinate-1|coordinar|Ella coordina el calendario de entregas.|조율하다|그녀는 배송 일정을 조율합니다.|协调|她负责协调送货时间表。
+coordinator-1|coordinador|Contacte con el coordinador del evento.|코디네이터|행사 코디네이터에게 연락하세요.|协调员|请联系活动协调员。
+collaborate-1|colaborar|Los dos equipos colaboraron en el diseño.|협업하다|두 팀이 디자인 작업에서 협업했습니다.|合作|两个团队合作完成了设计。
+collaboration-1|colaboración|Este libro es una colaboración entre dos autores.|공동 작업|이 책은 두 저자의 공동 작업입니다.|合著|这本书是两位作者合著的。
+cooperate-1|cooperar|Gracias por cooperar con nosotros.|협조하다|협조해 주셔서 감사합니다.|配合|谢谢您的配合。
+cooperation-1|cooperación|Le agradecemos su cooperación.|협력|협력에 감사드립니다.|协作|感谢您的协作。
+department-head-1|jefe de departamento|Los jefes de departamento se reúnen cada lunes.|부서장|부서장들은 매주 월요일에 모입니다.|部门主管|部门主管每周一开会。
+administrative-1|administrativo|Ella tiene un trabajo administrativo.|행정의|그녀는 행정 업무를 맡고 있습니다.|行政|她做行政工作。
+administration-1|administración|Él trabaja en la administración del hospital.|행정|그는 병원 행정 일을 합니다.|管理工作|他在医院做管理工作。
+clerical-1|de oficina|Buscamos personal de oficina.|사무직의|사무직 직원을 채용하고 있습니다.|文书|我们正在招聘文书人员。
+paperwork-1|papeleo|Tengo mucho papeleo que hacer.|서류 작업|서류 작업이 많습니다.|文书工作|我有很多文书工作要做。
+filing-cabinet-1|archivador de cajones|Los expedientes están en el archivador de cajones.|서류 보관함|파일은 서류 보관함에 있습니다.|文件柜|文件在文件柜里。
+record-1|registro|Lleve un registro de sus gastos.|기록|경비 기록을 남겨 두세요.|记录本|请记录好您的开支。
+record-2|grabar|La reunión se grabará.|녹화하다|회의는 녹화됩니다.|录音|会议将被录音。
+database-1|base de datos|Todos los datos de clientes se guardan en la base de datos.|데이터베이스|모든 고객 데이터는 데이터베이스에 저장됩니다.|数据库|所有客户数据都存储在数据库中。
+spreadsheet-1|hoja de cálculo|Puse las cifras en una hoja de cálculo.|스프레드시트|숫자를 스프레드시트에 넣었습니다.|电子表格|我把数字放进了电子表格。
+input-2|ingresar|Ingrese su número de empleado.|입력해 넣다|사원 번호를 입력해 주세요.|录入|请录入您的员工编号。
+back-up-1|hacer una copia de seguridad|Haga una copia de seguridad de sus archivos cada día.|백업하다|매일 파일을 백업하세요.|备份|请每天备份文件。
+access-1|acceso|Todo el personal tiene acceso al gimnasio.|이용 권한|모든 직원은 체육관을 이용할 수 있습니다.|使用权|全体员工都可以使用健身房。
+accessible-1|accesible|Se puede llegar al hotel en tren.|접근하기 쉬운|그 호텔은 기차로 가기 쉽습니다.|便于到达|坐火车很方便到达这家酒店。
+business-trip-1|viaje de negocios|Él está de viaje de negocios.|출장|그는 출장 중입니다.|出差|他出差去了。
+excursion-1|excursión|Hicimos una excursión al lago.|소풍|우리는 호수로 소풍을 갔습니다.|短途旅行|我们去湖边短途旅行了。
+sightseeing-1|turismo|Tenemos un día libre para hacer turismo.|관광|관광을 위한 자유 시간이 하루 있습니다.|观光|我们有一天自由时间去观光。
+attraction-1|atracción|El castillo es la principal atracción de la ciudad.|명소|그 성은 도시의 대표 명소입니다.|景点|城堡是这座城市的主要景点。
+attract-1|atraer|El festival atrae a muchos turistas.|끌어들이다|그 축제는 많은 관광객을 끌어들입니다.|吸引|这个节日吸引了很多游客。
+attractive-1|atractivo|El hotel ofrece tarifas atractivas.|매력적인|그 호텔은 매력적인 요금을 제공합니다.|有吸引力|这家酒店的价格很有吸引力。
+landmark-1|monumento emblemático|La torre es un monumento emblemático famoso.|랜드마크|그 탑은 유명한 랜드마크입니다.|地标|这座塔是著名的地标。
+scenery-1|paisaje|El paisaje de la costa es precioso.|경치|해안을 따라 펼쳐진 경치가 아름답습니다.|风景|沿海的风景很美。
+scenic-1|pintoresco|Tomamos la ruta pintoresca.|경치 좋은|우리는 경치 좋은 길로 갔습니다.|风景优美|我们走了一条风景优美的路线。
+view-1|vista|La habitación tiene vista al océano.|전망|그 방은 바다 전망입니다.|景观|房间可以看到海景。
+historic-1|histórico|El hotel está en un edificio histórico.|역사적인|그 호텔은 역사적인 건물 안에 있습니다.|有历史意义|酒店位于一座有历史意义的建筑里。
+guided-tour-1|visita guiada|Hay visitas guiadas cada hora.|가이드 투어|가이드 투어는 매시간 있습니다.|导览|每小时都有导览。
+tour-guide-1|guía turístico|El guía turístico habla tres idiomas.|관광 가이드|관광 가이드는 세 개 언어를 합니다.|导游员|导游员会说三种语言。
+travel-agency-1|agencia de viajes|Reservé el viaje a través de una agencia de viajes.|여행사|여행사를 통해 여행을 예약했습니다.|旅行社|我是通过旅行社预订的这次旅行。
+agency-1|agencia|Contratamos una agencia de publicidad.|대행사|광고 대행사를 고용했습니다.|代理公司|我们雇了一家广告代理公司。
+agent-1|agente|Pregunte al agente de venta de billetes.|직원|매표 직원에게 물어보세요.|售票员|请问一下售票员。
+fully-booked-1|completo|El hotel está completo este fin de semana.|예약이 꽉 찬|그 호텔은 이번 주말 예약이 꽉 찼습니다.|订满|酒店这个周末已经订满了。
+availability-1|disponibilidad|Consulte la disponibilidad de habitaciones en línea.|이용 가능 여부|온라인으로 객실 이용 가능 여부를 확인하세요.|空房情况|请在网上查看空房情况。
+vacant-1|desocupado|¿Está desocupado este asiento?|비어 있는|이 자리 비어 있나요?|空着|这个座位空着吗?
+occupied-1|ocupado|La sala de reuniones está ocupada ahora mismo.|사용 중인|회의실은 지금 사용 중입니다.|占用|会议室现在有人用。
+lodging-1|hospedaje|El precio incluye comidas y hospedaje.|숙소|가격에는 식사와 숙소가 포함됩니다.|住处|价格包括餐食和住处。
+inn-1|posada|Nos alojamos en una pequeña posada junto al mar.|여관|우리는 바닷가의 작은 여관에 묵었습니다.|客栈|我们住在海边的一家小客栈。
+suite-1|suite|El director ejecutivo se alojó en la mejor suite del hotel.|스위트룸|최고 경영자는 호텔의 최고급 스위트룸에 묵었습니다.|套房|首席执行官住在酒店最好的套房。
+amenities-1|servicios del hotel|El hotel tiene muchos servicios, incluida una piscina.|편의 시설|그 호텔에는 수영장을 비롯한 편의 시설이 많습니다.|设施|酒店有很多设施,包括游泳池。
+room-service-1|servicio de habitaciones|El servicio de habitaciones está disponible hasta medianoche.|룸서비스|룸서비스는 자정까지 이용할 수 있습니다.|客房送餐|客房送餐服务到午夜。
+housekeeping-1|servicio de limpieza|Llame al servicio de limpieza para pedir más toallas.|객실 청소 담당|수건이 더 필요하면 객실 청소 담당에게 전화하세요.|客房部|需要更多毛巾请打电话给客房部。
+concierge-1|conserje|El conserje puede reservarle un taxi.|컨시어지|컨시어지가 택시를 예약해 드릴 수 있습니다.|礼宾员|礼宾员可以帮您叫出租车。
+wake-up-call-1|llamada despertador|Quisiera una llamada despertador a las seis.|모닝콜|6시에 모닝콜 부탁드립니다.|叫醒服务|我想要早上六点的叫醒服务。
+complimentary-breakfast-1|desayuno gratuito|El desayuno gratuito se sirve en el vestíbulo.|무료 조식|무료 조식은 로비에서 제공됩니다.|免费早餐|免费早餐在大堂供应。
+shuttle-1|lanzadera|Un autobús lanzadera gratuito va al aeropuerto.|셔틀버스|무료 셔틀버스가 공항까지 운행합니다.|班车|有免费班车开往机场。
+boarding-pass-1|tarjeta de embarque|Muestre su tarjeta de embarque en la puerta.|탑승권|게이트에서 탑승권을 보여 주세요.|登机牌|请在登机口出示登机牌。
+boarding-1|embarque|El embarque empezará en diez minutos.|탑승|탑승은 10분 후에 시작됩니다.|登机|十分钟后开始登机。
+aisle-seat-1|asiento de pasillo|Preferiría un asiento de pasillo.|통로 쪽 좌석|통로 쪽 좌석이 좋겠습니다.|靠过道座位|我想要靠过道的座位。
+aisle-1|pasillo|El arroz está en el pasillo cinco.|통로|쌀은 5번 통로에 있습니다.|过道|大米在五号过道。
+carry-on-1|de mano|Puede llevar un equipaje de mano.|기내 반입용의|기내 반입용 가방 하나를 가져갈 수 있습니다.|随身|您可以带一件随身行李。
+baggage-1|equipaje|Recoja su equipaje en la cinta dos.|수하물|2번 수하물 벨트에서 짐을 찾으세요.|行李|请在二号转盘提取行李。
+baggage-claim-1|recogida de equipajes|Nos vemos en la recogida de equipajes.|수하물 찾는 곳|수하물 찾는 곳에서 만나요.|行李提取处|我们在行李提取处见。
+layover-1|escala|Tenemos una escala de dos horas en Seúl.|경유 대기|서울에서 두 시간 경유 대기가 있습니다.|中转停留|我们在首尔中转停留两个小时。
+connecting-flight-1|vuelo de conexión|Perdí mi vuelo de conexión.|환승 항공편|환승 항공편을 놓쳤습니다.|转机航班|我错过了转机航班。
+direct-flight-1|vuelo directo|Hay un vuelo directo a Londres.|직항편|런던행 직항편이 있습니다.|直飞航班|有去伦敦的直飞航班。
+nonstop-1|sin escalas|Tomamos un vuelo sin escalas a París.|논스톱의|파리행 논스톱 항공편을 탔습니다.|直达|我们坐了直达巴黎的航班。
+commuter-1|viajero diario|El tren está lleno de viajeros diarios.|통근자|기차는 통근자로 가득합니다.|通勤者|火车上挤满了通勤者。
+rush-hour-1|hora punta|Evite conducir en hora punta.|출퇴근 시간|출퇴근 시간에는 운전을 피하세요.|高峰时间|高峰时间请避免开车。
+traffic-jam-1|atasco|Estuve atrapado en un atasco.|교통 체증|교통 체증에 갇혀 있었습니다.|堵车|我遇上了堵车。
+detour-1|desvío|Tome el desvío alrededor de las obras.|우회로|공사 구간은 우회로로 돌아가세요.|绕行|请绕行施工路段。
+route-1|ruta|Esta ruta de autobús va al aeropuerto.|노선|이 버스 노선은 공항으로 갑니다.|路线|这条公交路线通往机场。
+toll-1|peaje|Hay que pagar peaje en esta carretera.|통행료|이 도로에서는 통행료를 내야 합니다.|过路费|这条路要交过路费。
+highway-1|carretera principal|Tome la carretera principal para ahorrar tiempo.|고속도로|시간을 아끼려면 고속도로를 타세요.|公路|走公路可以节省时间。
+intersection-1|cruce|Gire a la derecha en el próximo cruce.|교차로|다음 교차로에서 오른쪽으로 도세요.|十字路口|在下一个十字路口右转。
+pedestrian-1|peatón|Esta calle es solo para peatones.|보행자|이 거리는 보행자 전용입니다.|行人|这条街只供行人通行。
+sidewalk-1|acera|La gente camina por la acera.|인도|사람들이 인도를 걷고 있습니다.|人行道|人们在人行道上走。
+vehicle-1|vehículo|No deje su vehículo aquí.|차량|여기에 차량을 두지 마세요.|车辆|请不要把车辆停在这里。
+rental-car-1|coche de alquiler|Recogimos el coche de alquiler en el aeropuerto.|렌터카|공항에서 렌터카를 받았습니다.|租来的车|我们在机场取了租来的车。
+fuel-1|combustible|Los precios del combustible volvieron a subir.|연료|연료 가격이 또 올랐습니다.|燃油|燃油价格又涨了。
+gas-station-1|gasolinera|¿Hay una gasolinera cerca?|주유소|근처에 주유소가 있나요?|加油站|附近有加油站吗?
+ferry-1|ferri|Tomamos el ferri a la isla.|여객선|여객선을 타고 섬에 갔습니다.|渡轮|我们坐渡轮去了岛上。
+cruise-1|crucero|Hicieron un crucero por su aniversario.|크루즈 여행|그들은 기념일에 크루즈 여행을 떠났습니다.|游轮|他们为纪念日坐了游轮旅行。
+journey-1|trayecto|El trayecto dura unas cinco horas.|여정|여정은 약 다섯 시간 걸립니다.|旅程|旅程大约需要五个小时。
+overseas-1|al extranjero|Ella viaja al extranjero a menudo.|해외로|그녀는 자주 해외로 출장 갑니다.|海外|她经常去海外出差。
+domestic-1|nacional de vuelo|Los vuelos nacionales salen de la Terminal uno.|국내의|국내선은 제1터미널에서 출발합니다.|国内|国内航班从一号航站楼出发。
+terminal-1|terminal|El aeropuerto tiene tres terminales.|터미널|그 공항에는 터미널이 세 개 있습니다.|航站楼|机场有三个航站楼。
+embassy-1|embajada|Puede conseguir el visado en la embajada.|대사관|대사관에서 비자를 받을 수 있습니다.|大使馆|您可以在大使馆办签证。
+declare-1|declarar|¿Tiene algo que declarar?|신고하다|신고할 물건이 있으세요?|申报|您有需要申报的物品吗?
+souvenir-shop-1|tienda de recuerdos|La tienda de recuerdos está al lado de la salida.|기념품 가게|기념품 가게는 출구 옆에 있습니다.|纪念品店|纪念品店在出口旁边。
+tourism-1|turismo receptivo|El turismo es importante para la economía local.|관광업|관광업은 지역 경제에 중요합니다.|旅游业|旅游业对当地经济很重要。
+premises-1|recinto|No se permite fumar en el recinto.|구내|구내에서는 흡연할 수 없습니다.|场所|场所内禁止吸烟。
+branch-office-1|sucursal|Abrimos una sucursal en Seúl.|지사|서울에 지사를 열었습니다.|分公司|我们在首尔开了一家分公司。
+subsidiary-1|filial|La empresa es filial de un gran banco.|자회사|그 회사는 대형 은행의 자회사입니다.|子公司|这家公司是一家大银行的子公司。
+real-estate-agent-1|agente inmobiliario|Un agente inmobiliario nos enseñó el piso.|부동산 중개인|부동산 중개인이 아파트를 보여 주었습니다.|房产中介|房产中介带我们看了公寓。
+residential-1|residencial|Es una zona residencial tranquila.|주거의|이곳은 조용한 주거 지역입니다.|住宅|这是一个安静的住宅区。
+residence-1|residencia|La residencia del alcalde está cerca del parque.|관저|시장 관저는 공원 근처에 있습니다.|官邸|市长的官邸在公园附近。
+spacious-1|espacioso|Las habitaciones son luminosas y espaciosas.|널찍한|방들이 밝고 널찍합니다.|宽敞|房间明亮宽敞。
+furnished-1|amueblado|Alquilamos apartamentos amueblados.|가구가 딸린|가구가 딸린 아파트를 임대합니다.|带家具|我们出租带家具的公寓。
+utilities-1|suministros|El alquiler incluye los suministros.|공과금|집세에 공과금이 포함되어 있습니다.|水电费|房租包括水电费。
+square-meter-1|metro cuadrado|La oficina mide doscientos metros cuadrados.|제곱미터|사무실은 200제곱미터입니다.|平方米|办公室有两百平方米。
+floor-plan-1|plano de planta|Aquí tiene el plano de planta de la nueva oficina.|평면도|새 사무실 평면도입니다.|平面图|这是新办公室的平面图。
+blueprint-1|plano|El arquitecto nos mostró los planos.|설계도|건축가가 설계도를 보여 주었습니다.|蓝图|建筑师给我们看了蓝图。
+architect-1|arquitecto|El museo lo diseñó un arquitecto famoso.|건축가|그 박물관은 유명한 건축가가 설계했습니다.|建筑师|这座博物馆是由一位著名建筑师设计的。
+architecture-1|arquitectura|La ciudad es famosa por su arquitectura antigua.|건축|그 도시는 옛 건축물로 유명합니다.|建筑|这座城市以古老的建筑闻名。
+construct-1|edificar|Piensan edificar un nuevo puente.|건설하다|새 다리를 건설할 계획입니다.|修建|他们计划修建一座新桥。
+construction-site-1|zona de obras|Lleve casco en la zona de obras.|건설 현장|건설 현장에서는 헬멧을 쓰세요.|建筑工地|在建筑工地请戴安全帽。
+crane-1|grúa|Una grúa levanta vigas de acero.|크레인|크레인이 철골을 들어 올리고 있습니다.|起重机|一台起重机正在吊起钢梁。
+scaffolding-1|andamio|Los trabajadores están de pie en el andamio.|비계|작업자들이 비계 위에 서 있습니다.|脚手架|工人们站在脚手架上。
+renovation-1|reforma|El vestíbulo está cerrado por reforma.|보수 공사|로비는 보수 공사로 폐쇄되었습니다.|装修|大堂因装修而关闭。
+remodel-1|remodelar|Estamos remodelando la cocina.|리모델링하다|부엌을 리모델링하고 있습니다.|改建|我们正在改建厨房。
+expand-1|expandirse|Pensamos expandirnos a Asia.|확장하다|아시아로 확장할 계획입니다.|扩展|我们计划把业务扩展到亚洲。
+expansion-1|ampliación|La ampliación de la fábrica creará empleo.|확장|공장 확장으로 일자리가 생길 것입니다.|扩建|工厂的扩建将创造就业机会。
+extend-1|ampliar horario|La tienda amplió su horario de apertura.|연장하다|그 가게는 영업시간을 연장했습니다.|延长|商店延长了营业时间。
+demolish-1|derribar|El edificio viejo será derribado.|철거하다|낡은 건물은 철거될 것입니다.|拆除|旧楼将被拆除。
+installation-1|instalación|La instalación es gratuita con cada compra.|설치|구매하시면 설치는 무료입니다.|安装服务|每次购买都免费安装。
+plumber-1|fontanero|Llamamos a un fontanero para arreglar la fuga.|배관공|누수를 고치려고 배관공을 불렀습니다.|水管工|我们叫了水管工来修漏水。
+electrician-1|electricista|Un electricista revisa los cables.|전기 기사|전기 기사가 전선을 점검하고 있습니다.|电工|一位电工正在检查电线。
+leak-1|fuga|Hay una fuga en el tejado.|누수|지붕에 누수가 있습니다.|漏水|屋顶漏水了。
+pipe-1|tubería|Anoche reventó una tubería de agua.|관|어젯밤 수도관이 터졌습니다.|管道|昨晚一根水管道爆了。
+wire-1|cable eléctrico|No toque los cables eléctricos.|전선|전선을 만지지 마세요.|电线|请不要碰电线。
+heating-1|sistema de calefacción|El sistema de calefacción no funciona.|난방 장치|난방 장치가 작동하지 않습니다.|供暖|供暖不工作了。
+ventilation-1|ventilación|La sala tiene mala ventilación.|환기|그 방은 환기가 잘 안 됩니다.|通风|这个房间通风不好。
+fire-alarm-1|alarma de incendios|Probaremos la alarma de incendios el lunes.|화재경보기|월요일에 화재경보기를 시험합니다.|火灾报警器|我们星期一测试火灾报警器。
+fire-drill-1|simulacro de incendio|Habrá un simulacro de incendio a las dos.|소방 훈련|2시에 소방 훈련이 있습니다.|消防演习|两点有消防演习。
+evacuate-1|evacuar|Todos tuvieron que evacuar el edificio.|대피하다|모두가 건물에서 대피해야 했습니다.|疏散|所有人都必须疏散出大楼。
