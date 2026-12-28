@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { shuffle } from "@/lib/random";
-import type { Question } from "@/lib/session";
+import { spellingOf, type Question } from "@/lib/session";
 import { PictureCard } from "./cards";
 import type { Feedback } from "./QuestionBoard";
 import { useHintLevel } from "./useHints";
@@ -33,7 +33,8 @@ type Props = {
 export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPickup, paused = false, hints = true }: Props) {
   // トルコ語の I/ı などに合わせて、その言語の決まりで小文字にする
   const locale = langInfo(question.target.lang).speech;
-  const word = question.target.word.toLocaleLowerCase(locale);
+  // 日本語は読みのかなを並べる
+  const word = (spellingOf(question.target) ?? question.target.word).toLocaleLowerCase(locale);
   const tiles = useMemo(
     () => shuffle([...word].map((letter, i) => ({ letter, key: i })), Math.random),
     [word],

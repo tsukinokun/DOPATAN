@@ -5,9 +5,10 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { FirstTip } from "@/components/tutorial/FirstTip";
 import { Chip, Hydrated, Panel, PopButton } from "@/components/ui";
-import { speak, unlockAudio } from "@/lib/fx/audio";
+import { speakWord, unlockAudio } from "@/lib/fx/audio";
+import { WordText } from "@/components/WordText";
 import { isMastered, type SenseProgress } from "@/lib/srs";
-import { bandLabel, langInfo, POS_LABEL, SCORE_BANDS, type Lang, type ScoreBand, type WordSense } from "@/lib/types";
+import { bandLabel, langInfo, POS_LABEL, SCORE_BANDS, type ScoreBand, type WordSense } from "@/lib/types";
 import { isWeak, MIN_WEAK, stars, weakWords } from "@/lib/weak";
 import { useWords } from "@/stores/hydration";
 import { usePlayMode } from "@/stores/playMode";
@@ -75,7 +76,10 @@ function WordBook() {
       (w) =>
         matchesTab(tab, progress[w.id]) &&
         (bands.length === 0 || bands.includes(w.band)) &&
-        (q === "" || w.word.toLocaleLowerCase(langInfo(lang).speech).includes(q) || meaningOf(w).toLocaleLowerCase().includes(q)),
+        (q === "" ||
+          w.word.toLocaleLowerCase(langInfo(lang).speech).includes(q) ||
+          // 日本語は読み(ひらがな)でも探せる
+          (w.lang === "ja" && w.ipa.includes(q)) || meaningOf(w).toLocaleLowerCase().includes(q)),
     );
   }, [bands, lang, progress, query, tab, weak, words]);
 
@@ -211,15 +215,15 @@ function Stars({ progress }: { progress: SenseProgress | undefined }) {
   );
 }
 
-function SpeakButton({ word, lang }: { word: string; lang?: Lang }) {
+function SpeakButton({ sense }: { sense: WordSense }) {
   return (
     <button
       type="button"
-      aria-label={t("{word} の発音", { word })}
+      aria-label={t("{word} の発音", { word: sense.word })}
       onClick={(e) => {
         e.stopPropagation();
         unlockAudio();
-        speak(word, lang);
+        speakWord(sense);
       }}
       className="pop-border grid h-9 w-9 shrink-0 place-items-center rounded-full bg-yellow-300 text-lg"
       data-testid="word-speak"
@@ -244,7 +248,7 @@ function WordRow({ word: w, progress, onOpen }: { word: WordSense; progress: Sen
           {w.emoji}
         </span>
         <div className="flex min-w-0 flex-1 flex-col">
-          <span className="truncate text-lg font-black leading-tight">{w.word}</span>
+          <WordText sense={w} className="truncate text-lg font-black leading-tight" />
           <span className="truncate text-xs font-bold text-slate-500">
             <span className="mr-1 rounded bg-slate-900 px-1 text-[10px] text-white">{tData(POS_LABEL[w.pos])}</span>
             {meaningOf(w)}
@@ -254,7 +258,7 @@ function WordRow({ word: w, progress, onOpen }: { word: WordSense; progress: Sen
             {isWeak(progress) && <span className="text-[10px] font-black text-pink-600">{t("苦手")}</span>}
           </span>
         </div>
-        <SpeakButton word={w.word} lang={w.lang} />
+        <SpeakButton sense={w} />
       </div>
     </li>
   );
@@ -311,10 +315,10 @@ function WordSheet({
             {w.emoji}
           </span>
           <div className="flex min-w-0 flex-1 flex-col">
-            <span className="text-3xl font-black leading-tight">{w.word}</span>
-            {w.ipa && w.ipa !== w.word && <span className="text-sm font-bold text-slate-500">{w.ipa}</span>}
+            <WordText sense={w} className="text-3xl font-black leading-tight" />
+            {w.ipa && w.ipa !== w.word && w.lang !== "ja" && <span className="text-sm font-bold text-slate-500">{w.ipa}</span>}
           </div>
-          <SpeakButton word={w.word} lang={w.lang} />
+          <SpeakButton sense={w} />
         </div>
         <p className="font-black">
           <span className="mr-1 rounded bg-slate-900 px-1 text-xs text-white">{tData(POS_LABEL[w.pos])}</span>

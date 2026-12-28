@@ -8,7 +8,7 @@ import { BigBanner, FeverOverlay, ScorePopup } from "@/components/game/Overlays"
 import { QuestionBoard, type Feedback } from "@/components/game/QuestionBoard";
 import { SpellingBoard } from "@/components/game/SpellingBoard";
 import { SESSION_MS } from "@/components/game/PlayScreen";
-import { preloadVoice, sfx, speak, unlockAudio } from "@/lib/fx/audio";
+import { preloadVoice, sfx, speakWord, unlockAudio } from "@/lib/fx/audio";
 import { burstConfetti, feverConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { pointsFor } from "@/lib/score";
 import { PRACTICE_STEPS, practiceQuestion } from "@/lib/tutorial/practice";
@@ -73,13 +73,13 @@ export function PracticeScreen() {
   useEffect(() => {
     if (!question) return;
     preloadVoice(question.target.word, question.target.lang);
-    if (question.mode === "listening") speak(question.target.word, question.target.lang);
+    if (question.mode === "listening") speakWord(question.target);
     if (!question.isIntro) return;
     later(() => setBanner({ text: "NEW!", sub: t("新しい単語"), className: "rainbow-text" }), 0);
     later(() => setBanner(null), 800);
     playSound(() => {
       sfx.intro();
-      speak(question.target.word, question.target.lang);
+      speakWord(question.target);
     });
   }, [later, playSound, question]);
 
@@ -106,7 +106,7 @@ export function PracticeScreen() {
         setCombo(nextCombo);
         playSound(() => {
           sfx.correct(nextCombo);
-          setTimeout(() => speak(question.target.word, question.target.lang), 120);
+          setTimeout(() => speakWord(question.target), 120);
         });
         vibrate(25);
         if (rect) {
@@ -119,7 +119,7 @@ export function PracticeScreen() {
         setWrongOnce(true);
         playSound(() => {
           sfx.wrong();
-          setTimeout(() => speak(question.target.word, question.target.lang), 400);
+          setTimeout(() => speakWord(question.target), 400);
         });
         vibrate([70, 40, 70]);
         // 正解を見せてから、同じ問題をもう一度

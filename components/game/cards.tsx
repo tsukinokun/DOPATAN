@@ -2,6 +2,7 @@ import images from "@/data/images.json";
 import { POS_LABEL, type Theme, type WordSense } from "@/lib/types";
 import { t, tData } from "@/lib/i18n";
 import { meaningOf } from "@/lib/words";
+import { WordText } from "@/components/WordText";
 
 const THEME_COLORS: Record<Theme, string> = {
   office: "from-sky-300 to-cyan-200",
@@ -85,7 +86,7 @@ export function PictureCard({
       )}
       {revealWord && (
         <span className="absolute -top-4 rounded-full bg-lime-300 px-3 py-0.5 text-sm font-black text-slate-900 pop-border">
-          {sense.word}
+          <WordText sense={sense} />
         </span>
       )}
     </div>
@@ -97,8 +98,8 @@ export function PictureCard({
  * それでも入らない長い語(ロシア語など)は、はみ出さないよう語の途中で折り返す。
  */
 export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: CardState }) {
-  // キリル文字はラテン文字より幅が広いので、長さを多めに数える
-  const width = sense.lang === "ru" ? 1.25 : 1;
+  // キリル文字はラテン文字より幅が広いので、長さを多めに数える。日本語(全角)はさらに広い
+  const width = sense.lang === "ru" ? 1.25 : sense.lang === "ja" ? 1.8 : 1;
   const longest = Math.max(...sense.word.split(/[ -]/).map((part) => part.length)) * width;
   const total = sense.word.length * width;
   // 熟語は行が増えるので、全体の長さでも小さくする
@@ -119,11 +120,11 @@ export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: 
     >
       <span
         lang={sense.lang ?? "en"}
-        className={`min-w-0 text-balance font-black leading-tight text-slate-900 [overflow-wrap:anywhere] hyphens-auto ${
-          step >= 2 ? "tracking-normal" : "tracking-wide"
-        } ${size}`}
+        className={`min-w-0 text-balance font-black text-slate-900 [overflow-wrap:anywhere] hyphens-auto ${
+          sense.lang === "ja" ? "leading-[1.7]" : "leading-tight"
+        } ${step >= 2 ? "tracking-normal" : "tracking-wide"} ${size}`}
       >
-        {sense.word}
+        <WordText sense={sense} />
       </span>
       {state === "reveal" && (
         <span className="absolute -top-4 rounded-full bg-lime-300 px-3 py-0.5 text-sm font-black text-slate-900 pop-border">

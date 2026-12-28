@@ -2,7 +2,8 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState, useSyncExternalStore } from "react";
-import { sfx, speak } from "@/lib/fx/audio";
+import { sfx, speakWord } from "@/lib/fx/audio";
+import { WordText } from "@/components/WordText";
 import { burstConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { POS_LABEL, type Lang } from "@/lib/types";
 import { derivativeLabel, exampleOf, getAllWords, langOfId, loadWords, meaningOf, subscribeWords } from "@/lib/words";
@@ -115,12 +116,12 @@ function ResultView({ result }: { result: SessionResult }) {
                 <div className="flex min-w-0 flex-1 flex-col gap-1">
                   <div className="flex flex-wrap items-baseline gap-x-2">
                     <span className={`text-xl font-black ${ok ? "text-slate-900" : "text-pink-600"}`}>
-                      {mark === "ok" ? "⭕" : mark === "hint" ? "💡" : "❌"} {w.word}
+                      {mark === "ok" ? "⭕" : mark === "hint" ? "💡" : "❌"} <WordText sense={w} />
                     </span>
-                    {w.ipa && w.ipa !== w.word && <span className="text-sm text-slate-500">{w.ipa}</span>}
+                    {w.ipa && w.ipa !== w.word && w.lang !== "ja" && <span className="text-sm text-slate-500">{w.ipa}</span>}
                     <button
                       type="button"
-                      onClick={() => speak(w.word, w.lang)}
+                      onClick={() => speakWord(w)}
                       aria-label={t("{word} を再生", { word: w.word })}
                       className="text-lg"
                     >

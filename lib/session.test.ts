@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { seededRng } from "./random";
-import { isSpellable, SessionEngine, type Question } from "./session";
+import { isSpellable, SessionEngine, spellingOf, type Question } from "./session";
 import { applyAnswer, choiceCountFor, type SenseProgress } from "./srs";
 import { ALL_WORDS as WORDS } from "./testWords";
 
@@ -148,5 +148,19 @@ describe("question modes", () => {
     expect(isSpellable("复印机", "zh")).toBe(true);
     expect(isSpellable("会议", "zh")).toBe(false);
     expect(isSpellable("会议", "ko")).toBe(false);
+    expect(isSpellable("よやくする", "ja")).toBe(true);
+    expect(isSpellable("かいぎ", "ja")).toBe(true);
+    expect(isSpellable("いす", "ja")).toBe(false);
+    expect(isSpellable("会議", "ja")).toBe(false);
+    expect(isSpellable("フォルダー", "ja")).toBe(true);
+  });
+
+  it("日本語のつづり並べ替えは、読みのかなを並べる", () => {
+    expect(spellingOf({ word: "会議", lang: "ja", ipa: "かいぎ" })).toBe("かいぎ");
+    expect(spellingOf({ word: "フォルダー", lang: "ja", ipa: "フォルダー" })).toBe("フォルダー");
+    // カタカナ混じりは、読みのひらがなと見た目が合わないので出さない
+    expect(spellingOf({ word: "コピー機", lang: "ja", ipa: "こぴーき" })).toBeNull();
+    expect(spellingOf({ word: "締め切り", lang: "ja", ipa: "しめきり" })).toBe("しめきり");
+    expect(spellingOf({ word: "budget", lang: "en", ipa: "" })).toBe("budget");
   });
 });

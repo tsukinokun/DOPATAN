@@ -2,6 +2,7 @@ import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import images from "@/data/images.json";
 import esWords from "@/data/words/es.json";
+import jaWords from "@/data/words/ja.json";
 import koWords from "@/data/words/ko.json";
 import ruWords from "@/data/words/ru.json";
 import trWords from "@/data/words/tr.json";
@@ -90,6 +91,8 @@ describe("word data in the other languages", () => {
     // ハングルの音節(語の間の空白は可)と、簡体字の漢字だけ
     { lang: "ko", words: koWords as WordSense[], letters: /^[\uac00-\ud7a3]+(?: [\uac00-\ud7a3]+)*$/ },
     { lang: "zh", words: zhWords as WordSense[], letters: /^[\u4e00-\u9fff]+$/ },
+    // 漢字・ひらがな・カタカナ・ー・々だけ(「〜」やかっこの注、数字は使わない)
+    { lang: "ja", words: jaWords as WordSense[], letters: /^[\u4e00-\u9fff々\u3041-\u3096\u30a1-\u30faー]+$/ },
   ] as const;
 
   it("has a word file for every language", () => {
@@ -161,6 +164,17 @@ describe("word data in the other languages", () => {
   it("ru: the stressed reading matches the word without its accent marks", () => {
     for (const w of ruWords as WordSense[]) {
       expect(w.ipa.normalize("NFD").replace(/\u0301/g, "").normalize("NFC"), w.id).toBe(w.word);
+    }
+  });
+
+  it("ja: has a reading in hiragana (katakana for katakana-only words) that fits the word's kana", () => {
+    for (const w of jaWords as WordSense[]) {
+      if (/^[\u30a1-\u30faー]+$/.test(w.word)) expect(w.ipa, w.id).toBe(w.word);
+      else expect(w.ipa, w.id).toMatch(/^[\u3041-\u3096ー]+$/);
+      // かなだけの語は、読みもそのまま
+      if (/^[\u3041-\u3096ー]+$/.test(w.word)) expect(w.ipa, w.id).toBe(w.word);
+      // 例文は日本語の文で、訳(日本語)と同じ
+      expect(w.example.en, w.id).toBe(w.example.ja);
     }
   });
 });

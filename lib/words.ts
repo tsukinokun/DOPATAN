@@ -18,6 +18,7 @@ const LOADERS: Record<Lang, () => Promise<{ default: unknown }[]>> = {
   es: () => Promise.all([import("@/data/words/es.json")]),
   ko: () => Promise.all([import("@/data/words/ko.json")]),
   zh: () => Promise.all([import("@/data/words/zh.json")]),
+  ja: () => Promise.all([import("@/data/words/ja.json")]),
 };
 
 const byLang: Partial<Record<Lang, readonly WordSense[]>> = {};
