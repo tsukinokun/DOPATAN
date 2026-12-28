@@ -2,6 +2,7 @@ import type { LedgerEvent } from "@/lib/economy/ledger";
 import { tierOf } from "./leagues";
 import { displayName } from "./names";
 import type { Inbox } from "./api";
+import { ja } from "@/lib/i18n";
 
 export const INVITE_GEMS = 50;
 export const CHEER_GEMS = 2;
@@ -29,7 +30,7 @@ export function rewardsFromInbox(inbox: Inbox, now: number): LedgerEvent[] {
     events.push({
       id: `league:${r.week}`,
       at: now,
-      label: `リーグ報酬(${tierOf(r.tier).name} ${r.rank}位)`,
+      label: ja("リーグ報酬({name} {rank}位)", { name: tierOf(r.tier).name, rank: r.rank }),
       gems: r.gems,
     });
   }
@@ -37,7 +38,7 @@ export function rewardsFromInbox(inbox: Inbox, now: number): LedgerEvent[] {
     events.push({
       id: `invited:${inbox.invitedBy.id}`,
       at: now,
-      label: `招待ボーナス(${displayName(inbox.invitedBy)}さんから)`,
+      label: ja("招待ボーナス({displayName}さんから)", { displayName: displayName(inbox.invitedBy) }),
       gems: INVITE_GEMS,
     });
   }
@@ -46,7 +47,7 @@ export function rewardsFromInbox(inbox: Inbox, now: number): LedgerEvent[] {
     events.push({
       id: `invite:${r.invitee}`,
       at: now,
-      label: `招待ボーナス(${displayName(r)}さんが参加)`,
+      label: ja("招待ボーナス({displayName}さんが参加)", { displayName: displayName(r) }),
       gems: INVITE_GEMS,
     });
   }
@@ -54,12 +55,12 @@ export function rewardsFromInbox(inbox: Inbox, now: number): LedgerEvent[] {
     events.push({
       id: `cheer-from:${c.from}:${c.day}`,
       at: now,
-      label: `応援をもらった(${displayName(c)}さん)`,
+      label: ja("応援をもらった({displayName}さん)", { displayName: displayName(c) }),
       gems: CHEER_GEMS,
     });
   }
   for (const c of firstPerDay(inbox.cheersSent)) {
-    events.push({ id: `cheer-to:${c.to}:${c.day}`, at: now, label: "応援を送った", gems: CHEER_GEMS });
+    events.push({ id: `cheer-to:${c.to}:${c.day}`, at: now, label: ja("応援を送った"), gems: CHEER_GEMS });
   }
   return events;
 }

@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { useStoresHydrated } from "@/stores/hydration";
+import { t } from "@/lib/i18n";
 
 /** 保存データを読み込んでから中身を描く */
 export function Hydrated({ children }: { children: ReactNode }) {
@@ -14,7 +15,7 @@ export function Hydrated({ children }: { children: ReactNode }) {
         <span className="animate-bounce text-5xl">⚡</span>
         {/* 読み込み前の HTML からも紹介ページへたどれるように(検索エンジン向け) */}
         <Link href="/about" className="text-xs font-black text-white/60 underline">
-          DOPATAN について
+          {t("DOPATAN について")}
         </Link>
       </div>
     );

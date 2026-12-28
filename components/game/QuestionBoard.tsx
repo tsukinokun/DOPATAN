@@ -8,6 +8,8 @@ import type { Question } from "@/lib/session";
 import type { WordSense } from "@/lib/types";
 import { PictureCard, WordChip, type CardState } from "./cards";
 import { useHintLevel } from "./useHints";
+import { t } from "@/lib/i18n";
+import { meaningOf } from "@/lib/words";
 
 export type Feedback = { chosenId: string; correct: boolean };
 
@@ -174,7 +176,7 @@ export function QuestionBoard({
               className="pointer-events-none absolute -top-2 right-0 rounded-full border-2 border-slate-900 bg-yellow-200 px-2 text-xs font-black"
               data-testid="hint-badge"
             >
-              💡 ヒント {hintLevel}/{max}
+              {t("💡 ヒント {hintLevel}/{max}", { hintLevel, max })}
             </motion.span>
           )}
         </AnimatePresence>
@@ -188,7 +190,7 @@ export function QuestionBoard({
               className="pointer-events-none absolute inset-y-0 left-1/2 flex w-48 -translate-x-1/2 items-start justify-center rounded-3xl border-[3px] border-dashed border-white/80 bg-white/10 pt-1"
               data-testid="drag-cancel-zone"
             >
-              <span className="rounded-full bg-slate-900/70 px-2 text-xs font-black text-white">↩ ここで離すとキャンセル</span>
+              <span className="rounded-full bg-slate-900/70 px-2 text-xs font-black text-white">{t("↩ ここで離すとキャンセル")}</span>
             </motion.div>
           )}
         </AnimatePresence>
@@ -225,14 +227,14 @@ export function QuestionBoard({
         >
           {mode === "wordToPicture" && <WordChip sense={target} />}
           {mode === "pictureToWord" && <PictureCard sense={target} showJapanese={showJapanese} size="lg" />}
-          {mode === "listening" && <SpeakerChip ja={showJa ? target.ja : undefined} />}
+          {mode === "listening" && <SpeakerChip ja={showJa ? meaningOf(target) : undefined} />}
           {isIntro && !locked && !dragging && <SwipeHint />}
           {dragging && !locked && !hoverId && (
             <span
               className="pointer-events-none absolute left-1/2 top-full mt-1 -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-900/80 px-2 text-xs font-black text-white"
               data-testid="drag-release-cancel"
             >
-              離すとキャンセル
+              {t("離すとキャンセル")}
             </span>
           )}
         </motion.div>
@@ -267,7 +269,7 @@ export function QuestionBoard({
             }
             data-hinted={out ? "out" : undefined}
             role={tapToAnswer ? "button" : undefined}
-            aria-label={tapToAnswer ? `選択肢${i + 1}` : undefined}
+            aria-label={tapToAnswer ? t("選択肢{v}", { v: i + 1 }) : undefined}
             data-sfx="off"
             initial={{ scale: 0.6, opacity: 0 }}
             animate={
@@ -303,7 +305,7 @@ export function QuestionBoard({
                   }`}
                   data-testid="press-hint"
                 >
-                  {canceledId === sense.id ? "↩ キャンセル" : "はなすと決定・ずらすとキャンセル"}
+                  {canceledId === sense.id ? t("↩ キャンセル") : t("はなすと決定・ずらすとキャンセル")}
                 </motion.span>
               )}
             </AnimatePresence>
@@ -337,7 +339,7 @@ function SpeakerChip({ ja }: { ja?: string }) {
           💡 {ja}
         </motion.span>
       ) : (
-        <span className="text-xs font-black text-slate-500">タップでもう一度</span>
+        <span className="text-xs font-black text-slate-500">{t("タップでもう一度")}</span>
       )}
     </div>
   );

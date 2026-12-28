@@ -1,5 +1,6 @@
 import { hashString, seededRng } from "@/lib/random";
 import type { EventRules, Milestone } from "./types";
+import { ja } from "@/lib/i18n";
 
 export const BOARD = 120;
 /** 止まると3マス進めるマス */
@@ -48,7 +49,7 @@ export const sugoroku: EventRules<SugorokuState, SugorokuStep> = {
   rules: [
     "1回遊ぶごとにサイコロを1個振って進みます",
     "1回で正解30問以上ならサイコロ+1個、フィーバー2回以上でさらに+1個",
-    `⏩ のマスに止まると${FORWARD_STEPS}マス進みます`,
+    ja("⏩ のマスに止まると{n}マス進みます", { n: FORWARD_STEPS }),
     "10マスごとに報酬。ゴールで限定スキン!",
   ],
   limitedSkin: "ev-sugoroku",
@@ -63,5 +64,5 @@ export const sugoroku: EventRules<SugorokuState, SugorokuStep> = {
     return { state: { position: to }, detail: { dice, from, landed, to } };
   },
   reached: (state) => MILESTONES.filter((m) => state.position >= milestoneSquare(m.id)).map((m) => m.id),
-  progress: (state) => ({ value: state.position, max: BOARD, text: `${state.position} / ${BOARD} マス` }),
+  progress: (state) => ({ value: state.position, max: BOARD, text: ja("{position} / {BOARD} マス", { position: state.position, BOARD }) }),
 };

@@ -13,6 +13,7 @@ import { useAuth } from "@/stores/auth";
 import { useSettings } from "@/stores/settings";
 import { useSocial } from "@/stores/social";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 type Tab = "ranking" | "requests" | "add";
 
@@ -25,7 +26,7 @@ export default function FriendsPage() {
           <PopButton href="/" color="white" className="px-3 py-2">
             ←
           </PopButton>
-          <h1 className="text-3xl font-black text-white text-stroke">フレンド</h1>
+          <h1 className="text-3xl font-black text-white text-stroke">{t("フレンド")}</h1>
         </header>
         <Friends />
       </main>
@@ -39,13 +40,13 @@ function Friends() {
   const [tab, setTab] = useState<Tab>("ranking");
   const [profileCode, setProfileCode] = useState<string | null>(null);
 
-  if (status === "loading") return <Panel>読み込み中…</Panel>;
-  if (status !== "signedIn") return <LoginRequired feature="フレンド" />;
+  if (status === "loading") return <Panel>{t("読み込み中…")}</Panel>;
+  if (status !== "signedIn") return <LoginRequired feature={t("フレンド")} />;
 
   const tabs: [Tab, string][] = [
-    ["ranking", "🏆 ランキング"],
-    ["requests", `📨 申請${incoming > 0 ? `(${incoming})` : ""}`],
-    ["add", "➕ 追加"],
+    ["ranking", t("🏆 ランキング")],
+    ["requests", t("📨 申請{v}", { v: incoming > 0 ? `(${incoming})` : "" })],
+    ["add", t("➕ 追加")],
   ];
   return (
     <>
@@ -83,7 +84,7 @@ function Ranking({ onOpen }: { onOpen: (code: string) => void }) {
     socialApi
       .friendStandings(supabase)
       .then(setRows)
-      .catch((e: Error) => setMessage(e.message));
+      .catch((e: Error) => setMessage(tData(e.message)));
   }, []);
 
   useEffect(load, [load]);
@@ -98,14 +99,14 @@ function Ranking({ onOpen }: { onOpen: (code: string) => void }) {
       setRows((current) => current?.map((r) => (r.id === row.id ? { ...r, cheeredToday: true } : r)) ?? null);
       await useSocial.getState().refresh();
     } catch (err) {
-      setMessage(err instanceof Error ? err.message : "応援できませんでした");
+      setMessage(err instanceof Error ? tData(err.message) : t("応援できませんでした"));
     }
   };
 
-  if (!rows) return <Panel>{message ?? "読み込み中…"}</Panel>;
+  if (!rows) return <Panel>{message ?? t("読み込み中…")}</Panel>;
   return (
     <Panel className="flex flex-col gap-2 px-2">
-      <p className="px-2 text-sm font-black text-slate-500">今週のXP(月曜0時にリセット)</p>
+      <p className="px-2 text-sm font-black text-slate-500">{t("今週のXP(月曜0時にリセット)")}</p>
       {message && <p className="px-2 text-sm font-black text-pink-600">{message}</p>}
       <ol className="flex flex-col gap-1" data-testid="friend-ranking">
         {rows.map((r, i) => (
@@ -124,17 +125,17 @@ function Ranking({ onOpen }: { onOpen: (code: string) => void }) {
                 type="button"
                 disabled={r.cheeredToday}
                 onClick={(e) => void cheer(r, e)}
-                aria-label={`${displayName(r)}さんを応援する`}
+                aria-label={t("{displayName}さんを応援する", { displayName: displayName(r) })}
                 className="rounded-full border-2 border-slate-900 bg-pink-300 px-2 py-0.5 text-sm font-black disabled:bg-slate-200 disabled:text-slate-400"
               >
-                {r.cheeredToday ? "済" : "👏"}
+                {r.cheeredToday ? t("済") : "👏"}
               </button>
             )}
           </li>
         ))}
       </ol>
-      {rows.length <= 1 && <p className="px-2 text-sm text-slate-500">「追加」タブからフレンドを増やそう!</p>}
-      <p className="px-2 text-xs text-slate-500">👏応援すると、送った人も受け取った人も💎{CHEER_GEMS}(1日5回まで)</p>
+      {rows.length <= 1 && <p className="px-2 text-sm text-slate-500">{t("「追加」タブからフレンドを増やそう!")}</p>}
+      <p className="px-2 text-xs text-slate-500">{t("👏応援すると、送った人も受け取った人も💎{CHEER_GEMS}(1日5回まで)", { CHEER_GEMS })}</p>
     </Panel>
   );
 }
@@ -165,33 +166,33 @@ function Requests({ onOpen }: { onOpen: (code: string) => void }) {
     await socialApi.removeFriend(supabase, id);
     await useSocial.getState().refresh();
   };
-  if (!inbox) return <Panel>読み込み中…</Panel>;
+  if (!inbox) return <Panel>{t("読み込み中…")}</Panel>;
   return (
     <>
       <Panel>
-        <h2 className="font-black">届いた申請</h2>
-        {inbox.incomingRequests.length === 0 && <p className="text-sm text-slate-500">まだありません</p>}
+        <h2 className="font-black">{t("届いた申請")}</h2>
+        {inbox.incomingRequests.length === 0 && <p className="text-sm text-slate-500">{t("まだありません")}</p>}
         <ul>
           {inbox.incomingRequests.map((p) => (
             <PersonRow key={p.id} person={p} onOpen={onOpen}>
               <button type="button" onClick={() => void respond(p.id, true)} className="rounded-lg border-2 border-slate-900 bg-emerald-300 px-2 py-1 text-sm font-black">
-                承認
+                {t("承認")}
               </button>
               <button type="button" onClick={() => void respond(p.id, false)} className="rounded-lg border-2 border-slate-900 bg-white px-2 py-1 text-sm font-black">
-                拒否
+                {t("拒否")}
               </button>
             </PersonRow>
           ))}
         </ul>
       </Panel>
       <Panel>
-        <h2 className="font-black">送った申請</h2>
-        {inbox.outgoingRequests.length === 0 && <p className="text-sm text-slate-500">まだありません</p>}
+        <h2 className="font-black">{t("送った申請")}</h2>
+        {inbox.outgoingRequests.length === 0 && <p className="text-sm text-slate-500">{t("まだありません")}</p>}
         <ul>
           {inbox.outgoingRequests.map((p) => (
             <PersonRow key={p.id} person={p} onOpen={onOpen}>
               <button type="button" onClick={() => void cancel(p.id)} className="rounded-lg border-2 border-slate-900 bg-white px-2 py-1 text-sm font-black">
-                取り消す
+                {t("取り消す")}
               </button>
             </PersonRow>
           ))}
@@ -216,12 +217,12 @@ function AddFriends({ onOpen }: { onOpen: (code: string) => void }) {
     try {
       const result = await socialApi.sendFriendRequest(supabase, friendCode);
       setMessage({
-        text: result === "accepted" ? "フレンドになりました!" : result === "already_friends" ? "もうフレンドです" : "申請を送りました",
+        text: result === "accepted" ? t("フレンドになりました!") : result === "already_friends" ? t("もうフレンドです") : t("申請を送りました"),
         error: false,
       });
       await useSocial.getState().refresh();
     } catch (e) {
-      setMessage({ text: e instanceof Error ? e.message : "送れませんでした", error: true });
+      setMessage({ text: e instanceof Error ? tData(e.message) : t("送れませんでした"), error: true });
     }
   };
 
@@ -231,12 +232,12 @@ function AddFriends({ onOpen }: { onOpen: (code: string) => void }) {
     try {
       setResults(await socialApi.searchProfiles(supabase, query));
     } catch (e) {
-      setMessage({ text: e instanceof Error ? e.message : "検索できませんでした", error: true });
+      setMessage({ text: e instanceof Error ? tData(e.message) : t("検索できませんでした"), error: true });
     }
   };
 
   const share = async () => {
-    const text = `DOPATANで一緒にTOEIC英単語やろう!このリンクから登録すると2人とも💎${INVITE_GEMS}もらえるよ`;
+    const text = t("DOPATANで一緒にTOEIC英単語やろう!このリンクから登録すると2人とも💎{INVITE_GEMS}もらえるよ", { INVITE_GEMS });
     try {
       if (navigator.share) {
         await navigator.share({ title: "DOPATAN", text, url: inviteUrl });
@@ -254,23 +255,23 @@ function AddFriends({ onOpen }: { onOpen: (code: string) => void }) {
   return (
     <>
       <Panel className="flex flex-col gap-2">
-        <h2 className="font-black">友だちを招待する</h2>
+        <h2 className="font-black">{t("友だちを招待する")}</h2>
         <p className="text-sm text-slate-600">
-          招待リンクから登録してもらうと、<b>2人とも💎{INVITE_GEMS}</b>!(相手が1回遊ぶと、あなたにも届きます)
+          {t("招待リンクから登録してもらうと、2人とも💎{INVITE_GEMS}!(相手が1回遊ぶと、あなたにも届きます)", { INVITE_GEMS })}
         </p>
         <div className="flex items-center justify-between rounded-xl bg-slate-100 px-3 py-2">
-          <span className="text-xs text-slate-500">あなたのフレンドコード</span>
+          <span className="text-xs text-slate-500">{t("あなたのフレンドコード")}</span>
           <span className="font-black tracking-widest" data-testid="my-friend-code">
             {profile?.friendCode ?? "…"}
           </span>
         </div>
         <button type="button" onClick={() => void share()} disabled={!profile} className="pop-border rounded-2xl bg-pink-400 py-2 font-black text-white">
-          {copied ? "コピーしました!" : "📤 招待リンクを送る"}
+          {copied ? t("コピーしました!") : t("📤 招待リンクを送る")}
         </button>
       </Panel>
 
       <Panel className="flex flex-col gap-2">
-        <h2 className="font-black">フレンドコードで追加</h2>
+        <h2 className="font-black">{t("フレンドコードで追加")}</h2>
         <div className="flex gap-2">
           <input
             value={code}
@@ -280,13 +281,13 @@ function AddFriends({ onOpen }: { onOpen: (code: string) => void }) {
             className="min-w-0 flex-1 rounded-xl border-[3px] border-slate-900 px-3 py-2 font-black tracking-widest"
           />
           <button type="button" onClick={() => void request(code)} disabled={code.length !== 8} className="rounded-xl border-[3px] border-slate-900 bg-yellow-300 px-3 font-black disabled:opacity-50">
-            申請
+            {t("申請")}
           </button>
         </div>
       </Panel>
 
       <Panel className="flex flex-col gap-2">
-        <h2 className="font-black">ニックネームで探す</h2>
+        <h2 className="font-black">{t("ニックネームで探す")}</h2>
         <form
           onSubmit={(e) => {
             e.preventDefault();
@@ -297,19 +298,19 @@ function AddFriends({ onOpen }: { onOpen: (code: string) => void }) {
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="2文字以上"
+            placeholder={t("2文字以上")}
             className="min-w-0 flex-1 rounded-xl border-[3px] border-slate-900 px-3 py-2 font-black"
           />
           <button type="submit" disabled={query.trim().length < 2} className="rounded-xl border-[3px] border-slate-900 bg-yellow-300 px-3 font-black disabled:opacity-50">
-            検索
+            {t("検索")}
           </button>
         </form>
-        {results && results.length === 0 && <p className="text-sm text-slate-500">見つかりませんでした</p>}
+        {results && results.length === 0 && <p className="text-sm text-slate-500">{t("見つかりませんでした")}</p>}
         <ul>
           {results?.map((p) => (
             <PersonRow key={p.id} person={p} onOpen={onOpen}>
               <button type="button" onClick={() => void request(p.friendCode)} className="rounded-lg border-2 border-slate-900 bg-yellow-300 px-2 py-1 text-sm font-black">
-                申請
+                {t("申請")}
               </button>
             </PersonRow>
           ))}

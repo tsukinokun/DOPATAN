@@ -1,4 +1,5 @@
 import { eventAt, EVENTS } from "@/lib/events";
+import { ja } from "@/lib/i18n";
 
 /** お知らせ1件。event はイベント開始(自動)、app はコードに書いたもの、server は Supabase の announcements */
 export type News = {
@@ -24,8 +25,9 @@ export function eventNews(now: number): News {
     id: `event-start:${ev.week}`,
     kind: "event",
     icon: rules.emoji,
-    title: `今週のイベント「${rules.name}」開催中!`,
-    body: `${rules.tagline}\n\n${rules.rules.map((r) => `・${r}`).join("\n")}\n\n期間は次の月曜0時(日本時間)までです。`,
+    title: ja("今週のイベント「{name}」開催中!", { name: rules.name }),
+    // 画面では1行ずつ訳すので、行ごとに組み立てる
+    body: [rules.tagline, "", ...rules.rules.map((r) => ja("・{r}", { r })), "", "期間は次の月曜0時(日本時間)までです。"].join("\n"),
     at: ev.start,
     link: "/event",
   };

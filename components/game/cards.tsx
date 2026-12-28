@@ -1,5 +1,7 @@
 import images from "@/data/images.json";
 import { POS_LABEL, type Theme, type WordSense } from "@/lib/types";
+import { t, tData } from "@/lib/i18n";
+import { meaningOf } from "@/lib/words";
 
 const THEME_COLORS: Record<Theme, string> = {
   office: "from-sky-300 to-cyan-200",
@@ -76,9 +78,9 @@ export function PictureCard({
       {showJapanese && (
         <span data-testid="card-ja" className="text-center text-sm font-black leading-tight text-slate-900 sm:text-base">
           <span className="mr-1 rounded-md bg-slate-900 px-1 text-[10px] text-white align-middle">
-            {POS_LABEL[sense.pos]}
+            {tData(POS_LABEL[sense.pos])}
           </span>
-          {sense.ja}
+          {meaningOf(sense)}
         </span>
       )}
       {revealWord && (
@@ -125,7 +127,7 @@ export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: 
       </span>
       {state === "reveal" && (
         <span className="absolute -top-4 rounded-full bg-lime-300 px-3 py-0.5 text-sm font-black text-slate-900 pop-border">
-          正解
+          {t("正解")}
         </span>
       )}
     </div>

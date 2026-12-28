@@ -1,5 +1,6 @@
 import type { PlayStats } from "@/lib/economy/ledger";
 import { accuracy, type EventRules, type Milestone } from "./types";
+import { ja } from "@/lib/i18n";
 
 export const PAGE_SIZE = 20;
 export const PAGES = 3;
@@ -27,7 +28,7 @@ const REWARDS: Record<number, Milestone["reward"]> = {
 
 const MILESTONES: Milestone[] = Object.entries(REWARDS).map(([n, reward]) => ({
   id: `s${n}`,
-  label: Number(n) % PAGE_SIZE === 0 ? `${Number(n) / PAGE_SIZE}ページ目を埋める` : `スタンプ${n}個`,
+  label: Number(n) % PAGE_SIZE === 0 ? ja("{v}ページ目を埋める", { v: Number(n) / PAGE_SIZE }) : ja("スタンプ{n}個", { n }),
   reward,
   final: Number(n) === TOTAL_STAMPS,
 }));
@@ -55,5 +56,5 @@ export const stamp: EventRules<StampState, StampStep> = {
     return { state: { stamps: to }, detail: { gained, from: state.stamps, to } };
   },
   reached: (state) => MILESTONES.filter((m) => state.stamps >= Number(m.id.slice(1))).map((m) => m.id),
-  progress: (state) => ({ value: state.stamps, max: TOTAL_STAMPS, text: `${state.stamps} / ${TOTAL_STAMPS} 個` }),
+  progress: (state) => ({ value: state.stamps, max: TOTAL_STAMPS, text: ja("{stamps} / {TOTAL_STAMPS} 個", { stamps: state.stamps, TOTAL_STAMPS }) }),
 };

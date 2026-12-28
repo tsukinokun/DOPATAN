@@ -1,5 +1,6 @@
 import { hashString, seededRng, shuffle } from "@/lib/random";
 import type { Ledger, LedgerEvent } from "./ledger";
+import { ja } from "@/lib/i18n";
 
 /** 1日分の集計。端末をまたいでマージするときは項目ごとに大きい方をとる */
 export type DailyStats = {
@@ -358,19 +359,19 @@ export function pendingRewards(args: {
   const missions = missionsFor(today);
   for (const m of missions) {
     if (m.value(daily) >= m.target) {
-      add({ id: missionEventId(today, m.id), label: `ミッション達成:${m.label}`, gems: MISSION_GEMS });
+      add({ id: missionEventId(today, m.id), label: ja("ミッション達成:{label}", { label: m.label }), gems: MISSION_GEMS });
     }
   }
   if (missions.every((m) => m.value(daily) >= m.target)) {
-    add({ id: missionEventId(today, "all"), label: "ミッション全達成ボーナス", gems: ALL_CLEAR_GEMS });
+    add({ id: missionEventId(today, "all"), label: ja("ミッション全達成ボーナス"), gems: ALL_CLEAR_GEMS });
   }
   for (const a of ACHIEVEMENTS) {
     if (a.value(achievement) >= a.target) {
-      add({ id: achievementEventId(a.id), label: `実績解除:${a.label}`, gems: a.gems });
+      add({ id: achievementEventId(a.id), label: ja("実績解除:{label}", { label: a.label }), gems: a.gems });
     }
   }
   for (const w of masteredWords) {
-    add({ id: masteryEventId(w.id), label: `マスター:${w.word}`, gems: MASTERY_GEMS });
+    add({ id: masteryEventId(w.id), label: ja("マスター:{word}", { word: w.word }), gems: MASTERY_GEMS });
   }
   return events;
 }

@@ -1,4 +1,5 @@
-import { LANGS, type Lang, type ScoreBand, type Theme, type WordSense } from "./types";
+import { getLocale, tData } from "./i18n";
+import { LANGS, langInfo, type BaseLang, type Lang, type ScoreBand, type Theme, type WordSense } from "./types";
 
 /**
  * 単語ファイルを、使うときに読み込む(最初に表示する JavaScript を軽くするため)。
@@ -52,6 +53,14 @@ export async function loadWords(lang: Lang = "en"): Promise<readonly WordSense[]
   return own;
 }
 
+/** 自分の言語の単語(意味と例文の訳に使う)を読み込む。日本語は単語データにあるので読まない */
+export async function loadBaseWords(base: BaseLang): Promise<void> {
+  if (base !== "ja") await loadOne(base);
+}
+
+/** 自分の言語の単語を読み込み済みか */
+export const isBaseLoaded = (base: BaseLang): boolean => base === "ja" || isLoaded(base);
+
 /** その言語の単語を読み込み済みか */
 export function isLoaded(lang: Lang = "en"): boolean {
   return byLang[lang] !== undefined;
@@ -73,6 +82,80 @@ const OTHER_LANGS = new Set<string>(LANGS.map((l) => l.value).filter((l) => l !=
 export function langOfId(id: string): Lang {
   const prefix = id.slice(0, id.indexOf("-"));
   return OTHER_LANGS.has(prefix) ? (prefix as Lang) : "en";
+}
+
+let index: Map<string, WordSense> | null = null;
+let indexFor: readonly WordSense[] = [];
+
+/** 読み込み済みの単語を ID から探す */
+export function wordById(id: string): WordSense | undefined {
+  if (indexFor !== words || !index) {
+    index = new Map(words.map((w) => [w.id, w]));
+    indexFor = words;
+  }
+  return index.get(id);
+}
+
+/** 単語の意味の ID(英語以外の単語は、元の英単語の ID) */
+export const conceptOf = (w: WordSense): string => w.pictureId ?? w.id;
+
+/** 同じ意味の、ほかの言語の単語(その言語を読み込んでいなければ undefined) */
+export function counterpart(w: WordSense, lang: Lang): WordSense | undefined {
+  const concept = conceptOf(w);
+  return wordById(lang === "en" ? concept : `${lang}-${concept}`);
+}
+
+/**
+ * 単語の意味を、自分の言語で(省略すると今の画面の言語)。
+ * 日本語なら和訳、ほかの言語なら同じ意味のその言語の単語。
+ */
+export function meaningOf(w: WordSense, base: BaseLang = getLocale()): string {
+  if (base === "ja") return w.ja;
+  return counterpart(w, base)?.word ?? w.ja;
+}
+
+/**
+ * 例文と、その自分の言語での訳。
+ * 例文はどの言語の単語も example.en に入っている(英語以外の単語は、その言語の例文)
+ */
+export function exampleOf(w: WordSense, base: BaseLang = getLocale()): { text: string; translation: string } {
+  if (base === "ja") return { text: w.example.en, translation: w.example.ja };
+  return { text: w.example.en, translation: counterpart(w, base)?.example.en ?? w.example.ja };
+}
+
+/** 言語の名前(日本語。画面に出すときは tData() か t() の値で訳す) */
+export function langName(lang: BaseLang): string {
+  return lang === "ja" ? "日本語" : langInfo(lang).label;
+}
+
+/** 自分の言語の名前(日本語。t() の値に渡すと訳される) */
+export const baseLabel = (base: BaseLang = getLocale()): string => langName(base);
+
+let englishByWord: Map<string, WordSense> | null = null;
+
+/**
+ * 派生語(「meet (動) 会う」)を自分の言語で。日本語ならそのまま。
+ * ほかの言語では、派生語が英単語の一覧にあればその意味を、無ければ品詞だけを添える
+ */
+export function derivativeOf(text: string, base: BaseLang = getLocale()): { word: string; pos: string; meaning: string } {
+  const m = text.match(/^(.+?) \((.)\) (.+)$/);
+  if (!m) return { word: text, pos: "", meaning: "" };
+  const [, word, pos, jaMeaning] = m;
+  if (base === "ja") return { word, pos, meaning: jaMeaning };
+  // 自分の言語が英語なら、英単語そのものが分かるので意味は添えない
+  if (base === "en") return { word, pos, meaning: "" };
+  if (!englishByWord || englishByWord.size === 0) {
+    englishByWord = new Map(getWords("en").map((w) => [w.word, w] as const).reverse());
+  }
+  const sense = englishByWord.get(word);
+  return { word, pos, meaning: sense ? meaningOf(sense, base) : "" };
+}
+
+/** 派生語の1行(「meet (動) 会う」「meet (v) reunirse」) */
+export function derivativeLabel(text: string, base: BaseLang = getLocale()): string {
+  const d = derivativeOf(text, base);
+  if (!d.pos) return text;
+  return `${d.word} (${tData(d.pos)})${d.meaning ? ` ${d.meaning}` : ""}`;
 }
 
 let known: Set<string> | null = null;

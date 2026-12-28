@@ -24,6 +24,7 @@ import {
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function CollectionPage() {
   return (
@@ -42,13 +43,13 @@ function Collection() {
         <PopButton href="/" color="white" className="px-3 py-2">
           ←
         </PopButton>
-        <h1 className="text-3xl font-black text-white text-stroke">コレクション</h1>
+        <h1 className="text-3xl font-black text-white text-stroke">{t("コレクション")}</h1>
       </header>
       <div className="grid grid-cols-2 gap-2">
         {(
           [
-            ["skins", "🎨 スキン"],
-            ["achievements", "🏆 実績"],
+            ["skins", t("🎨 スキン")],
+            ["achievements", t("🏆 実績")],
           ] as const
         ).map(([key, label]) => (
           <button
@@ -95,33 +96,33 @@ function Skins() {
   return (
     <>
       <p className="text-center text-sm font-black text-white text-stroke">
-        {copies.size} / {SKINS.length} 種類を集めた
+        {t("{size} / {length} 種類を集めた", { size: copies.size, length: SKINS.length })}
       </p>
       <Panel className="flex flex-col gap-2" testId="equipped-perks">
-        <h2 className="font-black">装備中のスキン効果</h2>
+        <h2 className="font-black">{t("装備中のスキン効果")}</h2>
         <div className="grid grid-cols-2 gap-1 text-sm font-black">
           {PERK_KINDS.map((k) => (
             <span key={k} className={`rounded-lg px-2 py-1 ${perks[k] > 0 ? "bg-emerald-100" : "bg-slate-100 text-slate-400"}`}>
-              {PERK_LABEL[k]} +{perks[k]}%
+              {tData(PERK_LABEL[k])} +{perks[k]}%
             </span>
           ))}
         </div>
         <p className="text-[11px] text-slate-500">
-          かぶるとスキンのレベルが上がり、効果が強くなります。装備している3つの効果が合計されます。
+          {t("かぶるとスキンのレベルが上がり、効果が強くなります。装備している3つの効果が合計されます。")}
         </p>
       </Panel>
       <Panel className="flex flex-col gap-1.5 py-3" testId="tickets">
-        <h2 className="text-sm font-black">🎫 スキルチケット</h2>
+        <h2 className="text-sm font-black">{t("🎫 スキルチケット")}</h2>
         {TICKET_KINDS.some((k) => tickets[k] > 0) ? (
           <div className="flex flex-wrap gap-1.5">
             {TICKET_KINDS.filter((k) => tickets[k] > 0).map((k) => (
               <span key={k} className="rounded-lg border-2 border-slate-900 bg-yellow-50 px-2 text-xs font-black" data-testid={`ticket-${k}`}>
-                {TICKET_LABEL[k]} ×{tickets[k]}
+                {tData(TICKET_LABEL[k])} ×{tickets[k]}
               </span>
             ))}
           </div>
         ) : (
-          <p className="text-[11px] text-slate-500">イベントの報酬でもらえます。持っているスキンのかぶりを1枚増やせます。</p>
+          <p className="text-[11px] text-slate-500">{t("イベントの報酬でもらえます。持っているスキンのかぶりを1枚増やせます。")}</p>
         )}
       </Panel>
       <div className="grid grid-cols-3 gap-2">
@@ -139,7 +140,7 @@ function Skins() {
                 category === c ? "bg-slate-900 text-yellow-300" : "bg-white"
               }`}
             >
-              <span className="text-sm">{TAB_LABEL[c]}</span>
+              <span className="text-sm">{tData(TAB_LABEL[c])}</span>
               <span className="text-[11px] tabular-nums opacity-80">
                 {got}/{all.length}
               </span>
@@ -148,7 +149,7 @@ function Skins() {
         })}
       </div>
       <Panel key={category} className="flex flex-col gap-3">
-        <h2 className="font-black">{CATEGORY_LABEL[category]}</h2>
+        <h2 className="font-black">{tData(CATEGORY_LABEL[category])}</h2>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {SKINS.filter((s) => s.category === category).map((skin) => {
             const have = copies.has(skin.id);
@@ -166,7 +167,7 @@ function Skins() {
                 fillDelay={0.2}
                 footer={
                   !have ? (
-                    skin.limited && <span className="text-[11px] font-black text-amber-600">🏆 イベント限定</span>
+                    skin.limited && <span className="text-[11px] font-black text-amber-600">{t("🏆 イベント限定")}</span>
                   ) : (
                     <div className="mt-auto flex gap-1">
                       <button
@@ -178,12 +179,12 @@ function Skins() {
                           isEquipped ? "bg-emerald-300" : "bg-yellow-300"
                         }`}
                       >
-                        {isEquipped ? "装備中" : "装備する"}
+                        {isEquipped ? t("装備中") : t("装備する")}
                       </button>
                       {skin.category === "sound" && (
                         <button
                           type="button"
-                          aria-label={`${skin.name} を試聴`}
+                          aria-label={t("{name} を試聴", { name: skin.name })}
                           data-sfx="off"
                           onClick={() => preview(skin.look, skinOf("sound", equipped.sound).look)}
                           className="rounded-lg border-2 border-slate-900 px-2 text-xs"
@@ -194,7 +195,7 @@ function Skins() {
                       {canTicket && (
                         <button
                           type="button"
-                          aria-label={`${skin.name} にチケットを使う`}
+                          aria-label={t("{name} にチケットを使う", { name: skin.name })}
                           onClick={() => setTicketFor(skin)}
                           data-testid={`ticket-open-${skin.id}`}
                           className="rounded-lg border-2 border-slate-900 bg-sky-200 px-1.5 text-xs"
@@ -261,8 +262,8 @@ function TicketDialog({
         transition={{ type: "spring", stiffness: 400, damping: 16 }}
         onClick={(e) => e.stopPropagation()}
       >
-        <span className="text-center font-black">🎫 「{skin.name}」に使う</span>
-        <span className="text-center text-xs text-slate-500">かぶりが1枚増えて、レベルに近づきます</span>
+        <span className="text-center font-black">{t("🎫 「{name}」に使う", { name: skin.name })}</span>
+        <span className="text-center text-xs text-slate-500">{t("かぶりが1枚増えて、レベルに近づきます")}</span>
         {usableTickets(tickets, skin).map((k) => {
           const isAny = k === "ANY";
           return (
@@ -273,12 +274,12 @@ function TicketDialog({
               data-testid={`ticket-use-${k}`}
               className={`pop-border rounded-2xl py-2 font-black ${isAny ? (confirmAny ? "bg-pink-400 text-white" : "bg-violet-200") : "bg-yellow-300"}`}
             >
-              {isAny && confirmAny ? "本当に万能チケットを使う" : `${TICKET_LABEL[k]}を使う(残り${tickets[k]})`}
+              {isAny && confirmAny ? t("本当に万能チケットを使う") : t("{v}を使う(残り{v2})", { v: TICKET_LABEL[k], v2: tickets[k] })}
             </button>
           );
         })}
         <button type="button" onClick={onClose} className="text-sm font-black text-slate-500">
-          やめる
+          {t("やめる")}
         </button>
       </motion.div>
     </motion.div>

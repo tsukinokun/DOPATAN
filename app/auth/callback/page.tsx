@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { PopButton } from "@/components/ui";
 import { useAuth } from "@/stores/auth";
+import { t, tData } from "@/lib/i18n";
 
 const TIMEOUT_MS = 10_000;
 const FAILED_MESSAGE = "ログインを完了できませんでした。もう一度お試しください。";
@@ -34,13 +35,13 @@ export default function AuthCallbackPage() {
     <main className="mx-auto flex min-h-dvh max-w-xl flex-col items-center justify-center gap-4 px-4 text-center">
       {failed ? (
         <>
-          <p className="text-lg font-black text-white text-stroke">{failed}</p>
-          <PopButton href="/account">アカウント画面へ</PopButton>
+          <p className="text-lg font-black text-white text-stroke">{tData(failed)}</p>
+          <PopButton href="/account">{t("アカウント画面へ")}</PopButton>
         </>
       ) : (
         <>
           <span className="animate-bounce text-5xl">⚡</span>
-          <p className="text-lg font-black text-white text-stroke">ログイン中…</p>
+          <p className="text-lg font-black text-white text-stroke">{t("ログイン中…")}</p>
         </>
       )}
     </main>

@@ -11,6 +11,7 @@ import { timeLeftLabel } from "@/lib/events/week";
 import { getSkin } from "@/lib/skins";
 import type { Milestone } from "@/lib/events/types";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function EventPage() {
   return (
@@ -43,9 +44,9 @@ function Event() {
           ←
         </PopButton>
         <div className="flex flex-col">
-          <span className="text-xs font-black text-white text-stroke">今週のイベント・⏰ {timeLeftLabel(ev.end, now)}</span>
+          <span className="text-xs font-black text-white text-stroke">{t("今週のイベント・⏰ {timeLeftLabel}", { timeLeftLabel: timeLeftLabel(ev.end, now) })}</span>
           <h1 className="text-3xl font-black text-white text-stroke" data-testid="event-title">
-            {rules.emoji} {rules.name}
+            {rules.emoji} {tData(rules.name)}
           </h1>
         </div>
       </header>
@@ -58,12 +59,12 @@ function Event() {
 
       <Panel className="flex flex-col gap-2">
         <div className="flex items-center justify-between gap-2">
-          <h2 className="shrink-0 font-black">報酬</h2>
+          <h2 className="shrink-0 font-black">{t("報酬")}</h2>
           <PopButton href="/presents" color="white" className="whitespace-nowrap px-3 py-1 text-sm">
-            🎁 プレゼントボックスへ
+            {t("🎁 プレゼントボックスへ")}
           </PopButton>
         </div>
-        <p className="text-xs text-slate-500">報酬はプレゼントボックスに届きます(イベント終了から7日以内に受け取ってね)。</p>
+        <p className="text-xs text-slate-500">{t("報酬はプレゼントボックスに届きます(イベント終了から7日以内に受け取ってね)。")}</p>
         <ul className="flex flex-col gap-1.5" data-testid="event-milestones">
           {upcoming.map((m) => (
             <MilestoneRow key={m.id} m={m} got={false} received={false} />
@@ -72,7 +73,7 @@ function Event() {
             <li>
               <details data-testid="event-done">
                 <summary className="cursor-pointer rounded-xl bg-emerald-100 px-2 py-1.5 text-sm font-black">
-                  ✅ 達成済み {done.length}件 ▼
+                  {t("✅ 達成済み {length}件 ▼", { length: done.length })}
                 </summary>
                 <ul className="mt-1.5 flex flex-col gap-1.5">
                   {done.map((m) => (
@@ -90,21 +91,21 @@ function Event() {
           <SkinCard skin={skin} copies={copies} />
         </div>
         <div className="flex flex-col gap-1">
-          <span className="font-black">🏆 完走報酬の限定スキン</span>
+          <span className="font-black">{t("🏆 完走報酬の限定スキン")}</span>
           <span className="text-xs text-slate-500">
-            ガチャでは手に入りません。同じイベントがまた来たときに完走すると、かぶりでレベルが上がります。
+            {t("ガチャでは手に入りません。同じイベントがまた来たときに完走すると、かぶりでレベルが上がります。")}
           </span>
         </div>
       </Panel>
 
       <Panel>
         <details>
-          <summary className="cursor-pointer font-black">ルール</summary>
+          <summary className="cursor-pointer font-black">{t("ルール")}</summary>
           <ul className="mt-2 flex list-disc flex-col gap-1 pl-5 text-sm">
             {rules.rules.map((r) => (
-              <li key={r}>{r}</li>
+              <li key={r}>{tData(r)}</li>
             ))}
-            <li>イベントは毎週月曜0時(日本時間)に切り替わります。すごろく → ビンゴ → ボスバトル → スタンプラリーの順です。</li>
+            <li>{t("イベントは毎週月曜0時(日本時間)に切り替わります。すごろく → ビンゴ → ボスバトル → スタンプラリーの順です。")}</li>
           </ul>
         </details>
       </Panel>

@@ -1,5 +1,6 @@
 import type { PlayStats } from "@/lib/economy/ledger";
 import type { EventRules, Milestone } from "./types";
+import { ja } from "@/lib/i18n";
 
 export const BOSSES: readonly { name: string; emoji: string; hp: number }[] = [
   { name: "ケロッグ", emoji: "🐸", hp: 1000 },
@@ -41,8 +42,8 @@ const REWARDS: [Milestone["reward"], Milestone["reward"]][] = [
 ];
 
 const MILESTONES: Milestone[] = BOSSES.flatMap((b, i) => [
-  { id: `b${i + 1}half`, label: `${b.name}のHPを半分削る`, reward: REWARDS[i][0] },
-  { id: `b${i + 1}down`, label: `${b.name}を倒す`, reward: REWARDS[i][1], final: i === BOSSES.length - 1 },
+  { id: `b${i + 1}half`, label: ja("{name}のHPを半分削る", { name: b.name }), reward: REWARDS[i][0] },
+  { id: `b${i + 1}down`, label: ja("{name}を倒す", { name: b.name }), reward: REWARDS[i][1], final: i === BOSSES.length - 1 },
 ]);
 
 export type BossState = { damage: number };
@@ -74,6 +75,6 @@ export const boss: EventRules<BossState, BossStep> = {
     ]),
   progress: (state) => {
     const { index } = bossAt(state.damage);
-    return { value: state.damage, max: TOTAL_HP, text: `${Math.min(index, BOSSES.length)} / ${BOSSES.length} 体撃破` };
+    return { value: state.damage, max: TOTAL_HP, text: ja("{min} / {length} 体撃破", { min: Math.min(index, BOSSES.length), length: BOSSES.length }) };
   },
 };

@@ -4,12 +4,16 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { useEffectLevel } from "@/lib/fx/effects";
 import { isMastered } from "@/lib/srs";
-import { bandRangeLabel, langInfo, LANGS, type Lang } from "@/lib/types";
+import { BASE_LANGS, bandRangeLabel, langInfo, LANGS, type BaseLang, type Lang } from "@/lib/types";
 import { isKnownWordId, langOfId } from "@/lib/words";
 import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
+import { getLocale, t, tData } from "@/lib/i18n";
 
-/** ホーム上部の「今学んでいる国」のボタン。押すと、下から出るシートでほかの国を選べる */
+/**
+ * ホーム上部の「今学んでいる国」のボタン。押すと、下から出るシートで、
+ * 自分の言語(画面と意味の言語)と、学ぶ国を選べる
+ */
 export function LangButton() {
   const lang = useSettings((s) => s.lang);
   const [open, setOpen] = useState(false);
@@ -24,7 +28,7 @@ export function LangButton() {
         className="pop-border mx-auto flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-sm font-black"
       >
         <span className="text-lg leading-none">{info.flag}</span>
-        {info.label}を学習中
+        {t("{label}を学習中", { label: info.label })}
         <span className="text-xs text-slate-500">▼</span>
       </button>
       {open && <LangSheet current={lang} onClose={() => setOpen(false)} />}
@@ -36,6 +40,8 @@ function LangSheet({ current, onClose }: { current: Lang; onClose: () => void })
   const quick = useEffectLevel() === "low";
   const progress = useProgress((s) => s.progress);
   const setLang = useSettings((s) => s.setLang);
+  const setBase = useSettings((s) => s.setBase);
+  const base: BaseLang = useSettings((s) => s.base) ?? getLocale();
   return (
     <motion.div
       className="fixed inset-0 z-50 flex items-end justify-center bg-slate-900/60"
@@ -46,7 +52,7 @@ function LangSheet({ current, onClose }: { current: Lang; onClose: () => void })
     >
       <motion.div
         role="dialog"
-        aria-label="学ぶ国を選ぶ"
+        aria-label={t("学ぶ国を選ぶ")}
         initial={quick ? false : { y: "100%" }}
         animate={{ y: 0 }}
         transition={{ type: "spring", stiffness: 380, damping: 32 }}
@@ -55,19 +61,43 @@ function LangSheet({ current, onClose }: { current: Lang; onClose: () => void })
       >
         <span className="mx-auto h-1.5 w-12 rounded-full bg-slate-300" />
         <div className="flex items-center justify-between">
-          <span className="text-lg font-black">学ぶ国を選ぶ</span>
+          <span className="text-lg font-black">{t("学ぶ国を選ぶ")}</span>
           <button
             type="button"
             onClick={onClose}
-            aria-label="閉じる"
+            aria-label={t("閉じる")}
             data-testid="lang-sheet-close"
             className="grid h-9 w-9 place-items-center rounded-full text-xl font-black text-slate-500"
           >
             ✕
           </button>
         </div>
-        <div className="flex flex-col gap-2" role="radiogroup" aria-label="学ぶ言語">
-          {LANGS.map((l) => {
+        <span className="text-sm font-black text-slate-500">{t("自分の言語(画面と意味の言語)")}</span>
+        <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label={t("自分の言語")}>
+          {BASE_LANGS.map((b) => {
+            const active = b.value === base;
+            return (
+              <button
+                key={b.value}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                // 画面の言語が変わると画面ごと描き直すので、シートは自然に閉じる
+                onClick={() => setBase(b.value)}
+                data-testid={`base-${b.value}`}
+                className={`flex items-center gap-1 rounded-full border-2 border-slate-900 px-2.5 py-1 text-sm font-black ${
+                  active ? "bg-yellow-200" : "bg-white"
+                }`}
+              >
+                <span className="text-lg leading-none">{b.flag}</span>
+                {b.native}
+              </button>
+            );
+          })}
+        </div>
+        <span className="mt-1 text-sm font-black text-slate-500">{t("学ぶ国")}</span>
+        <div className="grid grid-cols-1 gap-2 min-[420px]:grid-cols-2" role="radiogroup" aria-label={t("学ぶ言語")}>
+          {LANGS.filter((l) => l.value !== base).map((l) => {
             const active = l.value === current;
             // 単語を読み込んでいない言語もあるので、学習記録の ID から数える
             const mastered = Object.entries(progress).filter(
@@ -84,15 +114,15 @@ function LangSheet({ current, onClose }: { current: Lang; onClose: () => void })
                   onClose();
                 }}
                 data-testid={`lang-${l.value}`}
-                className={`flex items-center gap-3 rounded-2xl border-[3px] border-slate-900 px-3 py-2.5 text-left ${
+                className={`flex items-center gap-3 rounded-2xl border-[3px] border-slate-900 px-3 py-2 text-left ${
                   active ? "bg-yellow-200" : "bg-white"
                 }`}
               >
                 <span className="text-4xl leading-none">{l.flag}</span>
                 <span className="flex min-w-0 flex-1 flex-col">
-                  <span className="text-lg font-black">{l.label}</span>
-                  <span className="text-xs font-black text-slate-500">{bandRangeLabel(l.value)}</span>
-                  <span className="text-xs font-black text-slate-500">マスター {mastered}語</span>
+                  <span className="text-lg font-black">{tData(l.label)}</span>
+                  <span className="text-xs font-black text-slate-500">{tData(bandRangeLabel(l.value))}</span>
+                  <span className="text-xs font-black text-slate-500">{t("マスター {mastered}語", { mastered })}</span>
                 </span>
                 {active && <span className="text-2xl font-black text-emerald-500">✓</span>}
               </button>

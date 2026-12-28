@@ -22,6 +22,7 @@ import { burstConfetti, useEffectLevel } from "@/lib/fx/effects";
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
 import { extrasText } from "./RewardList";
+import { t, tData } from "@/lib/i18n";
 
 /** ハンコが押されるまでの時間(ポップアップが開いてから) */
 const STAMP_DELAY_S = 0.7;
@@ -70,14 +71,14 @@ export function StreakPopup() {
               transition={{ type: "spring", stiffness: 400, damping: 15 }}
               className="pop-border flex w-full max-w-sm flex-col items-center gap-3 rounded-3xl bg-white p-5 text-center"
             >
-              <span className="rainbow-text text-3xl font-black">継続ボーナス!</span>
+              <span className="rainbow-text text-3xl font-black">{t("継続ボーナス!")}</span>
               <Flame days={streak.days} from={Math.max(0, streak.days - 1)} />
               {streak.freezeUsed > 0 && (
                 <span
                   className="rounded-full bg-sky-100 px-3 py-1 text-sm font-black text-sky-700"
                   data-testid="streak-freeze-used"
                 >
-                  🛡️ お休み券で連続を守った!
+                  {t("🛡️ お休み券で連続を守った!")}
                 </span>
               )}
               <StampCard stamped={streak.calendarDay} animateLast />
@@ -89,7 +90,7 @@ export function StreakPopup() {
                   className="pop-border rounded-2xl bg-yellow-300 px-4 py-1 text-xl font-black"
                   data-testid="streak-milestone"
                 >
-                  🎉 {streak.milestone}日達成!
+                  {t("🎉 {milestone}日達成!", { milestone: streak.milestone })}
                 </motion.span>
               ) : (
                 <MilestoneBar days={streak.days} />
@@ -97,7 +98,7 @@ export function StreakPopup() {
               <ul className="w-full text-left text-sm font-black text-slate-600" data-testid="streak-rewards">
                 {streak.events.map((e) => (
                   <li key={e.id} className="flex flex-wrap justify-between gap-x-2">
-                    <span>{e.label}</span>
+                    <span>{tData(e.label)}</span>
                     <span className="ml-auto text-right">{amountText(e)}</span>
                   </li>
                 ))}
@@ -109,7 +110,7 @@ export function StreakPopup() {
                 data-testid="streak-receive"
                 className="pop-border w-full rounded-2xl bg-yellow-300 py-3 text-xl font-black"
               >
-                受け取る
+                {t("受け取る")}
               </button>
             </motion.div>
           </div>
@@ -127,14 +128,14 @@ export function StreakCalendar({ open, onClose, now }: { open: boolean; onClose:
   return (
     <Modal open={open} onClose={onClose}>
       <div className="flex w-full flex-col items-center gap-3" data-testid="streak-calendar">
-        <span className="rainbow-text text-3xl font-black">継続ボーナス</span>
+        <span className="rainbow-text text-3xl font-black">{t("継続ボーナス")}</span>
         <Flame days={days} />
         <span className="text-sm font-black text-slate-600" data-testid="streak-status">
           {playedToday
-            ? "今日の分は受け取り済み! また明日"
+            ? t("今日の分は受け取り済み! また明日")
             : days > 0
-              ? `今日遊ぶと${days + 1}日目!`
-              : "1回遊ぶと継続ボーナスがもらえるよ"}
+              ? t("今日遊ぶと{v}日目!", { v: days + 1 })
+              : t("1回遊ぶと継続ボーナスがもらえるよ")}
         </span>
         <StampCard stamped={stamped} next={playedToday ? undefined : stamped + 1} />
         <MilestoneBar days={days} />
@@ -145,7 +146,7 @@ export function StreakCalendar({ open, onClose, now }: { open: boolean; onClose:
           className="pop-border w-full rounded-2xl bg-white py-2 text-lg font-black"
           data-testid="streak-calendar-close"
         >
-          閉じる
+          {t("閉じる")}
         </button>
       </div>
     </Modal>
@@ -165,7 +166,7 @@ function Flame({ days, from }: { days: number; from?: number }) {
       </motion.span>
       <span>
         <Ticker value={days} from={from} delay={0.3} testId="streak-days" />
-        日継続
+        {t("日継続")}
       </span>
     </span>
   );
@@ -173,7 +174,7 @@ function Flame({ days, from }: { days: number; from?: number }) {
 
 function rewardText(r: StreakReward | null): string {
   if (!r) return "";
-  const tickets = Object.keys(r.tickets ?? {}).map((k) => (k === "ANY" ? "万能券" : `${k}券`));
+  const tickets = Object.keys(r.tickets ?? {}).map((k) => (k === "ANY" ? t("万能券") : t("{k}券", { k })));
   return [r.coins && `🪙${r.coins}`, r.gems && `💎${r.gems}`, ...tickets].filter(Boolean).join("+");
 }
 
@@ -207,11 +208,11 @@ function StampCard({ stamped, animateLast = false, next }: { stamped: number; an
                   : "border-slate-900 bg-slate-50"
             } ${!done && day !== next ? "opacity-70" : ""} ${day === next ? "animate-pulse border-pink-500" : ""}`}
           >
-            <span className="text-[10px] text-slate-500">{day === next ? "今日" : `${day}日目`}</span>
+            <span className="text-[10px] text-slate-500">{day === next ? t("今日") : t("{day}日目", { day })}</span>
             {last ? (
               <>
                 <span className="text-xl leading-none">🎁</span>
-                <span className="text-[11px]">💎{reward.gems}・R券・🛡️</span>
+                <span className="text-[11px]">{t("💎{gems}・R券・🛡️", { gems: reward.gems ?? 0 })}</span>
               </>
             ) : (
               <span className="text-[13px]">{rewardShort(reward)}</span>
@@ -233,10 +234,10 @@ function Stamp({ animate: wanted }: { animate: boolean }) {
       initial={animate ? { scale: 3, opacity: 0, rotate: -40 } : false}
       animate={{ scale: 1, opacity: 1, rotate: -12 }}
       transition={animate ? { delay: STAMP_DELAY_S, type: "spring", stiffness: 500, damping: 14 } : undefined}
-      aria-label="済"
+      aria-label={t("済")}
     >
       <span className="grid h-7 w-7 place-items-center rounded-full border-[3px] border-rose-500 bg-white text-sm font-black text-rose-500">
-        済
+        {t("済")}
       </span>
     </motion.span>
   );
@@ -252,7 +253,7 @@ function MilestoneBar({ days }: { days: number }) {
     <div className="flex w-full flex-col gap-1" data-testid="streak-next">
       <span className="flex justify-between gap-2 text-[13px] font-black text-slate-600">
         <span className="whitespace-nowrap">
-          次の節目 {next}日まで あと{next - days}日
+          {t("次の節目 {next}日まで あと{v}日", { next, v: next - days })}
         </span>
         <span className="shrink-0">{rewardText(milestoneReward(next))}</span>
       </span>
@@ -272,11 +273,11 @@ function FreezeCount({ count, explain = false }: { count: number; explain?: bool
   return (
     <div className="flex w-full flex-col items-center gap-0.5">
       <span className="text-sm font-black" data-testid="freeze-count">
-        🛡️ お休み券 {count}/{FREEZE_MAX}枚
+        {t("🛡️ お休み券 {count}/{FREEZE_MAX}枚", { count, FREEZE_MAX })}
       </span>
       {explain && (
         <span className="text-[11px] font-bold text-slate-500">
-          遊べなかった日に自動で使われ、連続が切れません(7日目にもらえる)
+          {t("遊べなかった日に自動で使われ、連続が切れません(7日目にもらえる)")}
         </span>
       )}
     </div>

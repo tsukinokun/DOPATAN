@@ -17,6 +17,7 @@ import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
 import { useSocial } from "@/stores/social";
 import { useWallet } from "@/stores/wallet";
+import { t, tData } from "@/lib/i18n";
 
 export default function ProfilePage() {
   return (
@@ -26,14 +27,14 @@ export default function ProfilePage() {
           <PopButton href="/" color="white" className="px-3 py-2">
             ←
           </PopButton>
-          <h1 className="text-3xl font-black text-white text-stroke">プロフィール</h1>
+          <h1 className="text-3xl font-black text-white text-stroke">{t("プロフィール")}</h1>
         </header>
         <NameCard />
         <LevelBar />
         <BasicStats />
         <WordStats />
         <RecentChart />
-        <h2 className="text-xl font-black text-white text-stroke">実績</h2>
+        <h2 className="text-xl font-black text-white text-stroke">{t("実績")}</h2>
         <Achievements />
       </main>
     </Hydrated>
@@ -48,7 +49,7 @@ function NameCard() {
   const guestName = useSettings((s) => s.guestName);
   const [editing, setEditing] = useState(false);
   const signedIn = status === "signedIn";
-  const name = signedIn ? (profile ? displayName(profile) : "読み込み中…") : (guestName ?? "ゲスト");
+  const name = signedIn ? (profile ? displayName(profile) : t("読み込み中…")) : (guestName ?? t("ゲスト"));
 
   return (
     <Panel className="flex flex-col gap-3">
@@ -63,11 +64,11 @@ function NameCard() {
           <span className="truncate text-2xl font-black" data-testid="profile-name">
             {name}
           </span>
-          {signedIn && profile && <span className="text-xs text-slate-500">フレンドコード {profile.friendCode}</span>}
+          {signedIn && profile && <span className="text-xs text-slate-500">{t("フレンドコード {friendCode}", { friendCode: profile.friendCode })}</span>}
         </div>
         {!editing && (signedIn ? profile !== null : true) && (
           <PopButton color="yellow" className="shrink-0 px-3 py-2 text-sm" onClick={() => setEditing(true)} testId="edit-name">
-            ✏️ 名前を変える
+            {t("✏️ 名前を変える")}
           </PopButton>
         )}
       </div>
@@ -85,10 +86,10 @@ function NameCard() {
       {status !== "disabled" && (
         <div className="flex items-center justify-between gap-2 border-t-2 border-dashed border-slate-200 pt-3 text-sm">
           <span className="min-w-0 truncate font-bold text-slate-600">
-            {signedIn ? `☁️ ログイン中(${email ?? "メールアドレスなし"})` : "👤 ゲスト(記録はこの端末だけ)"}
+            {signedIn ? t("☁️ ログイン中({v})", { v: email ?? t("メールアドレスなし") }) : t("👤 ゲスト(記録はこの端末だけ)")}
           </span>
           <PopButton href="/account" color="white" className="shrink-0 px-3 py-1.5 text-sm" testId="open-account">
-            {signedIn ? "アカウント" : "ログイン"}
+            {signedIn ? t("アカウント") : t("ログイン")}
           </PopButton>
         </div>
       )}
@@ -114,16 +115,16 @@ function BasicStats() {
   const [today] = useState(() => dateKey(Date.now()));
   return (
     <Panel className="flex flex-col gap-2" testId="basic-stats">
-      <h2 className="font-black">記録</h2>
+      <h2 className="font-black">{t("記録")}</h2>
       <div className="grid grid-cols-3 gap-2">
-        <Stat label="プレイ回数" value={sessions} unit="回" />
-        <Stat label="ハイスコア" value={bestScore} />
-        <Stat label="最大コンボ" value={bestCombo} />
-        <Stat label="累計XP" value={totalXp(ledger)} />
-        <Stat label="フィーバー" value={totalFevers(ledger)} unit="回" />
-        <Stat label="ログイン日数" value={loginDates.length} unit="日" />
-        <Stat label="連続ログイン" value={currentStreak(loginDates, today)} unit="日" />
-        <Stat label="最長連続" value={longestStreak(loginDates)} unit="日" />
+        <Stat label={t("プレイ回数")} value={sessions} unit={t("回")} />
+        <Stat label={t("ハイスコア")} value={bestScore} />
+        <Stat label={t("最大コンボ")} value={bestCombo} />
+        <Stat label={t("累計XP")} value={totalXp(ledger)} />
+        <Stat label={t("フィーバー")} value={totalFevers(ledger)} unit={t("回")} />
+        <Stat label={t("ログイン日数")} value={loginDates.length} unit={t("日")} />
+        <Stat label={t("連続ログイン")} value={currentStreak(loginDates, today)} unit={t("日")} />
+        <Stat label={t("最長連続")} value={longestStreak(loginDates)} unit={t("日")} />
       </div>
     </Panel>
   );
@@ -139,7 +140,7 @@ function WordStats() {
   const words = useWords(lang);
   // 区分ごとの内訳(英語は TOEIC の点数帯、ほかの言語は入門〜上級)
   const bands = SCORE_BANDS.map((b) => ({ label: bandLabel(b, lang), list: words.filter((w) => w.band === b) }));
-  const rows = [{ label: lang === "en" ? "全体" : `${langInfo(lang).flag} ${langInfo(lang).label}`, list: words }, ...bands].map(
+  const rows = [{ label: lang === "en" ? t("全体") : `${langInfo(lang).flag} ${tData(langInfo(lang).label)}`, list: words }, ...bands].map(
     ({ label, list }) => ({
       label,
       total: list.length,
@@ -158,24 +159,24 @@ function WordStats() {
   return (
     <Panel className="flex flex-col gap-3" testId="word-stats">
       <div className="flex items-baseline justify-between">
-        <h2 className="font-black">単語</h2>
+        <h2 className="font-black">{t("単語")}</h2>
         <span className="text-sm font-black text-slate-600">
-          正答率 <span className="text-lg text-pink-500">{accuracy === null ? "-" : `${accuracy}%`}</span>
+          {t("正答率")} <span className="text-lg text-pink-500">{accuracy === null ? "-" : `${accuracy}%`}</span>
         </span>
       </div>
       {rows.map((r, i) => (
         <div key={r.label} className="flex flex-col gap-1">
           <div className="flex items-baseline justify-between text-sm font-black">
-            <span>{r.label}</span>
+            <span>{tData(r.label)}</span>
             <span className="tabular-nums text-slate-600">
-              学習 {r.learned} / {r.total}・マスター {r.mastered}
+              {t("学習 {learned} / {total}・マスター {mastered}", { learned: r.learned, total: r.total, mastered: r.mastered })}
             </span>
           </div>
           <Bar value={r.learned} max={r.total} className="bg-gradient-to-r from-sky-400 to-violet-500" delay={i * 0.1} />
           <Bar value={r.mastered} max={r.total} className="bg-amber-400" delay={i * 0.1 + 0.05} />
         </div>
       ))}
-      <p className="text-xs text-slate-500">上のバーは学習した単語、下のバーはマスターした単語です。</p>
+      <p className="text-xs text-slate-500">{t("上のバーは学習した単語、下のバーはマスターした単語です。")}</p>
     </Panel>
   );
 }
@@ -191,16 +192,16 @@ function RecentChart() {
   return (
     <Panel className="flex flex-col gap-3" testId="recent-chart">
       <div className="flex items-baseline justify-between">
-        <h2 className="font-black">最近30日</h2>
+        <h2 className="font-black">{t("最近30日")}</h2>
         <span className="text-sm font-black text-slate-600">
-          {playedDays}日プレイ・正解 {totalCorrect.toLocaleString()}
+          {t("{playedDays}日プレイ・正解 {totalCorrect}", { playedDays, totalCorrect: totalCorrect.toLocaleString() })}
         </span>
       </div>
-      <div className="flex h-28 items-end gap-[3px]" role="img" aria-label={`最近30日で${playedDays}日プレイし、合計${totalCorrect}問正解`}>
+      <div className="flex h-28 items-end gap-[3px]" role="img" aria-label={t("最近30日で{playedDays}日プレイし、合計{totalCorrect}問正解", { playedDays, totalCorrect })}>
         {days.map((d, i) => (
           <motion.div
             key={d.date}
-            title={`${d.date.slice(5).replace("-", "/")}:正解 ${d.correct}(${d.sessions}回)`}
+            title={t("{replace}:正解 {correct}({sessions}回)", { replace: d.date.slice(5).replace("-", "/"), correct: d.correct, sessions: d.sessions })}
             className={`flex-1 rounded-t-md border-2 border-b-0 border-slate-900 ${d.date === today ? "bg-pink-400" : "bg-sky-400"}`}
             initial={{ height: 0 }}
             animate={{ height: d.correct === 0 ? 3 : `${Math.max(8, (d.correct / max) * 100)}%` }}
@@ -211,7 +212,7 @@ function RecentChart() {
       </div>
       <div className="flex justify-between text-xs font-bold text-slate-500">
         <span>{days[0].date.slice(5).replace("-", "/")}</span>
-        <span>今日</span>
+        <span>{t("今日")}</span>
       </div>
     </Panel>
   );

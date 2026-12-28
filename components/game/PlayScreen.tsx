@@ -24,6 +24,7 @@ import { FEVER_EVERY, Hud } from "./Hud";
 import { BigBanner, FeverOverlay, PauseDialog, ScorePopup } from "./Overlays";
 import { QuestionBoard, type Feedback } from "./QuestionBoard";
 import { SpellingBoard } from "./SpellingBoard";
+import { t } from "@/lib/i18n";
 
 /** 出題形式に合った盤面。忘れかけたマスター単語の復習には「久しぶり!」の印を付ける */
 function Board(props: React.ComponentProps<typeof QuestionBoard>) {
@@ -38,7 +39,7 @@ function Board(props: React.ComponentProps<typeof QuestionBoard>) {
         className="pointer-events-none absolute left-3 top-1 z-10 rounded-full border-2 border-slate-900 bg-lime-200 px-2 text-xs font-black"
         data-testid="comeback-badge"
       >
-        🧠 久しぶり!
+        {t("🧠 久しぶり!")}
       </motion.span>
       {board}
     </div>
@@ -139,7 +140,7 @@ export function PlayScreen() {
       // リスニングは問題が出たらすぐ聞かせる(効果音の設定とは関係なく、聞かないと答えられないため)
       if (q.mode === "listening") speak(q.target.word, q.target.lang);
       if (q.isIntro) {
-        showBanner({ text: "NEW!", sub: "新しい単語", className: "rainbow-text" }, 800);
+        showBanner({ text: "NEW!", sub: t("新しい単語"), className: "rainbow-text" }, 800);
         playSound(() => {
           sfx.intro();
           speak(q.target.word, q.target.lang);
@@ -238,7 +239,7 @@ export function PlayScreen() {
   const startFever = useCallback(() => {
     setFever(true);
     stats.current.feverCount++;
-    showBanner({ text: "FEVER!!", sub: "スコア3倍", className: "rainbow-text" }, 1100);
+    showBanner({ text: "FEVER!!", sub: t("スコア3倍"), className: "rainbow-text" }, 1100);
     playSound(() => sfx.fever());
     feverConfetti(level);
     vibrate([40, 30, 40, 30, 120]);
@@ -289,8 +290,8 @@ export function PlayScreen() {
             const days = daysUntilReview(next, Date.now());
             showBanner(
               hinted
-                ? { text: "思い出した!", sub: `次の復習は${days}日後`, className: "text-sky-200" }
-                : { text: "覚えてた!", sub: `次の復習は${days}日後`, className: "text-lime-300" },
+                ? { text: t("思い出した!"), sub: t("次の復習は{days}日後", { days }), className: "text-sky-200" }
+                : { text: t("覚えてた!"), sub: t("次の復習は{days}日後", { days }), className: "text-lime-300" },
               1000,
             );
           } else if (nextCombo % 5 === 0) {
@@ -302,7 +303,7 @@ export function PlayScreen() {
         stats.current.wrong++;
         setCombo(0);
         if (question.comeback) {
-          showBanner({ text: "おしい!", sub: `${daysUntilReview(next, Date.now()) || 1}日後にもう一度`, className: "text-pink-200" }, 1000);
+          showBanner({ text: t("おしい!"), sub: t("{v}日後にもう一度", { v: daysUntilReview(next, Date.now()) || 1 }), className: "text-pink-200" }, 1000);
         }
         playSound(() => {
           sfx.wrong();
@@ -351,7 +352,7 @@ export function PlayScreen() {
       <div className="relative z-10 mx-auto flex w-full max-w-2xl flex-1 flex-col">
         {weakMode && (
           <span className="mx-auto mt-2 rounded-full border-2 border-slate-900 bg-orange-400 px-3 text-xs font-black text-white" data-testid="weak-mode">
-            🔥 苦手復習
+            {t("🔥 苦手復習")}
           </span>
         )}
         <Hud

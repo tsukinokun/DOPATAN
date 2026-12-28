@@ -8,6 +8,7 @@ import { dateKey } from "@/lib/economy/rewards";
 import { playStreak } from "@/lib/economy/streak";
 import { StreakCalendar } from "./StreakPopup";
 import { useWallet } from "@/stores/wallet";
+import { t } from "@/lib/i18n";
 
 /** コイン・ジェムと、遊んだ日の連続(タップで継続ボーナスのカードを開く) */
 export function CurrencyBar({ now }: { now: number }) {
@@ -24,15 +25,15 @@ export function CurrencyBar({ now }: { now: number }) {
         type="button"
         onClick={() => setOpen(true)}
         data-testid="streak-chip"
-        aria-label={`${days}日継続。継続ボーナスを見る`}
+        aria-label={t("{days}日継続。継続ボーナスを見る", { days })}
         animate={playedToday ? undefined : { rotate: [0, -4, 4, -4, 0] }}
         transition={playedToday ? undefined : { duration: 0.6, repeat: Infinity, repeatDelay: 2.5 }}
         className="pop-border relative ml-auto whitespace-nowrap rounded-full bg-orange-400 px-3 py-1 text-sm font-black text-white"
       >
-        🔥 {days}日継続
+        {t("🔥 {days}日継続", { days })}
         {!playedToday && (
           <span className="absolute -right-2 -top-3 rounded-full border-2 border-slate-900 bg-yellow-300 px-1.5 text-[10px] text-slate-900">
-            今日まだ!
+            {t("今日まだ!")}
           </span>
         )}
       </motion.button>

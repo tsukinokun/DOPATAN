@@ -7,6 +7,7 @@ import { NicknameForm } from "@/components/social/common";
 import { displayName } from "@/lib/social/names";
 import { useAuth, type SyncState } from "@/stores/auth";
 import { useSocial } from "@/stores/social";
+import { t, tData } from "@/lib/i18n";
 
 export default function AccountPage() {
   return (
@@ -16,7 +17,7 @@ export default function AccountPage() {
           <PopButton href="/" color="white" className="px-3 py-2">
             ←
           </PopButton>
-          <h1 className="text-3xl font-black text-white text-stroke">アカウント</h1>
+          <h1 className="text-3xl font-black text-white text-stroke">{t("アカウント")}</h1>
         </header>
         <Account />
       </main>
@@ -37,15 +38,15 @@ function Account() {
   if (status === "disabled") {
     return (
       <Panel>
-        <p className="font-black">ログイン機能は準備中です。</p>
-        <p className="mt-1 text-sm text-slate-600">今はゲストとして遊べます。記録はこの端末に保存されます。</p>
+        <p className="font-black">{t("ログイン機能は準備中です。")}</p>
+        <p className="mt-1 text-sm text-slate-600">{t("今はゲストとして遊べます。記録はこの端末に保存されます。")}</p>
       </Panel>
     );
   }
   if (status === "loading") {
     return (
       <Panel>
-        <p className="font-black">読み込み中…</p>
+        <p className="font-black">{t("読み込み中…")}</p>
       </Panel>
     );
   }
@@ -54,14 +55,14 @@ function Account() {
       <>
         <NicknamePanel />
         <Panel className="flex flex-col gap-3">
-          <p className="text-sm text-slate-500">ログイン中</p>
+          <p className="text-sm text-slate-500">{t("ログイン中")}</p>
           <p className="break-all text-lg font-black" data-testid="account-email">
-            {email ?? "(メールアドレスなし)"}
+            {email ?? t("(メールアドレスなし)")}
           </p>
-          <p className="text-sm font-black">{SYNC_LABEL[syncState]}</p>
-          <p className="text-xs text-slate-500">同じアカウントでログインすれば、PCでもスマホでも同じ記録で遊べます。</p>
+          <p className="text-sm font-black">{tData(SYNC_LABEL[syncState])}</p>
+          <p className="text-xs text-slate-500">{t("同じアカウントでログインすれば、PCでもスマホでも同じ記録で遊べます。")}</p>
           <PopButton color="white" onClick={() => void getSupabase()?.auth.signOut()} testId="sign-out">
-            ログアウト
+            {t("ログアウト")}
           </PopButton>
         </Panel>
       </>
@@ -75,17 +76,17 @@ function NicknamePanel() {
   const [saved, setSaved] = useState(false);
   return (
     <Panel className="flex flex-col gap-2">
-      <h2 className="font-black">ニックネーム</h2>
+      <h2 className="font-black">{t("ニックネーム")}</h2>
       {profile ? (
         <>
           <p className="text-sm text-slate-500">
-            今の表示:{displayName(profile)}(フレンドコード {profile.friendCode})
+            {t("今の表示:{displayName}(フレンドコード {friendCode})", { displayName: displayName(profile), friendCode: profile.friendCode })}
           </p>
           <NicknameForm key={profile.nickname ?? ""} onDone={() => setSaved(true)} />
-          {saved && <p className="text-sm font-black text-emerald-700">保存しました</p>}
+          {saved && <p className="text-sm font-black text-emerald-700">{t("保存しました")}</p>}
         </>
       ) : (
-        <p className="text-sm text-slate-500">読み込み中…</p>
+        <p className="text-sm text-slate-500">{t("読み込み中…")}</p>
       )}
     </Panel>
   );
@@ -93,13 +94,13 @@ function NicknamePanel() {
 
 /** Supabase の英語のエラーを日本語にする */
 function toJapanese(message: string): string {
-  if (/invalid login credentials/i.test(message)) return "メールアドレスかパスワードが違います。";
-  if (/email not confirmed/i.test(message)) return "確認メールのリンクを開いてから、ログインしてください。";
-  if (/already registered/i.test(message)) return "このメールアドレスは登録済みです。ログインしてください。";
-  if (/password should be at least/i.test(message)) return "パスワードは6文字以上にしてください。";
-  if (/failed to fetch|network/i.test(message)) return "通信できませんでした。電波の良い場所でやり直してください。";
-  if (/rate limit/i.test(message)) return "試行回数が多すぎます。少し待ってからやり直してください。";
-  return `エラーが起きました:${message}`;
+  if (/invalid login credentials/i.test(message)) return t("メールアドレスかパスワードが違います。");
+  if (/email not confirmed/i.test(message)) return t("確認メールのリンクを開いてから、ログインしてください。");
+  if (/already registered/i.test(message)) return t("このメールアドレスは登録済みです。ログインしてください。");
+  if (/password should be at least/i.test(message)) return t("パスワードは6文字以上にしてください。");
+  if (/failed to fetch|network/i.test(message)) return t("通信できませんでした。電波の良い場所でやり直してください。");
+  if (/rate limit/i.test(message)) return t("試行回数が多すぎます。少し待ってからやり直してください。");
+  return t("エラーが起きました:{message}", { message });
 }
 
 function SignInForms() {
@@ -127,7 +128,7 @@ function SignInForms() {
     if (mode === "signUp") {
       const { data, error } = await auth.signUp({ email, password, options: { emailRedirectTo: redirectTo } });
       if (error) setMessage({ text: toJapanese(error.message), error: true });
-      else if (!data.session) setMessage({ text: "確認メールを送りました。メールのリンクを開くとログインできます。", error: false });
+      else if (!data.session) setMessage({ text: t("確認メールを送りました。メールのリンクを開くとログインできます。"), error: false });
     } else {
       const { error } = await auth.signInWithPassword({ email, password });
       if (error) setMessage({ text: toJapanese(error.message), error: true });
@@ -138,10 +139,10 @@ function SignInForms() {
   return (
     <>
       <Panel className="flex flex-col gap-3">
-        <p className="font-black">ログインすると記録がクラウドに保存され、PCとスマホで同じ記録で遊べます。</p>
-        <p className="text-xs text-slate-500">ゲストで遊んだ記録は、ログインしたときに引き継がれます。</p>
+        <p className="font-black">{t("ログインすると記録がクラウドに保存され、PCとスマホで同じ記録で遊べます。")}</p>
+        <p className="text-xs text-slate-500">{t("ゲストで遊んだ記録は、ログインしたときに引き継がれます。")}</p>
         <PopButton color="white" onClick={() => void signInWithGoogle()} testId="google-sign-in">
-          <span className="text-lg font-black text-blue-600">G</span> Googleでログイン
+          <span className="text-lg font-black text-blue-600">G</span> {t("Googleでログイン")}
         </PopButton>
       </Panel>
 
@@ -158,7 +159,7 @@ function SignInForms() {
                   mode === m ? "bg-slate-900 text-yellow-300" : "bg-white"
                 }`}
               >
-                {m === "signIn" ? "ログイン" : "新規登録"}
+                {m === "signIn" ? t("ログイン") : t("新規登録")}
               </button>
             ))}
           </div>
@@ -166,7 +167,7 @@ function SignInForms() {
             type="email"
             required
             autoComplete="email"
-            placeholder="メールアドレス"
+            placeholder={t("メールアドレス")}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="rounded-xl border-[3px] border-slate-900 px-3 py-2 font-black"
@@ -176,7 +177,7 @@ function SignInForms() {
             required
             minLength={6}
             autoComplete={mode === "signIn" ? "current-password" : "new-password"}
-            placeholder="パスワード(6文字以上)"
+            placeholder={t("パスワード(6文字以上)")}
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             className="rounded-xl border-[3px] border-slate-900 px-3 py-2 font-black"
@@ -186,7 +187,7 @@ function SignInForms() {
             disabled={busy}
             className="pop-border rounded-2xl bg-yellow-300 py-3 text-lg font-black disabled:opacity-50"
           >
-            {mode === "signIn" ? "メールでログイン" : "メールで登録"}
+            {mode === "signIn" ? t("メールでログイン") : t("メールで登録")}
           </button>
           {message && (
             <p className={`text-sm font-black ${message.error ? "text-pink-600" : "text-emerald-700"}`}>{message.text}</p>
@@ -195,7 +196,7 @@ function SignInForms() {
       </Panel>
 
       <PopButton href="/" color="mint">
-        ゲストのまま遊ぶ
+        {t("ゲストのまま遊ぶ")}
       </PopButton>
     </>
   );

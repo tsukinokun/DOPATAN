@@ -15,6 +15,7 @@ import { PRACTICE_STEPS, practiceQuestion } from "@/lib/tutorial/practice";
 import { getWords } from "@/lib/words";
 import { useSettings } from "@/stores/settings";
 import { useTutorial } from "@/stores/tutorial";
+import { t, tData } from "@/lib/i18n";
 
 const NEXT_DELAY_CORRECT = 900;
 const RETRY_DELAY = 1700;
@@ -74,7 +75,7 @@ export function PracticeScreen() {
     preloadVoice(question.target.word, question.target.lang);
     if (question.mode === "listening") speak(question.target.word, question.target.lang);
     if (!question.isIntro) return;
-    later(() => setBanner({ text: "NEW!", sub: "新しい単語", className: "rainbow-text" }), 0);
+    later(() => setBanner({ text: "NEW!", sub: t("新しい単語"), className: "rainbow-text" }), 0);
     later(() => setBanner(null), 800);
     playSound(() => {
       sfx.intro();
@@ -133,7 +134,7 @@ export function PracticeScreen() {
 
   const showFever = useCallback(() => {
     setFever(true);
-    setBanner({ text: "FEVER!!", sub: "スコア3倍", className: "rainbow-text" });
+    setBanner({ text: "FEVER!!", sub: t("スコア3倍"), className: "rainbow-text" });
     playSound(() => sfx.fever());
     feverConfetti(level);
     vibrate([40, 30, 40, 30, 120]);
@@ -162,20 +163,20 @@ export function PracticeScreen() {
   const guideText =
     step.kind === "question"
       ? wrongOnce && feedback === null
-        ? `おしい! もう一度やってみよう。${tapToAnswer || !step.textNoTap ? step.text : step.textNoTap}`
+        ? t("おしい! もう一度やってみよう。{v}", { v: tapToAnswer || !step.textNoTap ? step.text : step.textNoTap })
         : feedback?.correct === false
-          ? "おしい! 光っているのが正解。発音も聞いてみてね。"
+          ? t("おしい! 光っているのが正解。発音も聞いてみてね。")
           : feedback?.correct
-            ? "せいかい!"
+            ? t("せいかい!")
             : tapToAnswer || !step.textNoTap
               ? step.text
               : step.textNoTap
       : step.fever && feverSeen
-        ? "これがフィーバー! 画面が虹色に光っている間は、スコアが3倍だよ。"
+        ? t("これがフィーバー! 画面が虹色に光っている間は、スコアが3倍だよ。")
         : step.text;
   /** 問題が作れなかったとき(単語データが変わったとき)は説明だけにして先へ進める */
   const talking = step.kind === "talk" || !question;
-  const talkButton = step.kind === "talk" ? (step.fever && feverSeen ? "つぎへ" : step.button) : "つぎへ";
+  const talkButton = step.kind === "talk" ? (step.fever && feverSeen ? t("つぎへ") : step.button) : t("つぎへ");
   const onPickup = useCallback(() => playSound(() => sfx.pickup()), [playSound]);
 
 
@@ -201,7 +202,7 @@ export function PracticeScreen() {
 
         <Guide
           key={`${step.id}-${guideText}`}
-          text={guideText}
+          text={tData(guideText)}
           stepNumber={index + 1}
           total={PRACTICE_STEPS.length}
           onSkip={finish}
@@ -247,7 +248,7 @@ export function PracticeScreen() {
                   transition={{ type: "spring", stiffness: 400, damping: 15 }}
                   className="pop-border w-full max-w-sm rounded-2xl bg-yellow-300 py-4 text-2xl font-black text-slate-900"
                 >
-                  {talkButton}
+                  {tData(talkButton)}
                 </motion.button>
               )}
             </AnimatePresence>
@@ -292,7 +293,7 @@ function Guide({
       >
         <div className="flex items-center justify-between gap-2">
           <span className="text-[11px] font-black text-slate-400" data-testid="tutorial-step">
-            練習 {stepNumber} / {total}
+            {t("練習 {stepNumber} / {total}", { stepNumber, total })}
           </span>
           <button
             type="button"
@@ -300,7 +301,7 @@ function Guide({
             data-testid="tutorial-skip"
             className="rounded-full px-2 text-xs font-black text-slate-400 underline"
           >
-            スキップ ▶
+            {t("スキップ ▶")}
           </button>
         </div>
         <p className={`font-black leading-snug text-slate-900 ${big ? "text-lg" : "text-sm"}`} data-testid="tutorial-text">

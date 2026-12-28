@@ -1,3 +1,4 @@
+import { getLocale } from "@/lib/i18n";
 import { getSupabase } from "@/lib/supabase/client";
 
 /**
@@ -42,12 +43,14 @@ async function save(sub: PushSubscription): Promise<void> {
   const json = sub.toJSON();
   const supabase = getSupabase();
   if (!supabase || !json.keys) throw new Error("not configured");
-  const { error } = await supabase.rpc("save_push_subscription", {
-    p_endpoint: sub.endpoint,
-    p_p256dh: json.keys.p256dh,
-    p_auth: json.keys.auth,
-  });
-  if (error) throw error;
+  const args = { p_endpoint: sub.endpoint, p_p256dh: json.keys.p256dh, p_auth: json.keys.auth };
+  // 通知を画面と同じ言語で受け取る(0008_push_lang.sql)
+  const { error } = await supabase.rpc("save_push_subscription", { ...args, p_lang: getLocale() });
+  if (!error) return;
+  // 0008 をまだ実行していないデータベースでは、言語なしで登録する(通知は日本語で届く)
+  if (error.code !== "PGRST202") throw error;
+  const { error: fallback } = await supabase.rpc("save_push_subscription", args);
+  if (fallback) throw fallback;
 }
 
 /** 今この端末で通知がオンか */
@@ -78,7 +81,10 @@ export async function disablePush(): Promise<void> {
   await sub.unsubscribe();
 }
 
-/** ログインしたときに、通知がオンなら登録し直してアカウントと結び付ける(個別のプレゼントの通知用) */
+/**
+ * 通知がオンなら登録し直す。ログインしたとき(アカウントと結び付けて、個別のプレゼントを通知するため)と、
+ * 自分の言語を変えたとき(通知の言語を合わせるため)に呼ぶ
+ */
 export async function refreshPushSubscription(): Promise<void> {
   if (!(await pushEnabled())) return;
   const reg = await navigator.serviceWorker.getRegistration();

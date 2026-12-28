@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { AnimatedBar } from "@/components/fx/AnimatedBar";
 import { timeLeftLabel } from "@/lib/events/week";
 import { useCurrentSeason } from "./useSeason";
+import { t, tData } from "@/lib/i18n";
 
 /** ホームに出す季節イベント(期間中だけ) */
 export function SeasonBanner() {
@@ -29,18 +30,18 @@ export function SeasonBanner() {
         </motion.span>
         <div className="flex min-w-0 flex-1 flex-col">
           <span className="flex items-center gap-1.5 text-xs font-black text-white text-stroke">
-            期間限定・クリスマス
+            {t("期間限定・クリスマス")}
             <span className="pop-border rounded-full bg-white px-2 py-0.5 text-[11px] text-slate-900 [text-shadow:none]">
-              ⏰ {timeLeftLabel(season.end, now)}
+              ⏰ {tData(timeLeftLabel(season.end, now))}
             </span>
           </span>
-          <span className="whitespace-nowrap text-2xl font-black text-white text-stroke-lg">{rules.name}</span>
-          <span className="truncate text-xs font-black text-white text-stroke">限定スキン3種がもらえる!</span>
+          <span className="whitespace-nowrap text-2xl font-black text-white text-stroke-lg">{tData(rules.name)}</span>
+          <span className="truncate text-xs font-black text-white text-stroke">{t("限定スキン3種がもらえる!")}</span>
         </div>
       </div>
       <AnimatedBar ratio={progress.value / progress.max} className="bg-gradient-to-r from-yellow-300 to-emerald-300" />
       <span className="text-right text-sm font-black text-white text-stroke" data-testid="season-banner-progress">
-        {progress.text} ▶
+        {tData(progress.text)} ▶
       </span>
     </Link>
   );

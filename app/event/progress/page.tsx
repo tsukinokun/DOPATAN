@@ -19,6 +19,7 @@ import { getSkin } from "@/lib/skins";
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function EventProgressPage() {
   return (
@@ -95,9 +96,9 @@ function Progress() {
         animate={{ scale: 1, opacity: 1 }}
         transition={{ type: "spring", stiffness: 300, damping: 14 }}
       >
-        <span className="text-sm font-black text-white text-stroke">今週のイベント</span>
+        <span className="text-sm font-black text-white text-stroke">{t("今週のイベント")}</span>
         <h1 className="text-4xl font-black text-white text-stroke-lg">
-          {rules.emoji} {rules.name}
+          {rules.emoji} {tData(rules.name)}
         </h1>
       </motion.div>
 
@@ -112,11 +113,11 @@ function Progress() {
             transition={{ type: "spring", stiffness: 400, damping: 15 }}
             data-testid="event-rewards"
           >
-            <span className="rainbow-text text-center text-2xl font-black">🎁 報酬ゲット!</span>
+            <span className="rainbow-text text-center text-2xl font-black">{t("🎁 報酬ゲット!")}</span>
             {fresh.map((m, i) => (
               <PopAmount key={m.id} delay={0.2 + i * 0.2}>
                 <div className="flex flex-col gap-1 rounded-xl bg-yellow-50 px-2 py-1.5">
-                  <span className="text-sm font-black">{m.label}</span>
+                  <span className="text-sm font-black">{tData(m.label)}</span>
                   <RewardChips {...m.reward} small />
                 </div>
               </PopAmount>
@@ -126,7 +127,7 @@ function Progress() {
                 <SkinCard skin={limited} copies={(copies.get(limited.id) ?? 0) || undefined} />
               </div>
             )}
-            <span className="text-center text-xs font-black text-slate-500">プレゼントボックスに届きました</span>
+            <span className="text-center text-xs font-black text-slate-500">{t("プレゼントボックスに届きました")}</span>
           </motion.div>
         )}
       </AnimatePresence>
@@ -139,7 +140,7 @@ function Progress() {
           initial={{ scale: 0, rotate: -20 }}
           animate={{ scale: [0, 1.4, 1], rotate: [-20, 10, -3] }}
         >
-          完走おめでとう!
+          {t("完走おめでとう!")}
         </motion.span>
       )}
 
@@ -152,7 +153,7 @@ function Progress() {
         data-testid="event-next"
         className="pop-border mt-auto w-full max-w-sm rounded-2xl bg-yellow-300 py-3 text-xl font-black"
       >
-        {done ? "次へ ▶" : "スキップ ▶"}
+        {done ? t("次へ ▶") : t("スキップ ▶")}
       </button>
     </main>
   );
@@ -179,16 +180,16 @@ function SeasonResult({
     >
       <div className="flex items-center justify-between gap-2 font-black text-white text-stroke">
         <span>
-          {season.rules.emoji} {season.rules.name}
+          {season.rules.emoji} {tData(season.rules.name)}
         </span>
         <span data-testid="season-gained">
-          +{step.gained}個({step.to}/{season.rules.progress({ ornaments: step.to }, season.id).max})
+          {t("+{gained}個({to}/{max})", { gained: step.gained, to: step.to, max: season.rules.progress({ ornaments: step.to }, season.id).max })}
         </span>
       </div>
-      {step.doubled && <span className="text-xs font-black text-white text-stroke">🎅 クリスマス当日は2倍!</span>}
+      {step.doubled && <span className="text-xs font-black text-white text-stroke">{t("🎅 クリスマス当日は2倍!")}</span>}
       {fresh.map((m) => (
         <div key={m.id} className="flex flex-col gap-1 rounded-xl bg-white/90 px-2 py-1.5">
-          <span className="text-sm font-black">🎁 {m.label}</span>
+          <span className="text-sm font-black">🎁 {tData(m.label)}</span>
           <RewardChips {...m.reward} small />
         </div>
       ))}

@@ -9,6 +9,7 @@ import type { Feedback } from "./QuestionBoard";
 import { useHintLevel } from "./useHints";
 import type { HintUse } from "@/lib/hints";
 import { langInfo } from "@/lib/types";
+import { t } from "@/lib/i18n";
 
 /** つづり並べ替えで間違えたときに onAnswer に渡す ID(正解の ID と一致しない) */
 export const WRONG_SPELLING = "__wrong_spelling__";
@@ -146,14 +147,14 @@ export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPi
         disabled={locked || used.length === 0}
         data-testid="spelling-undo"
         data-hint={hintUndo ? "undo" : undefined}
-        aria-label="1文字戻す"
+        aria-label={t("1文字戻す")}
         animate={hintUndo ? { scale: [1, 1.12, 1], transition: { duration: 0.8, repeat: Infinity } } : { scale: 1 }}
         whileTap={{ scale: 0.9 }}
         className={`pop-border -mt-2 flex items-center gap-1 rounded-full px-5 py-2 text-lg font-black transition-opacity disabled:opacity-30 ${
           hintUndo ? "bg-yellow-300 ring-4 ring-yellow-200" : "bg-white"
         }`}
       >
-        ⌫ <span className="text-sm">戻す</span>
+        ⌫ <span className="text-sm">{t("戻す")}</span>
       </motion.button>
     </div>
   );

@@ -62,3 +62,19 @@ describe("links in pushes", () => {
     expect(out[0].message.url).toBe("/news");
   });
 });
+
+describe("push language", () => {
+  it("writes each device's push in its own language", () => {
+    const out = dailyPushes(MON_7AM, {
+      ...empty,
+      subscriptions: [sub("https://x/ja"), { ...sub("https://x/en"), lang: "en" }, { ...sub("https://x/ko"), lang: "ko" }],
+      presents: [{ id: "p1", title: "運営からのプレゼント", userId: null }],
+    });
+    const by = Object.fromEntries(out.map((o) => [o.subscription.endpoint, o.message]));
+    expect(by["https://x/ja"].title).toBe("DOPATAN からのお知らせが2件あります");
+    expect(by["https://x/en"].title).toBe("You have 2 updates from DOPATAN");
+    expect(by["https://x/en"].body).toContain("You have a gift");
+    expect(by["https://x/en"].body).toContain("Bingo");
+    expect(by["https://x/ko"].title).toBe("DOPATAN의 알림이 2건 있습니다");
+  });
+});

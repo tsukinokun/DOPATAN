@@ -9,6 +9,7 @@ import { MAX_SKIN_LEVEL, RARITY_ORDER, type Rarity } from "@/lib/skins";
 import { Ticker } from "@/components/fx/Ticker";
 import { RARITY_GLOW, SkinCard } from "@/components/skins/SkinCard";
 import { useSettings } from "@/stores/settings";
+import { t } from "@/lib/i18n";
 
 type Phase = "shake" | "flash" | "reveal";
 
@@ -156,7 +157,7 @@ export function GachaMachine({
           <div className="flex gap-3">
             {onAgain && (
               <button type="button" onClick={onAgain} className="pop-border rounded-2xl bg-pink-400 px-6 py-3 font-black text-white">
-                もう一回
+                {t("もう一回")}
               </button>
             )}
             <button
@@ -206,7 +207,7 @@ function ResultTag({ result: r, delay }: { result: GachaResult; delay: number })
   }
   return (
     <span className="text-[11px] font-black text-slate-500" data-testid="gacha-tag-progress">
-      かぶり +1
+      {t("かぶり +1")}
     </span>
   );
 }

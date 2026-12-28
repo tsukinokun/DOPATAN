@@ -30,6 +30,7 @@ import { isMastered } from "@/lib/srs";
 import { appStorage } from "@/lib/storage";
 import { getAllWords, isKnownWordId } from "@/lib/words";
 import { useProgress } from "./progress";
+import { ja } from "@/lib/i18n";
 
 type WalletStore = WalletData & {
   /** 直前のプレイで受け取った報酬(結果画面用。同期しない) */
@@ -145,7 +146,7 @@ export const useWallet = create<WalletStore>()(
         const bonus: LedgerEvent = {
           id: loginEventId(today),
           at: now,
-          label: `ログインボーナス(${streak}日連続)`,
+          label: ja("ログインボーナス({streak}日連続)", { streak }),
           gems: loginBonusGems(streak),
         };
         const next = { ...state, loginDates, ledger: withEvents(state.ledger, [bonus]) };
@@ -167,7 +168,7 @@ export const useWallet = create<WalletStore>()(
         const sessionEvent: LedgerEvent = {
           id: `session:${newId()}`,
           at: now,
-          label: "プレイ報酬",
+          label: ja("プレイ報酬"),
           coins,
           fevers: summary.feverCount,
           xp,
@@ -211,14 +212,14 @@ export const useWallet = create<WalletStore>()(
           {
             id: pullId,
             at: now,
-            label: `${GACHAS[kind].name}${count === 10 ? " 10連" : ""}`,
+            label: count === 10 ? ja("{name} 10連", { name: GACHAS[kind].name }) : GACHAS[kind].name,
             coins: price.coins && -price.coins,
             gems: price.gems && -price.gems,
           },
           ...results.map((r, i) => ({
             id: `${pullId}:${i}`,
             at: now,
-            label: `ガチャ:${r.skin.name}`,
+            label: ja("ガチャ:{name}", { name: r.skin.name }),
             skin: r.skin.id,
             coins: r.refund.coins,
             gems: r.refund.gems,

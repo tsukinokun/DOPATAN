@@ -18,6 +18,7 @@ import {
   type SugorokuStep,
 } from "@/lib/events/sugoroku";
 import { useSettings } from "@/stores/settings";
+import { t, tData } from "@/lib/i18n";
 
 const playSound = (fn: () => void) => {
   if (useSettings.getState().sound) fn();
@@ -100,7 +101,7 @@ export function SugorokuBoard({ state, step, skip = false, onDone }: BoardProps<
             await wait(180);
           }
           if (step.to > step.landed) {
-            setBanner(`⏩ ${FORWARD_STEPS}マス進む!`);
+            setBanner(t("⏩ {FORWARD_STEPS}マス進む!", { FORWARD_STEPS }));
             playSound(() => sfx.comboMilestone());
             await wait(600);
             for (let n = step.landed + 1; n <= step.to; n++) {
@@ -142,7 +143,7 @@ export function SugorokuBoard({ state, step, skip = false, onDone }: BoardProps<
                 </motion.span>
               ))}
           {shownDice && !spinning && (
-            <span className="ml-2 text-2xl font-black text-white text-stroke">{shownDice.reduce((a, b) => a + b, 0)}マス!</span>
+            <span className="ml-2 text-2xl font-black text-white text-stroke">{t("{reduce}マス!", { reduce: shownDice.reduce((a, b) => a + b, 0) })}</span>
           )}
         </div>
       )}
@@ -191,7 +192,7 @@ export function SugorokuBoard({ state, step, skip = false, onDone }: BoardProps<
         </AnimatePresence>
       </div>
       <p className="font-black text-white text-stroke" data-testid="sugoroku-position">
-        {shown} / {BOARD} マス
+        {t("{shown} / {BOARD} マス", { shown, BOARD })}
       </p>
     </div>
   );
@@ -239,7 +240,7 @@ export function BingoCard({ week, state, step, skip = false, onDone }: BoardProp
             data-testid={`bingo-cell-${i}`}
             data-open={shown[i] ? "1" : "0"}
           >
-            <span className="relative z-10">{m.label}</span>
+            <span className="relative z-10">{tData(m.label)}</span>
             <AnimatePresence>
               {shown[i] && (
                 <motion.span
@@ -267,7 +268,7 @@ export function BingoCard({ week, state, step, skip = false, onDone }: BoardProp
           </motion.div>
         )}
       </AnimatePresence>
-      <p className="mt-2 text-center text-xs font-black text-white text-stroke">ピンクは1回で、青は今週の累計で達成するお題</p>
+      <p className="mt-2 text-center text-xs font-black text-white text-stroke">{t("ピンクは1回で、青は今週の累計で達成するお題")}</p>
     </div>
   );
 }
@@ -360,8 +361,8 @@ export function BossView({ state, step, skip = false, onDone }: BoardProps<BossS
           size="lg"
           drain
           barClassName="bg-gradient-to-r from-rose-500 to-orange-400"
-          levelUpText="撃破!"
-          label={(level) => <span className="text-white">{BOSSES[level].name}</span>}
+          levelUpText={t("撃破!")}
+          label={(level) => <span className="text-white">{tData(BOSSES[level].name)}</span>}
           count={(level, ratio) => (
             <span className="text-slate-300" data-testid="boss-hp">
               HP {Math.round(BOSSES[level].hp * (1 - ratio)).toLocaleString()} / {BOSSES[level].hp.toLocaleString()}
@@ -374,7 +375,7 @@ export function BossView({ state, step, skip = false, onDone }: BoardProps<BossS
         />
       </div>
       <p className="text-xs font-black text-slate-300">
-        合計ダメージ {state.damage.toLocaleString()} / {TOTAL_HP.toLocaleString()}
+        {t("合計ダメージ {damage} / {TOTAL_HP}", { damage: state.damage.toLocaleString(), TOTAL_HP: TOTAL_HP.toLocaleString() })}
       </p>
     </div>
   );
@@ -409,9 +410,9 @@ export function StampBook({ state, step, skip = false, onDone }: BoardProps<Stam
   return (
     <div className="pop-border flex w-full max-w-sm flex-col gap-2 rounded-3xl bg-amber-50 p-3">
       <div className="flex items-center justify-between font-black">
-        <span>📖 {page + 1}ページ目</span>
+        <span>{t("📖 {v}ページ目", { v: page + 1 })}</span>
         <span className="text-sm text-slate-500" data-testid="stamp-count">
-          {shown} / {TOTAL_STAMPS} 個
+          {t("{shown} / {TOTAL_STAMPS} 個", { shown, TOTAL_STAMPS })}
         </span>
       </div>
       <AnimatePresence mode="wait">
@@ -490,13 +491,13 @@ export function TreeBoard({ state, step, skip = false, onDone }: Omit<BoardProps
   return (
     <div className="pop-border flex w-full max-w-sm flex-col items-center gap-1 rounded-3xl bg-gradient-to-b from-indigo-950 to-sky-900 p-3">
       <div className="flex w-full items-center justify-between font-black text-white">
-        <span>🎄 {Math.min(5, Math.floor(shown / TIER_SIZE) + 1)}段目</span>
+        <span>{t("🎄 {min}段目", { min: Math.min(5, Math.floor(shown / TIER_SIZE) + 1) })}</span>
         <span className="text-sm text-sky-200" data-testid="tree-count">
-          {shown} / {TOTAL_ORNAMENTS} 個
+          {t("{shown} / {TOTAL_ORNAMENTS} 個", { shown, TOTAL_ORNAMENTS })}
         </span>
       </div>
       {step?.doubled && (
-        <span className="rounded-full bg-red-500 px-3 py-0.5 text-xs font-black text-white">🎅 クリスマス当日は2倍!</span>
+        <span className="rounded-full bg-red-500 px-3 py-0.5 text-xs font-black text-white">{t("🎅 クリスマス当日は2倍!")}</span>
       )}
       <motion.span
         className={`text-4xl ${complete ? "" : "opacity-30 grayscale"}`}

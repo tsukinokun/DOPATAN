@@ -1,8 +1,11 @@
 import { eventAt, EVENTS } from "@/lib/events";
 import { seasonAt } from "@/lib/events/season";
 import { safeInternalPath } from "@/lib/news/news";
+import { ja } from "@/lib/i18n";
+import { translator } from "@/lib/i18n/server";
 
-export type PushSubscriptionRow = { endpoint: string; p256dh: string; auth: string; userId: string | null };
+/** lang は端末の言語(0008_push_lang.sql より前の送り先には無いので、日本語) */
+export type PushSubscriptionRow = { endpoint: string; p256dh: string; auth: string; userId: string | null; lang?: string };
 
 /** push_batch(0006_news_push.sql)が返すもの */
 export type PushBatch = {
@@ -27,10 +30,10 @@ export function eventMessage(now: number): PushMessage | null {
   const ev = eventAt(now);
   const rules = EVENTS[ev.id];
   return day === 1
-    ? { title: `${rules.emoji} 今週のイベント「${rules.name}」が始まったよ!`, body: rules.tagline, url: "/event", tag: `event-start:${ev.week}` }
+    ? { title: ja("{emoji} 今週のイベント「{name}」が始まったよ!", { emoji: rules.emoji, name: rules.name }), body: rules.tagline, url: "/event", tag: `event-start:${ev.week}` }
     : {
-        title: `⏰ 今週の「${rules.name}」は今日まで!`,
-        body: "完走して限定スキンをゲットしよう。報酬の受け取りも忘れずに!",
+        title: ja("⏰ 今週の「{name}」は今日まで!", { name: rules.name }),
+        body: ja("完走して限定スキンをゲットしよう。報酬の受け取りも忘れずに!"),
         url: "/event",
         tag: `event-end:${ev.week}`,
       };
@@ -42,10 +45,10 @@ export function seasonMessage(now: number): PushMessage | null {
   if (!s) return null;
   const day = (t: number) => new Date(t + JST_OFFSET).toISOString().slice(0, 10);
   if (day(now) === day(s.start)) {
-    return { title: `${s.rules.emoji} 期間限定「${s.rules.name}」が始まったよ!`, body: s.rules.tagline, url: "/season", tag: `season-start:${s.id}` };
+    return { title: ja("{emoji} 期間限定「{name}」が始まったよ!", { emoji: s.rules.emoji, name: s.rules.name }), body: s.rules.tagline, url: "/season", tag: `season-start:${s.id}` };
   }
   if (day(now) === day(s.end - 1)) {
-    return { title: `⏰ 期間限定「${s.rules.name}」は今日まで!`, body: "限定スキンをゲットしよう。報酬の受け取りも忘れずに!", url: "/season", tag: `season-end:${s.id}` };
+    return { title: ja("⏰ 期間限定「{name}」は今日まで!", { name: s.rules.name }), body: ja("限定スキンをゲットしよう。報酬の受け取りも忘れずに!"), url: "/season", tag: `season-end:${s.id}` };
   }
   return null;
 }
@@ -66,14 +69,20 @@ export function dailyPushes(now: number, batch: PushBatch): { subscription: Push
   return batch.subscriptions.flatMap((subscription) => {
     const gifts: PushMessage[] = batch.presents
       .filter((p) => p.userId === null || p.userId === subscription.userId)
-      .map((p) => ({ title: "🎁 プレゼントが届いています", body: p.title, url: "/presents", tag: `present:${p.id}` }));
-    const items = [...(season ? [season] : []), ...(event ? [event] : []), ...news, ...gifts];
+      .map((p) => ({ title: ja("🎁 プレゼントが届いています"), body: p.title, url: "/presents", tag: `present:${p.id}` }));
+    // 日本語で組み立てた文を、端末の言語に訳す(運営のお知らせとプレゼントの名前は、訳があるときだけ)
+    const tr = translator(subscription.lang);
+    const items = [...(season ? [season] : []), ...(event ? [event] : []), ...news, ...gifts].map((m) => ({
+      ...m,
+      title: tr(m.title),
+      body: tr(m.body),
+    }));
     if (items.length === 0) return [];
     const message: PushMessage =
       items.length === 1
         ? items[0]
         : {
-            title: `DOPATAN からのお知らせが${items.length}件あります`,
+            title: tr(ja("DOPATAN からのお知らせが{length}件あります", { length: items.length })),
             body: clip(items.map((m) => m.title).join(" / "), 120),
             url: season ? season.url : event ? event.url : news.length > 0 ? "/news" : "/presents",
             tag: `daily:${new Date(now + JST_OFFSET).toISOString().slice(0, 10)}`,

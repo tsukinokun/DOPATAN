@@ -7,6 +7,7 @@ import { sfx } from "@/lib/fx/audio";
 import { burstConfetti, useEffectLevel } from "@/lib/fx/effects";
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
+import { t, tData } from "@/lib/i18n";
 
 /** その日初めて開いたときに出るログインボーナスの画面 */
 export function LoginBonus() {
@@ -47,7 +48,7 @@ export function LoginBonus() {
             className="pop-border flex w-full max-w-sm flex-col items-center gap-3 rounded-3xl bg-white p-6 text-center"
           >
             <span className="rainbow-text text-3xl font-black">LOGIN BONUS!</span>
-            <span className="text-lg font-black">📅 {bonus.streak}日連続ログイン</span>
+            <span className="text-lg font-black">{t("📅 {streak}日連続ログイン", { streak: bonus.streak })}</span>
             <motion.span
               className="text-7xl"
               animate={{ y: [0, -14, 0], rotate: [0, -8, 8, 0] }}
@@ -62,7 +63,7 @@ export function LoginBonus() {
             <ul className="w-full text-left text-sm font-black text-slate-600">
               {bonus.events.map((e) => (
                 <li key={e.id} className="flex justify-between gap-2">
-                  <span>{e.label}</span>
+                  <span>{tData(e.label)}</span>
                   <span className="shrink-0">💎{e.gems}</span>
                 </li>
               ))}
@@ -73,7 +74,7 @@ export function LoginBonus() {
               data-testid="login-bonus-receive"
               className="pop-border mt-2 w-full rounded-2xl bg-yellow-300 py-3 text-xl font-black"
             >
-              受け取る
+              {t("受け取る")}
             </button>
           </motion.div>
         </motion.div>
