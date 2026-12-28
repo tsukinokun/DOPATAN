@@ -204,10 +204,10 @@ function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[], lan
   const sorted = [...bands].sort();
   const b =
     bands.length === 0
-      ? allBandsLabel(lang)
+      ? tData(allBandsLabel(lang))
       : lang === "en"
         ? t("{join}点", { join: sorted.join(t("・")) })
-        : sorted.map((x) => bandLabel(x, lang)).join(t("・"));
+        : sorted.map((x) => tData(bandLabel(x, lang))).join(t("・"));
   const th = themes.length === 0 ? t("全テーマ") : themes.length <= 2 ? themes.map((x) => t(THEMES[x])).join(t("・")) : t("{length}テーマ", { length: themes.length });
   return `${b} / ${th}`;
 }

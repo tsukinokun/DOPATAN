@@ -162,8 +162,8 @@ export function SkinCard({
         )}
       </div>
       <div className="flex flex-1 flex-col gap-1 p-2">
-        <span className="text-sm font-black leading-tight">{locked ? "???" : skin.name}</span>
-        {!locked && <span className="text-[11px] leading-tight text-slate-500">{skin.description}</span>}
+        <span className="text-sm font-black leading-tight">{locked ? "???" : tData(skin.name)}</span>
+        {!locked && <span className="text-[11px] leading-tight text-slate-500">{tData(skin.description)}</span>}
         {skin.perk && <PerkText skin={skin} level={locked ? 1 : Math.max(1, level)} />}
         {!locked && skin.perk && copies !== undefined && finalLevel > 0 && (
           <LevelProgress copies={copies} fromCopies={fromCopies} delay={fillDelay} onLevelUp={setShownLevel} />

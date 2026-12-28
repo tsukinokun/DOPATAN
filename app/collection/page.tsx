@@ -149,7 +149,7 @@ function Skins() {
         })}
       </div>
       <Panel key={category} className="flex flex-col gap-3">
-        <h2 className="font-black">{CATEGORY_LABEL[category]}</h2>
+        <h2 className="font-black">{tData(CATEGORY_LABEL[category])}</h2>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {SKINS.filter((s) => s.category === category).map((skin) => {
             const have = copies.has(skin.id);

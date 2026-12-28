@@ -31,7 +31,7 @@ export function LevelBar() {
       <div className="flex flex-1 flex-col gap-1">
         <div className="flex items-baseline justify-between">
           <span className="font-black">
-            {rank.title} <span className="text-pink-500" data-testid="level">Lv.{level}</span>
+            {tData(rank.title)} <span className="text-pink-500" data-testid="level">Lv.{level}</span>
           </span>
           <span className="text-xs font-black text-slate-500">
             {t("あと {v} XP", { v: to - xp })}

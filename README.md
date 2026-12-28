@@ -40,6 +40,13 @@ node scripts/build-images.mjs    # 単語の絵(Fluent Emoji)を public/emoji �
 
 ゲストで遊んだ記録は、ログインしたときにクラウドの記録とマージされます。単語ごとに、たくさん出題された方を残します。
 
+## 言語(画面の翻訳)
+
+- 「自分の言語」(日本語・英語・スペイン語・韓国語・中国語・トルコ語・ロシア語)を、ホームの言語シートで選べます。初めは端末の言語から決まります。画面の言葉と、単語の意味・例文の訳がその言語になります。
+- 翻訳は `lib/i18n`。画面の日本語をそのまま鍵にして、`t("あと{n}語", { n })` のように書きます。lib の表や保存する文は `ja()` で日本語のまま作り、画面に出すときに `tData()` で訳します。
+- 訳は `scripts/i18n/*.jsonl`(`[日本語, en, es, ko, zh, tr, ru]` の行)に書き、`node scripts/i18n/build.mjs` で `lib/i18n/messages/*.json` を作ります。文言を足したら訳も足してください。抜けは `lib/i18n/messages.test.ts` が見つけます。
+- 自分の言語は端末ごとの設定で、クラウドには保存しません。
+
 ## 報酬とガチャ
 
 - **コイン**:プレイが終わるともらえます(10 + 正解数×2 + 最大コンボ + フィーバー1回ごとに10)。ノーマルガチャを回せます。
@@ -76,7 +83,7 @@ node scripts/build-images.mjs    # 単語の絵(Fluent Emoji)を public/emoji �
 - **使えるようにする手順**(service_role キーは使いません):
   1. `npx web-push generate-vapid-keys` で鍵を作る。
   2. Vercel の Environment Variables に `NEXT_PUBLIC_VAPID_PUBLIC_KEY`・`VAPID_PRIVATE_KEY`・`VAPID_SUBJECT`(`mailto:あなたのメール`)・`CRON_SECRET`・`PUSH_SECRET`(16文字以上の好きな文字列)を登録して、デプロイし直す(`.env.example` 参照)。
-  3. Supabase の SQL Editor で `supabase/migrations/0006_news_push.sql` と `0007_security.sql` を1回ずつ(この順で)実行する。
+  3. Supabase の SQL Editor で `supabase/migrations/0006_news_push.sql`・`0007_security.sql`・`0008_push_lang.sql` を1回ずつ(この順で)実行する。`0008` を実行すると、通知が端末ごとの言語(アプリの「自分の言語」)で届きます。実行するまでは日本語で届きます。
   4. 同じく SQL Editor で、合言葉を入れる:`insert into dopatan_private.push_config (secret) values ('<PUSH_SECRET と同じ値>');`
 
 ## 週替わりイベント
@@ -133,7 +140,7 @@ node scripts/build-images.mjs    # 単語の絵(Fluent Emoji)を public/emoji �
 | `lib/events/` | 週替わりイベントのルール(すごろく・ビンゴ・ボスバトル・スタンプラリー)と週の計算 |
 | `lib/news/`、`lib/push/` | お知らせ(イベント開始の自動のお知らせ・手書きのお知らせ)と、スマホ通知の送る中身・端末側の登録 |
 | `lib/presents/` | プレゼントボックス(受け取りの判定、コードで配るプレゼントの一覧) |
-| `supabase/migrations/` | データベースの定義(0001〜0007) |
+| `supabase/migrations/` | データベースの定義(0001〜0008) |
 | `data/words/` | 単語データ(スコア帯ごと。アプリは使うときに読み込む) |
 | `public/emoji/`、`public/illustrations/` | 単語の絵。[Fluent Emoji](https://github.com/microsoft/fluentui-emoji)(MIT)と、自分で描いた SVG(こちらが優先) |
 | `public/audio/` | 発音音声(Kokoro-82M で作成。無い単語はブラウザの読み上げを使う) |
