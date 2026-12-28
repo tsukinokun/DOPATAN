@@ -11,7 +11,7 @@ import { currentStreak, dateKey, longestStreak, recentDays } from "@/lib/economy
 import { displayName } from "@/lib/social/names";
 import { isMastered } from "@/lib/srs";
 import { bandLabel, langInfo, SCORE_BANDS } from "@/lib/types";
-import { getWords } from "@/lib/words";
+import { useWords } from "@/stores/hydration";
 import { useAuth } from "@/stores/auth";
 import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
@@ -136,7 +136,7 @@ function Bar({ value, max, className, delay }: { value: number; max: number; cla
 function WordStats() {
   const progress = useProgress((s) => s.progress);
   const lang = useSettings((s) => s.lang);
-  const words = getWords(lang);
+  const words = useWords(lang);
   // 区分ごとの内訳(英語は TOEIC の点数帯、ほかの言語は入門〜上級)
   const bands = SCORE_BANDS.map((b) => ({ label: bandLabel(b, lang), list: words.filter((w) => w.band === b) }));
   const rows = [{ label: lang === "en" ? "全体" : `${langInfo(lang).flag} ${langInfo(lang).label}`, list: words }, ...bands].map(

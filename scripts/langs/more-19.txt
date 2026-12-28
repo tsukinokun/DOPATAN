@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+discourse-1|discurso|El congreso fomenta el discurso público.|담론|그 회의는 공적 담론을 장려합니다.|话语|这次大会鼓励公共讨论。
+rhetoric-1|retórica|El discurso estaba lleno de retórica.|미사여구|그 연설은 미사여구로 가득했습니다.|辞藻|这篇演讲充满华丽的辞藻。
+eloquent-1|elocuente|Ella pronunció un discurso elocuente.|웅변적인|그녀는 웅변적인 연설을 했습니다.|雄辩|她发表了一篇雄辩的演讲。
+verbal-1|verbal|Tenemos un acuerdo verbal.|구두의|우리는 구두 합의를 했습니다.|口头|我们达成了口头协议。
+written-1|por escrito|Denos un aviso por escrito.|서면의|서면으로 통지해 주세요.|书面|请给我们书面通知。
+memorandum-1|memorando|El memorando se envió a todo el personal.|각서|그 각서는 전 직원에게 발송되었습니다.|备忘录|备忘录已发给全体员工。
+bulletin-1|boletín informativo|La noticia está en el boletín informativo de este mes.|회보|그 소식은 이번 달 회보에 실려 있습니다.|公告|这条消息登在本月的公告上。
+bulletin-board-1|tablón de anuncios|Consulte el tablón de anuncios.|게시판|게시판을 확인해 주세요.|布告栏|请看一下布告栏。
+circulate-1|hacer circular|Haga circular este memorando, por favor.|회람하다|이 메모를 회람해 주세요.|传阅|请传阅这份备忘录。
+disseminate-1|difundir|Difundimos información en línea.|보급하다|우리는 온라인으로 정보를 보급합니다.|传播|我们在网上传播信息。
+relay-1|transmitir|Transmita la noticia a su equipo.|전달해 주다|팀에 소식을 전달해 주세요.|传达|请把消息传达给你的团队。
+notification-1|notificación|Recibirá una notificación por correo electrónico.|알림|이메일로 알림을 받게 됩니다.|通知|您会收到邮件通知。
+reminder-1|recordatorio|Este es un recordatorio sobre la reunión de mañana.|알림 메시지|내일 회의에 관한 알림입니다.|提醒函|这是关于明天会议的提醒。
+follow-up-1|hacer seguimiento|Haré seguimiento con un correo.|후속 조치를 하다|이메일로 후속 연락을 드리겠습니다.|跟进|我会发邮件跟进。
+follow-up-2|seguimiento|Enviaremos un seguimiento la próxima semana.|후속 연락|다음 주에 후속 연락을 보내겠습니다.|后续|我们下周会发送后续通知。
+correspond-1|corresponder|Las cifras no corresponden.|일치하다|숫자가 일치하지 않습니다.|对应|这些数字对不上。
+cc-1|enviar copia|Envíeme copia del correo.|참조하다|이메일에 저를 참조해 주세요.|抄送给|请把邮件抄送给我。
+recipient-1|destinatario|El destinatario debe firmar al recibir el paquete.|수취인|수취인이 소포 수령 서명을 해야 합니다.|收件人|收件人必须签收包裹。
+sender-1|remitente|Devuelva la carta al remitente.|발신인|편지를 발신인에게 돌려보내 주세요.|寄件人|请把信退还给寄件人。
+undeliverable-1|imposible de entregar|El correo no se pudo entregar.|배달 불가능한|그 이메일은 전달되지 않았습니다.|无法投递|这封邮件无法投递。
+postmark-1|matasellos|Las solicitudes deben tener matasellos del uno de junio o anterior.|소인|신청서는 6월 1일 이전 소인이 찍혀 있어야 합니다.|邮戳|申请书的邮戳日期必须在六月一日或之前。
+registered-mail-1|correo certificado|El contrato se envió por correo certificado.|등기 우편|계약서는 등기 우편으로 보냈습니다.|挂号信|合同是用挂号信寄出的。
+interpreter-1|intérprete|Contratamos a un intérprete para la reunión.|통역사|회의를 위해 통역사를 고용했습니다.|口译员|我们为会议请了一位口译员。
+translation-1|traducción|La traducción fue muy precisa.|번역|번역이 아주 정확했습니다.|译文|译文非常准确。
+transcript-1|transcripción|Hay una transcripción del discurso en línea.|녹취록|연설 녹취록이 온라인에 있습니다.|文字记录|演讲的文字记录可以在网上看到。
+proceedings-1|actas|Las actas se grabaron.|의사록|회의 진행 내용은 녹화되었습니다.|会议记录|会议过程被记录了下来。
+panel-1|panel|Un panel de expertos respondió preguntas.|패널|전문가 패널이 질문에 답했습니다.|专家组|一个专家组回答了问题。
+panel-discussion-1|mesa redonda|La mesa redonda empieza a las dos.|패널 토론|패널 토론은 2시에 시작합니다.|小组讨论|小组讨论两点开始。
+symposium-1|simposio|Ella habló en un simposio médico.|심포지엄|그녀는 의학 심포지엄에서 발표했습니다.|研讨会议|她在一个医学研讨会上发言。
+summit-1|cumbre|Los líderes se reunieron en la cumbre.|정상 회담|지도자들이 정상 회담에서 만났습니다.|峰会|领导人们在峰会上会面。
+delegation-1|delegación|Una delegación de Japón visitó la fábrica.|대표단|일본 대표단이 공장을 방문했습니다.|代表团|一个日本代表团参观了工厂。
+delegate-2|delegado|Más de quinientos delegados asistieron al congreso.|대의원|500명이 넘는 대표가 회의에 참석했습니다.|代表人员|五百多名代表出席了大会。
+dignitary-1|dignatario|Varios dignatarios asistieron a la ceremonia.|고위 인사|여러 고위 인사가 의식에 참석했습니다.|贵宾|几位贵宾出席了仪式。
+emcee-1|presentador|El presentador presentó a la banda.|진행자|진행자가 밴드를 소개했습니다.|司仪|司仪介绍了乐队。
+accommodating-1|complaciente|El personal del hotel fue muy complaciente.|친절히 맞춰 주는|호텔 직원들이 아주 융통성 있게 대해 주었습니다.|乐于助人|酒店员工非常乐于助人。
+gracious-1|gentil|Ella fue una anfitriona gentil.|품위 있는|그녀는 품위 있는 안주인이었습니다.|和蔼可亲|她是一位和蔼可亲的女主人。
+hospitable-1|hospitalario|La gente del lugar fue muy hospitalaria.|친절하게 대접하는|현지 사람들은 아주 친절하게 대접해 주었습니다.|好客|当地人非常好客。
+deluxe-1|de lujo|Reservamos una habitación de lujo.|디럭스의|디럭스룸을 예약했습니다.|豪华型|我们订了一间豪华房。
+overbook-1|sobrevender|La aerolínea sobrevendió el vuelo.|초과 예약하다|항공사가 항공편을 초과 예약했습니다.|超额预订|航空公司超额预订了航班。
+standby-1|en lista de espera|Estoy en la lista de espera.|대기|저는 대기자 명단에 올라 있습니다.|候补|我在候补名单上。
+reroute-1|cambiar de ruta|El vuelo cambió de ruta por la tormenta.|경로를 바꾸다|폭풍 때문에 항공편 경로가 바뀌었습니다.|改道|航班因暴风雨改道了。
+divert-1|desviar|El tráfico se está desviando alrededor del accidente.|우회시키다|사고 현장 주변으로 차량을 우회시키고 있습니다.|分流|事故现场周围的交通正在分流。
+stopover-1|parada intermedia|Tenemos una parada intermedia en Dubái.|중간 기착|두바이에서 중간 기착이 있습니다.|经停|我们在迪拜经停。
+jet-lag-1|desfase horario|Todavía sufro de desfase horario.|시차 피로|아직 시차 때문에 피곤합니다.|时差反应|我还在倒时差。
+time-zone-1|zona horaria|Londres está en otra zona horaria.|시간대|런던은 다른 시간대에 있습니다.|时区|伦敦在另一个时区。
+expatriate-1|expatriado|Muchos expatriados viven en esta zona.|해외 거주자|이 지역에는 해외 거주자가 많이 삽니다.|外籍人士|很多外籍人士住在这个地区。
+relocation-1|traslado|La empresa pagó su traslado.|전근|회사가 그녀의 이전 비용을 냈습니다.|搬迁|公司支付了她的搬迁费用。
+congestion-1|congestión|La congestión del tráfico es un gran problema aquí.|혼잡|이곳은 교통 혼잡이 큰 문제입니다.|拥堵|这里的交通拥堵是个大问题。
+gridlock-1|paralización del tráfico|La ciudad quedó paralizada tras la nevada.|교통 마비|눈이 온 뒤 도시가 교통 마비 상태였습니다.|交通瘫痪|大雪过后城市交通陷入瘫痪。
+transit-1|tránsito|La ciudad invierte en transporte de tránsito público.|대중교통|그 도시는 대중교통에 투자하고 있습니다.|公共交通|这座城市正在投资公共交通。
+thoroughfare-1|vía principal|La calle Mayor es la vía principal más concurrida del pueblo.|큰길|중앙로는 마을에서 가장 붐비는 큰길입니다.|大街|主街是镇上最繁忙的大街。
+vicinity-1|alrededores|Hay muchos hoteles en los alrededores.|부근|부근에 호텔이 많습니다.|附近一带|附近一带有很多酒店。
+proximity-1|proximidad|La proximidad del hotel al aeropuerto es práctica.|근접성|호텔이 공항과 가까워서 편리합니다.|邻近|酒店邻近机场,很方便。
+adjacent-1|adyacente|El aparcamiento es adyacente al hotel.|인접한|주차장은 호텔에 인접해 있습니다.|毗邻|停车场毗邻酒店。
+secluded-1|apartado|Nos alojamos en una casa de playa apartada.|외딴|우리는 외딴 해변 별장에 묵었습니다.|僻静|我们住在一栋僻静的海滨小屋里。
+picturesque-1|pintoresco|Es un pueblo pintoresco.|그림 같은|그곳은 그림 같은 마을입니다.|如画|这是一个风景如画的村庄。
+breathtaking-1|impresionante|La vista desde la cima es impresionante.|숨 막히게 아름다운|정상에서 보는 경치가 숨 막히게 아름답습니다.|令人叹为观止|从山顶看到的景色令人叹为观止。
+panoramic-1|panorámico|El restaurante ofrece vistas panorámicas.|전경의|그 식당에서는 전경을 볼 수 있습니다.|全景|这家餐厅可以看到全景。
+renovated-1|renovado|El hotel se renovó hace poco.|개보수된|그 호텔은 최근에 개보수되었습니다.|翻修过的|酒店最近翻修过。
+dilapidated-1|ruinoso|Compraron una casa ruinosa.|허물어져 가는|그들은 허물어져 가는 집을 샀습니다.|破旧|他们买了一栋破旧的房子。
+realtor-1|agente de la propiedad|Un agente de la propiedad nos ayudó a encontrar casa.|공인 중개사|공인 중개사가 집 찾는 것을 도와주었습니다.|房产经纪人|一位房产经纪人帮我们找到了房子。
+broker-1|corredor|Nuestro corredor nos encontró una buena oficina.|중개인|중개인이 좋은 사무실을 찾아 주었습니다.|经纪人|我们的经纪人帮我们找到了一间好办公室。
+listing-1|anuncio|Consulte los anuncios en línea.|매물 목록|온라인으로 매물 목록을 확인하세요.|房源信息|请在网上查看房源信息。
+occupancy-1|ocupación|La ocupación hotelera es alta en verano.|객실 점유율|여름에는 호텔 객실 점유율이 높습니다.|入住率|夏天酒店入住率很高。
+lessee-1|arrendatario|El arrendatario debe pagar las reparaciones.|임차인|임차인이 수리비를 내야 합니다.|承租人|承租人必须支付维修费。
+lessor-1|arrendador|El arrendador es dueño del edificio.|임대인|임대인이 건물 소유주입니다.|出租人|出租人是这栋楼的业主。
+sublet-1|subarrendar|No puede subarrendar el piso.|전대하다|아파트를 전대할 수 없습니다.|转租|您不能转租这套公寓。
+security-deposit-1|fianza|La fianza equivale a un mes de alquiler.|보증금|보증금은 한 달 치 집세입니다.|押金保证金|押金相当于一个月的房租。
+eviction-1|desahucio|El inquilino recibió un aviso de desahucio.|퇴거|세입자는 퇴거 통지를 받았습니다.|驱逐|租户收到了驱逐通知。
+zoning-1|zonificación|Las leyes de zonificación no permiten fábricas aquí.|용도 지역 규제|용도 지역 규제상 이곳에는 공장을 지을 수 없습니다.|分区规划|分区规划法规不允许在这里建工厂。
+infrastructure-1|infraestructura|La ciudad necesita mejor infraestructura.|사회 기반 시설|그 도시는 더 나은 기반 시설이 필요합니다.|基础设施|这座城市需要更好的基础设施。
+urban-1|urbano|Cada vez más gente vive en zonas urbanas.|도시의|도시 지역에 사는 사람이 늘고 있습니다.|城市的|越来越多的人住在城市地区。
+rural-1|rural|Ella creció en una zona rural.|시골의|그녀는 시골 지역에서 자랐습니다.|农村|她在农村长大。
+suburban-1|suburbano|Viven en un pueblo suburbano.|교외의|그들은 교외 마을에 삽니다.|郊区的|他们住在郊区的一个小镇。
+suburb-1|barrio residencial|Nos mudamos a un barrio residencial de Chicago.|교외 지역|우리는 시카고 교외로 이사했습니다.|郊区|我们搬到了芝加哥的郊区。
+outskirts-1|afueras|La fábrica está en las afueras del pueblo.|변두리|그 공장은 마을 변두리에 있습니다.|城郊|工厂在城郊。
+metropolitan-1|metropolitano|El área metropolitana tiene diez millones de habitantes.|대도시의|그 대도시권 인구는 천만 명입니다.|大都市|这个大都市区有一千万人口。
+heritage-1|patrimonio|El templo es Patrimonio de la Humanidad.|유산|그 사원은 세계 유산입니다.|遗产|这座寺庙是世界遗产。
+monument-1|monumento|Visitamos un monumento famoso.|기념물|유명한 기념물을 방문했습니다.|纪念碑|我们参观了一座著名的纪念碑。
+memorial-1|memorial|El memorial honra a los soldados.|기념관|그 기념관은 군인들을 기립니다.|纪念馆|这座纪念馆是为纪念士兵而建的。
+pavilion-1|pabellón|Visite el pabellón de Japón en la feria.|전시관|박람회의 일본관을 방문하세요.|展馆|请参观博览会上的日本馆。
+gratuity-1|propina|Se añade una propina del quince por ciento a la cuenta.|봉사료|계산서에 15퍼센트의 봉사료가 추가됩니다.|小费|账单中加收百分之十五的小费。
+cybersecurity-1|ciberseguridad|Invertimos mucho en ciberseguridad.|사이버 보안|우리는 사이버 보안에 많이 투자합니다.|网络安全|我们在网络安全方面投入很大。
+firewall-1|cortafuegos|El cortafuegos bloquea las conexiones desconocidas.|방화벽|방화벽이 알 수 없는 연결을 차단합니다.|防火墙|防火墙会阻止未知连接。
+authentication-1|autenticación|Se requiere autenticación en dos pasos.|인증|2단계 인증이 필요합니다.|身份验证|需要进行两步身份验证。
+encryption-1|cifrado|Todos los mensajes están protegidos con cifrado.|암호화|모든 메시지는 암호화로 보호됩니다.|加密技术|所有消息都受加密保护。
+bandwidth-1|ancho de banda|Las videollamadas necesitan mucho ancho de banda.|대역폭|화상 통화에는 대역폭이 많이 필요합니다.|带宽|视频通话需要很大的带宽。
+algorithm-1|algoritmo|La aplicación usa un algoritmo para sugerir productos.|알고리즘|그 앱은 알고리즘으로 상품을 추천합니다.|算法|这个应用用算法推荐商品。
+artificial-intelligence-1|inteligencia artificial|La inteligencia artificial está cambiando muchos trabajos.|인공 지능|인공 지능이 많은 일자리를 바꾸고 있습니다.|人工智能|人工智能正在改变很多工作。
+automation-1|automatización|La automatización ha reducido los costes.|자동화|자동화로 비용이 줄었습니다.|自动化技术|自动化降低了成本。
+digitize-1|digitalizar|Estamos digitalizando nuestros archivos antiguos.|디지털화하다|오래된 기록을 디지털화하고 있습니다.|数字化|我们正在把旧档案数字化。
+integrate-1|integrarse|La nueva aplicación se integra con su calendario.|통합하다|새 앱은 캘린더와 연동됩니다.|整合|新应用可以与您的日历整合。
+deploy-1|desplegar|Desplegaremos el nuevo sistema el próximo mes.|도입하다|다음 달에 새 시스템을 도입합니다.|部署|我们下个月部署新系统。
+migrate-1|migrar|Migraremos todos los datos al nuevo servidor.|이전하다|모든 데이터를 새 서버로 옮길 것입니다.|迁移|我们将把所有数据迁移到新服务器。
+pilot-program-1|programa piloto|Iniciamos un programa piloto en dos tiendas.|시범 사업|두 매장에서 시범 사업을 시작했습니다.|试点项目|我们在两家店启动了试点项目。
+trial-run-1|prueba de funcionamiento|Haremos una prueba de funcionamiento el lunes.|시운전|월요일에 시운전을 합니다.|试运行|我们星期一进行试运行。
+feasibility-study-1|estudio de viabilidad|El estudio de viabilidad duró seis meses.|타당성 조사|타당성 조사는 6개월이 걸렸습니다.|可行性研究|可行性研究花了六个月。
+hypothesis-1|hipótesis|Los datos respaldan nuestra hipótesis.|가설|데이터가 우리 가설을 뒷받침합니다.|假设|数据支持我们的假设。
+empirical-1|empírico|Necesitamos pruebas empíricas.|경험적인|경험적 증거가 필요합니다.|实证|我们需要实证依据。
+quantitative-1|cuantitativo|Recogimos datos cuantitativos.|양적인|양적 데이터를 수집했습니다.|定量|我们收集了定量数据。
+qualitative-1|cualitativo|Las entrevistas nos dieron datos cualitativos.|질적인|인터뷰로 질적 데이터를 얻었습니다.|定性|访谈为我们提供了定性数据。
+variable-1|variable|El tiempo es una variable importante.|변수|날씨는 중요한 변수입니다.|变量|天气是一个重要的变量。
+correlation-1|correlación|Hay una correlación entre el precio y las ventas.|상관관계|가격과 매출 사이에 상관관계가 있습니다.|相关性|价格和销量之间存在相关性。
+sample-size-1|tamaño de la muestra|El tamaño de la muestra fue de mil personas.|표본 크기|표본 크기는 천 명이었습니다.|样本量|样本量是一千人。
+margin-of-error-1|margen de error|El margen de error es del tres por ciento.|오차 범위|오차 범위는 3퍼센트입니다.|误差范围|误差范围是百分之三。
+ecosystem-1|ecosistema|La contaminación daña el ecosistema local.|생태계|오염이 지역 생태계를 해칩니다.|生态系统|污染破坏了当地的生态系统。
+biodiversity-1|biodiversidad|El parque protege la biodiversidad.|생물 다양성|그 공원은 생물 다양성을 보호합니다.|生物多样性|这个公园保护生物多样性。
+deforestation-1|deforestación|La deforestación es un problema grave.|삼림 파괴|삼림 파괴는 심각한 문제입니다.|森林砍伐|森林砍伐是一个严重的问题。
+contamination-1|contaminación|Las pruebas no encontraron contaminación en el agua.|오염|검사 결과 물에서 오염이 발견되지 않았습니다.|污染|检测没有发现水中有污染。
+pollutant-1|contaminante|La fábrica redujo sus contaminantes.|오염 물질|그 공장은 오염 물질을 줄였습니다.|污染物|工厂减少了污染物排放。
+emit-1|emitir|Los coches eléctricos no emiten gases de escape.|배출하다|전기차는 배기가스를 배출하지 않습니다.|排放|电动汽车不排放尾气。
+offset-1|compensar|El aumento de las ventas compensó la subida de los costes.|상쇄하다|매출 증가가 비용 상승을 상쇄했습니다.|抵消|销量增长抵消了成本上升。
+renewable-energy-1|energía renovable|Usamos energía renovable en todas nuestras tiendas.|재생 에너지|모든 매장에서 재생 에너지를 사용합니다.|可再生能源|我们所有门店都使用可再生能源。
+solar-panel-1|panel solar|Instalamos paneles solares en el tejado.|태양광 패널|지붕에 태양광 패널을 설치했습니다.|太阳能板|我们在屋顶上安装了太阳能板。
+wind-farm-1|parque eólico|Se abrió un nuevo parque eólico frente a la costa.|풍력 발전 단지|해안 앞바다에 새 풍력 발전 단지가 문을 열었습니다.|风电场|近海新建了一个风电场。
+fossil-fuel-1|combustible fósil|Queremos usar menos combustibles fósiles.|화석 연료|화석 연료를 덜 쓰고 싶습니다.|化石燃料|我们想少用化石燃料。
+pharmaceutical-1|farmacéutico|Ella trabaja en una empresa farmacéutica.|제약의|그녀는 제약 회사에서 일합니다.|制药|她在一家制药公司工作。
+prescription-1|receta médica|Necesita receta médica para este medicamento.|처방전|이 약을 사려면 처방전이 필요합니다.|处方|这种药需要处方。
+prescribe-1|recetar|El médico recetó una medicina.|처방하다|의사가 약을 처방했습니다.|开药|医生开了一些药。
+diagnosis-1|diagnóstico|El médico hizo un diagnóstico rápido.|진단|의사가 빠르게 진단했습니다.|诊断|医生很快做出了诊断。
+symptom-1|síntoma|La fiebre es un síntoma común de la gripe.|증상|열은 독감의 흔한 증상입니다.|症状|发烧是流感的常见症状。
+physician-1|médico|Consulte a su médico de cabecera.|내과 의사|담당 의사와 상담하세요.|内科医生|请咨询您的医生。
+surgeon-1|cirujano|El cirujano realizó la operación.|외과 의사|외과 의사가 수술을 했습니다.|外科医生|外科医生做了手术。
+outpatient-1|paciente ambulatorio|La clínica solo atiende a pacientes ambulatorios.|외래 환자|그 진료소는 외래 환자만 진료합니다.|门诊病人|这家诊所只接诊门诊病人。
+ward-1|planta del hospital|Ella trabaja en la planta infantil.|병동|그녀는 소아 병동에서 일합니다.|病房|她在儿科病房工作。
+pharmacist-1|farmacéutico|Pregunte al farmacéutico por los efectos secundarios.|약사|부작용에 대해서는 약사에게 물어보세요.|药剂师|副作用的问题请问药剂师。
+dosage-1|dosis|No supere la dosis recomendada.|복용량|권장 복용량을 넘기지 마세요.|剂量|请勿超过推荐剂量。
+side-effect-1|efecto secundario|Este medicamento tiene pocos efectos secundarios.|부작용|이 약은 부작용이 적습니다.|副作用|这种药副作用很少。
+immunization-1|vacunación|Las vacunaciones son gratis para los niños.|예방 접종|어린이 예방 접종은 무료입니다.|免疫接种|儿童免费接种疫苗。
+nutrition-1|nutrición|Una buena nutrición es importante para la salud.|영양|좋은 영양은 건강에 중요합니다.|营养|良好的营养对健康很重要。
+nutritious-1|nutritivo|El comedor sirve comidas nutritivas.|영양가 있는|구내식당은 영양가 있는 식사를 제공합니다.|有营养|食堂供应有营养的饭菜。
+sedentary-1|sedentario|El trabajo de oficina suele ser sedentario.|앉아서 하는|사무직은 대개 앉아서 하는 일입니다.|久坐|办公室工作往往需要久坐。
+fatigue-1|fatiga|Los vuelos largos pueden causar fatiga.|피로|장거리 비행은 피로를 일으킬 수 있습니다.|疲劳|长途飞行会引起疲劳。
+ailment-1|dolencia|La clínica trata dolencias leves.|질환|그 진료소는 가벼운 질환을 치료합니다.|小病|这家诊所治疗小病。
+account-for-1|representar|Las ventas en línea representan el cuarenta por ciento de los ingresos.|차지하다|온라인 판매가 수익의 40퍼센트를 차지합니다.|占|网上销售占收入的百分之四十。
+attribute-to-1|atribuir|Atribuimos nuestro éxito a nuestro personal.|덕분으로 돌리다|우리의 성공은 직원들 덕분입니다.|归功于|我们把成功归功于员工。
+boil-down-to-1|reducirse a|Estos problemas se reducen al dinero.|결국 귀결되다|이 문제들은 결국 돈 문제로 귀결됩니다.|归根到底|这些问题归根到底是钱的问题。
+bring-about-1|provocar|El nuevo director ejecutivo provocará muchos cambios.|가져오다|새 최고 경영자는 많은 변화를 가져올 것입니다.|带来变化|新任首席执行官将带来很多变化。
+bring-up-1|sacar a colación|Saque el tema en la reunión.|꺼내다|회의에서 그 문제를 꺼내 주세요.|提出|请在会上提出这个问题。
+brush-up-on-1|repasar idioma|Tengo que repasar mi francés.|다시 다듬다|프랑스어 실력을 다시 다듬어야 합니다.|温习|我需要温习一下法语。
+build-up-1|acumular|Tenemos que acumular ahorros.|쌓아 올리다|저축을 늘려야 합니다.|积累|我们需要积累存款。
+carry-over-1|trasladar al año siguiente|Puede trasladar los días de permiso no usados al año siguiente.|이월하다|사용하지 않은 휴가는 내년으로 이월할 수 있습니다.|结转|未用完的假期可以结转到明年。
+cut-back-1|recortar gastos|Tenemos que recortar gastos.|줄이다|지출을 줄여야 합니다.|缩减开支|我们需要缩减开支。
+draw-up-1|redactar contrato|El abogado redactará el contrato.|작성하다|변호사가 계약서를 작성할 것입니다.|拟定|律师将拟定合同。
+fall-behind-1|retrasarse|No podemos retrasarnos respecto al calendario.|뒤처지다|일정보다 뒤처지면 안 됩니다.|落后|我们不能落后于进度。
+fall-through-1|frustrarse|El acuerdo podría frustrarse.|무산되다|그 거래는 무산될 수도 있습니다.|落空|这笔交易可能会落空。
+fill-in-for-1|sustituir a alguien|¿Puedes sustituirme mañana?|대신 일하다|내일 저 대신 일해 줄 수 있어요?|顶班|你明天能替我顶班吗?
+cover-for-1|cubrir a alguien|Te cubriré mientras estés fuera.|대신 맡다|자리를 비우시는 동안 제가 대신 맡겠습니다.|代班|你不在的时候我替你代班。
+get-across-1|hacer entender|Es difícil hacer entender ideas complejas.|이해시키다|복잡한 생각을 이해시키기는 어렵습니다.|讲明白|复杂的想法很难讲明白。
+go-through-1|revisar lista|Revisemos la lista otra vez.|살펴보다|목록을 다시 살펴봅시다.|仔细检查|我们再仔细检查一遍清单吧。
+hand-down-1|legar|Legarán el negocio a su hijo.|물려주다|그들은 사업을 아들에게 물려줄 것입니다.|传给|他们会把生意传给儿子。
+hold-off-1|posponer|Pospongamos la decisión.|보류하다|결정을 보류합시다.|暂缓|我们暂缓做决定吧。
+iron-out-1|limar|Tenemos que limar algunos detalles.|조율하다|몇 가지 세부 사항을 조율해야 합니다.|理顺|我们需要理顺一些细节。
+kick-off-1|dar inicio|Daremos inicio a la reunión a las nueve.|시작하다|9시에 회의를 시작하겠습니다.|开始会议|我们九点开始开会。
+lay-out-1|exponer|Ella expondrá el plan para el próximo año.|제시하다|그녀가 내년 계획을 제시할 것입니다.|阐述|她将阐述明年的计划。
+live-up-to-1|estar a la altura|El hotel no estuvo a la altura de nuestras expectativas.|부응하다|그 호텔은 우리 기대에 부응하지 못했습니다.|不负|这家酒店没有达到我们的期望。
+look-up-to-1|admirar|Muchos trabajadores jóvenes la admiran.|우러러보다|많은 젊은 직원들이 그녀를 존경합니다.|敬仰|很多年轻员工都敬仰她。
+make-up-for-1|recuperar|Recuperaremos el tiempo perdido.|만회하다|잃어버린 시간을 만회하겠습니다.|弥补|我们会弥补失去的时间。
+narrow-down-1|acotar|Acotamos la lista a tres candidatos.|좁히다|후보 명단을 세 명으로 좁혔습니다.|缩小范围|我们把名单缩小到三位候选人。
+opt-for-1|optar por|Muchos clientes optan por el tamaño grande.|택하다|많은 고객이 큰 사이즈를 택합니다.|选用|很多顾客选用大号。

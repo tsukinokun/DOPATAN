@@ -1,11 +1,11 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { sfx, speak } from "@/lib/fx/audio";
 import { burstConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
-import { POS_LABEL } from "@/lib/types";
-import { getAllWords } from "@/lib/words";
+import { POS_LABEL, type Lang } from "@/lib/types";
+import { getAllWords, langOfId, loadWords, subscribeWords } from "@/lib/words";
 import { RewardList } from "@/components/economy/RewardList";
 import { WordImage } from "@/components/game/cards";
 import { totalXp, type LedgerEvent } from "@/lib/economy/ledger";
@@ -48,7 +48,13 @@ function ResultView({ result }: { result: SessionResult }) {
   const total = result.correct + result.wrong;
   const accuracy = total === 0 ? 0 : Math.round((result.correct / total) * 100);
 
-  const byId = new Map(getAllWords().map((w) => [w.id, w]));
+  // 遊んだあとに学ぶ言語を切り替えていても、その回の言語の単語を読んで表示する
+  const all = useSyncExternalStore(subscribeWords, getAllWords, getAllWords);
+  const langs = [...new Set(result.answers.map((a) => langOfId(a.senseId)))].sort().join(",");
+  useEffect(() => {
+    for (const lang of langs.split(",")) if (lang) void loadWords(lang as Lang);
+  }, [langs]);
+  const byId = new Map(all.map((w) => [w.id, w]));
   // 単語ごとに、そのセッションで1回でも間違えたかをまとめる
   // 1回でもまちがえたら ❌、ヒントを見て正解しただけなら 💡、それ以外は ⭕
   const RANK = { ok: 0, hint: 1, miss: 2 } as const;

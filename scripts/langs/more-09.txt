@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+response-1|reacción|La reacción a nuestro anuncio fue muy buena.|반응|우리 광고에 대한 반응이 아주 좋았습니다.|反响|我们广告的反响非常好。
+prompt-1|inmediato|Gracias por su respuesta inmediata.|즉각적인|즉각적인 답변 감사합니다.|及时|感谢您及时的回复。
+promptly-1|puntualmente|La reunión empezará a las nueve en punto.|정각에|회의는 9시 정각에 시작합니다.|准时地|会议将于九点准时开始。
+confidential-1|confidencial|Esta información es estrictamente confidencial.|기밀의|이 정보는 엄격히 기밀입니다.|机密|这些信息是严格保密的。
+sensitive-1|delicado|No comparta datos delicados por correo.|민감한|민감한 데이터는 이메일로 공유하지 마세요.|敏感|请不要通过邮件分享敏感数据。
+disclose-1|revelar|La empresa no reveló el precio.|공개하다|그 회사는 가격을 공개하지 않았습니다.|透露|公司没有透露价格。
+vendor-1|proveedor|Buscamos un nuevo vendedor externo.|납품업체|새 납품업체를 찾고 있습니다.|卖方|我们正在寻找新的卖方。
+distributor-1|distribuidor|El distribuidor vende nuestros productos en Asia.|유통업체|그 유통업체가 아시아에서 우리 제품을 팝니다.|经销商|经销商在亚洲销售我们的产品。
+wholesale-1|al por mayor|Compramos a precios al por mayor.|도매의|우리는 도매가로 구입합니다.|批发|我们以批发价购买。
+retail-1|al por menor|El precio al por menor es de cincuenta dólares.|소매의|소매가는 50달러입니다.|零售|零售价是五十美元。
+retailer-1|minorista|Grandes minoristas venden el producto.|소매업체|그 제품은 대형 소매업체에서 판매됩니다.|零售商|这款产品由大型零售商销售。
+bulk-1|granel|Puede ahorrar comprando a granel.|대량|대량으로 사면 돈을 아낄 수 있습니다.|大批|大批购买可以省钱。
+quantity-1|cantidad|Compruebe la cantidad de cada artículo.|수량|각 품목의 수량을 확인해 주세요.|数量|请检查每件商品的数量。
+minimum-1|mínimo|El pedido mínimo es de diez cajas.|최소의|최소 주문량은 열 상자입니다.|最低|最低订购量是十箱。
+maximum-1|máximo|El número máximo de invitados es cincuenta.|최대의|최대 손님 수는 50명입니다.|最多|客人最多五十位。
+specify-1|especificar|Especifique la talla y el color.|명시하다|크기와 색상을 명시해 주세요.|注明|请注明尺寸和颜色。
+specification-1|especificación|El producto cumple todas las especificaciones.|사양|그 제품은 모든 사양을 충족합니다.|规格|该产品符合所有规格。
+requirement-1|requisito|El carné de conducir es un requisito para este trabajo.|필요조건|이 일에는 운전면허가 필요조건입니다.|要求|这份工作要求有驾照。
+require-1|requerir|Este trabajo requiere buenos conocimientos de informática.|요구하다|이 일은 컴퓨터 능력을 요구합니다.|需要|这份工作需要具备良好的电脑技能。
+procedure-1|procedimiento|Siga los procedimientos de seguridad.|절차|안전 절차를 따라 주세요.|程序|请遵守安全程序。
+proceed-1|dirigirse|Los pasajeros deben dirigirse a la puerta cinco.|이동하다|승객 여러분은 5번 게이트로 이동해 주십시오.|前往|乘客请前往五号登机口。
+finance-1|finanzas|Ella trabaja en el departamento de finanzas.|재무|그녀는 재무 부서에서 일합니다.|财务|她在财务部工作。
+financial-1|financiero|El informe financiero vence el viernes.|재무의|재무 보고서는 금요일까지입니다.|财务的|财务报告周五截止。
+fund-1|fondos|Recaudamos fondos para el nuevo hospital.|기금|새 병원을 위한 기금을 모으고 있습니다.|资金|我们正在为新医院筹集资金。
+fund-2|financiar|El proyecto está financiado por la ciudad.|자금을 대다|그 프로젝트는 시에서 자금을 댑니다.|资助|这个项目由市政府资助。
+capital-1|capital|Necesitamos más capital para crecer.|자본|성장하려면 자본이 더 필요합니다.|资本|我们需要更多资本来发展。
+asset-1|activo|Nuestros empleados son nuestro mayor activo.|자산|직원들이 우리의 가장 큰 자산입니다.|资产|员工是我们最大的资产。
+debt-1|deuda|La empresa saldó su deuda.|빚|그 회사는 빚을 다 갚았습니다.|债务|公司还清了债务。
+interest-1|interés|El tipo de interés es del tres por ciento.|이자|이자율은 3퍼센트입니다.|利息|利率是百分之三。
+rate-1|tarifa|El hotel ofrece tarifas especiales para grupos.|요금|그 호텔은 단체 특별 요금이 있습니다.|费率|酒店为团体提供特别费率。
+exchange-rate-1|tipo de cambio|El tipo de cambio varía cada día.|환율|환율은 매일 바뀝니다.|汇率|汇率每天都在变。
+currency-1|moneda|Puede pagar en moneda local.|통화|현지 통화로 지불할 수 있습니다.|货币|您可以用当地货币支付。
+stock-2|acciones|El precio de las acciones de la empresa subió hoy.|주식|그 회사 주가가 오늘 올랐습니다.|股票|公司的股票价格今天上涨了。
+share-2|participación|Él compró participaciones en la empresa.|주|그는 그 회사 주식을 샀습니다.|股份|他买了这家公司的股份。
+shareholder-1|accionista|La junta de accionistas es en junio.|주주|주주 총회는 6월에 있습니다.|股东|股东大会在六月召开。
+investor-1|inversor|A los inversores les interesa el nuevo plan.|투자자|투자자들이 새 계획에 관심을 보이고 있습니다.|投资者|投资者对新计划很感兴趣。
+investment-1|inversión|La nueva máquina fue una buena inversión.|투자|새 기계는 좋은 투자였습니다.|投资|这台新机器是一项不错的投资。
+return-3|rendimiento|Esperamos un alto rendimiento de esta inversión.|수익률|이 투자에서 높은 수익률을 기대합니다.|回报|我们期待这项投资有高回报。
+gain-1|aumento|La empresa informó de un aumento de las ventas.|증가|그 회사는 매출 증가를 발표했습니다.|增长|公司报告销售额有所增长。
+loss-1|pérdida|La tienda tuvo pérdidas el año pasado.|손실|그 가게는 작년에 손실을 냈습니다.|亏损|这家店去年亏损了。
+deficit-1|déficit|La ciudad tiene un déficit presupuestario.|적자|그 시는 예산 적자 상태입니다.|赤字|这座城市有预算赤字。
+surplus-1|excedente|Este mes tenemos un excedente de papel.|흑자|이번 달에는 종이가 남습니다.|盈余|我们这个月的纸有富余。
+earnings-1|ganancias|Las ganancias trimestrales superaron lo esperado.|이익|분기 이익이 예상보다 높았습니다.|收益|季度收益高于预期。
+figure-1|cifra|Las cifras de ventas son buenas este mes.|수치|이번 달 매출 수치가 좋아 보입니다.|数字|这个月的销售数字看起来不错。
+statistics-1|estadísticas|Las estadísticas muestran un aumento de las ventas en línea.|통계|통계에 따르면 온라인 매출이 늘었습니다.|统计|统计显示网上销售额上升了。
+analysis-1|análisis|Necesitamos un análisis detallado del mercado.|분석|자세한 시장 분석이 필요합니다.|分析|我们需要详细的市场分析。
+analyze-1|analizar|Analizamos los resultados de la encuesta.|분석하다|설문 결과를 분석했습니다.|分析|我们分析了调查结果。
+analyst-1|analista|El analista espera que bajen los precios.|분석가|분석가는 가격이 내려갈 것으로 예상합니다.|分析师|分析师预计价格会下跌。
+forecast-2|pronosticar|Pronosticamos un fuerte crecimiento el próximo año.|예측하다|내년에는 큰 성장을 예측합니다.|预测|我们预测明年会有强劲增长。
+projection-1|proyección|Las ventas superan nuestras proyecciones.|전망|매출이 우리 전망을 웃돌고 있습니다.|预期|销售额超过了我们的预期。
+growth-1|crecimiento|La empresa ha mostrado un crecimiento constante.|성장|그 회사는 꾸준한 성장을 보여 왔습니다.|增长率|公司一直保持稳定增长。
+decline-2|descenso|Hubo un descenso de las ventas el mes pasado.|감소|지난달 매출이 감소했습니다.|下降|上个月销售额有所下降。
+drop-2|caída|Vimos una fuerte caída de los precios.|하락|가격이 급격히 하락했습니다.|下跌|我们看到价格大幅下跌。
+significant-1|significativo|Hubo un aumento significativo de las ventas.|상당한|매출이 상당히 증가했습니다.|显著|销售额显著增加。
+steady-1|constante|Tenemos un flujo constante de clientes.|꾸준한|고객이 꾸준히 찾아옵니다.|稳定的|我们有稳定的客流。
+stable-1|estable|Los precios se han mantenido estables este año.|안정된|올해는 가격이 안정되어 있습니다.|稳定|今年价格一直很稳定。
+sharp-1|brusco|Hubo una subida brusca de los precios del combustible.|급격한|연료 가격이 급격히 올랐습니다.|急剧|燃料价格急剧上涨。
+gradual-1|gradual|Esperamos un aumento gradual de las ventas.|점진적인|매출이 점진적으로 늘 것으로 예상합니다.|逐步|我们预计销售额会逐步增加。
+gradually-1|poco a poco|Los precios suben poco a poco.|서서히|가격이 서서히 오르고 있습니다.|逐渐|价格正在逐渐上涨。
+economy-1|economía|La economía local depende del turismo.|경제|지역 경제는 관광에 의존합니다.|经济|当地经济依赖旅游业。
+economic-1|económico|El crecimiento económico fue lento el año pasado.|경제의|작년에는 경제 성장이 더뎠습니다.|经济的|去年经济增长缓慢。
+economical-1|ahorrador|Este coche es muy ahorrador.|경제적인|이 차는 유지비가 아주 경제적입니다.|省钱|这辆车开起来很省钱。
+inflation-1|inflación|La inflación está subiendo este año.|인플레이션|올해는 인플레이션이 오르고 있습니다.|通货膨胀|今年通货膨胀在上升。
+tax-2|gravar|La comida no está gravada en este estado.|과세하다|이 주에서는 식품에 과세하지 않습니다.|征税|这个州不对食品征税。
+deduct-1|deducir|Los impuestos se deducen de su salario.|공제하다|세금은 급여에서 공제됩니다.|扣除|税款从你的工资中扣除。
+accounting-1|contabilidad|Envíe la factura a contabilidad.|회계|청구서는 회계 부서로 보내 주세요.|会计部|请把账单送到会计部。
+bookkeeping-1|teneduría de libros|Ella lleva la teneduría de libros de la tienda.|부기|그녀가 가게의 부기를 맡고 있습니다.|记账|她负责店里的记账工作。
+transaction-1|transacción|Cada transacción se registra en línea.|거래 내역|모든 거래 내역은 온라인으로 기록됩니다.|交易记录|每笔交易都在网上记录。
+statement-1|extracto|Su extracto bancario llega cada mes.|명세서|은행 명세서는 매달 도착합니다.|对账单|您的银行对账单每月寄到。
+balance-2|equilibrar|Tenemos que equilibrar el presupuesto.|균형을 맞추다|예산의 균형을 맞춰야 합니다.|平衡|我们需要平衡预算。
+expenditure-1|gasto|Debemos reducir el gasto.|지출|지출을 줄여야 합니다.|开支|我们必须削减开支。
+spending-1|gasto|El gasto de consumo subió en diciembre.|소비|12월에 소비 지출이 늘었습니다.|消费|十二月消费支出增加了。
+overhead-1|gastos generales|Pasar a lo digital reducirá nuestros gastos generales.|간접비|온라인으로 전환하면 간접비가 줄 것입니다.|管理费用|转到线上会降低我们的管理费用。
+reimbursement-1|reintegro|Presente sus recibos para el reintegro.|상환|상환받으려면 영수증을 제출하세요.|报销|请提交收据报销。
+allowance-1|asignación|Los empleados reciben una asignación para viajes.|수당|직원들은 출장 수당을 받습니다.|津贴|员工可以领取差旅津贴。
+compensation-1|remuneración|Ofrecemos una remuneración competitiva.|보상|저희는 경쟁력 있는 보상을 제공합니다.|薪酬|我们提供有竞争力的薪酬。
+pension-1|pensión|Él cobra una pensión de la empresa.|연금|그는 회사에서 연금을 받습니다.|养老金|他从公司领取养老金。
+insurance-1|seguro|¿El plan incluye seguro médico?|보험|그 플랜에 건강 보험이 포함되나요?|保险|这个方案包括医疗保险吗?
+coverage-1|cobertura|La cobertura del seguro incluye el robo.|보장|그 보험은 도난까지 보장합니다.|保障范围|保险的保障范围包括盗窃。
+cover-1|cubrir|La empresa cubrirá sus gastos de viaje.|부담하다|회사가 출장비를 부담할 것입니다.|承担|公司将承担你的差旅费用。
+claim-1|reclamación|Presente una reclamación al seguro.|청구|보험금 청구를 해 주세요.|索赔|请提出保险索赔。
+claim-2|recoger equipaje|Puede recoger su maleta en el mostrador cinco.|찾다|5번 카운터에서 가방을 찾으실 수 있습니다.|领取|您可以在五号柜台领取行李。
+outstanding-1|pendiente|Tiene un saldo pendiente de cincuenta dólares.|미지불의|미지불 잔액이 50달러 있습니다.|未付|您有五十美元未付余额。
+overdue-1|vencido|Este pago lleva dos semanas vencido.|기한이 지난|이 지불은 기한이 2주 지났습니다.|逾期|这笔款项已逾期两周。
+due-1|pagadero|El alquiler es pagadero el día uno de cada mes.|기한인|집세는 매달 1일이 납부 기한입니다.|到期的|房租每月一号到期。
+installment-1|plazo|Puede pagar en seis plazos mensuales.|할부|6개월 할부로 지불할 수 있습니다.|分期|您可以分六个月分期付款。
+in-advance-1|por adelantado|Pague por adelantado, por favor.|미리|미리 지불해 주세요.|提前|请提前付款。
+upfront-1|de antemano|Pedimos la mitad de la tarifa de antemano.|선불로|요금의 절반을 선불로 받습니다.|预付|我们要求预付一半费用。
+mortgage-1|hipoteca|Pidieron una hipoteca para comprar una casa.|주택 담보 대출|그들은 집을 사려고 주택 담보 대출을 받았습니다.|房贷|他们贷了房贷买房子。
+lease-1|contrato de arrendamiento|El contrato de arrendamiento de la oficina termina el próximo año.|임대차 계약|사무실 임대차 계약은 내년에 끝납니다.|租约|办公室的租约明年到期。
+lease-2|arrendar|Arrendamos tres camiones a una empresa local.|임차하다|지역 업체에서 트럭 세 대를 임차합니다.|租用|我们从一家本地公司租用了三辆卡车。
+landlord-1|casero|Llame al casero por la reparación.|집주인|수리 건은 집주인에게 전화하세요.|房东|修理的事请给房东打电话。
+tenant-1|inquilino|El edificio tiene diez inquilinos.|세입자|그 건물에는 세입자가 열 명 있습니다.|租户|这栋楼有十个租户。
+profitable-1|rentable|La nueva tienda ya es rentable.|수익성 있는|새 가게는 벌써 수익을 내고 있습니다.|盈利|新店已经开始盈利了。
+lucrative-1|lucrativo|Es un negocio lucrativo.|돈벌이가 되는|그것은 돈벌이가 되는 사업입니다.|赚钱|这是一门赚钱的生意。
+cost-effective-1|rentable en costes|Los anuncios en línea son muy rentables en costes.|비용 효율적인|온라인 광고는 아주 비용 효율적입니다.|性价比高|网络广告性价比很高。
+affordable-1|asequible|Ofrecemos viviendas asequibles.|저렴한|저렴한 주택을 제공합니다.|实惠|我们提供价格实惠的住房。
+personnel-1|personal|Contacte con el personal de plantilla sobre su permiso.|인사과|휴가에 대해서는 인사과에 문의하세요.|人事部|请假的事请联系人事部。
+human-resources-1|recursos humanos|Recursos humanos le enviará el contrato.|인사부|인사부에서 계약서를 보내 드릴 것입니다.|人力资源部|人力资源部会把合同发给你。
+workforce-1|plantilla|La mitad de nuestra plantilla tiene menos de treinta años.|인력|우리 인력의 절반은 30세 미만입니다.|劳动力|我们一半的员工不到三十岁。
+recruitment-1|reclutamiento|El reclutamiento de personal de verano empieza en mayo.|채용|여름 직원 채용은 5월에 시작합니다.|招聘|暑期员工的招聘五月开始。
+recruiter-1|reclutador|Un reclutador me llamó por un trabajo.|채용 담당자|채용 담당자가 일자리 건으로 전화했습니다.|招聘人员|一位招聘人员打电话跟我说了一份工作。
+job-opening-1|vacante|Tenemos tres vacantes en ventas.|채용 공고|영업부에 채용 자리가 세 개 있습니다.|职位空缺|我们销售部有三个职位空缺。
+vacancy-1|habitación libre|El hotel no tiene habitaciones libres esta noche.|빈방|그 호텔은 오늘 밤 빈방이 없습니다.|空房|酒店今晚没有空房。
+fill-2|cubrir un puesto|Tenemos que cubrir el puesto rápido.|충원하다|그 자리를 빨리 충원해야 합니다.|填补|我们需要尽快填补这个职位。
+qualification-1|cualificación|¿Qué cualificaciones tiene?|자격|어떤 자격을 갖고 계세요?|资历|您有什么资历?
+certificate-1|certificado|Recibirá un certificado después del curso.|수료증|강좌를 마치면 수료증을 받습니다.|证书|课程结束后你会获得证书。
+certified-1|titulado|Ella es contable titulada.|공인된|그녀는 공인 회계사입니다.|注册|她是一名注册会计师。
+degree-1|título universitario|Él tiene un título universitario en ingeniería.|학위|그는 공학 학위가 있습니다.|学位|他有工程学学位。
+background-1|trayectoria|Ella tiene trayectoria en marketing.|경력|그녀는 마케팅 경력이 있습니다.|背景|她有市场营销背景。
+reference-1|referencia|Proporcione dos referencias, por favor.|추천인|추천인 두 명을 알려 주세요.|推荐人|请提供两位推荐人。
+recommendation-1|recomendación|Lo contrataron por recomendación de ella.|추천|그는 그녀의 추천으로 채용되었습니다.|推荐|他是经她推荐被录用的。
+recommend-1|recomendar|Le recomiendo el pescado.|추천하다|생선 요리를 추천합니다.|推荐菜|我推荐鱼。
+cover-letter-1|carta de presentación|Envíe una carta de presentación con su currículum.|자기소개서|이력서와 함께 자기소개서를 보내 주세요.|求职信|请随简历附上一封求职信。
+job-description-1|descripción del puesto|Lea con atención la descripción del puesto.|직무 기술서|직무 기술서를 꼼꼼히 읽어 주세요.|职位描述|请仔细阅读职位描述。
+duty-1|tarea|Entre sus tareas está atender el teléfono.|직무|그의 직무에는 전화 응대가 포함됩니다.|职责|他的职责包括接电话。
+responsibility-1|responsabilidad|Formar al personal nuevo es su responsabilidad.|책임|신입 직원 교육은 그녀의 책임입니다.|责任|培训新员工是她的责任。
+in-charge-of-1|a cargo de|¿Quién está a cargo del evento?|담당하는|그 행사는 누가 담당하나요?|负责|谁负责这次活动?
+oversee-1|supervisar|Ella supervisará el nuevo proyecto.|총괄하다|그녀가 새 프로젝트를 총괄할 것입니다.|监督|她将监督这个新项目。
+supervise-1|vigilar|Él vigila a veinte trabajadores.|감독하다|그는 직원 스무 명을 감독합니다.|监督|他管理二十名工人。
+executive-1|ejecutivo|Los ejecutivos se reunieron para hablar de la fusión.|임원|임원들이 합병을 논의하려고 모였습니다.|高管|高管们开会讨论合并事宜。
+ceo-1|director ejecutivo|El director ejecutivo hablará en la reunión.|최고 경영자|최고 경영자가 회의에서 연설할 것입니다.|首席执行官|首席执行官将在会上讲话。
+vice-president-1|vicepresidente|La nombraron vicepresidenta de ventas.|부사장|그녀는 영업 담당 부사장으로 임명되었습니다.|副总裁|她被任命为销售副总裁。
+chairperson-1|presidente de la junta|El presidente de la junta abrió la reunión.|의장|의장이 회의를 개회했습니다.|主席|主席宣布会议开始。
+committee-1|comité|El comité se reúne una vez al mes.|위원회|위원회는 한 달에 한 번 모입니다.|委员会|委员会每月开一次会。
+board-of-directors-1|consejo de administración|El consejo de administración aprobó el presupuesto.|이사진|이사진이 예산을 승인했습니다.|董事会成员|董事会批准了预算。
+representative-1|representante|Un representante de ventas le llamará.|담당자|영업 담당자가 전화드릴 것입니다.|代表|销售代表会给您打电话。
+represent-1|representar|Ella representa a nuestra empresa en la feria.|대표하다|그녀는 박람회에서 우리 회사를 대표합니다.|代表|她在展会上代表我们公司。
+appoint-1|nombrar|Lo nombraron jefe de ventas.|임명하다|그는 영업 책임자로 임명되었습니다.|任命|他被任命为销售主管。
+assign-1|asignar|Me asignaron al nuevo proyecto.|배정하다|저는 새 프로젝트에 배정되었습니다.|分配|我被分配到了新项目。
+assignment-1|misión|Su primera misión fue en Tokio.|임무|그녀의 첫 임무는 도쿄에서였습니다.|任务|她的第一个任务在东京。
+delegate-1|delegar|Los buenos gerentes delegan tareas.|위임하다|좋은 관리자는 업무를 위임합니다.|委派|好的经理会委派任务。
+promotion-1|ascenso|¡Felicidades por tu ascenso!|승진|승진 축하드립니다!|升职|恭喜你升职了!
+raise-1|aumento de sueldo|Ella le pidió un aumento de sueldo a su jefe.|임금 인상|그녀는 상사에게 임금 인상을 요청했습니다.|加薪|她向老板要求加薪。
+raise-2|subir|La tienda subirá los precios el próximo mes.|올리다|그 가게는 다음 달에 가격을 올릴 것입니다.|提高|商店下个月要提高价格。
+evaluation-1|evaluación|Su evaluación es la próxima semana.|평가|당신의 평가는 다음 주입니다.|评估|你的评估在下周。
+appraisal-1|evaluación|Las valoraciones anuales se hacen en marzo.|고과|연간 인사 고과는 3월에 있습니다.|考核|年度考核在三月进行。
+assess-1|evaluar|Tenemos que evaluar los daños.|평가하다|피해를 평가해야 합니다.|评估|我们需要评估损失。
+productivity-1|productividad|El nuevo software mejoró la productividad.|생산성|새 소프트웨어가 생산성을 높였습니다.|生产率|新软件提高了生产率。
+productive-1|productivo|Fue una reunión muy productiva.|생산적인|아주 생산적인 회의였습니다.|富有成效|这是一次非常富有成效的会议。
+efficient-1|eficiente|El nuevo sistema es más eficiente.|효율적인|새 시스템이 더 효율적입니다.|高效|新系统更高效。
+efficiency-1|eficiencia|Queremos mejorar la eficiencia energética.|효율|에너지 효율을 높이고 싶습니다.|效率|我们想提高能源效率。
+achievement-1|logro|Ganar el premio fue un gran logro.|성과|그 상을 받은 것은 큰 성과였습니다.|成就|获奖是一项了不起的成就。
+accomplish-1|lograr|Logramos nuestro objetivo antes de tiempo.|달성하다|우리는 목표를 일찍 달성했습니다.|实现|我们提前实现了目标。
+contribute-1|contribuir|Todos contribuyeron al éxito.|기여하다|모두가 성공에 기여했습니다.|贡献|每个人都为成功做出了贡献。
+contribution-1|contribución|Gracias por su contribución.|기여|기여해 주셔서 감사합니다.|贡献|感谢您的贡献。
+recognize-1|reconocer|La reconocieron por su duro trabajo.|인정하다|그녀는 열심히 일한 것을 인정받았습니다.|表彰|她因工作努力而受到表彰。
+recognition-1|reconocimiento|Él recibió un reconocimiento por su servicio.|표창|그는 근속으로 표창을 받았습니다.|认可|他的服务得到了认可。
+reward-1|recompensa|Los socios ganan recompensas con cada compra.|보상|회원은 구매할 때마다 보상 혜택을 받습니다.|奖励|会员每次购物都能获得奖励。
+incentive-1|incentivo|Ofrecemos incentivos a los mejores vendedores.|인센티브|우수 판매원에게 인센티브를 줍니다.|激励|我们给销售冠军提供激励。
+motivate-1|motivar|Un buen líder motiva al equipo.|동기를 부여하다|좋은 리더는 팀에 동기를 부여합니다.|激发|好的领导能激发团队的积极性。
+motivated-1|motivado|Buscamos personas motivadas.|의욕 있는|의욕 있는 사람을 찾고 있습니다.|积极|我们在寻找积极上进的人。
+dedicated-1|dedicado|Ella es una profesora dedicada.|헌신적인|그녀는 헌신적인 교사입니다.|敬业|她是一位敬业的老师。
+reliable-1|fiable|Él es un trabajador fiable.|믿을 수 있는|그는 믿을 수 있는 직원입니다.|可靠|他是一个可靠的员工。
+capable-1|capacitado|Ella es una gerente muy capacitada.|유능한|그녀는 아주 유능한 관리자입니다.|能干|她是一位非常能干的经理。
+competent-1|competente|Necesitamos un ingeniero competente.|역량 있는|역량 있는 엔지니어가 필요합니다.|称职|我们需要一位称职的工程师。
+skilled-1|cualificado|La fábrica necesita trabajadores cualificados.|숙련된|공장에는 숙련된 작업자가 필요합니다.|熟练|工厂需要熟练工人。
+experienced-1|experimentado|Buscamos un chef experimentado.|경험 많은|경험 많은 요리사를 찾고 있습니다.|有经验|我们在找一位有经验的厨师。
+entry-level-1|de nivel inicial|Este es un puesto de nivel inicial.|신입 수준의|이 자리는 신입 수준의 일입니다.|入门级|这是一个入门级职位。
+trainee-1|aprendiz|Los aprendices se unirán a nosotros en abril.|연수생|연수생들은 4월에 합류합니다.|实习生|实习生们四月加入我们。

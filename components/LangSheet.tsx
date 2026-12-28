@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useEffectLevel } from "@/lib/fx/effects";
 import { isMastered } from "@/lib/srs";
 import { bandRangeLabel, langInfo, LANGS, type Lang } from "@/lib/types";
-import { getWords } from "@/lib/words";
+import { isKnownWordId, langOfId } from "@/lib/words";
 import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
 
@@ -51,7 +51,7 @@ function LangSheet({ current, onClose }: { current: Lang; onClose: () => void })
         animate={{ y: 0 }}
         transition={{ type: "spring", stiffness: 380, damping: 32 }}
         onClick={(e) => e.stopPropagation()}
-        className="pop-border flex w-full max-w-xl flex-col gap-2 rounded-t-3xl bg-white px-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3"
+        className="pop-border flex max-h-[92dvh] w-full max-w-xl flex-col gap-2 overflow-y-auto rounded-t-3xl bg-white px-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3"
       >
         <span className="mx-auto h-1.5 w-12 rounded-full bg-slate-300" />
         <div className="flex items-center justify-between">
@@ -69,7 +69,10 @@ function LangSheet({ current, onClose }: { current: Lang; onClose: () => void })
         <div className="flex flex-col gap-2" role="radiogroup" aria-label="学ぶ言語">
           {LANGS.map((l) => {
             const active = l.value === current;
-            const mastered = getWords(l.value).filter((w) => isMastered(progress[w.id])).length;
+            // 単語を読み込んでいない言語もあるので、学習記録の ID から数える
+            const mastered = Object.entries(progress).filter(
+              ([id, p]) => langOfId(id) === l.value && isMastered(p) && isKnownWordId(id),
+            ).length;
             return (
               <button
                 key={l.value}

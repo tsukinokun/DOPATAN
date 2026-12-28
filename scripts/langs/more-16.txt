@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+eligible-1|elegible|Los trabajadores a tiempo completo son elegibles para la bonificación.|자격이 있는|정규직 직원은 상여금을 받을 자격이 있습니다.|有资格的|全职员工有资格领取奖金。
+tentative-1|provisional|La fecha es provisional.|잠정적인|날짜는 잠정적입니다.|暂定|日期是暂定的。
+implement-1|implementar|Implementaremos la nueva política en abril.|시행하다|4월에 새 정책을 시행합니다.|实行|我们将在四月实行新政策。
+comply-1|cumplir con|Todos los productos cumplen con las normas de seguridad.|준수하다|모든 제품은 안전 규정을 준수합니다.|符合|所有产品都符合安全规定。
+complimentary-1|de cortesía|El desayuno es de cortesía para los huéspedes.|무료로 제공되는|투숙객에게는 아침 식사가 무료로 제공됩니다.|赠送的|早餐是免费赠送给客人的。
+exceed-1|superar|Las ventas superaron nuestras expectativas.|초과하다|매출이 우리 기대를 초과했습니다.|超过|销售额超过了我们的预期。
+enterprise-1|empresa|El programa apoya a las pequeñas empresas.|기업체|그 프로그램은 소기업을 지원합니다.|企业单位|这个项目支持小型企业。
+conglomerate-1|conglomerado|La empresa forma parte de un gran conglomerado.|대기업 집단|그 회사는 큰 대기업 집단의 일부입니다.|企业集团|这家公司隶属于一个大型企业集团。
+venture-1|empresa nueva|La nueva empresa fue un gran éxito.|벤처 사업|새 벤처 사업은 큰 성공을 거두었습니다.|新事业|这项新事业非常成功。
+joint-venture-1|empresa conjunta|Las dos empresas formaron una empresa conjunta en China.|합작 회사|두 회사는 중국에 합작 회사를 세웠습니다.|合资企业|两家公司在中国成立了合资企业。
+alliance-1|alianza|Formamos una alianza con una aerolínea coreana.|제휴|한국 항공사와 제휴를 맺었습니다.|联盟|我们与一家韩国航空公司结成了联盟。
+affiliate-1|empresa afiliada|Nuestra empresa afiliada en Brasil se ocupa de las ventas allí.|계열사|브라질 계열사가 그곳의 판매를 담당합니다.|关联公司|我们在巴西的关联公司负责那里的销售。
+stakeholder-1|parte interesada|Nos reunimos con todas las partes interesadas antes de decidir.|이해관계자|결정하기 전에 모든 이해관계자와 만났습니다.|利益相关者|我们在做决定前会见了所有利益相关者。
+stake-1|participación accionarial|El banco tiene una participación del veinte por ciento en la empresa.|지분|그 은행은 회사 지분 20퍼센트를 보유하고 있습니다.|股权|银行持有该公司百分之二十的股权。
+dividend-1|dividendo|Los accionistas recibirán un dividendo.|배당금|주주들은 배당금을 받게 됩니다.|股息|股东们将获得股息。
+equity-1|capital social|La empresa obtuvo dinero mediante capital social.|자기 자본|그 회사는 자기 자본으로 자금을 조달했습니다.|股本|公司通过股本筹集资金。
+portfolio-1|portafolio|Traiga su portafolio a la entrevista.|포트폴리오|면접에 포트폴리오를 가져오세요.|作品集|面试时请带上您的作品集。
+valuation-1|valoración de empresa|La valoración de la empresa subió mucho.|기업 가치 평가액|그 회사의 가치 평가액이 급등했습니다.|估值|公司的估值大幅上升。
+appraise-1|tasar|Un experto tasará el cuadro.|감정하다|전문가가 그 그림을 감정할 것입니다.|鉴定|一位专家将鉴定这幅画。
+fiscal-year-1|ejercicio fiscal|El ejercicio fiscal termina en marzo.|회계 연도|회계 연도는 3월에 끝납니다.|财年|财年在三月结束。
+quarterly-1|trimestral|El informe trimestral se publicará mañana.|분기별의|분기 보고서는 내일 발표됩니다.|季度的|季度报告明天发布。
+annual-report-1|informe anual|El informe anual muestra un fuerte crecimiento.|연례 보고서|연례 보고서에 따르면 성장세가 강합니다.|年报|年报显示增长强劲。
+turnover-1|rotación de personal|La rotación de personal ha bajado este año.|이직률|올해 직원 이직률이 낮아졌습니다.|人员流动率|今年员工流动率下降了。
+margin-1|margen|Nuestro margen de beneficio es del diez por ciento.|이윤 폭|우리의 이윤 폭은 10퍼센트입니다.|利润率|我们的利润率是百分之十。
+bottom-line-1|resultado final|El nuevo sistema mejoró nuestro resultado final.|최종 손익|새 시스템이 우리의 최종 손익을 개선했습니다.|净利润|新系统提高了我们的净利润。
+break-even-1|alcanzar el punto de equilibrio|Esperamos alcanzar el punto de equilibrio el próximo año.|손익 분기점에 이르다|내년에는 손익 분기점에 이를 것으로 예상합니다.|收支平衡|我们预计明年实现收支平衡。
+downturn-1|declive económico|Muchas empresas recortaron empleos durante el declive económico.|경기 침체기|많은 기업이 경기 침체기에 일자리를 줄였습니다.|经济下滑|很多公司在经济下滑期间裁员。
+recession-1|recesión|El país está en recesión.|경기 후퇴|그 나라는 경기 후퇴 중입니다.|经济衰退|这个国家正处于经济衰退中。
+recovery-1|recuperación|La economía muestra señales de recuperación.|회복|경제가 회복의 조짐을 보이고 있습니다.|复苏|经济显示出复苏的迹象。
+recover-1|recuperarse|Las ventas se recuperaron en la segunda mitad.|회복되다|하반기에 매출이 회복되었습니다.|回升|销售额在下半年回升了。
+boom-1|auge|Hay un auge de las compras en línea.|호황|온라인 쇼핑이 호황입니다.|繁荣|网上购物正在繁荣发展。
+fluctuate-1|fluctuar|Los precios fluctúan de una semana a otra.|변동하다|가격은 주마다 변동합니다.|波动|价格每周都在波动。
+volatile-1|volátil|La bolsa es muy volátil.|불안정한|주식 시장은 아주 불안정합니다.|动荡|股市非常动荡。
+plummet-1|desplomarse|Las ventas se desplomaron tras el escándalo.|곤두박질치다|스캔들 이후 매출이 곤두박질쳤습니다.|暴跌|丑闻之后销售额暴跌。
+plunge-1|caer en picado|Los precios del petróleo cayeron en picado el mes pasado.|급락하다|지난달 유가가 급락했습니다.|骤降|上个月油价骤降。
+soar-1|dispararse|La venta de entradas se disparó tras la reseña.|치솟다|그 평이 나온 후 표 판매가 치솟았습니다.|飙升|评论发表后门票销量飙升。
+surge-1|aumentar bruscamente|La demanda de mascarillas aumentó bruscamente.|급증하다|마스크 수요가 급증했습니다.|激增|口罩的需求激增。
+outperform-1|superar en rendimiento|Nuestra nueva tienda superó en rendimiento a las demás.|능가하다|우리 새 매장은 다른 매장들을 능가했습니다.|表现优于|我们的新店表现优于其他店。
+outlook-1|perspectivas|Las perspectivas para el próximo año son buenas.|전망치|내년 전망은 좋습니다.|前景|明年的前景很好。
+prospect-1|expectativa|Las expectativas de crecimiento son excelentes.|가망|성장 가망이 아주 큽니다.|前途|增长的前途非常好。
+feasible-1|factible|¿Es el plan factible económicamente?|실현 가능한|그 계획은 재정적으로 실현 가능한가요?|可行|这个计划在财务上可行吗?
+viable-1|viable|Necesitamos un plan de negocio viable.|실행 가능한|실행 가능한 사업 계획이 필요합니다.|切实可行|我们需要一个切实可行的商业计划。
+contingency-1|contingencia|Tenemos un plan de contingencia para el mal tiempo.|비상 대책|악천후에 대비한 비상 계획이 있습니다.|应急|我们有一个应对恶劣天气的应急计划。
+benchmark-1|referente|Este producto es el referente de calidad.|기준점|이 제품은 품질의 기준점입니다.|标杆|这款产品是质量的标杆。
+criterion-1|criterio|La experiencia es el criterio principal para este trabajo.|판단 기준|경력이 이 일의 주요 판단 기준입니다.|标准|经验是这份工作的主要标准。
+metric-1|indicador|La satisfacción del cliente es un indicador clave.|지표|고객 만족도는 핵심 지표입니다.|指标|顾客满意度是一个关键指标。
+leverage-1|aprovechar|Podemos aprovechar nuestra marca para entrar en nuevos mercados.|활용하다|브랜드를 활용해 새 시장에 진출할 수 있습니다.|借助|我们可以借助品牌进入新市场。
+capitalize-on-1|sacar partido de|Deberíamos sacar partido de esta tendencia.|기회로 삼다|이 추세를 기회로 삼아야 합니다.|充分利用|我们应该充分利用这一趋势。
+diversify-1|diversificar|La empresa piensa diversificar sus productos.|다각화하다|그 회사는 제품을 다각화할 계획입니다.|多元化|公司计划使产品多元化。
+downsize-1|reducir plantilla|La empresa tuvo que reducir su plantilla.|감원하다|그 회사는 인원을 감원해야 했습니다.|缩减规模|公司不得不缩减员工规模。
+optimize-1|optimizar|Optimizamos las rutas de reparto.|최적화하다|배송 경로를 최적화했습니다.|优化|我们优化了送货路线。
+revamp-1|renovar por completo|Estamos renovando por completo nuestro sitio web.|개편하다|웹사이트를 개편하고 있습니다.|改版|我们正在给网站改版。
+overhaul-1|revisar a fondo|El gobierno revisará a fondo el sistema fiscal.|전면 개편하다|정부는 세제를 전면 개편할 것입니다.|全面改革|政府将全面改革税收制度。
+phase-out-1|eliminar gradualmente|Eliminaremos gradualmente los billetes de papel.|단계적으로 폐지하다|종이 표를 단계적으로 폐지할 것입니다.|逐步淘汰|我们将逐步淘汰纸质票。
+roll-out-1|implantar|Implantaremos el nuevo servicio en mayo.|출시하다|5월에 새 서비스를 출시합니다.|推出|我们将在五月推出新服务。
+spearhead-1|liderar|Ella liderará la nueva campaña.|앞장서다|그녀가 새 캠페인에 앞장설 것입니다.|牵头|她将牵头开展新的宣传活动。
+pioneer-1|pionero|La empresa es pionera en energía solar.|선구자|그 회사는 태양 에너지의 선구자입니다.|先驱|这家公司是太阳能领域的先驱。
+cutting-edge-1|de vanguardia|Usan tecnología de vanguardia.|최첨단의|그들은 최첨단 기술을 사용합니다.|尖端|他们使用尖端技术。
+state-of-the-art-1|de última generación|El hospital tiene equipos de última generación.|최신식의|그 병원에는 최신식 장비가 있습니다.|最先进|医院拥有最先进的设备。
+obsolete-1|obsoleto|Este modelo ya está obsoleto.|쓸모없게 된|이 모델은 이제 구식이 되었습니다.|淘汰的|这款型号已经被淘汰了。
+groundbreaking-1|pionero en su campo|El estudio fue pionero en su campo.|획기적인|그 연구는 획기적이었습니다.|开创性|这项研究具有开创性。
+breakthrough-1|avance|Los científicos lograron un avance en el diseño de baterías.|돌파구|과학자들이 배터리 설계에서 돌파구를 마련했습니다.|突破|科学家在电池设计上取得了突破。
+competitive-edge-1|ventaja competitiva|La entrega rápida nos da una ventaja competitiva.|경쟁 우위|빠른 배송이 우리에게 경쟁 우위를 줍니다.|竞争优势|快速送货给了我们竞争优势。
+niche-1|nicho|La empresa encontró un nicho en la comida para mascotas.|틈새시장|그 회사는 반려동물 사료에서 틈새시장을 찾았습니다.|细分市场|这家公司在宠物食品领域找到了细分市场。
+saturated-1|saturado|El mercado de los teléfonos inteligentes está saturado.|포화된|스마트폰 시장은 포화 상태입니다.|饱和|智能手机市场已经饱和。
+penetrate-1|penetrar|Esperamos penetrar en el mercado asiático.|진출하다|아시아 시장에 진출하기를 바랍니다.|打入|我们希望打入亚洲市场。
+monopoly-1|monopolio|La empresa tiene el monopolio del mercado local.|독점|그 회사는 지역 시장을 독점하고 있습니다.|垄断|这家公司垄断了当地市场。
+merger-and-acquisition-1|fusiones y adquisiciones|Él es experto en fusiones y adquisiciones.|인수 합병|그는 인수 합병 전문가입니다.|并购|他是并购方面的专家。
+takeover-1|absorción|La junta rechazó la oferta de absorción.|경영권 인수|이사회는 인수 제안을 거부했습니다.|收购要约|董事会拒绝了收购要约。
+bankrupt-1|en bancarrota|La aerolínea quebró el año pasado.|파산한|그 항공사는 작년에 파산했습니다.|破产|这家航空公司去年破产了。
+insolvent-1|insolvente|La empresa fue declarada insolvente.|지급 불능의|그 회사는 지급 불능 상태로 선언되었습니다.|无力偿债|该公司被宣布无力偿还债务。
+liquidate-1|liquidar|La empresa liquidará sus activos.|청산하다|그 회사는 자산을 청산할 것입니다.|清算|公司将清算其资产。
+prerequisite-1|requisito previo|Un título es requisito previo para el puesto.|전제 조건|학위는 그 일의 전제 조건입니다.|先决条件|学位是这份工作的先决条件。
+proficient-1|competente en idiomas|Ella domina tres idiomas.|능숙한|그녀는 세 개 언어에 능숙합니다.|精通|她精通三种语言。
+proficiency-1|dominio|Los candidatos deben demostrar dominio del inglés.|숙달|지원자는 영어 능력을 입증해야 합니다.|熟练程度|申请人必须证明英语熟练程度。
+adept-1|hábil|Él es hábil para resolver problemas.|노련한|그는 문제 해결에 노련합니다.|擅长|他擅长解决问题。
+versatile-1|polifacético|Ella es una intérprete polifacética.|다재다능한|그녀는 다재다능한 연기자입니다.|多才多艺|她是一位多才多艺的表演者。
+resourceful-1|ingenioso|Necesitamos un gerente ingenioso.|수완 있는|수완 있는 관리자가 필요합니다.|足智多谋|我们需要一位足智多谋的经理。
+diligent-1|diligente|Él es un trabajador diligente.|근면한|그는 근면한 직원입니다.|勤奋|他是一个勤奋的员工。
+conscientious-1|concienzudo|Ella es una empleada concienzuda.|성실한|그녀는 성실한 직원입니다.|尽职尽责|她是一名尽职尽责的员工。
+detail-oriented-1|detallista|Buscamos un asistente detallista.|꼼꼼한|꼼꼼한 비서를 찾고 있습니다.|注重细节|我们在找一位注重细节的助理。
+self-motivated-1|automotivado|El candidato ideal es automotivado.|자기 주도적인|이상적인 지원자는 자기 주도적인 사람입니다.|积极主动|理想的人选是积极主动的人。
+interpersonal-1|interpersonal|Las buenas habilidades interpersonales son esenciales.|대인 관계의|좋은 대인 관계 능력이 필수입니다.|人际|良好的人际交往能力至关重要。
+aptitude-1|aptitud|Ella tiene aptitud para los números.|적성|그녀는 숫자에 적성이 있습니다.|天赋|她有数字方面的天赋。
+credentials-1|credenciales|Envíe sus credenciales por correo electrónico.|자격 증명|자격 증명서를 이메일로 보내 주세요.|资质证明|请用邮件发送您的资质证明。
+accreditation-1|acreditación|La escuela recibió la acreditación el año pasado.|인가|그 학교는 작년에 인가를 받았습니다.|认证|这所学校去年获得了认证。
+tenure-1|mandato|Durante su mandato, las ventas se duplicaron.|재임 기간|그의 재임 기간 동안 매출이 두 배가 되었습니다.|任期|在他任期内,销售额翻了一番。
+probation-1|período de prueba|Los empleados nuevos están en período de prueba tres meses.|수습 기간|신입 직원은 3개월 동안 수습 기간입니다.|试用期|新员工有三个月的试用期。
+seniority-1|antigüedad|Los ascensos no se basan en la antigüedad.|연공서열|승진은 연공서열에 따르지 않습니다.|资历|升职不以资历为依据。
+hierarchy-1|jerarquía|La empresa tiene una jerarquía plana.|위계|그 회사는 위계가 수평적입니다.|等级制度|这家公司的等级制度很扁平。
+subordinate-1|subordinado|Ella trata a sus subordinados con justicia.|부하 직원|그녀는 부하 직원들을 공정하게 대합니다.|下属|她公平对待下属。
+superior-2|superior|Informe a su superior jerárquico.|상사|상사에게 보고해 주세요.|上级|请向您的上级汇报。
+peer-1|colega|Ella es respetada por sus colegas.|동료 집단|그녀는 동료들에게 존경받습니다.|同行|她受到同行的尊重。
+liaison-1|enlace|Él hace de enlace entre los dos equipos.|연락 담당자|그는 두 팀 사이의 연락 담당자 역할을 합니다.|联络人|他担任两个团队之间的联络人。
+intermediary-1|intermediario|El banco actuó como intermediario.|중개자|은행이 중개자 역할을 했습니다.|中间人|银行充当了中间人。
+headhunt-1|captar talento|Una empresa rival la captó.|스카우트하다|그녀는 경쟁사에 스카우트되었습니다.|挖角|她被一家竞争对手公司挖走了。
+shortlist-1|preseleccionar|Se han preseleccionado cinco candidatos.|최종 후보에 올리다|다섯 명의 지원자가 최종 후보에 올랐습니다.|列入候选名单|五名候选人已被列入候选名单。
+screen-2|filtrar|Filtramos a todos los candidatos con cuidado.|심사하다|모든 지원자를 신중하게 심사합니다.|筛选|我们仔细筛选所有申请人。
+vacate-1|desalojar|Desaloje la habitación antes del mediodía.|비워 주다|정오까지 방을 비워 주세요.|腾出|请在中午前腾出房间。
+reinstate-1|readmitir|Readmitieron al trabajador tras la revisión.|복직시키다|재심 후 그 직원은 복직되었습니다.|复职|经过复审,这名工人复职了。
+dismiss-1|destituir|Lo destituyeron por mala conducta.|해임하다|그는 비위 행위로 해임되었습니다.|开除|他因行为不端被开除了。
+misconduct-1|mala conducta|La mala conducta puede llevar al despido.|비위 행위|비위 행위는 해고로 이어질 수 있습니다.|不当行为|不当行为可能导致被解雇。
+grievance-1|agravio|Los empleados pueden presentar un agravio a recursos humanos.|고충|직원들은 인사부에 고충을 제기할 수 있습니다.|申诉|员工可以向人力资源部提出申诉。
+harassment-1|acoso|La empresa tiene una política estricta contra el acoso.|괴롭힘|그 회사는 괴롭힘에 대해 엄격한 방침이 있습니다.|骚扰|公司对骚扰行为有严格的规定。
+discrimination-1|discriminación|No se permite ningún tipo de discriminación.|차별|어떤 종류의 차별도 허용되지 않습니다.|歧视|不允许任何形式的歧视。
+diversity-1|diversidad|Valoramos la diversidad en el lugar de trabajo.|다양성|우리는 직장 내 다양성을 중시합니다.|多样性|我们重视工作场所的多元化。
+inclusive-1|inclusivo|Queremos un lugar de trabajo inclusivo.|포용적인|포용적인 직장을 원합니다.|包容|我们希望打造一个包容的工作场所。
+morale-1|moral|La bonificación levantó la moral del personal.|사기|상여금이 직원들의 사기를 높였습니다.|士气|奖金提升了员工的士气。
+burnout-1|agotamiento|Las jornadas largas pueden causar agotamiento.|번아웃|장시간 근무는 번아웃을 일으킬 수 있습니다.|职业倦怠|长时间工作会导致职业倦怠。
+well-being-1|bienestar|Nos preocupa el bienestar de nuestro personal.|행복|우리는 직원들의 행복에 신경 씁니다.|身心健康|我们关心员工的身心健康。
+work-life-balance-1|conciliación laboral|Los horarios flexibles mejoran la conciliación laboral.|일과 삶의 균형|유연한 근무 시간은 일과 삶의 균형을 개선합니다.|工作与生活平衡|弹性工作时间能改善工作与生活的平衡。
+perk-1|ventaja adicional|La comida gratis es una de las ventajas del trabajo.|특전|무료 점심은 그 일의 특전 중 하나입니다.|福利待遇|免费午餐是这份工作的福利之一。
+fringe-benefit-1|prestación adicional|Las prestaciones adicionales incluyen un coche de empresa.|부가 혜택|부가 혜택에는 회사 차량이 포함됩니다.|附加福利|附加福利包括公司配车。
+stipend-1|estipendio|Los becarios reciben un estipendio mensual.|지원금|인턴들은 매달 지원금을 받습니다.|补助金|实习生每月领取补助金。
+remuneration-1|retribución|El paquete de retribución es muy atractivo.|보수|보수 조건이 아주 매력적입니다.|报酬|报酬待遇非常有吸引力。
+severance-pay-1|indemnización por despido|Los trabajadores despedidos reciben una indemnización por despido.|퇴직 수당|해고된 직원들은 퇴직 수당을 받습니다.|遣散费|被裁员工可以领取遣散费。
+workshop-2|taller|Los muebles se hacen en nuestro taller de carpintería.|작업장|가구는 우리 작업장에서 만듭니다.|作坊|家具是在我们的作坊里制作的。
+apprentice-1|aprendiz|Él empezó como aprendiz en la panadería.|견습생|그는 빵집 견습생으로 시작했습니다.|学徒|他最初在面包店当学徒。
+internship-1|prácticas|Ella hizo prácticas en un banco.|인턴십|그녀는 은행에서 인턴십을 했습니다.|实习|她在一家银行实习过。
+fellowship-1|beca de investigación|Él recibió una beca de investigación.|연구 장학금|그는 연구 장학금을 받았습니다.|研究奖学金|他获得了研究奖学金。
+sabbatical-1|año sabático|El profesor está de año sabático este año.|안식년|그 교수는 올해 안식년입니다.|学术休假|这位教授今年在学术休假。
+leave-of-absence-1|excedencia|Ella pidió una excedencia para cuidar de su madre.|휴직|그녀는 어머니를 돌보려고 휴직했습니다.|停职休假|她请了长假照顾母亲。
+maternity-leave-1|baja por maternidad|Ella volverá de la baja por maternidad en mayo.|출산 휴가|그녀는 5월에 출산 휴가에서 복귀합니다.|产假|她五月休完产假回来。
+paternity-leave-1|baja por paternidad|Él se toma dos semanas de baja por paternidad.|육아 휴직|그는 2주간 육아 휴직을 냅니다.|陪产假|他休两周陪产假。
+shift-work-1|trabajo por turnos|Las enfermeras suelen hacer trabajo por turnos.|교대 근무|간호사는 흔히 교대 근무를 합니다.|轮班工作|护士经常轮班工作。
+night-shift-1|turno de noche|Él trabaja en el turno de noche de la fábrica.|야간 근무|그는 공장에서 야간 근무를 합니다.|夜班|他在工厂上夜班。
+timesheet-1|hoja de horas|Entregue su hoja de horas cada viernes.|근무 시간표|매주 금요일에 근무 시간표를 제출하세요.|考勤表|请每周五提交考勤表。
+clock-in-1|fichar|Los empleados deben fichar antes de las nueve.|출근 기록을 하다|직원은 9시까지 출근 기록을 해야 합니다.|打卡上班|员工必须在九点前打卡。
+punctuality-1|puntualidad|La puntualidad es importante en este trabajo.|시간 엄수|이 일에서는 시간 엄수가 중요합니다.|准时性|这份工作很注重准时。
+dress-code-1|código de vestimenta|El código de vestimenta es informal de oficina.|복장 규정|복장 규정은 비즈니스 캐주얼입니다.|着装要求|着装要求是商务休闲。
+etiquette-1|etiqueta|Siga la etiqueta básica del correo electrónico.|예절|기본적인 이메일 예절을 지켜 주세요.|礼仪|请遵守基本的邮件礼仪。
+code-of-conduct-1|código de conducta|Todo el personal debe firmar el código de conducta.|행동 강령|모든 직원은 행동 강령에 서명해야 합니다.|行为准则|全体员工必须签署行为准则。
+compliance-1|cumplimiento normativo|Nos tomamos muy en serio el cumplimiento normativo.|법규 준수|우리는 법규 준수를 매우 중요하게 여깁니다.|合规|我们非常重视合规。
+adhere-1|atenerse|Todo el personal debe atenerse a las normas.|고수하다|모든 직원은 규칙을 지켜야 합니다.|遵守|全体员工必须遵守规定。
+abide-by-1|acatar|Los visitantes deben acatar las normas de seguridad.|따르다|방문객은 안전 규칙을 따라야 합니다.|遵照|访客必须遵照安全规定。
+legislation-1|legislación|La nueva legislación protegerá a los consumidores.|법률 제정|새 법률이 소비자를 보호할 것입니다.|立法|新的立法将保护消费者。
+statute-1|estatuto|El estatuto se aprobó en dos mil diez.|법령|그 법령은 2010년에 통과되었습니다.|法令|该法令于二〇一〇年通过。
+ordinance-1|ordenanza|Una ordenanza municipal prohíbe fumar en los parques.|조례|시 조례로 공원 내 흡연이 금지됩니다.|条例|市里的条例禁止在公园吸烟。
+enact-1|promulgar|La ley se promulgó el año pasado.|제정하다|그 법은 작년에 제정되었습니다.|颁布|这项法律是去年颁布的。
+enforce-1|hacer cumplir|La policía hace cumplir el límite de velocidad.|단속하다|경찰이 속도 제한을 단속합니다.|执行|警察执行限速规定。
+in-effect-1|en vigor|Las nuevas normas ya están en vigor.|시행 중인|새 규칙은 이제 시행 중입니다.|有效实施|新规定现已生效。
+null-and-void-1|nulo y sin efecto|El antiguo contrato es nulo y sin efecto.|완전히 무효인|이전 계약은 완전히 무효입니다.|完全无效|旧合同完全无效。
+void-1|nulo|El billete es nulo si está dañado.|무효인|표가 훼손되면 무효입니다.|作废|票如有损坏即作废。
+breach-1|incumplimiento|Esto es un incumplimiento de contrato.|위반|이것은 계약 위반입니다.|违约|这是违约行为。
+violate-1|infringir|La empresa infringió las normas de seguridad.|위반하다|그 회사는 안전 규정을 위반했습니다.|违反|公司违反了安全规定。
+violation-1|infracción|Aparcar aquí es una infracción de las normas.|위반 행위|여기 주차하는 것은 규칙 위반입니다.|违规|在这里停车属于违规。
+penalty-1|sanción|Hay una sanción por pago atrasado.|벌칙|연체 시 벌칙이 있습니다.|罚则|逾期付款将受到处罚。
+fine-2|multa|Él tuvo que pagar una multa por aparcar mal.|벌금|그는 불법 주차로 벌금을 내야 했습니다.|罚款|他因违章停车被罚款。
+lawsuit-1|demanda judicial|El cliente presentó una demanda contra la tienda.|소송|그 고객은 가게를 상대로 소송을 제기했습니다.|诉讼|顾客对商店提起了诉讼。
+sue-1|demandar|Puede que demanden a la empresa por daños.|고소하다|그들은 손해 배상으로 회사를 고소할지도 모릅니다.|起诉|他们可能起诉公司要求赔偿。
+plaintiff-1|demandante|El demandante pidió una indemnización.|원고|원고는 배상을 요구했습니다.|原告|原告要求赔偿。
+defendant-1|acusado|El acusado negó todos los cargos.|피고|피고는 모든 혐의를 부인했습니다.|被告|被告否认了所有指控。
+litigation-1|litigio|El caso sigue en litigio.|소송 절차|그 사건은 아직 소송 중입니다.|诉讼程序|此案仍在诉讼中。
+arbitration-1|arbitraje|La disputa irá a arbitraje.|중재|그 분쟁은 중재로 넘어갈 것입니다.|仲裁|这起纠纷将提交仲裁。
+mediate-1|mediar|Un abogado mediará entre las dos partes.|조정하다|변호사가 양측 사이를 조정할 것입니다.|调解|一位律师将在双方之间调解。
+verdict-1|veredicto|El jurado llegó a un veredicto.|평결|배심원단이 평결에 이르렀습니다.|裁决|陪审团作出了裁决。
+attorney-1|abogado|Póngase en contacto con nuestro abogado defensor.|변호인|저희 변호인에게 연락하세요.|代理律师|请联系我们的律师。
+legal-counsel-1|asesor jurídico|Pedimos consejo a nuestro asesor jurídico.|법률 고문|법률 고문에게 조언을 구했습니다.|法律顾问|我们向法律顾问征求了意见。
+notary-1|notario|El documento debe firmarse ante notario.|공증인|그 서류는 공증인 앞에서 서명해야 합니다.|公证人|这份文件必须在公证人面前签署。
+affidavit-1|declaración jurada|Él firmó una declaración jurada.|진술서|그는 진술서에 서명했습니다.|宣誓书|他签署了一份宣誓书。

@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+check-out-2|echar un vistazo a|Eche un vistazo a nuestro nuevo sitio web.|살펴보다|저희 새 웹사이트를 살펴보세요.|看看|来看看我们的新网站吧。
+sign-in-1|firmar en la entrada|Todos los visitantes deben firmar en la recepción.|방명록에 서명하다|모든 방문객은 프런트에서 서명해야 합니다.|签到|所有访客必须在前台签到。
+log-out-1|cerrar sesión|Cierre sesión antes de irse.|로그아웃하다|나가기 전에 로그아웃해 주세요.|退出登录|离开前请退出登录。
+show-up-1|aparecer|Puede que solo aparezcan diez personas.|나타나다|열 명만 나타날지도 모릅니다.|露面|可能只有十个人会来。
+turn-up-1|presentarse en|Muchos fans se presentarán en el aeropuerto.|모습을 드러내다|많은 팬이 공항에 모일 것입니다.|到场|很多粉丝会到机场去。
+turn-down-1|rechazar oferta|Puede que ella rechace la oferta de trabajo.|거절하다|그녀는 그 일자리 제안을 거절할지도 모릅니다.|回绝|她可能会回绝这份工作邀请。
+hand-over-1|entregar llaves|Entregue las llaves al salir.|넘겨주다|나가실 때 열쇠를 넘겨주세요.|交出|离开时请交出钥匙。
+get-in-touch-1|ponerse en contacto|Me pondré en contacto contigo la próxima semana.|연락을 취하다|다음 주에 연락드리겠습니다.|取得联系|我下周和你取得联系。
+keep-in-touch-1|mantener el contacto|Mantengamos el contacto.|연락하고 지내다|계속 연락하고 지내요.|保持联系|我们保持联系吧。
+in-person-1|en persona|Debe presentar la solicitud en persona.|직접|직접 와서 신청하셔야 합니다.|亲自前来|您必须亲自前来申请。
+in-time-1|a tiempo justo|Llegamos justo a tiempo para el espectáculo.|시간에 맞춰|공연 시간에 딱 맞춰 도착했습니다.|及时赶到|我们正好及时赶上了演出。
+in-advance-of-1|antes de|Llegue antes de la hora de inicio.|앞서|시작 시간보다 앞서 도착해 주세요.|提前到达|请在开始时间前提前到达。
+as-soon-as-possible-1|lo antes posible|Responda lo antes posible, por favor.|가능한 한 빨리|가능한 한 빨리 답장해 주세요.|尽快|请尽快回复。
+at-the-latest-1|a más tardar|Envíelo el viernes a más tardar.|늦어도|늦어도 금요일까지 보내 주세요.|最迟|请最迟星期五发过来。
+in-a-hurry-1|con prisa|Perdón, tengo prisa.|급한|죄송해요, 제가 급해서요.|赶时间|不好意思,我赶时间。
+on-behalf-of-1|en nombre de|Le escribo en nombre de mi empresa.|대신하여|저희 회사를 대신하여 글을 씁니다.|代表|我代表我们公司写信给您。
+in-charge-1|al mando|¿Quién está al mando aquí?|책임을 맡은|여기 책임자가 누구인가요?|主管|这里谁是主管?
+out-of-town-1|fuera de la ciudad|El gerente está fuera de la ciudad esta semana.|출타 중인|부장님은 이번 주에 출타 중입니다.|不在本地|经理这周不在本地。
+out-of-service-1|fuera de uso|Este ascensor está fuera de uso.|운행 중지된|이 엘리베이터는 운행이 중지되었습니다.|停止使用|这部电梯停止使用了。
+up-to-date-1|al día|Mantenga sus registros al día.|최신 상태의|기록을 최신 상태로 유지해 주세요.|最新状态|请保持记录为最新状态。
+on-duty-1|de guardia|Dos enfermeras están de guardia esta noche.|근무 중인|오늘 밤에는 간호사 두 명이 근무 중입니다.|值班|今晚有两名护士值班。
+off-duty-1|fuera de servicio de guardia|El médico no está de guardia hoy.|비번인|그 의사는 오늘 비번입니다.|不当班|这位医生今天不当班。
+on-display-1|en exposición|Los coches nuevos están en exposición en el vestíbulo.|전시 중인|새 자동차들이 로비에 전시되어 있습니다.|展出中|新车正在大堂展出。
+on-track-1|bien encaminado|El proyecto está bien encaminado.|순조로운|프로젝트는 순조롭게 진행되고 있습니다.|进展顺利|项目进展顺利。
+take-place-1|tener lugar|La reunión tendrá lugar en la sala B.|열리다|회의는 B실에서 열립니다.|举办|会议将在B会议室举行。
+make-sure-1|asegurarse de|Asegúrese de que la puerta esté cerrada con llave.|꼭 확인하다|문이 잠겼는지 꼭 확인하세요.|务必确认|请务必确认门已锁好。
+make-a-reservation-1|hacer una reserva|Quisiera hacer una reserva para dos.|예약을 하다|두 명 예약하고 싶습니다.|订位|我想订两个人的位子。
+make-a-decision-1|tomar una decisión|Tenemos que tomar una decisión hoy.|결정을 내리다|오늘 결정을 내려야 합니다.|做决定|我们今天得做决定。
+pay-attention-1|prestar atención|Preste atención a las normas de seguridad.|주의를 기울이다|안전 규칙에 주의를 기울여 주세요.|注意|请注意安全规则。
+take-advantage-of-1|aprovechar|Aproveche nuestra oferta especial.|이용하다|특별 할인을 이용하세요.|利用|快来利用我们的特别优惠吧。
+take-part-in-1|tomar parte|Mucho personal tomará parte en el evento.|참여하다|많은 직원이 행사에 참여할 것입니다.|参与活动|很多员工将参与这次活动。
+be-responsible-for-1|ser responsable de|Ella será responsable de la formación.|책임지다|그녀가 교육을 책임질 것입니다.|负责培训|她将负责培训工作。
+environmental-1|medioambiental|Nos preocupan los problemas medioambientales.|환경의|우리는 환경 문제에 관심을 갖고 있습니다.|环境的|我们关心环境问题。
+eco-friendly-1|ecológico|Usamos embalajes ecológicos.|친환경적인|친환경 포장재를 사용합니다.|环保|我们使用环保包装。
+sustainable-1|sostenible|Queremos construir un negocio sostenible.|지속 가능한|지속 가능한 사업을 만들고 싶습니다.|可持续|我们想打造可持续的业务。
+renewable-1|renovable|La fábrica usa energía renovable.|재생 가능한|그 공장은 재생 에너지를 사용합니다.|可再生|工厂使用可再生能源。
+emission-1|emisión|Redujimos las emisiones de carbono un veinte por ciento.|배출|탄소 배출을 20퍼센트 줄였습니다.|排放|我们把碳排放减少了百分之二十。
+conserve-1|conservar|Conserve el agua, por favor.|아끼다|물을 아껴 주세요.|节约|请节约用水。
+conservation-1|conservación|El parque es una zona de conservación de la naturaleza.|보전|그 공원은 자연 보전 지역입니다.|保护区|这个公园是自然保护区。
+preserve-1|preservar|Debemos preservar los edificios antiguos.|보존하다|옛 건물들을 보존해야 합니다.|保存|我们必须保存这些老建筑。
+disposal-1|eliminación|La ciudad se encarga de la eliminación de residuos.|처리|시에서 폐기물 처리를 담당합니다.|处置|市政府负责垃圾的处置。
+dispose-of-1|desechar|Deseche las pilas correctamente.|처분하다|건전지는 올바르게 처분하세요.|处理掉|请正确处理废旧电池。
+recycling-1|reciclaje|Los contenedores de reciclaje están junto a la puerta.|재활용|재활용함은 문 옆에 있습니다.|回收利用|回收箱在门旁边。
+garbage-1|basura|La basura se recoge los lunes.|쓰레기|쓰레기는 월요일에 수거합니다.|生活垃圾|垃圾每周一收。
+litter-1|desperdicios|No deje desperdicios en el parque.|쓰레기|공원에 쓰레기를 버리지 마세요.|乱扔的垃圾|请不要在公园里乱扔垃圾。
+resource-1|recurso|Debemos usar nuestros recursos con sensatez.|자원|자원을 현명하게 사용해야 합니다.|资源|我们必须明智地利用资源。
+natural-1|natural|La tienda vende productos naturales.|천연의|그 가게는 천연 제품을 팝니다.|天然|这家店卖天然产品。
+organic-1|orgánico|Vendemos verduras orgánicas.|유기농의|유기농 채소를 판매합니다.|有机|我们卖有机蔬菜。
+ingredient-1|ingrediente|Solo usamos ingredientes frescos.|재료|신선한 재료만 사용합니다.|食材|我们只用新鲜食材。
+recipe-1|receta|Esta receta es muy fácil.|조리법|이 조리법은 아주 쉽습니다.|食谱|这个食谱很简单。
+cuisine-1|cocina|El restaurante sirve cocina italiana.|요리|그 식당은 이탈리아 요리를 제공합니다.|菜肴|这家餐厅提供意大利菜。
+beverage-1|bebida|No se permiten bebidas en la biblioteca.|음료수|도서관에는 음료를 가지고 들어갈 수 없습니다.|饮品|图书馆内禁止携带饮品。
+appetizer-1|entrante|¿Quiere un entrante?|전채|전채 요리 드시겠어요?|开胃菜|您要开胃菜吗?
+main-course-1|plato principal|De plato principal tomaré el pescado.|메인 요리|메인 요리로 생선을 먹겠습니다.|主菜|主菜我要鱼。
+diner-1|comensal|El restaurante tiene capacidad para cien comensales.|식사 손님|그 식당은 손님 100명이 앉을 수 있습니다.|食客|这家餐厅可以容纳一百位食客。
+dine-1|cenar|Cenaremos en el hotel esta noche.|식사하다|오늘 밤은 호텔에서 식사할 것입니다.|用餐|我们今晚在酒店用餐。
+local-2|lugareño|El restaurante es popular entre los lugareños.|현지인|그 식당은 현지인에게 인기가 많습니다.|当地人|这家餐厅很受当地人欢迎。
+council-1|ayuntamiento|El ayuntamiento aprobó el plan.|의회|시의회가 그 계획을 승인했습니다.|议会|市议会批准了这个计划。
+mayor-1|alcalde|El alcalde inauguró la nueva biblioteca.|시장|시장이 새 도서관을 개관했습니다.|市长|市长为新图书馆揭幕。
+government-1|gobierno|El gobierno bajará los impuestos.|정부|정부는 세금을 낮출 것입니다.|政府|政府将降低税收。
+municipal-1|municipal|La piscina municipal abre todo el año.|시립의|시립 수영장은 일 년 내내 엽니다.|市立|市立游泳池全年开放。
+citizen-1|ciudadano|Todos los ciudadanos pueden usar la biblioteca.|시민|모든 시민이 도서관을 이용할 수 있습니다.|市民|所有市民都可以使用图书馆。
+population-1|población|La ciudad tiene una población de un millón.|인구|그 도시의 인구는 백만 명입니다.|人口|这座城市有一百万人口。
+charity-1|organización benéfica|Donamos dinero a una organización benéfica local.|자선 단체|지역 자선 단체에 돈을 기부했습니다.|慈善机构|我们给当地一家慈善机构捐了钱。
+donate-1|donar|Donamos libros a la escuela.|기부하다|학교에 책을 기부했습니다.|捐赠|我们向学校捐赠了书籍。
+donation-1|donación|Gracias por su generosa donación.|기부금|후한 기부에 감사드립니다.|捐款|感谢您慷慨的捐款。
+fundraiser-1|evento benéfico|Organizamos un evento benéfico para el hospital.|모금 행사|병원을 위한 모금 행사를 열고 있습니다.|募捐活动|我们正在为医院举办募捐活动。
+nonprofit-1|sin ánimo de lucro|Ella trabaja en un grupo sin ánimo de lucro.|비영리의|그녀는 비영리 단체에서 일합니다.|非营利|她在一个非营利组织工作。
+volunteer-2|ofrecerse|Muchos estudiantes se ofrecieron a ayudar.|자원하다|많은 학생이 돕겠다고 자원했습니다.|自愿|很多学生自愿帮忙。
+organization-1|organización|Ella trabaja en una organización internacional.|조직|그녀는 국제 조직에서 일합니다.|组织|她在一个国际组织工作。
+institution-1|institución|El banco es una gran institución financiera.|기관|그 은행은 대형 금융 기관입니다.|机构|这家银行是一家大型金融机构。
+institute-1|instituto|Él trabaja en un instituto de investigación.|연구원|그는 연구원에서 일합니다.|研究所|他在一家研究所工作。
+association-1|asociación|Ella es miembro de la asociación hotelera.|협회|그녀는 호텔 협회 회원입니다.|协会|她是酒店协会的会员。
+academic-1|académico|El año académico empieza en abril.|학업의|학년은 4월에 시작합니다.|学年的|学年从四月开始。
+education-1|educación|Apoyamos la educación en la comunidad.|교육|우리는 지역 사회의 교육을 지원합니다.|教育|我们支持社区教育。
+educational-1|educativo|El museo ofrece programas educativos.|교육적인|그 박물관은 교육 프로그램을 제공합니다.|教育性|博物馆提供教育项目。
+instructor-1|instructor|El instructor nos enseñó a usar la máquina.|강사|강사가 기계 사용법을 보여 주었습니다.|讲师|讲师教我们如何使用这台机器。
+lecture-1|conferencia|La conferencia empieza a las siete.|강연|강연은 7시에 시작합니다.|讲座|讲座七点开始。
+enroll-1|matricularse|Puede matricularse en el curso en línea.|수강 신청하다|온라인으로 강좌에 등록할 수 있습니다.|报名参加|您可以在网上报名参加这门课。
+tuition-1|matrícula|La matrícula es gratis para los empleados.|수업료|직원은 수업료가 무료입니다.|学费|员工免学费。
+scholarship-1|beca|Ella ganó una beca para estudiar en el extranjero.|장학금|그녀는 유학 장학금을 받았습니다.|奖学金|她获得了出国留学的奖学金。
+graduate-1|graduarse|Él se graduará en la universidad en junio.|졸업하다|그는 6월에 대학을 졸업합니다.|毕业|他六月大学毕业。
+graduate-2|graduado|Contratamos a muchos recién graduados.|졸업생|우리는 신규 졸업생을 많이 채용합니다.|毕业生|我们招聘很多应届毕业生。
+curriculum-1|plan de estudios|El nuevo plan de estudios empieza el próximo año.|교육 과정|새 교육 과정은 내년에 시작합니다.|课程设置|新的课程设置明年开始实施。
+literature-1|documentación|Lea la documentación del producto.|자료|제품 자료를 읽어 주세요.|资料|请阅读产品资料。
+exhibit-1|pieza expuesta|No toque las piezas expuestas.|전시품|전시품을 만지지 마세요.|展品|请勿触摸展品。
+admission-fee-1|precio de entrada|El precio de entrada es de diez dólares.|입장료|입장료는 10달러입니다.|门票|门票是十美元。
+performance-2|función|La función de esta noche está agotada.|공연|오늘 밤 공연은 매진입니다.|演出|今晚的演出票已售完。
+audience-1|público|Al público le gustó el espectáculo.|관객|관객들이 공연을 즐겼습니다.|观众|观众很喜欢这场演出。
+performer-1|intérprete|Los intérpretes saludarán a los fans tras el espectáculo.|출연자|출연자들이 공연 후 팬들과 만납니다.|表演者|演出结束后表演者会和粉丝见面。
+orchestra-1|orquesta|La orquesta de la ciudad toca cada domingo.|오케스트라|시립 오케스트라는 매주 일요일에 연주합니다.|管弦乐团|市管弦乐团每个星期天演出。
+intermission-1|intermedio|Habrá un intermedio de quince minutos.|중간 휴식|15분간 중간 휴식이 있습니다.|中场休息|将有十五分钟的中场休息。
+premiere-1|estreno|El estreno de la película es el próximo viernes.|시사회|그 영화 시사회는 다음 주 금요일입니다.|首映|这部电影下周五首映。
+critic-1|crítico|A los críticos les encantó la nueva obra.|평론가|평론가들이 새 연극을 극찬했습니다.|评论家|评论家们很喜欢这部新剧。
+review-2|reseña|El restaurante recibió una reseña excelente.|평|그 식당은 아주 좋은 평을 받았습니다.|评论|这家餐厅得到了很好的评论。
+craft-1|artesanía|El mercado vende artesanía local.|공예품|그 시장은 지역 공예품을 팝니다.|手工艺品|市场上卖当地的手工艺品。
+handmade-1|hecho a mano|Estas tazas están hechas a mano.|수제의|이 컵들은 손으로 만든 것입니다.|手工制作|这些杯子是手工制作的。
+pottery-1|cerámica|Ella hace cerámica en su tiempo libre.|도자기|그녀는 여가 시간에 도자기를 만듭니다.|陶器|她业余时间做陶器。
+sculpture-1|escultura|Hay una gran escultura en el vestíbulo.|조각상|로비에 큰 조각상이 있습니다.|雕塑|大堂里有一座大型雕塑。
+painting-1|cuadro|El museo tiene muchos cuadros famosos.|그림|그 박물관에는 유명한 그림이 많습니다.|画作|博物馆里有很多著名画作。
+software-update-1|actualización de software|Instale la actualización de software.|소프트웨어 업데이트|소프트웨어 업데이트를 설치해 주세요.|软件更新|请安装软件更新。
+compatible-1|compatible|Este cargador es compatible con la mayoría de los teléfonos.|호환되는|이 충전기는 대부분의 휴대폰과 호환됩니다.|兼容|这个充电器兼容大多数手机。
+wireless-1|inalámbrico|El hotel ofrece internet inalámbrico gratis.|무선의|그 호텔은 무료 무선 인터넷을 제공합니다.|无线|酒店提供免费无线网络。
+portable-1|portátil|Este altavoz portátil es muy ligero.|휴대용의|이 휴대용 스피커는 아주 가볍습니다.|便携|这个便携音箱很轻。
+user-friendly-1|fácil de usar|La nueva aplicación es muy fácil de usar.|사용하기 쉬운|새 앱은 사용하기 아주 쉽습니다.|易用|新应用非常易用。
+interface-1|interfaz|La nueva interfaz es fácil de entender.|인터페이스|새 인터페이스는 이해하기 쉽습니다.|界面|新界面很容易理解。
+function-1|función del botón|Este botón tiene dos funciones.|용도|이 버튼은 두 가지 용도가 있습니다.|用途|这个按钮有两种用途。
+properly-1|correctamente|Asegúrese de que los cables estén conectados correctamente.|제대로|케이블이 제대로 연결되었는지 확인하세요.|正确地|请确保电缆连接正确。
+setting-1|ajuste|Puede cambiar los ajustes en la pantalla.|설정|화면에서 설정을 바꿀 수 있습니다.|设置|您可以在屏幕上更改设置。
+configure-1|configurar|Nuestro técnico configurará su ordenador.|구성하다|저희 기술자가 컴퓨터를 설정해 드릴 것입니다.|配置|我们的技术员会为您配置电脑。
+default-1|valor predeterminado|El idioma predeterminado es el inglés.|기본값|기본 언어는 영어입니다.|默认|默认语言是英语。
+virus-1|virus|No abra archivos de remitentes desconocidos. Pueden contener un virus.|바이러스|모르는 사람이 보낸 파일은 열지 마세요. 바이러스가 있을 수 있습니다.|病毒|不要打开陌生人发来的文件,可能含有病毒。
+secure-2|protegido|Nuestro sitio web es seguro y protegido.|안전하게 보호된|저희 웹사이트는 안전하게 보호됩니다.|安全可靠|我们的网站安全可靠。
+encrypt-1|cifrar|Todos los datos están cifrados.|암호화하다|모든 데이터는 암호화되어 있습니다.|加密|所有数据都经过加密。
+username-1|nombre de usuario|Introduzca su nombre de usuario y contraseña.|사용자 이름|사용자 이름과 비밀번호를 입력하세요.|用户名|请输入用户名和密码。
+reset-1|restablecer|Haga clic aquí para restablecer su contraseña.|재설정하다|비밀번호를 재설정하려면 여기를 클릭하세요.|重置|点击这里重置密码。
+restart-1|reiniciar|Reinicie su ordenador, por favor.|재시작하다|컴퓨터를 재시작해 주세요.|重启|请重启电脑。
+crash-1|bloquearse|Mi ordenador se bloqueó esta mañana.|다운되다|오늘 아침에 컴퓨터가 다운되었습니다.|死机|我的电脑今天早上死机了。
+glitch-1|fallo técnico|Un fallo técnico del sistema causó el retraso.|오류|시스템 오류로 지연이 생겼습니다.|小故障|系统的一个小故障造成了延误。
+bug-1|error de programa|La nueva versión corrige varios errores de programa.|버그|새 버전은 여러 버그를 고쳤습니다.|漏洞|新版本修复了几个漏洞。
+server-1|servidor|El servidor estará caído por mantenimiento.|서버|서버는 점검으로 중단됩니다.|服务器|服务器将因维护而停机。
+storage-space-1|espacio de almacenamiento|Mi teléfono no tiene espacio de almacenamiento.|저장 공간|휴대폰 저장 공간이 없습니다.|存储空间|我的手机没有存储空间了。
+cloud-1|nube|Todos los archivos se guardan en la nube.|클라우드|모든 파일은 클라우드에 저장됩니다.|云端|所有文件都保存在云端。
+digital-camera-1|cámara digital|Esta cámara digital es fácil de usar.|디지털카메라|이 디지털카메라는 사용하기 쉽습니다.|数码相机|这台数码相机很好用。
+gadget-1|aparato|A él le encantan los aparatos nuevos.|전자 기기|그는 새로운 전자 기기를 아주 좋아합니다.|小玩意儿|他很喜欢新奇的小玩意儿。
+headphones-1|auriculares|Use auriculares en el tren.|헤드폰|기차에서는 헤드폰을 사용해 주세요.|耳机|在火车上请使用耳机。
+tablet-1|tableta|Cada empleado recibe una tableta.|태블릿|직원마다 태블릿을 받습니다.|平板电脑|每位员工都会领到一台平板电脑。
+monitor-2|monitor|Uso dos monitores en el trabajo.|모니터|저는 회사에서 모니터 두 대를 씁니다.|显示器|我上班用两台显示器。
+scanner-1|escáner|El escáner está al lado de la impresora.|스캐너|스캐너는 프린터 옆에 있습니다.|扫描仪|扫描仪在打印机旁边。
+scan-1|escanear|Escanee los documentos y envíelos por correo.|스캔하다|서류를 스캔해서 이메일로 보내 주세요.|扫描|请扫描文件并用邮件发送。
+print-out-1|imprimir|Imprima la tarjeta de embarque, por favor.|출력하다|탑승권을 출력해 주세요.|打印|请打印登机牌。
+hard-copy-1|copia impresa|Traiga una copia impresa de su currículum.|인쇄본|이력서 인쇄본을 가져오세요.|纸质版|请带一份纸质版简历。
+electronically-1|electrónicamente|Los formularios pueden enviarse electrónicamente.|전자적으로|양식은 전자적으로 제출할 수 있습니다.|电子方式|表格可以通过电子方式提交。
+virtual-1|virtual|Celebramos una reunión virtual.|가상의|가상 회의를 열었습니다.|虚拟|我们开了一次虚拟会议。
+remote-1|remoto|Parte del personal trabaja desde lugares remotos.|원격의|일부 직원은 원격지에서 일합니다.|偏远|一些员工在偏远地区工作。
+remotely-1|a distancia|Muchos empleados trabajan a distancia.|원격으로|많은 직원이 원격으로 일합니다.|远程|很多员工远程办公。
+telecommute-1|teletrabajar|Ella teletrabaja dos días a la semana.|재택근무하다|그녀는 일주일에 이틀 재택근무합니다.|居家办公|她每周居家办公两天。
+video-conference-1|videoconferencia|Tenemos una videoconferencia con Tokio.|화상 회의|도쿄와 화상 회의가 있습니다.|视频会议|我们要和东京开视频会议。
+webinar-1|seminario web|Únase a nuestro seminario web gratuito la próxima semana.|웨비나|다음 주 무료 웨비나에 참여하세요.|网络研讨会|欢迎参加我们下周的免费网络研讨会。
+livestream-1|transmitir en directo|El evento se transmitirá en directo por internet.|생중계하다|그 행사는 온라인으로 생중계됩니다.|直播|活动将在网上直播。
+platform-2|plataforma|Vendemos nuestros productos en muchas plataformas.|플랫폼|우리는 여러 플랫폼에서 제품을 팝니다.|平台|我们在很多平台上销售产品。
+browse-1|navegar|Navegue libremente por nuestra tienda en línea.|둘러보다|저희 온라인 매장을 자유롭게 둘러보세요.|浏览|欢迎随意浏览我们的网店。
+navigate-1|navegar|Es fácil navegar por el sitio web.|탐색하다|그 웹사이트는 탐색하기 쉽습니다.|导航|这个网站很容易导航。
+resolution-1|solución|Buscamos una solución al problema.|해결책|문제의 해결책을 찾고 있습니다.|解决方案|我们正在寻找问题的解决方案。
+technical-1|técnico|Tuvimos un problema técnico.|기술적인|기술적인 문제가 있었습니다.|技术性|我们遇到了技术性问题。
+engineering-1|ingeniería|Él estudió ingeniería en la universidad.|공학|그는 대학에서 공학을 공부했습니다.|工程学|他在大学学的是工程学。
+specialist-1|especialista|Consultamos a un especialista en informática.|전문가|컴퓨터 전문가와 상담했습니다.|专家|我们咨询了一位电脑专家。
+specialize-1|especializarse|La empresa se especializa en derecho fiscal.|전문으로 하다|그 회사는 세법을 전문으로 합니다.|专门从事|这家公司专门从事税法业务。
+consult-1|consultar|Consulte primero a su médico.|상담하다|먼저 의사와 상담하세요.|咨询|请先咨询您的医生。
+consultant-1|consultor|Contratamos a un consultor para que nos ayudara.|컨설턴트|도움을 받으려고 컨설턴트를 고용했습니다.|顾问|我们请了一位顾问来帮忙。
+consultation-1|consulta|La primera consulta es gratis.|상담|첫 상담은 무료입니다.|咨询服务|首次咨询免费。
+respondent-1|encuestado|A la mayoría de los encuestados les gustó el nuevo diseño.|응답자|대부분의 응답자가 새 디자인을 좋아했습니다.|受访者|大多数受访者喜欢新设计。
+sample-2|degustar|Los clientes pueden degustar el queso.|시식하다|고객들은 치즈를 시식할 수 있습니다.|品尝|顾客可以品尝奶酪。
+focus-group-1|grupo focal|Probamos el producto con un grupo focal.|포커스 그룹|포커스 그룹으로 제품을 시험했습니다.|焦点小组|我们用焦点小组测试了产品。
+focus-1|centrarse|Centrémonos en el problema principal.|집중하다|주요 문제에 집중합시다.|专注|我们专注于主要问题吧。
+lead-to-1|conducir a|Un buen servicio puede conducir a más ventas.|이어지다|좋은 서비스는 더 많은 매출로 이어질 수 있습니다.|带来更多|好的服务能带来更多销售。
+contribute-to-1|contribuir a|El mal tiempo puede contribuir a los retrasos.|원인이 되다|악천후가 지연의 원인이 될 수 있습니다.|导致延误|恶劣天气可能导致延误。
+occupation-1|ocupación|Escriba su ocupación en el formulario.|직업|양식에 직업을 써 주세요.|职业|请在表格上写明您的职业。
+profession-1|profesión|La enseñanza es una profesión respetada.|전문직|교직은 존경받는 전문직입니다.|行业|教师是一个受人尊敬的行业。
+professional-1|profesional|Contratamos a un fotógrafo profesional.|전문적인|전문 사진작가를 고용했습니다.|专业|我们聘请了一位专业摄影师。

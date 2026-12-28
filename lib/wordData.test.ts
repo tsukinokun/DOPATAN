@@ -1,11 +1,15 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import images from "@/data/images.json";
+import esWords from "@/data/words/es.json";
+import koWords from "@/data/words/ko.json";
 import ruWords from "@/data/words/ru.json";
 import trWords from "@/data/words/tr.json";
+import zhWords from "@/data/words/zh.json";
 import { audioFileName } from "./fx/audio";
 import { ALL_WORDS } from "./testWords";
-import { POS_LABEL, SCORE_BANDS, THEMES, type WordSense } from "./types";
+import { LANGS, POS_LABEL, SCORE_BANDS, THEMES, type WordSense } from "./types";
+import { langOfId } from "./words";
 
 /**
  * 単語データ(data/words/*.json)の検証。単語を増やすたびにここで間違いを見つける。
@@ -76,13 +80,26 @@ describe("word data", () => {
   });
 });
 
-describe("Turkish and Russian word data", () => {
+describe("word data in the other languages", () => {
   const english = new Map(ALL_WORDS.map((w) => [w.id, w]));
   const sets = [
     // 熟語は空白・ハイフン・アポストロフィでつなぐ。トルコ語は固有名詞由来で先頭の İ を許す
     { lang: "tr", words: trWords as WordSense[], letters: /^[a-zçğıöşüâîûİ]+(?:[ '-][a-zçğıöşüâîû]+)*$/ },
     { lang: "ru", words: ruWords as WordSense[], letters: /^[а-яё]+(?:[ '-][а-яё]+)*$/ },
+    { lang: "es", words: esWords as WordSense[], letters: /^[a-záéíóúüñ]+(?:[ '-][a-záéíóúüñ]+)*$/ },
+    // ハングルの音節(語の間の空白は可)と、簡体字の漢字だけ
+    { lang: "ko", words: koWords as WordSense[], letters: /^[\uac00-\ud7a3]+(?: [\uac00-\ud7a3]+)*$/ },
+    { lang: "zh", words: zhWords as WordSense[], letters: /^[\u4e00-\u9fff]+$/ },
   ] as const;
+
+  it("has a word file for every language", () => {
+    expect(LANGS.map((l) => l.value).sort()).toEqual(["en", ...sets.map((s) => s.lang)].sort());
+  });
+
+  it("tells the language from an id", () => {
+    for (const w of ALL_WORDS) expect(langOfId(w.id), w.id).toBe("en");
+    for (const { lang, words } of sets) for (const w of words) expect(langOfId(w.id), w.id).toBe(lang);
+  });
 
   for (const { lang, words } of sets) {
     it(`${lang}: is split into its own four levels, in the same proportions as English`, () => {
@@ -120,6 +137,26 @@ describe("Turkish and Russian word data", () => {
       }
     });
   }
+
+  it("ko: has a romanized reading in the Revised Romanization", () => {
+    for (const w of koWords as WordSense[]) {
+      expect(w.ipa, w.id).toMatch(/^[a-z]+(?: [a-z]+)*$/);
+      expect(w.ipa.split(" ").length, w.id).toBe(w.word.split(" ").length);
+    }
+  });
+
+  it("zh: has a pinyin reading with tone marks, one syllable per character", () => {
+    // 声調記号付きの母音(ü を含む)と、ふつうのラテン文字
+    const syllable = /[bcdfghjklmnpqrstwxyz]*[aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+(?:ng|n|r)?/g;
+    for (const w of zhWords as WordSense[]) {
+      expect(w.ipa, w.id).toMatch(/^[a-zāáǎàēéěèīíǐìōóǒòūúǔùüǖǘǚǜ]+$/);
+      expect(w.ipa.match(syllable)?.length, `${w.id} ${w.ipa}`).toBeGreaterThanOrEqual(1);
+    }
+  });
+
+  it("es: has no separate reading", () => {
+    for (const w of esWords as WordSense[]) expect(w.ipa, w.id).toBe("");
+  });
 
   it("ru: the stressed reading matches the word without its accent marks", () => {
     for (const w of ruWords as WordSense[]) {

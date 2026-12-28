@@ -28,7 +28,7 @@ import { presentEvent, type Present } from "@/lib/presents/presents";
 import { DEFAULT_SKINS, getSkin, MAX_SKIN_LEVEL, skinLevel, type SkinCategory } from "@/lib/skins";
 import { isMastered } from "@/lib/srs";
 import { appStorage } from "@/lib/storage";
-import { getAllWords } from "@/lib/words";
+import { getAllWords, isKnownWordId } from "@/lib/words";
 import { useProgress } from "./progress";
 
 type WalletStore = WalletData & {
@@ -68,9 +68,16 @@ function pruneDaily(daily: Record<string, DailyStats>): Record<string, DailyStat
   return Object.fromEntries(keys.map((k) => [k, daily[k]]));
 }
 
+/** マスターした単語(読み込み済みの言語の分。報酬の名前に単語を使う) */
 function masteredWordList() {
   const { progress } = useProgress.getState();
   return getAllWords().filter((w) => isMastered(progress[w.id])).map((w) => ({ id: w.id, word: w.word }));
+}
+
+/** マスターした単語の数。まだ読み込んでいない言語の分も、学習記録から数える */
+function masteredCount(): number {
+  const { progress } = useProgress.getState();
+  return Object.entries(progress).filter(([id, p]) => isMastered(p) && isKnownWordId(id)).length;
 }
 
 /** 実績の判定に使う数値(コレクション画面の進み具合の表示にも使う) */
@@ -82,7 +89,7 @@ export function achievementContext(state: WalletData): AchievementContext {
     sessions,
     bestCombo,
     bestScore,
-    mastered: masteredWordList().length,
+    mastered: masteredCount(),
     bestStreak: longestStreak(state.loginDates),
     fevers: totalFevers(state.ledger),
     level: levelFromXp(totalXp(state.ledger)),

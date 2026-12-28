@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+meeting-1|reunión|La reunión empezará a las diez.|회의|회의는 오전 10시에 시작합니다.|会议|会议将在上午十点开始。
+conference-1|conferencia|Ella hablará en la conferencia anual.|협의회|그녀는 연례 협의회에서 연설할 것입니다.|大会|她将在年度大会上发言。
+agenda-1|orden del día|Revisa el orden del día antes de la reunión.|안건|회의 전에 안건을 확인해 주세요.|议程|开会前请查看议程。
+deadline-1|plazo|El plazo para el informe es el viernes.|마감|보고서 마감은 금요일입니다.|截止日期|报告的截止日期是星期五。
+schedule-1|horario|Mi horario está lleno esta semana.|일정|이번 주 제 일정은 꽉 찼습니다.|日程|我这周的日程排满了。
+postpone-1|aplazar|El evento se aplazó hasta el próximo mes.|연기하다|행사는 다음 달로 연기되었습니다.|推迟|活动推迟到了下个月。
+delay-1|retraso|Pedimos disculpas por el retraso.|지연|지연에 대해 사과드립니다.|延误|对于延误我们深表歉意。
+cancel-1|cancelar|Necesito cancelar mi reserva.|취소하다|예약을 취소해야 합니다.|取消|我需要取消预订。
+reserve-1|reservar|Reservé una mesa para cuatro.|예약하다|네 명 자리를 예약했습니다.|预订|我预订了一张四人桌。
+book-1|reservar|Ella reservó un vuelo a Londres.|예매하다|그녀는 런던행 항공권을 예매했습니다.|订|她订了去伦敦的机票。
+book-2|libro|Este libro trata sobre el liderazgo.|책|이 책은 리더십에 관한 것입니다.|书|这本书是关于领导力的。
+issue-1|cuestión|Hablamos de varias cuestiones en la reunión.|문제|회의에서 여러 문제를 논의했습니다.|问题|我们在会上讨论了几个问题。
+order-1|pedido|Su pedido llegará mañana.|주문|주문하신 상품은 내일 도착합니다.|订单|您的订单明天到。
+purchase-1|comprar|Puede comprar las entradas en línea.|구매하다|표는 온라인으로 구매할 수 있습니다.|购买|您可以在网上购买门票。
+receipt-1|recibo|Por favor, guarde su recibo.|영수증|영수증을 보관해 주세요.|收据|请保管好您的收据。
+refund-1|reembolso|Puede obtener un reembolso completo en 30 días.|환불|30일 이내에 전액 환불을 받을 수 있습니다.|退款|三十天内可以全额退款。
+discount-1|descuento|Los socios tienen un descuento del diez por ciento.|할인|회원은 10퍼센트 할인을 받습니다.|折扣|会员可享受九折优惠。
+customer-1|cliente|El cliente pidió un reembolso.|고객|고객이 환불을 요청했습니다.|顾客|顾客要求退款。
+client-1|cliente|Tenemos una reunión con un nuevo cliente.|거래처|새 거래처와 회의가 있습니다.|客户|我们要和一位新客户开会。
+employee-1|empleado|La empresa tiene doscientos empleados.|직원|그 회사에는 직원이 200명 있습니다.|员工|公司有两百名员工。
+staff-1|personal|Todo el personal debe asistir a la formación.|직원들|모든 직원들은 교육에 참석해야 합니다.|全体员工|全体员工都必须参加培训。
+hire-1|contratar|Pensamos contratar a tres ingenieros.|고용하다|엔지니어 세 명을 고용할 계획입니다.|雇用|我们计划雇用三名工程师。
+applicant-1|solicitante|Los solicitantes deben enviar un currículum.|지원자|지원자는 이력서를 제출해야 합니다.|申请人|申请人必须提交简历。
+candidate-1|candidato|Ella es la mejor candidata para el puesto.|후보자|그녀는 그 자리에 가장 적합한 후보자입니다.|候选人|她是这个职位的最佳候选人。
+interview-1|entrevista|La entrevista duró una hora.|면접|면접은 한 시간 동안 진행되었습니다.|面试|面试持续了一个小时。
+resume-1|currículum|Adjunte su currículum al correo.|이력서|이메일에 이력서를 첨부해 주세요.|简历|请在邮件中附上您的简历。
+promote-1|ascender|Lo ascendieron a gerente.|승진시키다|그는 부장으로 승진했습니다.|提拔|他被提拔为经理。
+retire-1|jubilarse|Ella se jubilará el próximo año.|은퇴하다|그녀는 내년에 은퇴할 것입니다.|退休|她明年退休。
+salary-1|sueldo|El trabajo ofrece un sueldo alto.|급여|그 일은 급여가 높습니다.|薪水|这份工作薪水很高。
+colleague-1|colega|Comí con mis colegas.|동료|동료들과 점심을 먹었습니다.|同事|我和同事们一起吃了午饭。
+supervisor-1|supervisor|Pide la aprobación a tu supervisor.|상사|상사에게 승인을 받으세요.|主管|请向你的主管申请批准。
+submit-1|entregar|Entregue el formulario antes del lunes.|제출하다|월요일까지 양식을 제출하세요.|提交|请在星期一之前提交表格。
+attach-1|adjuntar|He adjuntado el archivo.|첨부하다|파일을 첨부했습니다.|附上|我附上了文件。
+document-1|documento|Por favor, firme este documento.|서류|이 서류에 서명해 주세요.|文件|请在这份文件上签字。
+copier-1|fotocopiadora|La fotocopiadora no tiene papel.|복사기|복사기에 종이가 없습니다.|复印机|复印机没纸了。
+supply-1|suministros|Tenemos que pedir suministros de oficina.|비품|사무 비품을 주문해야 합니다.|用品|我们需要订购办公用品。
+budget-1|presupuesto|El proyecto supera el presupuesto.|예산|그 프로젝트는 예산을 초과했습니다.|预算|这个项目超出了预算。
+expense-1|gasto|La empresa pagará los gastos de viaje.|경비|출장 경비는 회사가 지급합니다.|费用|差旅费用由公司支付。
+invoice-1|factura|Enviamos la factura ayer.|청구서|어제 청구서를 보냈습니다.|发票|我们昨天寄出了发票。
+profit-1|beneficio|La empresa obtuvo un gran beneficio.|이익|그 회사는 큰 이익을 냈습니다.|利润|公司获得了巨额利润。
+account-1|cuenta|Abrí una cuenta bancaria.|계좌|은행 계좌를 개설했습니다.|账户|我开了一个银行账户。
+invest-1|invertir|Invirtieron en equipos nuevos.|투자하다|그들은 새 장비에 투자했습니다.|投资|他们投资了新设备。
+advertise-1|anunciar|Anunciamos en las redes sociales.|광고하다|우리는 소셜 미디어에 광고합니다.|做广告|我们在社交媒体上做广告。
+survey-1|encuesta|Por favor, complete la encuesta de clientes.|설문 조사|고객 설문 조사를 작성해 주세요.|调查|请填写顾客调查表。
+competitor-1|competidor|Nuestro competidor bajó sus precios.|경쟁사|경쟁사가 가격을 내렸습니다.|竞争对手|我们的竞争对手降价了。
+launch-1|lanzar|La empresa lanzará un nuevo teléfono.|출시하다|그 회사는 새 휴대폰을 출시할 것입니다.|推出|公司将推出一款新手机。
+contract-1|contrato|Ambas partes firmaron el contrato.|계약|양측이 계약서에 서명했습니다.|合同|双方签订了合同。
+luggage-1|equipaje|No deje su equipaje sin vigilancia.|짐|짐을 방치하지 마세요.|行李|请不要让您的行李无人看管。
+board-1|embarcar|Los pasajeros ya pueden embarcar.|탑승하다|승객 여러분은 이제 탑승하실 수 있습니다.|登机|乘客现在可以登机了。
+destination-1|destino|Llegamos a nuestro destino.|목적지|우리는 목적지에 도착했습니다.|目的地|我们到达了目的地。
+fare-1|tarifa|La tarifa del autobús es de dos dólares.|요금|버스 요금은 2달러입니다.|车费|公交车费是两美元。
+commute-1|ir al trabajo|Voy al trabajo en tren.|통근하다|저는 기차로 통근합니다.|通勤|我坐火车通勤。
+reception-1|recepción|Deje su llave en recepción.|접수처|열쇠는 접수처에 맡겨 주세요.|前台|请把钥匙放在前台。
+warehouse-1|almacén|Las cajas se guardan en el almacén.|창고|상자들은 창고에 보관되어 있습니다.|仓库|箱子存放在仓库里。
+shipment-1|envío|El envío llegará el lunes.|출하|출하품은 월요일에 도착합니다.|货物|这批货物星期一到。
+delivery-1|entrega|La entrega es gratis en pedidos de más de 50 dólares.|배달|50달러 이상 주문하시면 배달은 무료입니다.|送货|订单满五十美元免费送货。
+equipment-1|equipo|La fábrica compró equipo nuevo.|장비|공장은 새 장비를 구입했습니다.|设备|工厂购买了新设备。
+manufacture-1|fabricar|La empresa fabrica piezas de coche.|제조하다|그 회사는 자동차 부품을 제조합니다.|制造|这家公司制造汽车零件。
+facility-1|instalación|La nueva instalación abre en mayo.|시설|새 시설은 5월에 문을 엽니다.|设施|新设施五月开放。
+available-1|disponible|¿Está disponible el señor Lee esta tarde?|시간이 있는|이 선생님은 오늘 오후에 시간이 있으신가요?|有空|李先生今天下午有空吗?
+approximately-1|aproximadamente|El viaje dura aproximadamente dos horas.|대략|이동은 대략 두 시간 걸립니다.|大约|这趟旅程大约需要两个小时。
+immediately-1|inmediatamente|Por favor, responda inmediatamente.|즉시|즉시 답장해 주세요.|立即|请立即回复。
+approve-1|aprobar|El gerente aprobó el presupuesto.|승인하다|부장님이 예산을 승인했습니다.|批准|经理批准了预算。
+office-1|oficina|Nuestra oficina está en el quinto piso.|사무실|저희 사무실은 5층에 있습니다.|办公室|我们的办公室在五楼。
+manager-1|gerente|El gerente convocó una breve reunión.|부장|부장님이 짧은 회의를 소집했습니다.|经理|经理召开了一个简短的会议。
+director-1|director|El director aprobó el nuevo plan.|이사|이사가 새 계획을 승인했습니다.|董事|董事批准了新计划。
+president-1|presidente|El presidente dio un discurso a todo el personal.|사장|사장님이 전 직원에게 연설했습니다.|总裁|总裁向全体员工发表了讲话。
+department-1|departamento|Ella trabaja en el departamento de ventas.|부서|그녀는 영업 부서에서 일합니다.|部门|她在销售部门工作。
+division-1|división|La división de marketing tiene un nuevo jefe.|사업부|마케팅 사업부에 새 책임자가 왔습니다.|事业部|市场事业部来了一位新负责人。
+headquarters-1|sede central|Nuestra sede central está en Tokio.|본사|저희 본사는 도쿄에 있습니다.|总部|我们的总部在东京。
+branch-1|sucursal|El banco abrió una nueva sucursal en el centro.|지점|그 은행은 시내에 새 지점을 열었습니다.|分行|银行在市中心开了一家新分行。
+desk-1|escritorio|Deje los archivos en mi escritorio.|책상|서류는 제 책상 위에 두세요.|书桌|请把文件放在我的桌子上。
+file-1|archivo|Guardé el archivo en la unidad compartida.|파일|공유 드라이브에 파일을 저장했습니다.|文件|我把文件存在了共享盘上。
+folder-1|carpeta|Ponga los recibos en la carpeta azul.|폴더|영수증은 파란 폴더에 넣어 주세요.|文件夹|请把收据放进蓝色文件夹。
+memo-1|memorando|El memorando explica las nuevas reglas.|메모|그 메모에 새 규칙이 설명되어 있습니다.|备忘录|备忘录说明了新规定。
+notice-1|aviso|Se colocó un aviso en el tablón.|공지|게시판에 공지가 붙었습니다.|通知|布告栏上贴了一则通知。
+announcement-1|anuncio|El director general hizo un anuncio importante.|발표|최고경영자가 중요한 발표를 했습니다.|公告|总裁发布了一项重要公告。
+email-1|correo electrónico|Te enviaré un correo electrónico más tarde.|이메일|나중에 이메일을 보내 드리겠습니다.|电子邮件|我稍后给你发电子邮件。
+message-1|mensaje|¿Puedo dejar un mensaje para la señora Kim?|메시지|김 선생님께 메시지를 남길 수 있을까요?|留言|我可以给金女士留个言吗?
+phone-1|teléfono|Ella contestó el teléfono con cortesía.|전화|그녀는 공손하게 전화를 받았습니다.|电话|她礼貌地接了电话。
+call-1|llamar|Llámame después del almuerzo, por favor.|전화하다|점심 후에 다시 전화해 주세요.|打电话|午饭后请给我回电话。
+printer-1|impresora|La impresora de este piso está rota.|프린터|이 층의 프린터가 고장 났습니다.|打印机|这层楼的打印机坏了。
+computer-1|computadora|Hay que actualizar mi computadora.|컴퓨터|제 컴퓨터를 업데이트해야 합니다.|电脑|我的电脑需要更新。
+password-1|contraseña|No comparta su contraseña con nadie.|비밀번호|비밀번호를 아무에게도 알려 주지 마세요.|密码|不要把密码告诉任何人。
+update-1|actualizar|Por favor, actualice las cifras de ventas.|갱신하다|매출 수치를 갱신해 주세요.|更新|请更新销售数据。
+report-1|informe|El informe se entrega el próximo lunes.|보고서|보고서는 다음 주 월요일까지입니다.|报告|报告下周一交。
+review-1|revisar|Tenemos que revisar el presupuesto otra vez.|검토하다|예산을 다시 검토해야 합니다.|审查|我们需要再审查一下预算。
+check-1|comprobar|Compruebe las cifras antes de imprimir.|확인하다|인쇄하기 전에 숫자를 확인하세요.|检查|打印前请检查数字。
+confirm-1|confirmar|Confirme su reserva por correo electrónico.|확정하다|이메일로 예약을 확정해 주세요.|确认|请通过电子邮件确认您的预订。
+inform-1|informar|Le informaremos de cualquier cambio.|알리다|변경 사항이 있으면 알려 드리겠습니다.|告知|如有变动,我们会告知您。
+notify-1|notificar|Notifíquenos si va a llegar tarde.|통지하다|늦으시면 저희에게 통지해 주세요.|通知|如果您会迟到,请通知我们。
+remind-1|recordar|Por favor, recuérdame la reunión.|상기시키다|회의에 대해 저에게 상기시켜 주세요.|提醒|请提醒我开会的事。
+discuss-1|hablar de|Hablemos de esto en la próxima reunión.|논의하다|이건 다음 회의에서 논의합시다.|讨论|我们下次开会再讨论这个吧。
+decide-1|decidir|Decidimos contratar a dos personas más.|결정하다|두 명을 더 채용하기로 결정했습니다.|决定|我们决定再雇两个人。
+plan-1|plan|La junta aceptó el plan.|계획|이사회가 그 계획을 받아들였습니다.|计划|董事会通过了这个计划。
+project-1|proyecto|El proyecto terminará en marzo.|프로젝트|프로젝트는 3월에 끝납니다.|项目|项目将于三月完成。
+task-1|tarea|Tengo varias tareas que terminar hoy.|업무|오늘 끝내야 할 업무가 몇 가지 있습니다.|任务|我今天有几项任务要完成。
+goal-1|objetivo|Nuestro objetivo es duplicar las ventas.|목표|우리의 목표는 매출을 두 배로 늘리는 것입니다.|目标|我们的目标是让销售额翻一番。
+presentation-1|presentación|Su presentación fue muy clara.|발표|그녀의 발표는 매우 명확했습니다.|演示|她的演示非常清楚。
+attend-1|asistir|Veinte personas asistieron al seminario.|참석하다|스무 명이 세미나에 참석했습니다.|出席|二十人出席了研讨会。
+participate-1|participar|Todos los empleados deben participar en la formación.|참가하다|모든 직원이 교육에 참가해야 합니다.|参加|全体员工都应参加培训。
+seminar-1|seminario|El seminario trata sobre marketing en línea.|세미나|그 세미나는 온라인 마케팅을 다룹니다.|研讨会|这次研讨会讲的是网络营销。
+workshop-1|taller|Organizamos un taller para nuevos gerentes.|연수회|신임 관리자를 위한 연수회를 열었습니다.|研习会|我们为新经理举办了一场研习会。
+training-1|formación|El nuevo personal recibe dos semanas de formación.|교육|신입 직원은 2주간 교육을 받습니다.|培训|新员工要接受两周的培训。
+minutes-1|acta|¿Quién va a redactar el acta hoy?|회의록|오늘 회의록은 누가 작성하나요?|会议记录|今天谁来做会议记录?
+chair-1|presidir|La señora López presidirá la reunión.|의장을 맡다|로페스 씨가 회의의 의장을 맡을 것입니다.|主持|洛佩斯女士将主持会议。
+opinion-1|opinión|Todos compartieron su opinión.|의견|모두가 자신의 의견을 나누었습니다.|意见|每个人都发表了自己的意见。
+suggest-1|sugerir|Él sugirió un nuevo diseño.|제안하다|그는 새 디자인을 제안했습니다.|建议|他建议了一个新设计。
+propose-1|proponer|Ella propuso cambiar el plazo.|제의하다|그녀는 마감을 옮기자고 제의했습니다.|提议|她提议推迟截止日期。
+agree-1|estar de acuerdo|Estamos de acuerdo con su propuesta.|동의하다|저희는 귀하의 제안에 동의합니다.|同意|我们同意您的提议。
+explain-1|explicar|¿Podría explicar el proceso?|설명하다|과정을 설명해 주시겠어요?|解释|您能解释一下流程吗?
+result-1|resultado|Los resultados de la encuesta fueron positivos.|결과|설문 조사 결과는 긍정적이었습니다.|结果|调查结果是积极的。
+job-1|trabajo|Él consiguió un trabajo en un banco.|일자리|그는 은행에 일자리를 얻었습니다.|工作|他在一家银行找到了工作。
+position-1|puesto|Ella solicitó el puesto de editora.|직위|그녀는 편집자 직위에 지원했습니다.|职位|她申请了编辑的职位。
+career-1|carrera|Él empezó su carrera en ventas.|경력|그는 영업 분야에서 경력을 시작했습니다.|职业生涯|他的职业生涯从销售开始。
+experience-1|experiencia|El puesto requiere cinco años de experiencia.|경험|그 일은 5년의 경험이 필요합니다.|经验|这份工作要求五年经验。
+skill-1|habilidad|Se necesitan buenas habilidades informáticas.|기술|좋은 컴퓨터 기술이 필요합니다.|技能|需要良好的电脑技能。
+qualified-1|cualificado|Buscamos un contable cualificado.|자격을 갖춘|자격을 갖춘 회계사를 찾고 있습니다.|合格|我们在找一位合格的会计。
+apply-1|solicitar|Puede solicitar el puesto en línea.|지원하다|그 일자리에 온라인으로 지원할 수 있습니다.|申请|您可以在网上申请这份工作。
+employ-1|emplear|La fábrica emplea a trescientos trabajadores.|고용하다|그 공장은 300명의 노동자를 고용하고 있습니다.|雇佣|这家工厂雇佣了三百名工人。
+worker-1|trabajador|Los trabajadores llevan casco de seguridad.|노동자|노동자들은 안전모를 씁니다.|工人|工人们戴着安全帽。
+team-1|equipo|Nuestro equipo ganó el concurso de ventas.|팀|우리 팀이 판매 대회에서 우승했습니다.|团队|我们团队赢得了销售竞赛。
+leader-1|líder|Ella es una líder nata.|리더|그녀는 타고난 리더입니다.|领导者|她是天生的领导者。
+assistant-1|asistente|Mi asistente le enviará los detalles.|조수|제 조수가 자세한 내용을 보내 드릴 것입니다.|助理|我的助理会把详细情况发给您。
+secretary-1|secretario|Hable con mi secretaria, por favor.|비서|제 비서에게 말씀해 주세요.|秘书|请跟我的秘书说。
+intern-1|becario|El becario ayudó con la encuesta.|인턴|인턴이 설문 조사를 도왔습니다.|实习生|实习生帮忙做了调查。
+volunteer-1|voluntario|Necesitamos voluntarios para el evento.|자원봉사자|행사에 자원봉사자가 필요합니다.|志愿者|这次活动需要志愿者。
+shift-1|turno|Él trabaja en el turno de noche.|교대 근무|그는 야간 교대 근무를 합니다.|班次|他上夜班。
+overtime-1|horas extra|Ella hizo horas extra para terminar el informe.|초과 근무|그녀는 보고서를 끝내려고 초과 근무를 했습니다.|加班|她加班完成了报告。
+vacation-1|vacaciones|Él está de vacaciones hasta el viernes.|휴가|그는 금요일까지 휴가입니다.|假期|他休假到星期五。
+leave-1|permiso|Ella está de baja por enfermedad esta semana.|휴가|그녀는 이번 주에 병가 중입니다.|休假|她这周请病假。
+leave-2|salir|El tren sale a las nueve.|출발하다|기차는 9시에 출발합니다.|出发|火车九点出发。
+wage-1|salario|El salario mínimo subirá el próximo año.|임금|최저 임금이 내년에 오릅니다.|工资|最低工资明年将上调。
+pay-1|paga|El trabajo ofrece buena paga.|보수|그 일은 보수가 좋습니다.|报酬|这份工作报酬不错。
+pay-2|pagar|¿Puedo pagar con tarjeta de crédito?|지불하다|신용카드로 지불할 수 있나요?|付款|我可以用信用卡付款吗?
+bonus-1|bonificación|Todos recibieron una bonificación de fin de año.|상여금|모두가 연말 상여금을 받았습니다.|奖金|每个人都拿到了年终奖金。
+benefit-1|prestación|La empresa ofrece buenas prestaciones.|복리후생|그 회사는 복리후생이 좋습니다.|福利|公司提供良好的福利。
+quit-1|dejar|Él dejó su trabajo el mes pasado.|그만두다|그는 지난달에 일을 그만두었습니다.|辞职|他上个月辞职了。
+resign-1|dimitir|El gerente dimitió por motivos personales.|사임하다|부장은 개인적인 이유로 사임했습니다.|辞去职务|经理因个人原因辞去了职务。
+transfer-1|trasladar|La trasladaron a la oficina de Osaka.|전근시키다|그녀는 오사카 사무소로 전근되었습니다.|调动|她被调到了大阪办事处。
+evaluate-1|evaluar|Los gerentes evalúan al personal cada año.|평가하다|관리자들은 매년 직원을 평가합니다.|评估|经理们每年评估员工。
+performance-1|rendimiento|Su rendimiento este año fue excelente.|실적|그녀의 올해 실적은 훌륭했습니다.|业绩|她今年的业绩非常出色。
+award-1|premio|Él ganó un premio por su diseño.|상|그는 디자인으로 상을 받았습니다.|奖|他因设计获了奖。
+prize-1|premio|El ganador recibirá un premio.|상품|우승자는 상품을 받게 됩니다.|奖品|获胜者将获得奖品。
+achieve-1|lograr|Logramos nuestro objetivo de ventas.|달성하다|우리는 매출 목표를 달성했습니다.|实现|我们实现了销售目标。
+responsible-1|responsable|¿Quién es el responsable de este proyecto?|책임이 있는|이 프로젝트는 누가 책임지고 있나요?|负责|谁负责这个项目?
+busy-1|ocupado|Estoy muy ocupado esta tarde.|바쁜|오늘 오후에 저는 아주 바쁩니다.|忙|我今天下午很忙。
+urgent-1|urgente|Este es un mensaje urgente.|긴급한|이것은 긴급한 메시지입니다.|紧急|这是一条紧急消息。
+important-1|importante|Por favor, lea este aviso importante.|중요한|이 중요한 공지를 읽어 주세요.|重要|请阅读这则重要通知。
+necessary-1|necesario|Traiga los documentos necesarios.|필요한|필요한 서류를 가져오세요.|必要|请带上必要的文件。
+correct-1|correcto|¿Es correcta esta dirección?|올바른|이 주소가 올바른가요?|正确|这个地址正确吗?
+mistake-1|error|Hay un error en la factura.|실수|청구서에 실수가 있습니다.|错误|发票上有一个错误。
+error-1|fallo|El sistema mostró un mensaje de fallo.|오류|시스템에 오류 메시지가 떴습니다.|故障|系统显示了一条故障信息。
+problem-1|problema|Resolvimos el problema rápidamente.|문제|우리는 문제를 빨리 해결했습니다.|难题|我们很快解决了难题。
+solve-1|resolver|El ingeniero resolvió el problema.|해결하다|엔지니어가 문제를 해결했습니다.|解决|工程师解决了问题。
+solution-1|solución|Necesitamos una solución rápida.|해결책|빠른 해결책이 필요합니다.|解决办法|我们需要一个快速的解决办法。
+handle-1|gestionar|Ella gestiona las quejas de los clientes.|처리하다|그녀는 고객 불만을 처리합니다.|处理|她负责处理顾客投诉。
+prepare-1|preparar|Prepare la sala para la reunión.|준비하다|회의를 위해 방을 준비해 주세요.|准备|请为会议准备好房间。
+organize-1|organizar|Ella organizó el picnic de la empresa.|기획하다|그녀는 회사 야유회를 기획했습니다.|组织|她组织了公司野餐。
+arrange-1|disponer|Le dispondré un taxi.|마련하다|택시를 마련해 드리겠습니다.|安排|我会为您安排出租车。

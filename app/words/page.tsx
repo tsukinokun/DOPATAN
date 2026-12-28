@@ -9,7 +9,7 @@ import { speak, unlockAudio } from "@/lib/fx/audio";
 import { isMastered, type SenseProgress } from "@/lib/srs";
 import { bandLabel, langInfo, POS_LABEL, SCORE_BANDS, type Lang, type ScoreBand, type WordSense } from "@/lib/types";
 import { isWeak, MIN_WEAK, stars, weakWords } from "@/lib/weak";
-import { getWords } from "@/lib/words";
+import { useWords } from "@/stores/hydration";
 import { usePlayMode } from "@/stores/playMode";
 import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
@@ -54,7 +54,7 @@ function WordBook() {
   const router = useRouter();
   const progress = useProgress((s) => s.progress);
   const lang = useSettings((s) => s.lang);
-  const words = getWords(lang);
+  const words = useWords(lang);
   const [tab, setTab] = useState<Tab>("all");
   const [bands, setBands] = useState<ScoreBand[]>([]);
   const [query, setQuery] = useState("");

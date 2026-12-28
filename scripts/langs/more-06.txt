@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+upload-1|subir|Suba su foto al sistema, por favor.|업로드하다|시스템에 사진을 업로드해 주세요.|上传|请把您的照片上传到系统。
+post-1|publicar|Publicamos el puesto en nuestro sitio web.|게시하다|저희 웹사이트에 채용 공고를 게시했습니다.|发布|我们在网站上发布了招聘信息。
+blog-1|blog|Ella escribe un blog de viajes.|블로그|그녀는 여행 블로그를 씁니다.|博客|她写一个旅行博客。
+social-media-1|redes sociales|Nos anunciamos en las redes sociales.|소셜 미디어|우리는 소셜 미디어에 광고합니다.|社交媒体|我们在社交媒体上做广告。
+text-1|mandar un mensaje|Mándame un mensaje cuando llegues.|문자를 보내다|도착하면 문자를 보내 주세요.|发短信|到了给我发短信。
+voice-1|voz|Ella tiene una voz clara.|목소리|그녀는 목소리가 또렷합니다.|声音|她的声音很清楚。
+voicemail-1|buzón de voz|Te dejé un mensaje en el buzón de voz.|음성 사서함|음성 사서함에 메시지를 남겼습니다.|语音信箱|我在你的语音信箱里留了言。
+fax-1|fax|Envíe el pedido por fax, por favor.|팩스|주문은 팩스로 보내 주세요.|传真|请用传真发送订单。
+mailbox-1|buzón|Revise el buzón cada mañana.|우편함|매일 아침 우편함을 확인해 주세요.|信箱|请每天早上查看信箱。
+letter-1|carta|Enviamos una carta a cada cliente.|편지|모든 고객에게 편지를 보냈습니다.|信|我们给每位顾客寄了一封信。
+envelope-1|sobre|Ponga el cheque en un sobre.|봉투|수표를 봉투에 넣어 주세요.|信封|请把支票放进信封。
+stamp-1|sello|Necesito un sello para esta carta.|우표|이 편지에 붙일 우표가 필요합니다.|邮票|这封信需要一张邮票。
+note-1|nota|Te dejé una nota en el escritorio.|쪽지|책상 위에 쪽지를 남겼습니다.|便条|我在你桌上留了一张便条。
+notebook-1|cuaderno|Ella anotó el número en su cuaderno.|공책|그녀는 공책에 번호를 적었습니다.|笔记本|她把号码写在了笔记本上。
+pen-1|bolígrafo|¿Me prestas tu bolígrafo?|펜|펜 좀 빌려도 될까요?|笔|我可以借用一下你的笔吗?
+paper-1|papel|La impresora no tiene papel.|종이|프린터에 종이가 없습니다.|纸|打印机没纸了。
+calendar-1|calendario|Marqué la fecha en mi calendario.|달력|달력에 날짜를 표시했습니다.|日历|我在日历上标出了日期。
+clock-1|reloj|El reloj de la sala de reuniones va atrasado.|시계|회의실 시계가 늦게 갑니다.|钟|会议室的钟走慢了。
+glasses-1|gafas|Me dejé las gafas en casa.|안경|안경을 집에 두고 왔습니다.|眼镜|我把眼镜落在家里了。
+bottle-1|botella|Traiga una botella de agua, por favor.|병|물 한 병 가져오세요.|瓶子|请带一瓶水。
+cup-1|taza|¿Quiere una taza de té?|컵|차 한 컵 드시겠어요?|杯子|您要来一杯茶吗?
+glass-1|vidrio|El vidrio se rompió durante el envío.|유리|배송 중에 유리가 깨졌습니다.|玻璃|玻璃在运输途中碎了。
+color-1|color|Esta camisa viene en cuatro colores.|색|이 셔츠는 네 가지 색이 있습니다.|颜色|这件衬衫有四种颜色。
+red-1|rojo|Firme con tinta roja, por favor.|빨간|빨간 잉크로 서명해 주세요.|红|请用红墨水签名。
+blue-1|azul|La carpeta azul está en el estante.|파란|파란 폴더는 선반 위에 있습니다.|蓝|蓝色文件夹在架子上。
+black-1|negro|Lleve un traje negro al evento.|검은|행사에는 검은 정장을 입고 오세요.|黑|参加活动请穿黑色西装。
+white-1|blanco|Las paredes se pintarán de blanco.|흰|벽은 흰색으로 칠해질 것입니다.|白|墙壁将被刷成白色。
+green-1|verde|Usamos energía verde en nuestra fábrica.|친환경의|우리 공장은 친환경 에너지를 씁니다.|绿色|我们工厂使用绿色能源。
+bright-1|luminoso|La nueva oficina es luminosa y abierta.|밝은|새 사무실은 밝고 탁 트여 있습니다.|明亮|新办公室明亮宽敞。
+dark-1|oscuro|La habitación estaba demasiado oscura.|어두운|방이 너무 어두웠습니다.|暗|房间太暗了。
+hot-1|caluroso|Hoy hace mucho calor.|더운|오늘은 아주 덥습니다.|热|今天很热。
+cold-1|frío|El agua está muy fría.|차가운|물이 아주 차갑습니다.|冷|水很冷。
+warm-1|cálido|Hacía un tiempo lo bastante cálido para comer afuera.|따뜻한|밖에서 먹을 만큼 따뜻했습니다.|暖和|天气暖和得可以在外面吃饭。
+cool-1|fresco|Guarde la medicina en un lugar fresco.|서늘한|약은 서늘한 곳에 보관하세요.|凉爽|请把药放在凉爽的地方。
+long-1|largo|Fue una reunión larga.|긴|긴 회의였습니다.|长|这是一次很长的会议。
+short-1|corto|Que su discurso sea corto, por favor.|짧은|연설은 짧게 해 주세요.|短|请把讲话控制得短一些。
+high-1|alto|Los precios son altos en esta zona.|높은|이 지역은 물가가 높습니다.|高|这个地区的价格很高。
+low-1|bajo|Ofrecemos los precios más bajos de la ciudad.|낮은|저희는 시내에서 가장 낮은 가격을 제공합니다.|低|我们提供全城最低的价格。
+big-1|gran|Tenemos una gran rebaja este fin de semana.|큰|이번 주말에 큰 세일이 있습니다.|大型|我们这个周末有一场大型特卖。
+little-1|poco|Tengo un poco de tiempo antes de la reunión.|조금의|회의 전에 시간이 조금 있습니다.|一点|开会前我有一点时间。
+young-1|joven|El equipo tiene muchos miembros jóvenes.|젊은|그 팀에는 젊은 사람이 많습니다.|年轻|团队里有很多年轻成员。
+right-1|derecho|Gire a la derecha en la esquina.|오른쪽의|모퉁이에서 오른쪽으로 도세요.|右|在拐角处向右转。
+left-1|izquierdo|El ascensor está a su izquierda.|왼쪽의|엘리베이터는 왼쪽에 있습니다.|左|电梯在您的左边。
+wrong-1|equivocado|Creo que este número está equivocado.|틀린|이 숫자가 틀린 것 같습니다.|错|我觉得这个数字错了。
+true-1|verdadero|¿Es verdad que la tienda va a cerrar?|사실인|그 가게가 문을 닫는다는 게 사실인가요?|真的|这家店要关门是真的吗?
+real-1|auténtico|Este es un bolso de cuero auténtico.|진짜의|이것은 진짜 가죽 가방입니다.|真正|这是真正的皮包。
+sure-1|seguro|¿Está seguro de la fecha?|확실한|날짜가 확실한가요?|确定|你确定是这个日期吗?
+free-2|libre|¿Está libre el jueves por la tarde?|한가한|목요일 오후에 한가하세요?|空闲|你星期四下午空闲吗?
+able-1|capaz|¿Podrás venir a la fiesta?|할 수 있는|파티에 올 수 있겠어요?|能够|你能够来参加聚会吗?
+late-2|hasta tarde|Ella trabaja hasta tarde a menudo.|늦게까지|그녀는 자주 늦게까지 일합니다.|很晚|她经常工作到很晚。
+hard-1|duro|Todos trabajaron duro en el proyecto.|열심히|모두가 그 프로젝트에 열심히 일했습니다.|努力|大家都在这个项目上努力工作。
+well-1|bien|El evento salió muy bien.|잘|행사는 아주 잘 진행되었습니다.|顺利|活动进行得非常顺利。
+very-1|muy|Muchas gracias.|아주|정말 아주 감사합니다.|非常|非常感谢。
+too-1|demasiado|Esta chaqueta es demasiado grande para mí.|너무|이 재킷은 저에게 너무 큽니다.|太|这件夹克对我来说太大了。
+really-1|realmente|Realmente disfruté del seminario.|정말|세미나가 정말 즐거웠습니다.|真|我真的很喜欢这次研讨会。
+check-3|cheque|Puede pagar con cheque.|수표|수표로 지불하셔도 됩니다.|支票|您可以用支票付款。
+payment-1|pago|El pago vence en treinta días.|지불|지불 기한은 30일 이내입니다.|付款|付款期限为三十天。
+balance-1|saldo|Consulte el saldo de su cuenta.|잔액|계좌 잔액을 확인하세요.|余额|请查看您的账户余额。
+deposit-1|depósito|Se requiere un depósito para reservar la habitación.|보증금|방을 예약하려면 보증금이 필요합니다.|押金|预订房间需要付押金。
+withdraw-1|retirar|Necesito retirar algo de efectivo.|인출하다|현금을 좀 인출해야 합니다.|取款|我需要取点现金。
+atm-1|cajero automático|¿Hay un cajero automático por aquí?|현금 인출기|근처에 현금 인출기가 있나요?|自动取款机|这附近有自动取款机吗?
+coin-1|moneda|La máquina solo acepta monedas.|동전|그 기계는 동전만 받습니다.|硬币|这台机器只收硬币。
+dollar-1|dólar|La entrada cuesta veinte dólares.|달러|표는 20달러입니다.|美元|门票二十美元。
+amount-1|cantidad|Introduzca la cantidad que desea pagar.|금액|지불하실 금액을 입력하세요.|金额|请输入您要支付的金额。
+value-1|valor|El valor de la casa subió.|가치|집의 가치가 올랐습니다.|价值|房子的价值上升了。
+worth-1|que vale la pena|El museo vale la pena visitarlo.|가치가 있는|그 박물관은 가 볼 가치가 있습니다.|值得|这个博物馆值得一去。
+afford-1|permitirse|No podemos permitirnos un coche nuevo este año.|여유가 있다|올해는 새 차를 살 여유가 없습니다.|买得起|我们今年买不起新车。
+borrow-1|pedir prestado|¿Puedo pedirte prestada la grapadora?|빌리다|스테이플러 좀 빌릴 수 있을까요?|借|我可以借一下你的订书机吗?
+lend-1|prestar|El banco nos prestó dinero para la nueva tienda.|빌려주다|은행이 새 가게를 위해 돈을 빌려주었습니다.|借给|银行借给我们钱开新店。
+owe-1|deber|¿Cuánto te debo?|빚지다|제가 얼마를 빚졌죠?|欠|我欠你多少钱?
+receipt-2|recepción|Confirme la recepción de este correo, por favor.|수령|이 이메일의 수령을 확인해 주세요.|收到|请确认收到这封邮件。
+order-number-1|número de pedido|Tenga listo su número de pedido.|주문 번호|주문 번호를 준비해 주세요.|订单号|请准备好您的订单号。
+customer-number-1|número de cliente|Introduzca su número de cliente.|고객 번호|고객 번호를 입력하세요.|客户编号|请输入您的客户编号。
+tip-1|consejo|Aquí tiene algunos consejos prácticos para su viaje.|요령|여행에 도움이 되는 요령을 알려 드립니다.|窍门|这里有一些旅行小窍门。
+advice-1|consejo|Gracias por tu consejo.|조언|조언 감사합니다.|建议|谢谢你的建议。
+plan-3|tarifa|Esta tarifa de teléfono incluye llamadas gratis.|요금제|이 휴대폰 요금제에는 무료 통화가 포함되어 있습니다.|套餐|这个手机套餐包含免费通话。
+option-1|opción|Hay tres opciones de pago.|선택 사항|결제 선택 사항은 세 가지입니다.|选项|有三种付款选项。
+choice-1|surtido|La tienda tiene un amplio surtido de zapatos.|선택|그 가게는 신발 선택의 폭이 넓습니다.|选择|这家店的鞋子选择很多。
+order-4|ordenar|El gerente ordenó a todos salir del edificio.|명령하다|부장님은 모두에게 건물에서 나가라고 명령했습니다.|命令|经理命令所有人离开大楼。
+manage-1|dirigir|Ella dirige un equipo de diez personas.|관리하다|그녀는 열 명으로 된 팀을 관리합니다.|管理|她管理着一个十人团队。
+lead-1|encabezar|Él encabezará el nuevo proyecto.|이끌다|그가 새 프로젝트를 이끌 것입니다.|带领|他将带领新项目。
+run-1|llevar|Ella lleva una pequeña panadería.|운영하다|그녀는 작은 빵집을 운영합니다.|经营|她经营着一家小面包店。
+open-3|abrir sus puertas|La nueva sucursal abrirá sus puertas en abril.|개업하다|새 지점은 4월에 개업합니다.|开张|新分店将于四月开张。
+close-2|cerrar definitivamente|La fábrica cerrará definitivamente el próximo año.|폐쇄하다|그 공장은 내년에 폐쇄됩니다.|关闭|工厂明年将关闭。
+hire-2|nuevo empleado|Nuestros nuevos empleados empiezan el lunes.|신입 사원|신입 사원들은 월요일에 출근합니다.|新员工|我们的新员工星期一入职。
+staff-2|dotar de personal|La tienda está atendida por estudiantes.|인력을 배치하다|그 가게에는 학생들이 인력으로 배치되어 있습니다.|配备人员|这家店配备的员工都是学生。
+fire-2|despedir|Lo despidieron por llegar tarde todos los días.|해고하다|그는 매일 지각해서 해고되었습니다.|解雇|他因为天天迟到被解雇了。
+office-hours-1|horario de oficina|Llámenos en horario de oficina.|업무 시간|업무 시간에 전화해 주세요.|办公时间|请在办公时间给我们打电话。
+break-1|pausa|Hagamos una pausa de diez minutos.|휴식 시간|10분간 휴식 시간을 가집시다.|休息时间|我们休息十分钟吧。
+lunch-break-1|hora del almuerzo|Suelo ir al banco en la hora del almuerzo.|점심시간|저는 보통 점심시간에 은행에 갑니다.|午休|我通常午休时去银行。
+day-off-1|día libre|Me tomo un día libre el viernes.|쉬는 날|금요일은 쉬는 날로 하겠습니다.|休息日|我星期五休息一天。
+full-time-1|a tiempo completo|Contratamos personal a tiempo completo.|정규직의|정규직 직원을 채용하고 있습니다.|全职|我们正在招聘全职员工。
+part-time-1|a tiempo parcial|Ella tiene un trabajo a tiempo parcial en una cafetería.|시간제의|그녀는 카페에서 시간제 일을 합니다.|兼职|她在一家咖啡馆做兼职。
+uniform-1|uniforme|Todo el personal debe llevar uniforme.|제복|모든 직원은 제복을 입어야 합니다.|制服|全体员工必须穿制服。
+suit-1|traje|Él llevó traje a la entrevista.|정장|그는 면접에 정장을 입고 갔습니다.|西装|他穿西装去面试。
+office-supply-1|material de oficina|Pedimos material de oficina cada mes.|사무용품|매달 사무용품을 주문합니다.|办公用品|我们每个月订购办公用品。
+stapler-1|grapadora|¿Hay una grapadora en tu escritorio?|스테이플러|책상에 스테이플러 있어요?|订书机|你桌上有订书机吗?
+scissors-1|tijeras|Pásame las tijeras, por favor.|가위|가위 좀 건네주세요.|剪刀|请把剪刀递给我。
+tape-1|cinta adhesiva|Necesitamos más cinta adhesiva para las cajas.|테이프|상자에 쓸 테이프가 더 필요합니다.|胶带|我们需要更多胶带来封箱子。
+label-1|etiqueta|Ponga una etiqueta en cada caja.|라벨|상자마다 라벨을 붙여 주세요.|标签|请在每个箱子上贴标签。
+sticker-1|pegatina|Los niños reciben una pegatina gratis.|스티커|어린이들은 무료 스티커를 받습니다.|贴纸|孩子们可以得到免费贴纸。
+sign-2|letrero|Siga los letreros hasta el aparcamiento.|표지판|주차장까지 표지판을 따라가세요.|指示牌|请跟着指示牌去停车场。
+poster-1|cartel|Pusimos carteles para el evento.|포스터|행사 포스터를 붙였습니다.|海报|我们为活动张贴了海报。
+flyer-1|folleto|Repartimos folletos en la estación.|전단지|역에서 전단지를 나눠 주었습니다.|传单|我们在车站发了传单。
+booth-1|puesto|Visite nuestro puesto en la feria comercial.|부스|박람회에서 저희 부스를 방문해 주세요.|展位|请在展销会上参观我们的展位。
+trade-show-1|feria comercial|Presentaremos nuestros nuevos productos en la feria comercial.|박람회|박람회에서 신제품을 선보일 것입니다.|展销会|我们将在展销会上展示新产品。
+fair-1|feria|La feria de empleo se celebra cada primavera.|채용 박람회|채용 박람회는 매년 봄에 열립니다.|招聘会|招聘会每年春天举行。
+exhibition-1|exposición|La exposición de arte abre la próxima semana.|전시회|미술 전시회는 다음 주에 열립니다.|展览|艺术展览下周开幕。
+display-1|exhibir|Los artículos nuevos se exhiben cerca de la entrada.|진열하다|새 상품은 입구 근처에 진열됩니다.|陈列|新商品陈列在入口附近。
+display-2|escaparate|El escaparate cambia cada mes.|진열|쇼윈도 진열은 매달 바뀝니다.|橱窗展示|橱窗展示每个月都换。
+customer-review-1|opinión de clientes|El producto tiene muy buenas opiniones de clientes.|고객 후기|그 제품은 고객 후기가 아주 좋습니다.|用户评价|这款产品的用户评价很好。
+rating-1|calificación|El hotel tiene una calificación de cinco estrellas.|등급|그 호텔은 5성급 등급입니다.|评级|这家酒店是五星级评级。
+comment-1|comentario|Envíenos sus comentarios, por favor.|의견|의견을 보내 주세요.|评论|请把您的评论发给我们。
+feedback-1|valoración|Agradecemos la valoración de nuestros clientes.|피드백|고객 여러분의 피드백을 환영합니다.|反馈|我们欢迎顾客的反馈。
+questionnaire-1|cuestionario|Complete este breve cuestionario, por favor.|설문지|이 짧은 설문지를 작성해 주세요.|问卷|请填写这份简短的问卷。
+result-2|dar como resultado|El cambio dio como resultado más ventas.|결과를 낳다|그 변화는 매출 증가라는 결과를 낳았습니다.|导致|这一变化导致了销售额上升。
+grow-2|cultivar|La granja cultiva verduras orgánicas.|재배하다|그 농장은 유기농 채소를 재배합니다.|种植|这个农场种植有机蔬菜。
+farm-1|granja|Compramos leche a una granja local.|농장|우리는 지역 농장에서 우유를 삽니다.|农场|我们从当地农场买牛奶。
+field-1|campo|Ella es experta en el campo de las finanzas.|분야|그녀는 금융 분야의 전문가입니다.|领域|她是金融领域的专家。
+expert-1|experto|Invitamos a un experto a dar una charla.|전문가|강연을 위해 전문가를 초청했습니다.|专家|我们邀请了一位专家来演讲。
+lawyer-1|abogado|Nuestro abogado revisó el contrato.|변호사|우리 변호사가 계약서를 검토했습니다.|律师|我们的律师审查了合同。
+accountant-1|contable|El contable prepara los formularios de impuestos.|회계사|회계사가 세금 서류를 준비하고 있습니다.|会计|会计正在准备税表。
+designer-1|diseñador|El diseñador nos mostró tres logotipos.|디자이너|디자이너가 로고 세 개를 보여 주었습니다.|设计师|设计师给我们看了三个标志。
+chef-1|chef|El chef usa verduras locales.|요리사|그 요리사는 지역 채소를 씁니다.|厨师|厨师使用当地的蔬菜。
+pilot-1|piloto|El piloto anunció un breve retraso.|조종사|조종사가 잠시 지연된다고 안내했습니다.|飞行员|飞行员宣布将短暂延误。
+clerk-1|dependiente|El dependiente me ayudó a encontrar mi talla.|점원|점원이 제 사이즈를 찾아 주었습니다.|店员|店员帮我找到了合适的尺码。
+mechanic-1|mecánico|El mecánico revisó los frenos.|정비사|정비사가 브레이크를 점검했습니다.|机修工|机修工检查了刹车。
+author-1|autor|El autor firmará libros en la tienda.|저자|저자가 서점에서 책에 사인할 것입니다.|作者|作者将在书店签名售书。
+artist-1|artista|El artista pintó el mural del vestíbulo.|화가|화가가 로비 벽화를 그렸습니다.|艺术家|艺术家画了大堂的壁画。
+photographer-1|fotógrafo|Contratamos a un fotógrafo para el evento.|사진작가|행사를 위해 사진작가를 고용했습니다.|摄影师|我们为活动请了一位摄影师。
+reporter-1|reportero|Un reportero entrevistó a nuestro presidente.|기자|기자가 우리 사장님을 인터뷰했습니다.|记者|一位记者采访了我们的总裁。
+editor-1|editor|El editor revisó el artículo.|편집자|편집자가 기사를 검토했습니다.|编辑|编辑审阅了文章。
+receptionist-1|recepcionista|El recepcionista le dará una tarjeta de visitante.|접수원|접수원이 방문객 명찰을 드릴 것입니다.|接待员|接待员会给您一个访客证。
+salesperson-1|vendedor|El vendedor explicó las características.|판매원|판매원이 기능을 설명해 주었습니다.|销售员|销售员介绍了产品的功能。
+security-guard-1|guardia de seguridad|Muestre su identificación al guardia de seguridad.|경비원|경비원에게 신분증을 보여 주세요.|保安|请向保安出示您的证件。
+security-1|seguridad|La seguridad es estricta en el aeropuerto.|보안|공항 보안이 철저합니다.|安保|机场的安保很严。
+breakfast-1|desayuno|El desayuno se sirve desde las siete.|아침 식사|아침 식사는 7시부터 제공됩니다.|早餐|早餐七点开始供应。
+snack-1|tentempié|Habrá tentempiés en el taller.|간식|워크숍에서 간식이 제공됩니다.|点心|研习会上会提供点心。
+dessert-1|postre|¿Quiere postre?|디저트|디저트 드시겠어요?|甜点|您要甜点吗?
+soup-1|sopa|La sopa de hoy es de tomate.|수프|오늘의 수프는 토마토입니다.|汤|今天的汤是番茄汤。
+salad-1|ensalada|Tomaré una ensalada para almorzar.|샐러드|점심으로 샐러드를 먹을게요.|沙拉|我午饭吃沙拉。
+sandwich-1|sándwich|Pedimos sándwiches para la reunión.|샌드위치|회의용으로 샌드위치를 주문했습니다.|三明治|我们为会议订了三明治。
+pizza-1|pizza|Pidamos pizza para el equipo.|피자|팀을 위해 피자를 시킵시다.|比萨|我们给团队订比萨吧。
+rice-1|arroz|El plato viene con arroz.|밥|그 요리에는 밥이 같이 나옵니다.|米饭|这道菜配米饭。
+meat-1|carne|Esta tienda vende carne fresca.|고기|이 가게는 신선한 고기를 팝니다.|肉|这家店卖新鲜的肉。
+fish-1|pescado|El pescado se pesca en la zona.|생선|그 생선은 이 지역에서 잡힌 것입니다.|鱼|这鱼是本地捕捞的。
+chicken-1|pollo|El pollo se cocina con hierbas.|닭고기|닭고기는 허브와 함께 요리됩니다.|鸡肉|鸡肉是用香草烹制的。
+egg-1|huevo|Compra una docena de huevos, por favor.|달걀|달걀 열두 개를 사 주세요.|鸡蛋|请买一打鸡蛋。
+cheese-1|queso|La tienda es famosa por su queso.|치즈|그 가게는 치즈로 유명합니다.|奶酪|这家店以奶酪闻名。
+milk-1|leche|Se nos acabó la leche.|우유|우유가 다 떨어졌습니다.|牛奶|我们的牛奶喝完了。
+juice-1|zumo|El zumo de naranja está incluido en el desayuno.|주스|오렌지 주스는 아침 식사에 포함되어 있습니다.|果汁|早餐包含橙汁。
+tea-1|té|¿Quiere té o café?|차|차와 커피 중 무엇을 드시겠어요?|茶|您要茶还是咖啡?
+wine-1|vino|El restaurante tiene una buena carta de vinos.|와인|그 식당은 와인 목록이 좋습니다.|葡萄酒|这家餐厅的葡萄酒单很不错。
+apple-1|manzana|Estas manzanas vienen de una granja local.|사과|이 사과들은 지역 농장에서 왔습니다.|苹果|这些苹果来自当地农场。
+cake-1|pastel|Compramos un pastel para su cumpleaños.|케이크|그녀의 생일을 위해 케이크를 샀습니다.|蛋糕|我们为她的生日买了一个蛋糕。
+sugar-1|azúcar|¿Toma azúcar en el café?|설탕|커피에 설탕 넣으세요?|糖|您的咖啡加糖吗?
+salt-1|sal|Pásame la sal, por favor.|소금|소금 좀 건네주세요.|盐|请把盐递给我。
+cook-1|cocinar|A él le gusta cocinar para su familia.|요리하다|그는 가족을 위해 요리하는 것을 좋아합니다.|做饭|他喜欢给家人做饭。
+bake-1|hornear|Horneamos pan fresco cada mañana.|굽다|우리는 매일 아침 빵을 굽습니다.|烤|我们每天早上烤新鲜面包。
+eat-1|comer|¿Dónde quieres comer esta noche?|먹다|오늘 밤 어디서 먹고 싶어요?|吃|你今晚想在哪儿吃?
