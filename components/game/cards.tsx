@@ -99,7 +99,7 @@ export function PictureCard({
  */
 export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: CardState }) {
   // キリル文字はラテン文字より幅が広いので、長さを多めに数える。日本語(全角)はさらに広い
-  const width = sense.lang === "ru" ? 1.25 : sense.lang === "ja" ? 1.8 : 1;
+  const width = sense.lang === "ru" ? 1.25 : sense.lang === "ja" ? 2.1 : 1;
   const longest = Math.max(...sense.word.split(/[ -]/).map((part) => part.length)) * width;
   const total = sense.word.length * width;
   // 熟語は行が増えるので、全体の長さでも小さくする
@@ -121,7 +121,7 @@ export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: 
       <span
         lang={sense.lang ?? "en"}
         className={`min-w-0 text-balance font-black text-slate-900 [overflow-wrap:anywhere] hyphens-auto ${
-          sense.lang === "ja" ? "leading-[1.7]" : "leading-tight"
+          sense.lang === "ja" ? "leading-[1.7] [line-break:strict]" : "leading-tight"
         } ${step >= 2 ? "tracking-normal" : "tracking-wide"} ${size}`}
       >
         <WordText sense={sense} />
