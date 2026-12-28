@@ -1,6 +1,9 @@
 import { expect, test, type Page } from "@playwright/test";
+import es from "../data/words/es.json";
+import ko from "../data/words/ko.json";
 import ru from "../data/words/ru.json";
 import tr from "../data/words/tr.json";
+import zh from "../data/words/zh.json";
 import { openHome, useModes } from "./helpers";
 
 /** その言語の単語をすべて学習済みにし、1語だけ今すぐ復習にする */
@@ -21,10 +24,17 @@ async function onlyReviewIn(page: Page, ids: string[], due: string) {
 
 const score = async (page: Page) => Number((await page.getByTestId("score").textContent())!.replace(/,/g, ""));
 
-const LABELS = { en: "🇬🇧英語を学習中", tr: "🇹🇷トルコ語を学習中", ru: "🇷🇺ロシア語を学習中" };
+const LABELS = {
+  en: "🇬🇧英語を学習中",
+  tr: "🇹🇷トルコ語を学習中",
+  ru: "🇷🇺ロシア語を学習中",
+  es: "🇪🇸スペイン語を学習中",
+  ko: "🇰🇷韓国語を学習中",
+  zh: "🇨🇳中国語を学習中",
+};
 
 /** ホーム上部の国のボタンを押し、下から出るシートで言語を選ぶ */
-async function pickLang(page: Page, lang: "en" | "tr" | "ru") {
+async function pickLang(page: Page, lang: keyof typeof LABELS) {
   await page.getByTestId("lang-button").click();
   await expect(page.getByTestId("lang-sheet")).toBeVisible();
   await page.getByTestId(`lang-${lang}`).click();
@@ -110,4 +120,53 @@ test("Turkish and Russian are narrowed by their own levels, remembered per langu
   await expect(page.getByTestId("scope-summary")).toContainText("860点 / 全テーマ");
   await pickLang(page, "ru");
   await expect(page.getByTestId("scope-summary")).toContainText("入門・初級 / 全テーマ");
+});
+
+test("Spanish can be chosen and played", async ({ page }) => {
+  await useModes(page, ["wordToPicture"]);
+  await onlyReviewIn(page, es.map((w) => w.id), "es-meeting-1");
+  await openHome(page);
+  await pickLang(page, "es");
+  await page.getByTestId("play").click({ force: true });
+  await expect(page.getByTestId("drag-source")).toHaveText(/reunión/, { timeout: 10_000 });
+  await page.getByTestId("drop-correct").click();
+  await expect.poll(() => score(page)).toBeGreaterThan(0);
+});
+
+test("Korean spelling uses one tile per syllable", async ({ page }) => {
+  await useModes(page, ["spelling"]);
+  await onlyReviewIn(page, ko.map((w) => w.id), "ko-copier-1");
+  await openHome(page);
+  await pickLang(page, "ko");
+  await page.getByTestId("play").click({ force: true });
+  await expect(page.getByTestId("spelling-board")).toBeVisible({ timeout: 10_000 });
+  for (const letter of "복사기") await page.getByTestId(`tile-${letter}`).click();
+  await expect.poll(() => score(page)).toBeGreaterThan(0);
+});
+
+test("Chinese spelling uses one tile per character", async ({ page }) => {
+  await useModes(page, ["spelling"]);
+  await onlyReviewIn(page, zh.map((w) => w.id), "zh-copier-1");
+  await openHome(page);
+  await pickLang(page, "zh");
+  await page.getByTestId("play").click({ force: true });
+  await expect(page.getByTestId("spelling-board")).toBeVisible({ timeout: 10_000 });
+  for (const letter of "复印机") await page.getByTestId(`tile-${letter}`).click();
+  await expect.poll(() => score(page)).toBeGreaterThan(0);
+});
+
+test("the word book shows pinyin for Chinese and romanization for Korean", async ({ page }) => {
+  await openHome(page);
+  await pickLang(page, "zh");
+  await page.getByTestId("open-words").click();
+  await expect(page.getByTestId("words-count")).toHaveText(`${zh.length.toLocaleString()}語`);
+  await page.getByTestId("words-search").fill("复印机");
+  await page.getByTestId("word-row").first().click();
+  await expect(page.getByTestId("word-sheet")).toContainText("fùyìnjī");
+  await page.goto("/");
+  await pickLang(page, "ko");
+  await page.getByTestId("open-words").click();
+  await page.getByTestId("words-search").fill("복사기");
+  await page.getByTestId("word-row").first().click();
+  await expect(page.getByTestId("word-sheet")).toContainText("boksagi");
 });

@@ -1,7 +1,7 @@
 import { pickDistractors } from "./distractors";
 import { shuffle, type Rng } from "./random";
 import { choiceCountFor, isDue, isForgetting, overdueRatio, type SenseProgress } from "./srs";
-import type { QuestionMode, WordSense } from "./types";
+import type { Lang, QuestionMode, WordSense } from "./types";
 
 export type Question = {
   /** 何問目か(React の key にも使う) */
@@ -31,14 +31,21 @@ export type SessionOptions = {
   maxLearning?: number;
 };
 
-/** つづり並べ替えに出せる単語(3〜10文字。英語のアルファベットと、トルコ語・ロシア語の文字だけ) */
-export function isSpellable(word: string): boolean {
+/**
+ * つづり並べ替えに出せる単語。英語・トルコ語・ロシア語・スペイン語は3〜10文字で、その言語の文字だけ
+ * (英語の résumé のようなアクセント付きは出さない)。
+ * 韓国語・中国語は1音節(1字)が1枚のタイルなので3〜6字(2字だと並べ替えが簡単すぎる)。
+ */
+export function isSpellable(word: string, lang: Lang = "en"): boolean {
+  if (lang === "ko") return /^[\uac00-\ud7a3]{3,6}$/u.test(word);
+  if (lang === "zh") return /^[\u4e00-\u9fff]{3,6}$/u.test(word);
+  if (lang === "es") return /^[a-záéíóúüñ]{3,10}$/iu.test(word);
   return /^[a-zçğıöşüâîûа-яё]{3,10}$/iu.test(word);
 }
 
 /** その単語・その段階で出せる出題形式か */
 export function modeFits(mode: QuestionMode, target: WordSense, exposures: number): boolean {
-  if (mode === "spelling") return exposures >= 2 && isSpellable(target.word);
+  if (mode === "spelling") return exposures >= 2 && isSpellable(target.word, target.lang);
   return true;
 }
 

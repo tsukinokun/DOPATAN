@@ -142,5 +142,11 @@ describe("question modes", () => {
     expect(isSpellable("go")).toBe(false);
     expect(isSpellable("bütçe")).toBe(true);
     expect(isSpellable("бюджет")).toBe(true);
+    expect(isSpellable("reunión", "es")).toBe(true);
+    expect(isSpellable("자원봉사자", "ko")).toBe(true);
+    expect(isSpellable("회의", "ko")).toBe(false);
+    expect(isSpellable("复印机", "zh")).toBe(true);
+    expect(isSpellable("会议", "zh")).toBe(false);
+    expect(isSpellable("会议", "ko")).toBe(false);
   });
 });

@@ -1,12 +1,15 @@
 export type ScoreBand = 600 | 730 | 860 | 990;
 
 /** 学ぶ言語。英語以外は英単語の一部を訳したもの(絵・和訳は元の英単語と同じ) */
-export type Lang = "en" | "tr" | "ru";
+export type Lang = "en" | "tr" | "ru" | "es" | "ko" | "zh";
 
 export const LANGS: { value: Lang; label: string; flag: string; speech: string }[] = [
   { value: "en", label: "英語", flag: "🇬🇧", speech: "en-US" },
   { value: "tr", label: "トルコ語", flag: "🇹🇷", speech: "tr-TR" },
   { value: "ru", label: "ロシア語", flag: "🇷🇺", speech: "ru-RU" },
+  { value: "es", label: "スペイン語", flag: "🇪🇸", speech: "es-ES" },
+  { value: "ko", label: "韓国語", flag: "🇰🇷", speech: "ko-KR" },
+  { value: "zh", label: "中国語", flag: "🇨🇳", speech: "zh-CN" },
 ];
 
 export const langInfo = (lang: Lang = "en") => LANGS.find((l) => l.value === lang)!;
