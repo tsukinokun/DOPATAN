@@ -1,5 +1,5 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
-susceptible-1|susceptible|Las máquinas viejas son susceptibles de averiarse.|취약한 고장에|오래된 기계는 고장 나기 쉽습니다.|容易受影响|旧机器容易出故障。
+susceptible-1|susceptible|Las máquinas viejas son susceptibles de averiarse.|영향받기 쉬운|오래된 기계는 고장 나기 쉽습니다.|容易受影响|旧机器容易出故障。
 vulnerable-1|vulnerable|El sistema es vulnerable a los ataques.|취약한|그 시스템은 공격에 취약합니다.|脆弱|这个系统容易受到攻击。
 immune-1|inmune|Ninguna empresa es inmune al cambio.|면역이 있는|어떤 회사도 변화를 피할 수 없습니다.|免疫|没有一家公司能免受变化的影响。
 indicative-1|indicativo|La subida es indicativa de una fuerte demanda.|나타내는|그 상승은 강한 수요를 나타냅니다.|表明|这一增长表明需求强劲。
@@ -9,76 +9,76 @@ analogous-1|análogo|La situación es análoga a la del año pasado.|유사한|�
 disparate-1|dispar|Los dos equipos tienen objetivos dispares.|이질적인|두 팀은 목표가 전혀 다릅니다.|迥然不同|两个团队的目标迥然不同。
 diverse-1|diverso|Tenemos una plantilla diversa.|다양한|우리 회사에는 다양한 인력이 있습니다.|多元化|我们拥有多元化的员工队伍。
 homogeneous-1|homogéneo|La mezcla debe ser homogénea.|균질한|혼합물은 균질해야 합니다.|均匀|混合物必须均匀。
-uniform-2|uniforme de tamaño|Todas las cajas son de tamaño uniforme.|균일한|모든 상자는 크기가 균일합니다.|统一|所有箱子大小统一。
+uniform-2|uniforme|Todas las cajas son de tamaño uniforme.|균일한|모든 상자는 크기가 균일합니다.|统一|所有箱子大小统一。
 sporadic-1|esporádico|Hubo cortes de luz esporádicos.|산발적인|산발적인 정전이 있었습니다.|零星|发生了零星的停电。
 intermittent-1|intermitente|Tuvimos problemas intermitentes de internet.|간헐적인|인터넷 문제가 간헐적으로 있었습니다.|断断续续|我们的网络断断续续出问题。
 perpetual-1|perpetuo|La oficina está en un estado de cambio perpetuo.|끊임없는|사무실은 끊임없이 변화하고 있습니다.|永不停息|办公室处于永不停息的变化之中。
-transient-1|pasajero|El problema fue pasajero.|일시적인 문제의|그 문제는 일시적이었습니다.|短暂|这个问题是短暂的。
+transient-1|pasajero|El problema fue pasajero.|일시적인|그 문제는 일시적이었습니다.|短暂|这个问题是短暂的。
 obsolescence-1|obsolescencia|La tecnología se enfrenta a una rápida obsolescencia.|노후화|기술은 빠르게 구식이 됩니다.|过时淘汰|技术很快就会过时淘汰。
-redundant-1|despedido por reducción|Cincuenta trabajadores fueron despedidos.|정리 해고된|노동자 50명이 정리 해고되었습니다.|被裁员|五十名工人被裁员了。
+redundant-1|despedido|Cincuenta trabajadores fueron despedidos.|정리 해고된|노동자 50명이 정리 해고되었습니다.|被裁员|五十名工人被裁员了。
 superfluous-1|superfluo|Elimine las palabras superfluas.|불필요한|불필요한 단어를 지워 주세요.|多余|请删去多余的词语。
 ample-1|amplio|Hay amplio aparcamiento.|충분한|주차 공간이 충분합니다.|充足|停车位很充足。
-plentiful-1|abundante en empleos|Los empleos abundan en la ciudad.|많은|도시에는 일자리가 많습니다.|很多|城里工作机会很多。
+plentiful-1|abundante|Los empleos abundan en la ciudad.|많은|도시에는 일자리가 많습니다.|很多|城里工作机会很多。
 meager-1|exiguo|Él vive con unos ingresos exiguos.|빈약한|그는 빈약한 수입으로 삽니다.|微薄|他靠微薄的收入生活。
 scarce-1|escaso|El agua es escasa en la región.|부족한|그 지역은 물이 부족합니다.|稀少|这个地区水资源稀少。
 abundant-1|abundante|La zona tiene abundantes recursos naturales.|풍부한|그 지역은 천연자원이 풍부합니다.|丰富的|这个地区自然资源丰富。
-proprietary-1|propietario de software|El programa es de software propietario.|독점적인|그 소프트웨어는 독점 소유입니다.|专有|这个软件是专有的。
+proprietary-1|patentado|El programa es de software propietario.|독점적인|그 소프트웨어는 독점 소유입니다.|专有|这个软件是专有的。
 proprietor-1|propietario|El propietario nos recibió en la puerta.|주인|주인이 문 앞에서 우리를 맞았습니다.|店主|店主在门口迎接我们。
 custodian-1|conserje|El conserje cierra el edificio por la noche.|관리인|관리인이 밤에 건물을 잠급니다.|看管人|看管人晚上锁上大楼。
 janitor-1|bedel|El bedel limpia las oficinas cada tarde.|청소부|청소부가 매일 저녁 사무실을 청소합니다.|清洁工|清洁工每天晚上打扫办公室。
-caretaker-1|encargado|El encargado vive en el edificio.|관리인 거주의|관리인은 그 건물에 삽니다.|管理员|管理员住在这栋楼里。
+caretaker-1|encargado|El encargado vive en el edificio.|관리인|관리인은 그 건물에 삽니다.|管理员|管理员住在这栋楼里。
 attendant-1|encargado del aparcamiento|Pregunte al encargado del aparcamiento.|안내원|주차 안내원에게 물어보세요.|服务员|请问停车场的服务员。
-usher-1|acomodador|Un acomodador nos llevó a nuestros asientos.|안내원 좌석|안내원이 우리를 자리로 안내했습니다.|引座员|引座员把我们带到座位上。
+usher-1|acomodador|Un acomodador nos llevó a nuestros asientos.|안내원|안내원이 우리를 자리로 안내했습니다.|引座员|引座员把我们带到座位上。
 porter-1|mozo de equipajes|El mozo llevó nuestras maletas a la habitación.|짐꾼|짐꾼이 가방을 방까지 옮겨 주었습니다.|行李员|行李员把我们的包送到了房间。
 valet-1|aparcacoches|El aparcacoches aparcará su coche.|주차 요원|주차 요원이 차를 주차해 드립니다.|代客泊车员|代客泊车员会为您停车。
 custodial-1|de limpieza|Estamos contratando personal de limpieza.|관리직의|관리 직원을 채용하고 있습니다.|保洁|我们正在招聘保洁人员。
 proprietorship-1|empresa individual|Ella dirige una empresa individual.|개인 사업|그녀는 개인 사업체를 운영합니다.|独资企业|她经营一家独资企业。
 entrepreneur-1|emprendedor|Él es un emprendedor de éxito.|기업가|그는 성공한 기업가입니다.|企业家|他是一位成功的企业家。
-tycoon-1|magnate petrolero|Él es un famoso magnate petrolero.|재벌|그는 유명한 석유 재벌입니다.|大亨|他是一位著名的石油大亨。
+tycoon-1|magnate|Él es un famoso magnate petrolero.|재벌|그는 유명한 석유 재벌입니다.|大亨|他是一位著名的石油大亨。
 magnate-1|magnate|Un magnate de los medios compró el periódico.|거물|한 언론 거물이 그 신문사를 샀습니다.|巨头|一位传媒巨头收购了这家报纸。
 stipulate-1|estipular|El contrato estipula un preaviso de treinta días.|명시하다|계약서에는 30일 전 통지가 명시되어 있습니다.|规定|合同规定须提前三十天通知。
-expedite-1|agilizar|Pagamos más para agilizar el envío.|신속히 처리하다|배송을 앞당기려고 추가 요금을 냈습니다.|加快发货|我们多付了钱以加快发货。
+expedite-1|agilizar|Pagamos más para agilizar el envío.|신속히 처리하다|배송을 앞당기려고 추가 요금을 냈습니다.|加快|我们多付了钱以加快发货。
 meticulous-1|meticuloso|Ella es meticulosa con los detalles.|세심한|그녀는 세부 사항에 세심합니다.|细致|她对细节很细致。
-consolidate-1|consolidar|Consolidamos dos departamentos.|통합하다 부서를|두 부서를 통합했습니다.|合并|我们合并了两个部门。
+consolidate-1|consolidar|Consolidamos dos departamentos.|통합하다|두 부서를 통합했습니다.|合并|我们合并了两个部门。
 provisional-1|provisional|Este es un calendario provisional.|잠정적인|이것은 잠정 일정입니다.|暂定|这是暂定的日程。
 abate-1|amainar|La tormenta empezó a amainar.|잦아들다|폭풍이 잦아들기 시작했습니다.|减弱|暴风雨开始减弱。
 abdicate-1|abdicar|Los gerentes no pueden abdicar de su responsabilidad.|저버리다|관리자는 책임을 저버릴 수 없습니다.|推卸|经理不能推卸责任。
 accede-1|acceder|La empresa accedió a las demandas del sindicato.|응하다|회사는 노조의 요구에 응했습니다.|答应|公司答应了工会的要求。
-adjudicate-1|adjudicar disputa|Un juez resolverá la disputa.|판결하다|판사가 그 분쟁을 판결할 것입니다.|裁决|法官将裁决这起纠纷。
-ameliorate-1|mejorar condiciones|La nueva política mejorará las condiciones laborales.|개선하다 근무 조건을|새 정책은 근무 조건을 개선할 것입니다.|改善|新政策将改善工作条件。
+adjudicate-1|resolver|Un juez resolverá la disputa.|판결하다|판사가 그 분쟁을 판결할 것입니다.|裁决|法官将裁决这起纠纷。
+ameliorate-1|mejorar|La nueva política mejorará las condiciones laborales.|개선하다|새 정책은 근무 조건을 개선할 것입니다.|改善|新政策将改善工作条件。
 apportion-1|repartir|Los costes se repartieron entre los socios.|배분하다|비용은 동업자들 사이에 배분되었습니다.|分摊|费用由合伙人分摊。
 augur-1|augurar|Las buenas ventas auguran un buen futuro.|징조가 되다|좋은 매출은 밝은 미래의 징조입니다.|预示|强劲的销售预示着美好的未来。
-bequeath-1|legar casa|Ella legó su casa a una organización benéfica.|유증하다|그녀는 집을 자선 단체에 유증했습니다.|遗赠|她把房子遗赠给了一家慈善机构。
+bequeath-1|legar|Ella legó su casa a una organización benéfica.|유증하다|그녀는 집을 자선 단체에 유증했습니다.|遗赠|她把房子遗赠给了一家慈善机构。
 buttress-1|apuntalar|Los datos apuntalan nuestro argumento.|뒷받침해 주다|데이터가 우리의 주장을 뒷받침해 줍니다.|支撑|数据支撑了我们的论点。
 circumvent-1|eludir|Intentaron eludir las normas.|회피하다|그들은 규칙을 회피하려 했습니다.|规避|他们试图规避规定。
 coalesce-1|cuajar|Las ideas empezaron a cuajar en un plan.|합쳐지다|아이디어들이 하나의 계획으로 합쳐지기 시작했습니다.|融合|这些想法开始融合成一个计划。
 codify-1|codificar|Las normas se codificaron en un manual.|성문화하다|규칙이 안내서에 성문화되었습니다.|编纂成文|这些规定被编纂成手册。
-collate-1|cotejar|Coteje los resultados de la encuesta.|취합 정리하다|설문 결과를 정리해 주세요.|整理|请整理调查结果。
+collate-1|cotejar|Coteje los resultados de la encuesta.|정리하다|설문 결과를 정리해 주세요.|整理|请整理调查结果。
 commandeer-1|apropiarse|El equipo se apropió de la sala de reuniones.|징발하다|그 팀이 회의실을 차지해 버렸습니다.|占用|这个团队占用了会议室。
-concur-1|coincidir|Coincido con su opinión.|동의하다 의견에|당신의 의견에 동의합니다.|赞同|我赞同您的意见。
+concur-1|coincidir|Coincido con su opinión.|동의하다|당신의 의견에 동의합니다.|赞同|我赞同您的意见。
 condone-1|consentir|La empresa no consiente el mal comportamiento.|용인하다|회사는 나쁜 행동을 용인하지 않습니다.|纵容|公司不纵容不良行为。
 debilitate-1|debilitar|La huelga podría debilitar la economía.|약화시키다|파업이 경제를 약화시킬 수 있습니다.|削弱|罢工可能会削弱经济。
 decry-1|censurar|Los críticos censuran el nuevo impuesto.|규탄하다|비평가들은 새 세금을 규탄합니다.|谴责|批评者谴责这项新税。
 delineate-1|delimitar|El contrato delimita las obligaciones de cada parte.|명확히 규정하다|계약서는 각 당사자의 의무를 명확히 규정합니다.|明确划定|合同明确划定了各方的职责。
-denote-1|denotar|La marca roja denota un error.|나타내다 표시하다|빨간 표시는 오류를 나타냅니다.|表示|红色标记表示错误。
+denote-1|denotar|La marca roja denota un error.|표시하다|빨간 표시는 오류를 나타냅니다.|表示|红色标记表示错误。
 deplete-1|agotar|La empresa agotó sus reservas de efectivo.|고갈시키다|그 회사는 현금 보유고를 고갈시켰습니다.|耗尽|公司耗尽了现金储备。
 divulge-1|divulgar|No divulgue la información de los clientes.|누설하다|고객 정보를 누설하지 마세요.|泄露|请不要泄露客户信息。
 elicit-1|suscitar|La encuesta suscitó muchas respuestas.|이끌어 내다|그 설문은 많은 응답을 이끌어 냈습니다.|引出|这项调查引出了很多回应。
 emulate-1|emular|Muchas empresas intentan emular nuestro éxito.|본받다|많은 기업이 우리의 성공을 본받으려 합니다.|效仿|很多公司试图效仿我们的成功。
 encroach-1|invadir|El nuevo edificio invade terreno público.|침범하다|새 건물이 공공 부지를 침범합니다.|侵占|新大楼侵占了公共用地。
-engender-1|generar confianza|La política generó confianza entre el personal.|낳다|그 정책은 직원들 사이에 신뢰를 낳았습니다.|产生|这项政策在员工中产生了信任。
+engender-1|generar|La política generó confianza entre el personal.|낳다|그 정책은 직원들 사이에 신뢰를 낳았습니다.|产生|这项政策在员工中产生了信任。
 enumerate-1|enumerar|El informe enumera los principales riesgos.|열거하다|그 보고서는 주요 위험을 열거합니다.|列举|报告列举了主要风险。
 eradicate-1|erradicar|Nuestro objetivo es erradicar los errores.|근절하다|우리의 목표는 오류를 근절하는 것입니다.|根除|我们的目标是根除错误。
 exonerate-1|exonerar|El informe exoneró al gerente.|무죄를 밝히다|보고서로 관리자의 결백이 밝혀졌습니다.|洗清罪名|报告洗清了经理的嫌疑。
-expound-1|exponer teoría|Ella expuso su teoría en detalle.|상술하다|그녀는 자신의 이론을 상세히 설명했습니다.|阐释|她详细阐释了自己的理论。
+expound-1|exponer|Ella expuso su teoría en detalle.|상술하다|그녀는 자신의 이론을 상세히 설명했습니다.|阐释|她详细阐释了自己的理论。
 expropriate-1|expropiar|El Estado expropió el terreno.|수용하다|국가가 그 토지를 수용했습니다.|征用|国家征用了这块土地。
 forestall-1|prevenir|Actuamos pronto para prevenir problemas.|미연에 방지하다|문제를 미연에 방지하려고 일찍 움직였습니다.|防患于未然|我们提早行动,防患于未然。
-galvanize-1|galvanizar|El discurso galvanizó al personal.|자극하다 분발시키다|그 연설은 직원들을 분발시켰습니다.|激励|这次演讲激励了员工。
+galvanize-1|galvanizar|El discurso galvanizó al personal.|분발시키다|그 연설은 직원들을 분발시켰습니다.|激励|这次演讲激励了员工。
 hamstring-1|lastrar|La falta de dinero lastrará el proyecto.|발목을 잡다|자금 부족이 프로젝트의 발목을 잡을 것입니다.|束缚|资金不足会束缚这个项目。
 inaugurate-1|investir|El nuevo presidente será investido en enero.|취임하다|새 대통령은 1월에 취임합니다.|就职|新总统将于一月就职。
 instigate-1|instigar|La junta instigó una revisión.|착수하게 하다|이사회는 검토에 착수했습니다.|发起|董事会发起了一次审查。
 juxtapose-1|yuxtaponer|El anuncio yuxtapone modelos viejos y nuevos.|나란히 놓다|그 광고는 옛 모델과 새 모델을 나란히 보여 줍니다.|并置|广告把新旧型号并置在一起。
-mollify-1|apaciguar a los huéspedes|Una comida gratis ayudó a apaciguar a los huéspedes.|누그러뜨리다|무료 식사가 손님들을 누그러뜨리는 데 도움이 되었습니다.|安慰|一顿免费餐让客人们消了气。
+mollify-1|apaciguar|Una comida gratis ayudó a apaciguar a los huéspedes.|누그러뜨리다|무료 식사가 손님들을 누그러뜨리는 데 도움이 되었습니다.|安慰|一顿免费餐让客人们消了气。
 necessitate-1|hacer necesario|El cambio hará necesaria una nueva formación.|필요로 하다|그 변화로 새로운 교육이 필요해질 것입니다.|使成为必要|这一变化使新的培训成为必要。
 negate-1|anular|Los altos costes anulan los beneficios.|무효로 하다|높은 비용이 이점을 상쇄합니다.|抵消掉|高成本抵消掉了好处。
 obfuscate-1|ofuscar|El informe parece ofuscar los hechos.|흐리게 하다|그 보고서는 사실을 흐리는 것 같습니다.|混淆|这份报告似乎在混淆事实。
@@ -93,7 +93,7 @@ usurp-1|usurpar|Él intentó usurpar su puesto.|빼앗다|그는 그녀의 자�
 vindicate-1|reivindicar|Los resultados reivindicaron nuestra decisión.|옳음을 입증하다|결과가 우리 결정이 옳았음을 입증했습니다.|证明正确|结果证明我们的决定是正确的。
 astute-1|astuto|Ella es una empresaria astuta.|예리한|그녀는 예리한 사업가입니다.|精明|她是一位精明的女企业家。
 shrewd-1|sagaz|Él hizo una inversión sagaz.|약삭빠른|그는 영리한 투자를 했습니다.|高明|他做了一笔高明的投资。
-discerning-1|exigente de gusto|La tienda atiende a clientes exigentes.|안목 있는|그 가게는 안목 있는 고객을 상대합니다.|有眼光|这家店面向有眼光的顾客。
+discerning-1|perspicaz|La tienda atiende a clientes exigentes.|안목 있는|그 가게는 안목 있는 고객을 상대합니다.|有眼光|这家店面向有眼光的顾客。
 exemplary-1|ejemplar|Su trabajo es ejemplar.|모범적인|그녀의 업무는 모범적입니다.|堪称楷模|她的工作堪称楷模。
 meritorious-1|meritorio|Ella recibió un premio por servicios meritorios.|공로가 있는|그녀는 공로상을 받았습니다.|有功|她因工作有功获得了奖励。
 laudable-1|loable|Sus esfuerzos son loables.|칭찬할 만한|여러분의 노력은 칭찬할 만합니다.|值得称赞|你们的努力值得称赞。
@@ -117,7 +117,7 @@ precarious-1|precario|La empresa está en una situación precaria.|위태로운|
 tenuous-1|tenue|La relación entre los dos hechos es tenue.|미약한|두 사건 사이의 연관성은 미약합니다.|牵强|两件事之间的联系很牵强。
 untenable-1|insostenible|La situación actual es insostenible.|유지할 수 없는|현재 상황은 유지될 수 없습니다.|难以为继|目前的状况难以为继。
 salient-1|sobresaliente|Estos son los puntos sobresalientes del informe.|핵심적인|보고서의 핵심 사항은 다음과 같습니다.|要点|以下是报告的要点。
-germane-1|pertinente al tema|Mantenga sus comentarios pertinentes al tema.|적절한 주제와|주제와 관련된 의견만 말씀해 주세요.|切题|请让您的发言切题。
+germane-1|pertinente|Mantenga sus comentarios pertinentes al tema.|적절한|주제와 관련된 의견만 말씀해 주세요.|切题|请让您的发言切题。
 tangential-1|tangencial|Sus comentarios fueron tangenciales.|지엽적인|그의 의견은 지엽적이었습니다.|离题|他的评论有些离题。
 cursory-1|somero|Eché un vistazo somero al informe.|대충 하는|보고서를 대충 훑어보았습니다.|粗略|我粗略地看了一下报告。
 perfunctory-1|superficial|Él dio una respuesta superficial.|형식적인|그는 형식적인 대답을 했습니다.|敷衍|他敷衍地回答了一下。
@@ -140,7 +140,7 @@ spurious-1|espurio|El informe se basaba en datos espurios.|거짓의|그 보고�
 erroneous-1|erróneo|La factura tenía cargos erróneos.|잘못된|청구서에 잘못된 요금이 있었습니다.|错误的|发票上有错误的收费。
 inadvertent-1|involuntario|Fue un error involuntario.|부주의한|그것은 부주의로 인한 실수였습니다.|无意的|那是一个无意的错误。
 negligent-1|negligente|La empresa fue negligente en sus controles de seguridad.|태만한|그 회사는 안전 점검에 태만했습니다.|疏忽大意|公司在安全检查中疏忽大意。
-acumen-1|perspicacia|Ella tiene gran perspicacia para los negocios.|통찰력 사업|그녀는 뛰어난 사업 감각을 지녔습니다.|敏锐|她有敏锐的商业头脑。
+acumen-1|perspicacia|Ella tiene gran perspicacia para los negocios.|통찰력|그녀는 뛰어난 사업 감각을 지녔습니다.|敏锐|她有敏锐的商业头脑。
 attrition-1|bajas naturales|Reduciremos la plantilla mediante bajas naturales.|자연 감소|자연 감소로 인원을 줄일 것입니다.|自然减员|我们将通过自然减员来精简人员。
 caveat-1|salvedad|Hay una salvedad: la oferta termina el viernes.|단서|단서가 하나 있습니다. 행사는 금요일에 끝납니다.|附加说明|有一点要注意:优惠星期五结束。
 conjecture-1|conjetura|Eso es solo una conjetura.|억측|그것은 억측일 뿐입니다.|推测|那只是推测而已。
@@ -155,7 +155,7 @@ facet-1|faceta|Hablamos de cada faceta del plan.|측면|계획의 모든 측면�
 fallout-1|secuelas|La empresa afronta las secuelas del escándalo.|여파|그 회사는 추문의 여파를 수습하고 있습니다.|余波|公司正在处理丑闻的余波。
 foresight-1|previsión|Gracias a su previsión, ahorramos dinero.|선견지명|그녀의 선견지명 덕분에 돈을 아꼈습니다.|远见|多亏她的远见,我们省了钱。
 hindsight-1|retrospectiva|En retrospectiva, deberíamos haber esperado.|지나고 나서 보니|지나고 보니 기다렸어야 했습니다.|事后看来|事后看来,我们本该等一等。
-impetus-1|ímpetu|El premio dio un nuevo ímpetu al proyecto.|자극 추진력|그 상은 프로젝트에 새로운 추진력을 주었습니다.|动力|这个奖项给项目带来了新的动力。
+impetus-1|ímpetu|El premio dio un nuevo ímpetu al proyecto.|추진력|그 상은 프로젝트에 새로운 추진력을 주었습니다.|动力|这个奖项给项目带来了新的动力。
 inception-1|inicio|Ella trabaja aquí desde el inicio.|발족|그녀는 창립 때부터 이곳에서 일했습니다.|创立|她从创立之初就在这里工作。
 inertia-1|inercia|Debemos superar la inercia de la organización.|타성|조직의 타성을 극복해야 합니다.|惰性|我们必须克服组织的惰性。
 juncture-1|coyuntura|En esta coyuntura, no podemos hacer comentarios.|시점|현 시점에서는 언급할 수 없습니다.|时刻|在此时刻,我们无法发表评论。

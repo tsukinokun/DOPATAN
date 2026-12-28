@@ -1,21 +1,21 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
 overall-1|global|Las ventas globales subieron un cinco por ciento.|전반적인|전반적인 매출이 5퍼센트 올랐습니다.|总体|总体销售额上升了百分之五。
-individual-1|individual por persona|Cada habitación individual tiene televisión.|개별의|개별 객실마다 텔레비전이 있습니다.|单独|每个单独的房间都有电视。
+individual-1|individual|Cada habitación individual tiene televisión.|개별의|개별 객실마다 텔레비전이 있습니다.|单独|每个单独的房间都有电视。
 specific-1|concreto|Deme una fecha concreta, por favor.|구체적인|구체적인 날짜를 알려 주세요.|具体|请给我一个具体的日期。
 particular-1|en particular|¿Hay algún día en particular que prefiera?|특정한|선호하는 특정한 날이 있으세요?|特定|您有特别想要的日子吗?
-general-1|general|Es una reunión general para todo el personal.|일반적인|이것은 전 직원을 위한 일반 회의입니다.|全体大会|这是全体员工大会。
+general-1|general|Es una reunión general para todo el personal.|일반적인|이것은 전 직원을 위한 일반 회의입니다.|全体|这是全体员工大会。
 common-1|común|Es un problema común.|흔한|이것은 흔한 문제입니다.|常见|这是一个常见的问题。
 rare-1|raro|Es una ocasión rara.|드문|이것은 드문 기회입니다.|难得|这是一个难得的机会。
 typical-1|típico|Un día típico empieza a las nueve.|전형적인|전형적인 하루는 9시에 시작합니다.|典型|典型的一天从九点开始。
 ordinary-1|corriente|Fue un día corriente en la oficina.|평범한|사무실에서의 평범한 하루였습니다.|普通|那是办公室里普通的一天。
 regular-1|periódico|Celebramos reuniones periódicas.|정기적인|우리는 정기적인 회의를 엽니다.|定期|我们定期开会。
 frequent-1|frecuente|Él es un viajero frecuente.|잦은|그는 비행기를 자주 타는 승객입니다.|频繁|他是一位常旅客。
-frequently-1|con frecuencia|Este autobús pasa con frecuencia.|자주 운행되는|이 버스는 자주 다닙니다.|频繁地|这路公交车班次很频繁。
+frequently-1|con frecuencia|Este autobús pasa con frecuencia.|자주|이 버스는 자주 다닙니다.|频繁地|这路公交车班次很频繁。
 occasionally-1|de vez en cuando|De vez en cuando trabajo los fines de semana.|이따금|저는 이따금 주말에 일합니다.|偶尔|我偶尔周末加班。
 previous-1|anterior|Ella trabajaba en un banco en su empleo anterior.|이전의|그녀는 이전 직장에서 은행에 다녔습니다.|之前的|她之前的工作是在银行。
 previously-1|anteriormente|Él trabajaba anteriormente en ventas.|이전에|그는 이전에 영업 일을 했습니다.|以前曾|他以前曾在销售部工作。
 former-1|antiguo|Ella es una antigua empleada.|전직|그녀는 전직 직원입니다.|前|她是一名前员工。
-latest-1|último modelo|Este es nuestro último modelo.|최신의|이것이 저희 최신 모델입니다.|最新|这是我们的最新款。
+latest-1|último|Este es nuestro último modelo.|최신의|이것이 저희 최신 모델입니다.|最新|这是我们的最新款。
 updated-1|actualizado|Envíeme el horario actualizado.|업데이트된|업데이트된 일정을 보내 주세요.|更新后|请把更新后的日程发给我。
 outdated-1|anticuado|Nuestros ordenadores están anticuados.|구식의|우리 컴퓨터는 구식입니다.|过时|我们的电脑已经过时了。
 advanced-1|avanzado|La fábrica usa tecnología avanzada.|첨단의|그 공장은 첨단 기술을 사용합니다.|先进|工厂使用先进的技术。
@@ -38,7 +38,7 @@ rewarding-1|gratificante|Enseñar es un trabajo gratificante.|보람 있는|가�
 beneficial-1|beneficioso|La formación fue beneficiosa para todos.|유익한|교육은 모두에게 유익했습니다.|有益|培训对每个人都有益。
 valuable-1|valioso|Gracias por su valioso consejo.|귀중한|귀중한 조언 감사합니다.|宝贵|感谢您宝贵的建议。
 worthwhile-1|que merece la pena|El viaje mereció mucho la pena.|가치 있는|그 여행은 아주 가치 있었습니다.|值得的|这次旅行很值得。
-practical-1|práctico de uso|El curso da consejos prácticos.|실용적인|그 강좌는 실용적인 조언을 줍니다.|实用|这门课提供实用的建议。
+practical-1|práctico|El curso da consejos prácticos.|실용적인|그 강좌는 실용적인 조언을 줍니다.|实用|这门课提供实用的建议。
 appropriate-1|apropiado|Lleve ropa apropiada.|적절한|적절한 옷을 입어 주세요.|合适|请穿合适的衣服。
 suitable-1|adecuado|Esta sala es adecuada para reuniones pequeñas.|알맞은|이 방은 작은 회의에 알맞습니다.|适合|这个房间适合开小型会议。
 relevant-1|pertinente|Incluya toda la información pertinente.|관련 있는|관련 있는 정보를 모두 넣어 주세요.|相关|请附上所有相关信息。
@@ -49,20 +49,20 @@ separately-1|por separado|Las pilas se venden por separado.|따로|건전지는 
 similar-1|parecido|Los dos planes son muy parecidos.|비슷한|두 계획은 아주 비슷합니다.|相似|这两个计划非常相似。
 equal-1|igual|Todos tienen las mismas oportunidades.|동등한|모두에게 동등한 기회가 있습니다.|平等|每个人都有平等的机会。
 equivalent-1|equivalente|Diez dólares equivalen a unos mil quinientos yenes.|상당하는|10달러는 약 1,500엔에 상당합니다.|相当于|十美元相当于大约一千五百日元。
-comparable-1|comparable|Los precios son comparables a los del año pasado.|비슷한 수준의|가격은 작년과 비슷한 수준입니다.|相当|价格与去年相当。
-substantial-1|sustancial|Obtuvimos un beneficio sustancial.|상당한 규모의|상당한 이익을 냈습니다.|可观|我们获得了可观的利润。
+comparable-1|comparable|Los precios son comparables a los del año pasado.|비교할 만한|가격은 작년과 비슷한 수준입니다.|相当|价格与去年相当。
+substantial-1|sustancial|Obtuvimos un beneficio sustancial.|상당한|상당한 이익을 냈습니다.|可观|我们获得了可观的利润。
 considerable-1|considerable|El proyecto llevó una cantidad considerable de tiempo.|적지 않은|그 프로젝트에는 적지 않은 시간이 들었습니다.|相当多|这个项目花了相当多的时间。
 slight-1|leve|Hubo un leve aumento de las ventas.|약간의|매출이 약간 늘었습니다.|轻微|销售额有轻微的增长。
 slightly-1|ligeramente|Los precios subieron ligeramente este mes.|약간|이번 달에 가격이 약간 올랐습니다.|略微|这个月价格略微上涨。
 moderate-1|moderado|Esperamos un crecimiento moderado.|적당한|적당한 성장을 예상합니다.|适度|我们预计会有适度增长。
 dramatic-1|espectacular|Hubo una subida espectacular de los precios.|극적인|가격이 극적으로 올랐습니다.|大幅|价格大幅上涨。
-rapid-1|veloz crecimiento|La ciudad ha tenido un crecimiento veloz.|급속한|그 도시는 급속한 성장을 이루었습니다.|快速|这座城市发展迅速。
+rapid-1|rápido|La ciudad ha tenido un crecimiento veloz.|급속한|그 도시는 급속한 성장을 이루었습니다.|快速|这座城市发展迅速。
 remarkable-1|notable|Ella hizo un progreso notable.|놀라운|그녀는 놀라운 발전을 이루었습니다.|显著的|她取得了显著的进步。
 outstanding-2|sobresaliente|Él recibió un premio por su servicio sobresaliente.|뛰어난|그는 뛰어난 근무로 상을 받았습니다.|杰出|他因杰出的服务获奖。
 exceptional-1|excepcional|La comida fue excepcional.|탁월한|음식이 탁월했습니다.|非凡|饭菜非常出色。
 superior-1|superior|Nuestros productos son superiores en calidad.|우수한|저희 제품은 품질이 우수합니다.|优越|我们的产品质量更优越。
 excessive-1|excesivo|El uso excesivo de la máquina puede dañarla.|과도한|기계를 과도하게 사용하면 손상될 수 있습니다.|过度|过度使用机器会损坏它。
-adequate-1|adecuado en tamaño|No tenemos espacio adecuado.|충분한 정도의|적절한 공간이 없습니다.|足够的|我们没有足够的空间。
+adequate-1|adecuado|No tenemos espacio adecuado.|적절한|적절한 공간이 없습니다.|足够的|我们没有足够的空间。
 plenty-1|de sobra|Tenemos tiempo de sobra.|넉넉함|시간은 넉넉합니다.|充裕|我们时间很充裕。
 numerous-1|numeroso|Recibimos numerosas quejas.|수많은|수많은 불만을 접수했습니다.|大量|我们收到了大量投诉。
 countless-1|incontable|La aplicación ha ayudado a incontables usuarios.|셀 수 없이 많은|그 앱은 셀 수 없이 많은 사용자를 도왔습니다.|无数|这个应用帮助了无数用户。
@@ -77,22 +77,22 @@ nevertheless-1|no obstante|Llovió. No obstante, vino mucha gente.|그럼에도 
 accordingly-1|en consonancia|Los precios subieron y cambiamos el presupuesto en consonancia.|그에 따라|가격이 올라서 그에 따라 예산을 바꿨습니다.|相应地|价格上涨了,我们相应地调整了预算。
 currently-1|actualmente|El puesto está actualmente vacante.|현재|그 자리는 현재 비어 있습니다.|目前正|这个职位目前正在招人。
 presently-1|en este momento|El médico está en este momento con un paciente.|지금|의사 선생님은 지금 환자를 보고 있습니다.|此刻|医生此刻正在看病人。
-shortly-1|en breve|El tren llegará en breve.|곧 도착|기차가 곧 도착합니다.|马上|火车马上就到。
+shortly-1|en breve|El tren llegará en breve.|곧|기차가 곧 도착합니다.|马上|火车马上就到。
 eventually-1|finalmente|Finalmente encontramos una solución.|결국|결국 해결책을 찾았습니다.|最后|我们最后找到了解决办法。
 ultimately-1|en última instancia|En última instancia, la decisión es tuya.|궁극적으로|궁극적으로 결정은 당신에게 달려 있습니다.|归根结底|归根结底,决定权在你。
 permanently-1|permanentemente|La tienda cerró permanentemente.|영구적으로|그 가게는 영구적으로 문을 닫았습니다.|永久|这家店永久关闭了。
 mostly-1|en su mayoría|Nuestros clientes son en su mayoría jóvenes.|대개|우리 고객은 대개 젊은 사람들입니다.|大多|我们的顾客大多是年轻人。
 mainly-1|principalmente|Vendemos principalmente zapatos.|주로|우리는 주로 신발을 팝니다.|主要是|我们主要卖鞋。
-primarily-1|fundamentalmente|El producto es fundamentalmente para niños.|주로 대상으로|그 제품은 주로 어린이를 위한 것입니다.|主要面向|这款产品主要面向儿童。
+primarily-1|fundamentalmente|El producto es fundamentalmente para niños.|주로|그 제품은 주로 어린이를 위한 것입니다.|主要|这款产品主要面向儿童。
 largely-1|en gran parte|El proyecto fue en gran parte un éxito.|대체로|그 프로젝트는 대체로 성공했습니다.|基本上|这个项目基本上是成功的。
 particularly-1|particularmente|Me gustó particularmente el postre.|특히|저는 특히 디저트가 좋았습니다.|特别|我特别喜欢甜点。
 especially-1|especialmente|El parque está lleno, especialmente los fines de semana.|특별히|공원은 특히 주말에 붐빕니다.|尤其|公园很热闹,尤其是周末。
-specifically-1|específicamente|La sala se diseñó específicamente para reuniones.|특별히 목적으로|그 방은 회의를 위해 특별히 설계되었습니다.|专门|这个房间是专门为开会设计的。
+specifically-1|específicamente|La sala se diseñó específicamente para reuniones.|특별히|그 방은 회의를 위해 특별히 설계되었습니다.|专门|这个房间是专门为开会设计的。
 relatively-1|relativamente|El alquiler es relativamente bajo.|비교적|집세가 비교적 쌉니다.|相对|房租相对较低。
-fairly-1|bastante fácil|El examen fue bastante fácil.|꽤|시험은 꽤 쉬웠습니다.|相当|考试相当简单。
+fairly-1|bastante|El examen fue bastante fácil.|꽤|시험은 꽤 쉬웠습니다.|相当|考试相当简单。
 roughly-1|aproximadamente|Vinieron aproximadamente cincuenta personas.|대략|대략 50명이 왔습니다.|大约|大约来了五十个人。
 completely-1|completamente|El hotel está completamente reservado.|완전히|호텔은 완전히 예약이 찼습니다.|完全|酒店完全订满了。
-fully-1|totalmente|El coche está totalmente cargado.|완전히 충전된|차가 완전히 충전되었습니다.|充满|车的电已经充满了。
+fully-1|totalmente|El coche está totalmente cargado.|완전히|차가 완전히 충전되었습니다.|充满|车的电已经充满了。
 highly-1|altamente|Ella está altamente cualificada.|고도로|그녀는 고도로 숙련되어 있습니다.|高度|她技术高度熟练。
 strongly-1|encarecidamente|Recomendamos encarecidamente reservar con antelación.|강력히|일찍 예약하실 것을 강력히 권합니다.|强烈|我们强烈建议尽早预订。
 easily-1|fácilmente|Puede reservar fácilmente en línea.|쉽게|온라인으로 쉽게 예약할 수 있습니다.|轻松|您可以轻松地在网上预订。
@@ -116,19 +116,19 @@ tendency-1|propensión|Los clientes tienen propensión a comprar más los fines 
 tend-1|tender|Los precios tienden a subir en verano.|경향이 있다|여름에는 가격이 오르는 경향이 있습니다.|往往|夏天价格往往会上涨。
 circumstance-1|circunstancia|En estas circunstancias, debemos esperar.|사정|이런 사정에서는 기다려야 합니다.|情况下|在这种情况下,我们必须等待。
 situation-1|situación|La situación está mejorando.|상황|상황이 나아지고 있습니다.|形势|形势正在好转。
-occasion-1|ocasión especial|Este vestido es perfecto para ocasiones especiales.|경우|이 드레스는 특별한 경우에 딱 맞습니다.|场合|这条裙子非常适合特殊场合。
+occasion-1|ocasión|Este vestido es perfecto para ocasiones especiales.|경우|이 드레스는 특별한 경우에 딱 맞습니다.|场合|这条裙子非常适合特殊场合。
 incident-1|incidente|Informe a seguridad de cualquier incidente.|사건|어떤 사건이든 보안팀에 알려 주세요.|事件|如有任何事件请报告保安。
 risk-1|riesgo|Hay riesgo de lluvia mañana.|위험|내일 비가 올 위험이 있습니다.|风险|明天有下雨的可能。
 threat-1|amenaza|Las tiendas en línea son una amenaza para las tiendas pequeñas.|위협|온라인 상점은 작은 가게들에게 위협입니다.|威胁|网店对小商店构成了威胁。
 obstacle-1|obstáculo|El coste es el mayor obstáculo.|장애물|비용이 가장 큰 장애물입니다.|障碍|成本是最大的障碍。
-difficulty-1|dificultad|Tuvimos dificultades para encontrar el hotel.|어려움|호텔을 찾는 데 어려움이 있었습니다.|困难重重|我们费了好大劲才找到酒店。
-capability-1|capacidad técnica|La máquina tiene nuevas capacidades.|성능|그 기계에는 새로운 성능이 있습니다.|性能|这台机器有新的性能。
+difficulty-1|dificultad|Tuvimos dificultades para encontrar el hotel.|어려움|호텔을 찾는 데 어려움이 있었습니다.|困难|我们费了好大劲才找到酒店。
+capability-1|capacidad|La máquina tiene nuevas capacidades.|성능|그 기계에는 새로운 성능이 있습니다.|性能|这台机器有新的性能。
 ability-1|habilidad|Ella tiene la habilidad de dirigir un equipo.|능력|그녀는 팀을 이끄는 능력이 있습니다.|能力|她有领导团队的能力。
 knowledge-1|conocimiento|Él tiene buenos conocimientos de informática.|지식|그는 컴퓨터 지식이 풍부합니다.|知识|他很懂电脑知识。
 expertise-1|pericia|Necesitamos su pericia en marketing.|전문 지식|마케팅에 관한 당신의 전문 지식이 필요합니다.|专业知识|我们需要你在营销方面的专业知识。
 insight-1|perspectiva|El informe ofrece una perspectiva de las necesidades del cliente.|통찰|그 보고서는 고객의 요구에 대한 통찰을 줍니다.|洞察|报告提供了对客户需求的洞察。
 awareness-1|conciencia|La campaña aumentó la conciencia de la marca.|인지도|그 캠페인은 브랜드 인지도를 높였습니다.|知名度|这次宣传提高了品牌知名度。
-aware-1|consciente|¿Es consciente de la nueva norma?|알고 있는|새 규칙을 알고 계세요?|知道规定|你知道新规定吗?
+aware-1|consciente|¿Es consciente de la nueva norma?|알고 있는|새 규칙을 알고 계세요?|知道|你知道新规定吗?
 familiar-1|familiarizado|¿Está familiarizado con este programa?|잘 아는|이 소프트웨어를 잘 아세요?|熟悉|你熟悉这个软件吗?
 set-aside-1|apartar|Apartamos dinero para reparaciones.|떼어 두다|수리를 위해 돈을 떼어 둡니다.|留出|我们留出了一笔维修费。
 lay-off-1|despedir temporalmente|La fábrica tuvo que despedir temporalmente a cincuenta trabajadores.|정리 해고하다|그 공장은 직원 50명을 정리 해고해야 했습니다.|裁员|工厂不得不裁掉五十名工人。
@@ -156,6 +156,6 @@ start-up-1|arrancar|El ordenador tarda un minuto en arrancar.|부팅되다|컴�
 start-up-2|empresa emergente|Ella trabaja en una empresa emergente tecnológica.|스타트업|그녀는 기술 스타트업에서 일합니다.|初创公司|她在一家科技初创公司工作。
 put-together-1|elaborar|Tenemos que elaborar un informe.|정리하다|보고서를 정리해야 합니다.|整理|我们需要整理一份报告。
 put-away-1|guardar en su sitio|Guarde las herramientas en su sitio.|치우다|도구를 치워 주세요.|收起来|请把工具收起来。
-clean-up-1|recoger|Recojamos después de la fiesta.|정리하고 청소하다|파티 후에 정리합시다.|收拾|聚会后我们收拾一下吧。
+clean-up-1|recoger|Recojamos después de la fiesta.|청소하다|파티 후에 정리합시다.|收拾|聚会后我们收拾一下吧。
 pick-out-1|escoger|Escoja el color que le guste.|골라내다|마음에 드는 색을 골라 주세요.|挑出|请挑一个你喜欢的颜色。
 try-out-1|poner a prueba|Puede poner a prueba el nuevo teléfono en la tienda.|써 보다|매장에서 새 휴대폰을 써 보실 수 있습니다.|试用|您可以在店里试用新手机。

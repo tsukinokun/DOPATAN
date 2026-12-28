@@ -1,11 +1,11 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
-facilitate-1|moderar el debate|Ella moderará el debate.|진행하다|그녀가 토론을 진행할 것입니다.|主持讨论|她将主持讨论。
+facilitate-1|moderar el debate|Ella moderará el debate.|진행하다|그녀가 토론을 진행할 것입니다.|促进|她将主持讨论。
 moderator-1|moderador|El moderador presentó a los ponentes.|사회자|사회자가 연사들을 소개했습니다.|主持人|主持人介绍了演讲者。
 keynote-speech-1|discurso principal|El discurso principal empieza a las diez.|기조연설|기조연설은 10시에 시작합니다.|主旨演讲|主旨演讲十点开始。
 session-1|sesión|La sesión de la mañana termina a mediodía.|세션|오전 세션은 정오에 끝납니다.|场次|上午的场次中午结束。
 brainstorm-1|hacer una lluvia de ideas|Hagamos una lluvia de ideas para la campaña.|아이디어를 모으다|캠페인 아이디어를 모아 봅시다.|集思广益|我们为这次宣传活动集思广益吧。
 input-1|aportación|Gracias por su aportación.|조언|조언해 주셔서 감사합니다.|意见|谢谢你的意见。
-suggestion-1|sugerencia|¿Tiene alguna sugerencia?|제안|제안할 것이 있나요?|建议方案|您有什么建议吗?
+suggestion-1|sugerencia|¿Tiene alguna sugerencia?|제안|제안할 것이 있나요?|建议|您有什么建议吗?
 objection-1|objeción|¿Hay alguna objeción al plan?|이의|그 계획에 이의가 있나요?|异议|对这个计划有异议吗?
 object-1|oponerse|Nadie se opuso a las nuevas normas.|반대하다|아무도 새 규칙에 반대하지 않았습니다.|反对|没有人反对新规定。
 vote-1|votar|La junta votará el plan mañana.|투표하다|이사회는 내일 그 계획에 투표합니다.|投票|董事会明天将对计划投票。
@@ -13,7 +13,7 @@ unanimous-1|unánime|La decisión fue unánime.|만장일치의|결정은 만장
 majority-1|mayoría|La mayoría del personal estuvo de acuerdo.|다수|직원 다수가 동의했습니다.|多数|多数员工都同意了。
 priority-1|prioridad|La seguridad es nuestra máxima prioridad.|우선 사항|안전이 우리의 최우선 사항입니다.|优先事项|安全是我们的首要优先事项。
 prioritize-1|priorizar|Tenemos que priorizar las solicitudes de los clientes.|우선시하다|고객 요청을 우선시해야 합니다.|优先处理|我们需要优先处理客户的要求。
-objective-1|objetivo|El objetivo principal es reducir costes.|목표|주요 목표는 비용 절감입니다.|目标任务|主要目标是降低成本。
+objective-1|objetivo|El objetivo principal es reducir costes.|목표|주요 목표는 비용 절감입니다.|目标|主要目标是降低成本。
 aim-1|finalidad|La finalidad del programa es formar líderes.|취지|그 프로그램의 취지는 리더 양성입니다.|宗旨|这个项目的宗旨是培养领导者。
 strategy-1|estrategia|Necesitamos una nueva estrategia de marketing.|전략|새로운 마케팅 전략이 필요합니다.|战略|我们需要新的营销战略。
 initiative-1|iniciativa|La empresa lanzó una iniciativa ecológica.|계획|그 회사는 친환경 계획을 시작했습니다.|倡议|公司发起了一项环保倡议。
@@ -35,7 +35,7 @@ admission-1|entrada al museo|La entrada es gratis para los niños.|입장|어린
 admit-1|admitir|Esta entrada admite a una persona.|입장시키다|이 표로 한 사람이 입장할 수 있습니다.|准许进入|这张票限一人入场。
 refreshments-1|refrigerio|Se servirá un refrigerio después de la charla.|다과|강연 후에 다과가 제공됩니다.|茶点|讲座后会提供茶点。
 catering-1|servicio de catering|El servicio de catering del evento fue excelente.|출장 요리|행사의 출장 요리가 훌륭했습니다.|餐饮服务|活动的餐饮服务非常好。
-cater-1|ofrecer catering|Ofrecemos catering para bodas y fiestas.|음식을 제공하다|결혼식과 파티에 음식을 제공합니다.|承办酒席|我们承办婚礼和聚会酒席。
+cater-1|ofrecer catering|Ofrecemos catering para bodas y fiestas.|음식을 제공하다|결혼식과 파티에 음식을 제공합니다.|承办|我们承办婚礼和聚会酒席。
 banquet-1|banquete|El banquete de premios es el viernes por la noche.|연회|시상식 연회는 금요일 밤입니다.|宴会|颁奖宴会在星期五晚上。
 ceremony-1|ceremonia|La ceremonia de apertura empieza a las diez.|의식|개막식은 10시에 시작합니다.|仪式|开幕仪式十点开始。
 organizer-1|organizador|Los organizadores esperan trescientos invitados.|주최자|주최자들은 300명의 손님을 예상합니다.|组织者|组织者预计有三百位客人。
@@ -55,7 +55,7 @@ record-1|registro|Lleve un registro de sus gastos.|기록|경비 기록을 남�
 record-2|grabar|La reunión se grabará.|녹화하다|회의는 녹화됩니다.|录音|会议将被录音。
 database-1|base de datos|Todos los datos de clientes se guardan en la base de datos.|데이터베이스|모든 고객 데이터는 데이터베이스에 저장됩니다.|数据库|所有客户数据都存储在数据库中。
 spreadsheet-1|hoja de cálculo|Puse las cifras en una hoja de cálculo.|스프레드시트|숫자를 스프레드시트에 넣었습니다.|电子表格|我把数字放进了电子表格。
-input-2|ingresar|Ingrese su número de empleado.|입력해 넣다|사원 번호를 입력해 주세요.|录入|请录入您的员工编号。
+input-2|ingresar|Ingrese su número de empleado.|입력하다|사원 번호를 입력해 주세요.|录入|请录入您的员工编号。
 back-up-1|hacer una copia de seguridad|Haga una copia de seguridad de sus archivos cada día.|백업하다|매일 파일을 백업하세요.|备份|请每天备份文件。
 access-1|acceso|Todo el personal tiene acceso al gimnasio.|이용 권한|모든 직원은 체육관을 이용할 수 있습니다.|使用权|全体员工都可以使用健身房。
 accessible-1|accesible|Se puede llegar al hotel en tren.|접근하기 쉬운|그 호텔은 기차로 가기 쉽습니다.|便于到达|坐火车很方便到达这家酒店。
@@ -106,7 +106,7 @@ traffic-jam-1|atasco|Estuve atrapado en un atasco.|교통 체증|교통 체증�
 detour-1|desvío|Tome el desvío alrededor de las obras.|우회로|공사 구간은 우회로로 돌아가세요.|绕行|请绕行施工路段。
 route-1|ruta|Esta ruta de autobús va al aeropuerto.|노선|이 버스 노선은 공항으로 갑니다.|路线|这条公交路线通往机场。
 toll-1|peaje|Hay que pagar peaje en esta carretera.|통행료|이 도로에서는 통행료를 내야 합니다.|过路费|这条路要交过路费。
-highway-1|carretera principal|Tome la carretera principal para ahorrar tiempo.|고속도로|시간을 아끼려면 고속도로를 타세요.|公路|走公路可以节省时间。
+highway-1|autopista|Tome la carretera principal para ahorrar tiempo.|고속도로|시간을 아끼려면 고속도로를 타세요.|公路|走公路可以节省时间。
 intersection-1|cruce|Gire a la derecha en el próximo cruce.|교차로|다음 교차로에서 오른쪽으로 도세요.|十字路口|在下一个十字路口右转。
 pedestrian-1|peatón|Esta calle es solo para peatones.|보행자|이 거리는 보행자 전용입니다.|行人|这条街只供行人通行。
 sidewalk-1|acera|La gente camina por la acera.|인도|사람들이 인도를 걷고 있습니다.|人行道|人们在人行道上走。
@@ -118,12 +118,12 @@ ferry-1|ferri|Tomamos el ferri a la isla.|여객선|여객선을 타고 섬에 �
 cruise-1|crucero|Hicieron un crucero por su aniversario.|크루즈 여행|그들은 기념일에 크루즈 여행을 떠났습니다.|游轮|他们为纪念日坐了游轮旅行。
 journey-1|trayecto|El trayecto dura unas cinco horas.|여정|여정은 약 다섯 시간 걸립니다.|旅程|旅程大约需要五个小时。
 overseas-1|al extranjero|Ella viaja al extranjero a menudo.|해외로|그녀는 자주 해외로 출장 갑니다.|海外|她经常去海外出差。
-domestic-1|nacional de vuelo|Los vuelos nacionales salen de la Terminal uno.|국내의|국내선은 제1터미널에서 출발합니다.|国内|国内航班从一号航站楼出发。
+domestic-1|nacional|Los vuelos nacionales salen de la Terminal uno.|국내의|국내선은 제1터미널에서 출발합니다.|国内|国内航班从一号航站楼出发。
 terminal-1|terminal|El aeropuerto tiene tres terminales.|터미널|그 공항에는 터미널이 세 개 있습니다.|航站楼|机场有三个航站楼。
 embassy-1|embajada|Puede conseguir el visado en la embajada.|대사관|대사관에서 비자를 받을 수 있습니다.|大使馆|您可以在大使馆办签证。
 declare-1|declarar|¿Tiene algo que declarar?|신고하다|신고할 물건이 있으세요?|申报|您有需要申报的物品吗?
 souvenir-shop-1|tienda de recuerdos|La tienda de recuerdos está al lado de la salida.|기념품 가게|기념품 가게는 출구 옆에 있습니다.|纪念品店|纪念品店在出口旁边。
-tourism-1|turismo receptivo|El turismo es importante para la economía local.|관광업|관광업은 지역 경제에 중요합니다.|旅游业|旅游业对当地经济很重要。
+tourism-1|turismo|El turismo es importante para la economía local.|관광업|관광업은 지역 경제에 중요합니다.|旅游业|旅游业对当地经济很重要。
 premises-1|recinto|No se permite fumar en el recinto.|구내|구내에서는 흡연할 수 없습니다.|场所|场所内禁止吸烟。
 branch-office-1|sucursal|Abrimos una sucursal en Seúl.|지사|서울에 지사를 열었습니다.|分公司|我们在首尔开了一家分公司。
 subsidiary-1|filial|La empresa es filial de un gran banco.|자회사|그 회사는 대형 은행의 자회사입니다.|子公司|这家公司是一家大银行的子公司。
@@ -146,7 +146,7 @@ renovation-1|reforma|El vestíbulo está cerrado por reforma.|보수 공사|로�
 remodel-1|remodelar|Estamos remodelando la cocina.|리모델링하다|부엌을 리모델링하고 있습니다.|改建|我们正在改建厨房。
 expand-1|expandirse|Pensamos expandirnos a Asia.|확장하다|아시아로 확장할 계획입니다.|扩展|我们计划把业务扩展到亚洲。
 expansion-1|ampliación|La ampliación de la fábrica creará empleo.|확장|공장 확장으로 일자리가 생길 것입니다.|扩建|工厂的扩建将创造就业机会。
-extend-1|ampliar horario|La tienda amplió su horario de apertura.|연장하다|그 가게는 영업시간을 연장했습니다.|延长|商店延长了营业时间。
+extend-1|ampliar|La tienda amplió su horario de apertura.|연장하다|그 가게는 영업시간을 연장했습니다.|延长|商店延长了营业时间。
 demolish-1|derribar|El edificio viejo será derribado.|철거하다|낡은 건물은 철거될 것입니다.|拆除|旧楼将被拆除。
 installation-1|instalación|La instalación es gratuita con cada compra.|설치|구매하시면 설치는 무료입니다.|安装服务|每次购买都免费安装。
 plumber-1|fontanero|Llamamos a un fontanero para arreglar la fuga.|배관공|누수를 고치려고 배관공을 불렀습니다.|水管工|我们叫了水管工来修漏水。

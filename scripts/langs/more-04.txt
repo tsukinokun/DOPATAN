@@ -5,13 +5,13 @@ know-1|saber|¿Sabes dónde está la sala de reuniones?|알다|회의실이 어�
 choose-1|elegir|Puede elegir entre tres colores.|고르다|세 가지 색 중에서 고를 수 있습니다.|挑选|您可以从三种颜色中挑选。
 select-1|seleccionar|Seleccione un asiento, por favor.|선택하다|좌석을 선택해 주세요.|选择|请选择一个座位。
 compare-1|comparar|Compare precios antes de comprar.|비교하다|사기 전에 가격을 비교하세요.|比较|买之前比较一下价格。
-count-1|contar dinero|Cuente el dinero otra vez, por favor.|세다|돈을 다시 세어 주세요.|数|请再数一遍钱。
+count-1|contar|Cuente el dinero otra vez, por favor.|세다|돈을 다시 세어 주세요.|数|请再数一遍钱。
 calculate-1|calcular|Calcule el coste total, por favor.|계산하다|총비용을 계산해 주세요.|计算|请计算一下总费用。
 add-1|añadir|Añada mi nombre a la lista, por favor.|추가하다|명단에 제 이름을 추가해 주세요.|加|请把我的名字加到名单上。
 include-1|incluir|El precio incluye el desayuno.|포함하다|가격에는 아침 식사가 포함됩니다.|包括|价格包括早餐。
 open-2|abrir|Quisiera abrir una cuenta.|개설하다|계좌를 개설하고 싶습니다.|开设|我想开设一个账户。
 lock-1|cerrar con llave|Cierre la puerta con llave al salir.|잠그다|나가실 때 문을 잠가 주세요.|锁|离开时请锁门。
-save-2|guardar archivo|No olvides guardar el archivo.|저장하다|파일 저장하는 것을 잊지 마세요.|保存|别忘了保存文件。
+save-2|guardar|No olvides guardar el archivo.|저장하다|파일 저장하는 것을 잊지 마세요.|保存|别忘了保存文件。
 delete-1|borrar|Borre los archivos viejos, por favor.|삭제하다|오래된 파일을 삭제해 주세요.|删除|请删除旧文件。
 download-1|descargar|Puede descargar el formulario de nuestro sitio web.|내려받다|저희 웹사이트에서 양식을 내려받을 수 있습니다.|下载|您可以从我们的网站下载表格。
 install-1|instalar|El técnico instaló un programa nuevo.|설치하다|기술자가 새 프로그램을 설치했습니다.|安装|技术员安装了新软件。
@@ -24,14 +24,14 @@ grow-1|crecer|Nuestro negocio está creciendo rápido.|성장하다|우리 사�
 improve-1|mejorar|Queremos mejorar nuestro servicio.|개선하다|서비스를 개선하고 싶습니다.|改善|我们想改善服务。
 reduce-1|reducir|Tenemos que reducir costes.|줄이다|비용을 줄여야 합니다.|降低|我们需要降低成本。
 cut-1|recortar|La empresa recortó sus precios un diez por ciento.|삭감하다|그 회사는 가격을 10퍼센트 삭감했습니다.|削减|公司把价格削减了百分之十。
-win-1|ganar contrato|Esperamos ganar el contrato.|따내다|그 계약을 따내기를 바랍니다.|赢得|我们希望赢得这份合同。
+win-1|ganar|Esperamos ganar el contrato.|따내다|그 계약을 따내기를 바랍니다.|赢得|我们希望赢得这份合同。
 lose-1|perder|Perdí mi tarjeta de identificación.|잃어버리다|사원증을 잃어버렸습니다.|丢|我把工作证丢了。
-miss-1|perder tren|Perdí el último tren.|놓치다|막차를 놓쳤습니다.|错过|我错过了末班车。
+miss-1|perder|Perdí el último tren.|놓치다|막차를 놓쳤습니다.|错过|我错过了末班车。
 catch-1|alcanzar|Tenemos que darnos prisa para alcanzar el autobús.|잡다|버스를 잡으려면 서둘러야 합니다.|赶上|我们得快点才能赶上公交车。
 hurry-1|darse prisa|Date prisa, el tren está saliendo.|서두르다|서두르세요, 기차가 떠나요.|赶快|快点,火车要开了。
 return-2|volver|Él volverá de su viaje el lunes.|돌아오다|그는 월요일에 출장에서 돌아옵니다.|回来|他星期一出差回来。
 enter-1|introducir|Introduzca su contraseña.|입력하다|비밀번호를 입력하세요.|输入|请输入您的密码。
-celebrate-1|celebrar aniversario|Celebramos el décimo aniversario de la empresa.|축하하다|회사 창립 10주년을 축하했습니다.|庆祝|我们庆祝了公司成立十周年。
+celebrate-1|celebrar|Celebramos el décimo aniversario de la empresa.|축하하다|회사 창립 10주년을 축하했습니다.|庆祝|我们庆祝了公司成立十周年。
 thank-1|agradecer|Le agradezco que haya venido hoy.|감사하다|오늘 와 주셔서 감사합니다.|感谢|感谢您今天光临。
 apologize-1|disculparse|Nos disculpamos por las molestias.|사과하다|불편을 드려 사과드립니다.|道歉|给您带来不便,我们深表歉意。
 worry-1|preocuparse|No te preocupes por el plazo.|걱정하다|마감은 걱정하지 마세요.|担心|别担心截止日期。
@@ -115,7 +115,7 @@ evening-1|noche|La cena empieza a las seis de la tarde.|저녁|저녁 식사는 
 hour-1|hora|La reunión duró una hora.|시간|회의는 한 시간 동안 했습니다.|小时|会议开了一个小时。
 minute-1|minuto|El autobús pasa cada diez minutos.|분|버스는 10분마다 옵니다.|分钟|公交车每十分钟一班。
 date-1|fecha|Escriba la fecha arriba.|날짜|맨 위에 날짜를 써 주세요.|日期|请在顶部写上日期。
-time-1|hora del día|¿A qué hora abre la tienda?|시각|가게는 몇 시에 문을 여나요?|时间|商店几点开门?
+time-1|hora|¿A qué hora abre la tienda?|시각|가게는 몇 시에 문을 여나요?|时间|商店几点开门?
 period-1|período|La oferta es válida por un período limitado.|기간|이 할인은 한정된 기간 동안만 유효합니다.|期间|优惠在限定期间内有效。
 season-1|temporada|El verano es temporada alta para los hoteles.|철|여름은 호텔의 성수기 철입니다.|季节|夏天是酒店的旺季。
 future-1|futuro|Pensamos abrir más tiendas en el futuro.|미래|앞으로 미래에 가게를 더 열 계획입니다.|将来|我们计划将来开更多的店。
@@ -131,7 +131,7 @@ own-1|poseer|La familia posee tres restaurantes.|소유하다|그 가족은 식�
 customer-base-1|clientela|Queremos ampliar nuestra clientela.|고객층|고객층을 넓히고 싶습니다.|客户群|我们想扩大客户群。
 deal-1|trato|Cerramos un gran trato con un nuevo cliente.|거래|새 고객과 큰 거래를 성사시켰습니다.|交易|我们和新客户谈成了一笔大交易。
 agreement-1|acuerdo|Ambas empresas firmaron el acuerdo.|합의|두 회사가 합의서에 서명했습니다.|协议|两家公司签署了协议。
-meeting-room-1|sala de juntas|La sala de juntas tiene una pantalla grande.|회의 공간|회의 공간에는 큰 화면이 있습니다.|会议厅|会议厅里有一块大屏幕。
+meeting-room-1|sala de juntas|La sala de juntas tiene una pantalla grande.|회의실|회의 공간에는 큰 화면이 있습니다.|会议厅|会议厅里有一块大屏幕。
 schedule-3|programa|Aquí está el programa de la visita.|일정표|여기 투어 일정표가 있습니다.|日程表|这是参观的日程表。
 appointment-1|cita|Tengo cita con el dentista.|약속|치과 예약이 있습니다.|约会|我约了牙医。
 visit-2|visita|Gracias por su visita de hoy.|방문|오늘 방문해 주셔서 감사합니다.|来访|感谢您今天的来访。

@@ -87,7 +87,7 @@ cough-1|tos|Tengo tos desde hace una semana.|기침|일주일째 기침을 하�
 cold-2|resfriado|Ella tiene un resfriado y se queda en casa.|감기|그녀는 감기에 걸려 집에 있습니다.|感冒|她感冒了,待在家里。
 hurt-1|doler|Me duele la espalda.|아프다|허리가 아픕니다.|疼|我背疼。
 injury-1|lesión|El calzado de seguridad evita lesiones.|부상|안전화는 부상을 막아 줍니다.|伤|安全鞋可以防止受伤。
-medical-1|médico de salud|Todo el personal necesita un examen médico.|의료의|모든 직원은 의료 검진을 받아야 합니다.|医疗|全体员工都需要做医疗检查。
+medical-1|médico|Todo el personal necesita un examen médico.|의료의|모든 직원은 의료 검진을 받아야 합니다.|医疗|全体员工都需要做医疗检查。
 checkup-1|chequeo|Tengo un chequeo el próximo lunes.|건강 검진|다음 주 월요일에 건강 검진이 있습니다.|体检|我下星期一要体检。
 sunny-1|soleado|Mañana estará soleado.|맑은|내일은 맑겠습니다.|晴朗|明天天气晴朗。
 cloudy-1|nublado|Esta mañana está nublado.|흐린|오늘 아침은 흐립니다.|多云|今天早上多云。

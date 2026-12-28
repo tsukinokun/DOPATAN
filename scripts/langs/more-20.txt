@@ -4,17 +4,17 @@ phase-in-1|introducir gradualmente|Las nuevas normas se introducirán gradualmen
 pull-off-1|sacar adelante|¿Puede el equipo sacar adelante el evento en una semana?|해내다|팀이 일주일 만에 행사를 해낼 수 있을까요?|办成|团队能在一周内把活动办成吗?
 put-forward-1|plantear|Ella planteó una nueva idea.|내놓다|그녀는 새로운 아이디어를 내놓았습니다.|提出建议|她提出了一个新想法。
 rule-out-1|descartar|No podemos descartar un retraso.|배제하다|지연 가능성을 배제할 수 없습니다.|排除|我们不能排除延误的可能。
-scale-back-1|reducir la escala|Tuvimos que reducir la escala del proyecto.|축소하다 규모를|프로젝트 규모를 축소해야 했습니다.|缩小规模|我们不得不缩小项目规模。
+scale-back-1|reducir la escala|Tuvimos que reducir la escala del proyecto.|축소하다|프로젝트 규모를 축소해야 했습니다.|缩小规模|我们不得不缩小项目规模。
 see-to-1|ocuparse de los preparativos|Yo me ocuparé de los preparativos del viaje.|챙기다|출장 준비는 제가 챙기겠습니다.|安排|差旅安排由我来负责。
 set-back-1|retrasar obras|La tormenta retrasó las obras una semana.|늦추다|폭풍으로 작업이 일주일 늦어졌습니다.|拖延|暴风雨把工程拖延了一周。
-setback-1|contratiempo|El retraso fue un pequeño contratiempo.|차질 문제|그 지연은 작은 차질이었습니다.|挫折|这次延误只是个小挫折。
-sort-out-1|solucionar|Tenemos que solucionar el problema.|정리해 해결하다|문제를 해결해야 합니다.|解决好|我们需要解决好这个问题。
+setback-1|contratiempo|El retraso fue un pequeño contratiempo.|차질|그 지연은 작은 차질이었습니다.|挫折|这次延误只是个小挫折。
+sort-out-1|solucionar|Tenemos que solucionar el problema.|해결하다|문제를 해결해야 합니다.|解决好|我们需要解决好这个问题。
 spell-out-1|especificar en detalle|El contrato especifica en detalle todas las condiciones.|명확히 밝히다|계약서에는 모든 조건이 명확히 나와 있습니다.|详细说明条款|合同详细说明了所有条款。
 stand-out-1|destacar|Su currículum destaca sobre los demás.|돋보이다|그녀의 이력서는 다른 것보다 돋보입니다.|脱颖而出|她的简历在众多简历中脱颖而出。
-step-up-1|intensificar|Tenemos que intensificar nuestro marketing.|강화하다 마케팅을|마케팅을 강화해야 합니다.|加大|我们需要加大营销力度。
+step-up-1|intensificar|Tenemos que intensificar nuestro marketing.|강화하다|마케팅을 강화해야 합니다.|加大|我们需要加大营销力度。
 take-into-account-1|tener en cuenta|Tenga en cuenta el coste del envío.|고려하다|배송비를 고려해 주세요.|考虑到|请考虑到运费。
 think-over-1|pensárselo|Piénsese nuestra oferta.|곰곰이 생각하다|저희 제안을 곰곰이 생각해 보세요.|仔细考虑|请仔细考虑我们的提议。
-touch-base-1|ponerse al habla|Pongámonos al habla la próxima semana.|연락하다 근황을|다음 주에 연락해요.|碰个头|我们下周碰个头吧。
+touch-base-1|ponerse al habla|Pongámonos al habla la próxima semana.|연락하다|다음 주에 연락해요.|碰个头|我们下周碰个头吧。
 weigh-up-1|sopesar|Tenemos que sopesar los pros y los contras.|저울질하다|장단점을 저울질해야 합니다.|权衡|我们需要权衡利弊。
 wind-down-1|ir terminando|El proyecto irá terminando en marzo.|마무리 짓다|프로젝트는 3월에 마무리됩니다.|逐步收尾|项目将在三月逐步收尾。
 wrap-up-1|concluir la reunión|Concluyamos la reunión.|마무리하다|회의를 마무리합시다.|结束会议|我们结束会议吧。
@@ -34,18 +34,18 @@ ethics-1|ética|La empresa tiene un estricto código ético.|윤리|그 회사�
 ethical-1|ético|Solo compramos a proveedores éticos.|윤리적인|윤리적인 공급업체에서만 구매합니다.|有道德的|我们只从有道德的供应商那里采购。
 oversight-1|descuido|El error se debió a un descuido.|간과|그 실수는 간과에서 비롯되었습니다.|疏忽|这个错误是由于疏忽造成的。
 governance-1|gobierno corporativo|La junta mejoró el gobierno corporativo.|지배 구조|이사회는 기업 지배 구조를 개선했습니다.|公司治理|董事会改善了公司治理。
-mandate-1|mandato oficial|El comité tiene el mandato de reducir costes.|권한 위임|위원회는 비용을 절감할 권한이 있습니다.|授权任务|委员会被授权削减成本。
+mandate-1|mandato|El comité tiene el mandato de reducir costes.|권한 위임|위원회는 비용을 절감할 권한이 있습니다.|授权|委员会被授权削减成本。
 directive-1|directiva|La nueva directiva se aplica a todas las sucursales.|지침|새 지침은 모든 지점에 적용됩니다.|指令|新指令适用于所有分支机构。
 protocol-1|protocolo|Siga el protocolo de seguridad.|규약|안전 규약을 따라 주세요.|规程|请遵守安全规程。
 guideline-1|pauta|Siga las nuevas pautas.|가이드라인|새 가이드라인을 따라 주세요.|指导方针|请遵循新的指导方针。
 framework-1|marco|Necesitamos un marco claro para las decisiones.|틀|결정을 위한 명확한 틀이 필요합니다.|框架|我们需要一个清晰的决策框架。
-endeavor-1|empeño|Le deseamos éxito en su nuevo empeño.|노력|새로운 도전에 성공을 빕니다.|事业努力|祝您在新的事业中取得成功。
-undertaking-1|empresa ardua|Construir el puente fue una empresa enorme.|대사업|그 다리를 짓는 것은 엄청난 일이었습니다.|工程|建这座桥是一项巨大的工程。
+endeavor-1|empeño|Le deseamos éxito en su nuevo empeño.|노력|새로운 도전에 성공을 빕니다.|努力|祝您在新的事业中取得成功。
+undertaking-1|proyecto|Construir el puente fue una empresa enorme.|대사업|그 다리를 짓는 것은 엄청난 일이었습니다.|工程|建这座桥是一项巨大的工程。
 feat-1|hazaña|Terminar a tiempo fue toda una hazaña.|위업|제때 끝낸 것은 대단한 위업이었습니다.|壮举|按时完成真是一项壮举。
 accolade-1|elogio|El restaurante recibió muchos elogios.|찬사|그 식당은 많은 찬사를 받았습니다.|赞誉|这家餐厅获得了很多赞誉。
 distinction-1|matrícula de honor|Ella se graduó con matrícula de honor.|우등|그녀는 우등으로 졸업했습니다.|优异成绩|她以优异成绩毕业。
-caliber-1|calibre|Contratamos a personas de alto calibre.|역량 수준|우리는 역량이 뛰어난 사람을 채용합니다.|水准|我们招聘高水准的人才。
-merit-1|mérito|Cada plan tiene sus méritos.|장점 가치|각 계획에는 나름의 장점이 있습니다.|优点|每个计划都有其优点。
+caliber-1|calibre|Contratamos a personas de alto calibre.|역량|우리는 역량이 뛰어난 사람을 채용합니다.|水准|我们招聘高水准的人才。
+merit-1|mérito|Cada plan tiene sus méritos.|장점|각 계획에는 나름의 장점이 있습니다.|优点|每个计划都有其优点。
 drawback-1|inconveniente|El principal inconveniente es el coste.|단점|가장 큰 단점은 비용입니다.|缺点|主要缺点是成本。
 downside-1|lado negativo|El lado negativo es el largo trayecto al trabajo.|불리한 점|불리한 점은 출퇴근 거리가 길다는 것입니다.|不利之处|不利之处是通勤时间长。
 trade-off-1|compensación entre factores|Hay una compensación entre precio y calidad.|상충 관계|가격과 품질 사이에는 상충 관계가 있습니다.|取舍|价格和质量之间需要取舍。
@@ -60,17 +60,17 @@ oversupply-1|exceso de oferta|Hay un exceso de oferta de petróleo.|공급 과�
 scarcity-1|carestía|La carestía de agua es un problema.|희소성|물 부족이 문제입니다.|稀缺|水资源稀缺是个问题。
 abundance-1|abundancia|La región tiene abundancia de fruta fresca.|풍부함|그 지역에는 신선한 과일이 풍부합니다.|丰富|这个地区盛产新鲜水果。
 influx-1|afluencia|La ciudad vio una afluencia de turistas.|유입|그 도시에 관광객이 몰려들었습니다.|涌入|大量游客涌入这座城市。
-outflow-1|salida de capital|Hubo una gran salida de efectivo.|유출|현금이 대량으로 유출되었습니다.|外流|有大量现金外流。
+outflow-1|salida|Hubo una gran salida de efectivo.|유출|현금이 대량으로 유출되었습니다.|外流|有大量现金外流。
 momentum-1|impulso|La campaña está cobrando impulso.|추진력|그 캠페인은 탄력을 받고 있습니다.|势头|这次宣传活动势头越来越猛。
 leverage-2|poder de negociación|La empresa tiene mucho poder de negociación.|협상력|그 회사는 협상에서 큰 영향력을 가집니다.|筹码|公司在谈判中有很多筹码。
-clout-1|peso|Los grandes minoristas tienen mucho peso.|영향력 파워|대형 소매업체는 영향력이 큽니다.|影响力|大型零售商很有影响力。
+clout-1|peso|Los grandes minoristas tienen mucho peso.|영향력|대형 소매업체는 영향력이 큽니다.|影响力|大型零售商很有影响力。
 prestige-1|prestigio|El premio aporta gran prestigio.|위신|그 상은 큰 위신을 가져다줍니다.|声望|这个奖项带来很高的声望。
 goodwill-1|buena voluntad|El evento gratuito generó mucha buena voluntad.|호감|무료 행사로 많은 호감을 얻었습니다.|好感|免费活动赢得了很多好感。
 patronage-1|preferencia|Gracias por su continua preferencia.|애용|변함없이 애용해 주셔서 감사합니다.|惠顾|感谢您一直以来的惠顾。
 synergy-1|sinergia|La fusión creó sinergia entre las empresas.|시너지|합병으로 두 회사 사이에 시너지가 생겼습니다.|协同效应|合并在两家公司之间产生了协同效应。
 consortium-1|consorcio|Un consorcio de bancos financió el proyecto.|컨소시엄|은행 컨소시엄이 그 프로젝트에 자금을 댔습니다.|财团|一个银行财团为该项目提供了资金。
 cartel-1|cártel|El cártel controla los precios del petróleo.|카르텔|그 카르텔이 석유 가격을 좌우합니다.|卡特尔|这个卡特尔控制着油价。
-incumbent-1|titular del cargo|El titular del cargo se presentará de nuevo.|현직자|현직자가 다시 출마할 것입니다.|现任者|现任者将再次参选。
+incumbent-1|titular|El titular del cargo se presentará de nuevo.|현직자|현직자가 다시 출마할 것입니다.|现任者|现任者将再次参选。
 appointee-1|designado|El nuevo designado empieza la próxima semana.|피임명자|새로 임명된 사람은 다음 주에 시작합니다.|被任命者|新任命的人下周上任。
 nominee-1|nominado|Ella es nominada al premio.|후보자|그녀는 그 상의 후보입니다.|被提名人|她是这个奖项的被提名人。
 nominate-1|nominar|Lo nominaron a mejor actor.|지명하다|그는 남우주연상 후보로 지명되었습니다.|提名|他被提名为最佳男演员。
@@ -78,7 +78,7 @@ laureate-1|galardonado|Ella es galardonada con el Nobel.|수상자|그녀는 노
 commend-1|encomiar|El gerente la encomió por su trabajo.|칭찬하다|부장님이 그녀의 업무를 칭찬했습니다.|称赞|经理称赞了她的工作。
 compliment-1|felicitar|Los huéspedes felicitaron al chef por la comida.|칭찬해 주다|손님들이 요리사의 음식을 칭찬했습니다.|夸奖|客人们夸奖厨师的菜做得好。
 applaud-1|aplaudir|Aplaudimos sus esfuerzos.|박수를 보내다|여러분의 노력에 박수를 보냅니다.|赞赏|我们赞赏你们的努力。
-honor-1|homenajear|La empresa la homenajeó con un premio.|기리다|회사는 그녀에게 상을 주어 기렸습니다.|表彰嘉奖|公司给她颁奖以示表彰。
+honor-1|homenajear|La empresa la homenajeó con un premio.|기리다|회사는 그녀에게 상을 주어 기렸습니다.|表彰|公司给她颁奖以示表彰。
 reprimand-1|reprender|Lo reprendieron por llegar tarde.|질책하다|그는 지각해서 질책을 받았습니다.|训斥|他因为迟到受到了训斥。
 criticize-1|criticar|Mucho personal criticó el plan.|비판하다|많은 직원이 그 계획을 비판했습니다.|批评|很多员工批评了这个计划。
 scrutinize-1|escudriñar|Los auditores escudriñaron las cuentas.|정밀 조사하다|감사관들이 회계를 정밀 조사했습니다.|仔细审查|审计师仔细审查了账目。
@@ -88,28 +88,28 @@ tally-1|hacer el recuento|Haremos el recuento de votos esta noche.|집계하다|
 aggregate-1|agregar|La aplicación agrega noticias de muchas fuentes.|취합하다|그 앱은 여러 출처의 뉴스를 취합합니다.|汇总|这个应用汇总了多个来源的新闻。
 extrapolate-1|extrapolar|Podemos extrapolar las ventas futuras a partir de estos datos.|추정하다|이 데이터로 향후 매출을 추정할 수 있습니다.|推算|我们可以根据这些数据推算未来的销售额。
 envision-1|vislumbrar|Vislumbramos un futuro sin papel.|구상하다|우리는 종이 없는 미래를 구상합니다.|设想|我们设想一个无纸化的未来。
-foresee-1|prever problema|Nadie pudo prever el problema.|예견하다|아무도 그 문제를 예견하지 못했습니다.|预见|没有人能预见到这个问题。
-devise-1|idear sistema|Idearon un nuevo sistema.|고안하다|그들은 새 시스템을 고안했습니다.|设计出|他们设计出了一套新系统。
+foresee-1|prever|Nadie pudo prever el problema.|예견하다|아무도 그 문제를 예견하지 못했습니다.|预见|没有人能预见到这个问题。
+devise-1|idear|Idearon un nuevo sistema.|고안하다|그들은 새 시스템을 고안했습니다.|设计出|他们设计出了一套新系统。
 formulate-1|formular|Tenemos que formular una nueva estrategia.|수립하다|새 전략을 수립해야 합니다.|制定|我们需要制定新战略。
 craft-2|elaborar con cuidado|Elaboramos con cuidado un mensaje para nuestros clientes.|공들여 만들다|고객을 위한 메시지를 공들여 만들었습니다.|精心撰写|我们为顾客精心撰写了一条消息。
 tailor-make-1|hacer a medida|Hacemos viajes a medida para cada cliente.|맞춤으로 만들다|고객마다 맞춤 투어를 만듭니다.|量身打造|我们为每位客户量身打造旅游线路。
-refine-1|perfeccionar|Estamos perfeccionando el diseño.|다듬다 디자인을|디자인을 다듬고 있습니다.|完善|我们正在完善设计。
+refine-1|perfeccionar|Estamos perfeccionando el diseño.|다듬다|디자인을 다듬고 있습니다.|完善|我们正在完善设计。
 fine-tune-1|afinar|Tenemos que afinar el plan.|미세 조정하다|계획을 미세 조정해야 합니다.|微调|我们需要微调计划。
 retrofit-1|readaptar|Readaptaremos los edificios viejos con paneles solares.|개량하다|낡은 건물에 태양광 패널을 달아 개량할 것입니다.|改装|我们将给旧楼加装太阳能板。
 dismantle-1|desmontar|Los trabajadores desmontarán el escenario viejo.|해체하다|작업자들이 낡은 무대를 해체할 것입니다.|拆卸|工人们将拆卸旧舞台。
 erect-1|erigir|Se erigió una estatua en la plaza.|세우다|광장에 동상이 세워졌습니다.|竖立|广场上竖立了一座雕像。
-relinquish-1|ceder el control|Él cedió el control de la empresa.|포기하다 넘기다|그는 회사 경영권을 내놓았습니다.|放弃|他放弃了对公司的控制权。
-forfeit-1|perder la fianza|Si cancela, perderá su depósito.|몰수당하다|취소하시면 보증금을 잃게 됩니다.|没收|如果取消,您的押金将被没收。
-reclaim-1|reclamar impuesto|Puede reclamar el impuesto en el aeropuerto.|돌려받다|공항에서 세금을 돌려받을 수 있습니다.|退还|您可以在机场申请退税。
+relinquish-1|ceder|Él cedió el control de la empresa.|내놓다|그는 회사 경영권을 내놓았습니다.|放弃|他放弃了对公司的控制权。
+forfeit-1|perder|Si cancela, perderá su depósito.|몰수당하다|취소하시면 보증금을 잃게 됩니다.|没收|如果取消,您的押金将被没收。
+reclaim-1|reclamar|Puede reclamar el impuesto en el aeropuerto.|돌려받다|공항에서 세금을 돌려받을 수 있습니다.|退还|您可以在机场申请退税。
 salvage-1|salvar|Salvamos parte de las existencias tras la inundación.|건져 내다|홍수 후 재고 일부를 건져 냈습니다.|抢救|洪水过后我们抢救出了一部分库存。
 dwindle-1|menguar|Nuestros ahorros están menguando.|점점 줄어들다|저축이 점점 줄고 있습니다.|逐渐减少|我们的积蓄在逐渐减少。
 diminish-1|disminuir|El riesgo ha disminuido.|감소하다|위험이 줄었습니다.|减小|风险已经减小了。
 escalate-1|agravarse|La disputa podría agravarse.|확대되다|분쟁이 확대될 수 있습니다.|升级|纠纷可能会升级。
-intensify-1|intensificarse|La competencia se ha intensificado.|격화되다|경쟁이 격화되었습니다.|加剧竞争|竞争加剧了。
-proliferate-1|proliferar|Las tiendas en línea han proliferado.|급증하다 퍼지다|온라인 상점이 급증했습니다.|激增扩散|网店大量涌现。
+intensify-1|intensificarse|La competencia se ha intensificado.|격화되다|경쟁이 격화되었습니다.|加剧|竞争加剧了。
+proliferate-1|proliferar|Las tiendas en línea han proliferado.|급증하다|온라인 상점이 급증했습니다.|激增扩散|网店大量涌现。
 flourish-1|florecer|Las pequeñas empresas florecen en esta ciudad.|번성하다|이 도시에서는 소기업이 번성합니다.|蓬勃发展|小企业在这座城市蓬勃发展。
 prosper-1|prosperar|El pueblo prosperó tras la llegada del ferrocarril.|번영을 누리다|철도가 들어온 후 그 마을은 번영했습니다.|兴盛|铁路通车后小镇兴盛起来。
-thrive-1|prosperar en negocio|El negocio sigue prosperando.|번창하다 계속|그 사업은 계속 번창하고 있습니다.|兴旺发达|生意持续兴旺。
+thrive-1|prosperar|El negocio sigue prosperando.|번창하다|그 사업은 계속 번창하고 있습니다.|兴旺发达|生意持续兴旺。
 falter-1|flaquear|Las ventas empezaron a flaquear en primavera.|주춤하다|봄에 매출이 주춤하기 시작했습니다.|疲软|销售额在春天开始疲软。
 stall-1|estancarse|Las negociaciones se estancaron por el precio.|교착 상태에 빠지다|협상이 가격 문제로 교착 상태에 빠졌습니다.|陷入僵局|谈判因价格问题陷入僵局。
 collapse-1|venirse abajo|El acuerdo se vino abajo en el último minuto.|무너지다|그 거래는 막판에 무너졌습니다.|告吹|这笔交易在最后一刻告吹了。
@@ -133,10 +133,10 @@ consecutive-1|consecutivo|Las ventas subieron durante cinco meses consecutivos.|
 complainant-1|reclamante|El reclamante pidió un reembolso.|민원인|민원인은 환불을 요구했습니다.|投诉人|投诉人要求退款。
 goodwill-gesture-1|gesto de buena voluntad|Como gesto de buena voluntad, le daremos un vale.|호의의 표시|호의의 표시로 상품권을 드리겠습니다.|善意之举|作为善意之举,我们将送您一张代金券。
 appease-1|apaciguar|El gerente intentó apaciguar al cliente enfadado.|달래다|관리자가 화난 고객을 달래려 했습니다.|安抚|经理试图安抚生气的顾客。
-placate-1|aplacar|Ofrecimos un descuento para aplacar al cliente.|진정시키다|고객을 진정시키려고 할인을 제안했습니다.|平息怒气|我们提供折扣来平息客户的不满。
-pacify-1|tranquilizar al niño|Ella intentó tranquilizar al niño que lloraba.|가라앉히다|그녀는 우는 아이를 진정시키려 했습니다.|哄|她试着哄哭闹的孩子。
+placate-1|aplacar|Ofrecimos un descuento para aplacar al cliente.|진정시키다|고객을 진정시키려고 할인을 제안했습니다.|抚慰|我们提供折扣来平息客户的不满。
+pacify-1|tranquilizar|Ella intentó tranquilizar al niño que lloraba.|가라앉히다|그녀는 우는 아이를 진정시키려 했습니다.|哄|她试着哄哭闹的孩子。
 redress-1|reparación|Los clientes pueden buscar reparación en los tribunales.|구제|고객은 법원을 통해 구제를 받을 수 있습니다.|补救措施|顾客可以通过法院寻求补救。
-recourse-1|recurso|No nos queda otro recurso que cancelar.|의지할 방도|취소하는 것 외에는 방법이 없습니다.|办法|我们别无办法,只能取消。
+recourse-1|recurso|No nos queda otro recurso que cancelar.|방도|취소하는 것 외에는 방법이 없습니다.|办法|我们别无办法,只能取消。
 discontinue-1|dejar de fabricar|Este modelo se ha dejado de fabricar.|단종하다|이 모델은 단종되었습니다.|停产|这款型号已经停产了。
 out-of-print-1|agotado de edición|El libro está descatalogado.|절판된|그 책은 절판되었습니다.|绝版|这本书已经绝版了。
 backlog-1|acumulación de pedidos|Tenemos una acumulación de pedidos.|밀린 주문|밀린 주문이 쌓여 있습니다.|积压|我们有大量积压的订单。
@@ -150,12 +150,12 @@ extended-warranty-1|garantía ampliada|¿Quiere una garantía ampliada?|연장 �
 on-site-1|in situ|Ofrecemos reparaciones in situ.|현장의|현장 수리 서비스를 제공합니다.|上门|我们提供上门维修服务。
 off-site-1|fuera de las instalaciones|Los archivos se guardan fuera de las instalaciones.|외부의|파일은 외부에 보관됩니다.|异地|文件存放在异地。
 round-the-clock-1|las veinticuatro horas|Ofrecemos asistencia las veinticuatro horas.|연중무휴의|24시간 연중무휴 지원을 제공합니다.|全天候|我们提供全天候支持。
-attentiveness-1|atención al detalle|La atención del personal nos impresionó.|세심함|직원들의 세심함에 감동했습니다.|细心周到|员工的细心周到给我们留下了深刻印象。
+attentiveness-1|atención|La atención del personal nos impresionó.|세심함|직원들의 세심함에 감동했습니다.|细心周到|员工的细心周到给我们留下了深刻印象。
 courtesy-call-1|visita de cortesía|El representante de ventas hizo una visita de cortesía.|안부 전화|영업 담당자가 안부 전화를 했습니다.|礼节性拜访|销售代表进行了一次礼节性拜访。
 discreet-1|reservado|Sea reservado con este asunto.|신중한|이 일에 대해서는 신중해 주세요.|谨慎|这件事请谨慎处理。
 discretion-1|discreción|Los reembolsos quedan a discreción del gerente.|재량|환불은 관리자의 재량입니다.|酌情决定|退款由经理酌情决定。
 impeccable-1|impecable|El servicio fue impecable.|흠잡을 데 없는|서비스가 흠잡을 데 없었습니다.|无可挑剔|服务无可挑剔。
 flawless-1|sin fallos|La presentación fue sin fallos.|결점 없는|발표가 완벽했습니다.|完美无瑕|演示完美无瑕。
 superb-1|soberbio|La comida estaba soberbia.|최상의|음식이 최상이었습니다.|极佳|饭菜极佳。
-mediocre-1|mediocre|La comida era mediocre.|평범한 수준의|음식은 그저 그랬습니다.|平庸|饭菜很平庸。
+mediocre-1|mediocre|La comida era mediocre.|평범한|음식은 그저 그랬습니다.|平庸|饭菜很平庸。
 subpar-1|deficiente|Recibimos materiales deficientes.|기준 이하의|기준 이하의 자재를 받았습니다.|不合格|我们收到了不合格的材料。

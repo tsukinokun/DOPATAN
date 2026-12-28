@@ -1,14 +1,14 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
 exemplify-1|ejemplificar|Su trabajo ejemplifica nuestros valores.|잘 보여 주다|그녀의 업무는 우리의 가치를 잘 보여 줍니다.|体现|她的工作体现了我们的价值观。
 extol-1|ensalzar|La reseña ensalza el servicio del hotel.|극찬하다|그 리뷰는 호텔 서비스를 극찬합니다.|颂扬|这篇评论颂扬了酒店的服务。
-fabricate-1|fabricar piezas|Las piezas se fabrican en Ohio.|제작하다|그 부품은 오하이오에서 제작됩니다.|制造|这些零件是在俄亥俄州制造的。
-flout-1|desacatar|Algunos conductores desacatan el límite de velocidad.|무시하다 규정을|일부 운전자는 제한 속도를 무시합니다.|藐视|有些司机无视限速规定。
-forgo-1|renunciar a|Renunciaremos a nuestra prima este año.|포기하다 상여금을|올해는 상여금을 받지 않겠습니다.|放弃奖金|我们今年将放弃奖金。
-fortify-1|enriquecer|Los cereales están enriquecidos con vitaminas.|강화하다 영양을|그 시리얼에는 비타민이 강화되어 있습니다.|强化|这种麦片强化了维生素。
+fabricate-1|fabricar|Las piezas se fabrican en Ohio.|제작하다|그 부품은 오하이오에서 제작됩니다.|制造|这些零件是在俄亥俄州制造的。
+flout-1|desacatar|Algunos conductores desacatan el límite de velocidad.|무시하다|일부 운전자는 제한 속도를 무시합니다.|藐视|有些司机无视限速规定。
+forgo-1|renunciar a|Renunciaremos a nuestra prima este año.|포기하다|올해는 상여금을 받지 않겠습니다.|放弃|我们今年将放弃奖金。
+fortify-1|enriquecer|Los cereales están enriquecidos con vitaminas.|강화하다|그 시리얼에는 비타민이 강화되어 있습니다.|强化|这种麦片强化了维生素。
 gratify-1|complacer|Nos complació la respuesta.|만족시키다|반응에 만족했습니다.|欣慰|我们对反响感到欣慰。
 impart-1|impartir|Los profesores imparten conocimientos a los alumnos.|전수하다|교사는 학생들에게 지식을 전수합니다.|传授|老师向学生传授知识。
 implore-1|implorar|Le imploramos que lo reconsidere.|간청하다|다시 생각해 주시기를 간청합니다.|恳求|我们恳求您重新考虑。
-inundate-1|inundar de llamadas|Nos inundaron de llamadas.|쇄도하다|전화가 쇄도했습니다.|蜂拥而至|电话蜂拥而至。
+inundate-1|inundar|Nos inundaron de llamadas.|쇄도하다|전화가 쇄도했습니다.|蜂拥而至|电话蜂拥而至。
 jeopardize-1|poner en peligro|El retraso podría poner en peligro el proyecto.|위태롭게 하다|지연은 프로젝트를 위태롭게 할 수 있습니다.|危及|延误可能会危及项目。
 oust-1|destituir|La junta destituyó al director ejecutivo.|축출하다|이사회는 최고 경영자를 축출했습니다.|罢免|董事会罢免了首席执行官。
 overrule-1|desestimar|El juez desestimó la objeción.|기각하다|판사는 이의를 기각했습니다.|驳回|法官驳回了异议。
@@ -23,53 +23,53 @@ abysmal-1|pésimo|Las ventas fueron pésimas el mes pasado.|최악의|지난달 
 lackluster-1|deslucido|La empresa presentó resultados deslucidos.|신통치 않은|그 회사는 신통치 않은 실적을 발표했습니다.|乏善可陈|公司公布的业绩乏善可陈。
 tepid-1|tibio|El nuevo producto tuvo una acogida tibia.|미지근한|신제품의 반응은 미지근했습니다.|冷淡|新产品反响冷淡。
 buoyant-1|boyante|El mercado inmobiliario está boyante.|호황인|주택 시장이 호황입니다.|景气|房地产市场很景气。
-bullish-1|alcista|Los inversores son alcistas con las acciones tecnológicas.|강세 전망의|투자자들은 기술주를 낙관합니다.|看涨|投资者看涨科技股。
-bearish-1|bajista|Los analistas son bajistas con el petróleo.|약세 전망의|분석가들은 유가를 약세로 봅니다.|看跌|分析师看跌油价。
+bullish-1|alcista|Los inversores son alcistas con las acciones tecnológicas.|강세의|투자자들은 기술주를 낙관합니다.|看涨|投资者看涨科技股。
+bearish-1|bajista|Los analistas son bajistas con el petróleo.|약세의|분석가들은 유가를 약세로 봅니다.|看跌|分析师看跌油价。
 tenable-1|sostenible|Su posición ya no es sostenible.|지지할 수 있는|그의 입장은 더 이상 지탱할 수 없습니다.|站得住脚|他的立场已经站不住脚了。
 expedient-1|conveniente|Era conveniente aplazar la decisión.|편의적인|결정을 미루는 편이 편리했습니다.|权宜|推迟决定是权宜之计。
 judicious-1|juicioso|Hicimos un uso juicioso de los recursos.|분별 있는|자원을 분별 있게 사용했습니다.|审慎|我们审慎地使用了资源。
-circumspect-1|circunspecto|Los inversores se muestran circunspectos.|신중한 태도의|투자자들은 신중한 태도를 보이고 있습니다.|小心谨慎|投资者们小心谨慎。
+circumspect-1|circunspecto|Los inversores se muestran circunspectos.|신중한|투자자들은 신중한 태도를 보이고 있습니다.|小心谨慎|投资者们小心谨慎。
 wary-1|receloso|Los clientes recelan del fraude en línea.|경계하는|고객들은 온라인 사기를 경계합니다.|警惕|顾客对网络诈骗很警惕。
 contentious-1|conflictivo|Es un tema conflictivo.|논쟁적인|그것은 논쟁적인 문제입니다.|有争议|这是一个有争议的问题。
 divisive-1|divisivo|El plan resultó divisivo.|분열을 일으키는|그 계획은 분열을 일으켰습니다.|引起分歧|这个计划引起了分歧。
 polarizing-1|polarizante|El nuevo diseño fue polarizante.|호불호가 갈리는|새 디자인은 호불호가 갈렸습니다.|两极分化|新设计的评价两极分化。
 unequivocal-1|inequívoco|La respuesta fue un no inequívoco.|단호한|대답은 단호한 거절이었습니다.|明确无误|回答是明确无误的不。
 categorical-1|categórico|Él emitió un desmentido categórico.|단정적인|그는 단호하게 부인했습니다.|断然|他断然否认。
-emphatic-1|enfático|Ella dio un sí enfático.|단호한 강조의|그녀는 힘주어 네라고 답했습니다.|坚决|她坚决地说好。
+emphatic-1|enfático|Ella dio un sí enfático.|단호한|그녀는 힘주어 네라고 답했습니다.|坚决|她坚决地说好。
 equivocal-1|equívoco|Su respuesta fue equívoca.|애매한|그의 대답은 애매했습니다.|模棱两可|他的回答模棱两可。
-nebulous-1|nebuloso|El plan aún es nebuloso.|막연한 계획의|그 계획은 아직 막연합니다.|模糊不清|计划仍然模糊不清。
+nebulous-1|nebuloso|El plan aún es nebuloso.|막연한|그 계획은 아직 막연합니다.|模糊不清|计划仍然模糊不清。
 cryptic-1|críptico|Él dejó un mensaje críptico.|수수께끼 같은|그는 수수께끼 같은 메시지를 남겼습니다.|隐晦|他留下了一条隐晦的信息。
 esoteric-1|esotérico|El libro es demasiado esotérico para la mayoría.|난해한|그 책은 대부분의 독자에게 너무 난해합니다.|深奥|这本书对大多数读者来说太深奥了。
 arcane-1|arcano|Las normas fiscales son arcanas.|불가해한|세법은 이해하기 어렵습니다.|晦涩难懂|税务规定晦涩难懂。
 convoluted-1|enrevesado|El proceso es demasiado enrevesado.|복잡하게 얽힌|그 절차는 너무 복잡합니다.|错综复杂|这个流程太错综复杂了。
 cumbersome-1|engorroso|El sistema antiguo era engorroso.|번거로운|예전 시스템은 번거로웠습니다.|繁琐|旧系统很繁琐。
-unwieldy-1|difícil de manejar|La caja es demasiado difícil de manejar para llevarla.|다루기 힘든 크기의|그 상자는 너무 커서 들고 가기 힘듭니다.|笨重|这个箱子太笨重了,搬不动。
+unwieldy-1|difícil de manejar|La caja es demasiado difícil de manejar para llevarla.|다루기 힘든|그 상자는 너무 커서 들고 가기 힘듭니다.|笨重|这个箱子太笨重了,搬不动。
 streamlined-1|simplificado|Ahora tenemos un proceso simplificado.|간소화된|이제 간소화된 절차가 있습니다.|精简|我们现在有了精简的流程。
 seamless-1|fluido|Queremos una transición fluida.|매끄러운|매끄러운 전환을 원합니다.|无缝|我们希望实现无缝过渡。
 holistic-1|holístico|Adoptamos un enfoque holístico de la salud.|총체적인|우리는 건강에 대해 총체적으로 접근합니다.|整体|我们以整体的方式对待健康。
 cohesive-1|cohesionado|Tenemos un equipo cohesionado.|결속력 있는|우리 팀은 결속력이 있습니다.|团结|我们有一支团结的队伍。
-synergistic-1|sinérgico|Las dos empresas tienen una relación sinérgica.|상승 작용의|두 회사는 상승효과를 내는 관계입니다.|协同|两家公司有着协同关系。
+synergistic-1|sinérgico|Las dos empresas tienen una relación sinérgica.|상승효과의|두 회사는 상승효과를 내는 관계입니다.|协同|两家公司有着协同关系。
 symbiotic-1|simbiótico|Las tiendas tienen una relación simbiótica.|공생하는|그 가게들은 공생 관계에 있습니다.|共生|这些商店是共生关系。
 auspicious-1|auspicioso|Fue un comienzo auspicioso.|상서로운|상서로운 출발이었습니다.|吉利|这是一个吉利的开端。
-propitious-1|propicio para invertir|Ahora es un momento propicio para invertir.|알맞은 시기의|지금이 투자하기에 알맞은 때입니다.|有利时机|现在是投资的有利时机。
+propitious-1|propicio|Ahora es un momento propicio para invertir.|알맞은|지금이 투자하기에 알맞은 때입니다.|有利|现在是投资的有利时机。
 ominous-1|ominoso|Hay señales ominosas en el mercado.|불길한|시장에 불길한 조짐이 있습니다.|不祥|市场上出现了不祥的迹象。
 dire-1|apremiante|La empresa tiene una necesidad apremiante de efectivo.|절박한|그 회사는 현금이 절박하게 필요합니다.|急需|公司急需现金。
-acute-1|agudo|Hay una escasez aguda de enfermeras.|심각한 부족의|간호사가 심각하게 부족합니다.|严重短缺|护士严重短缺。
+acute-1|agudo|Hay una escasez aguda de enfermeras.|심각한|간호사가 심각하게 부족합니다.|严重|护士严重短缺。
 chronic-1|crónico|La ciudad tiene una falta crónica de vivienda.|만성적인|그 도시는 만성적인 주택 부족을 겪고 있습니다.|长期性|这座城市长期住房短缺。
 endemic-1|endémico|La corrupción era endémica en el sistema antiguo.|고질적인|예전 제도에서는 부패가 고질적이었습니다.|普遍盛行|腐败在旧体制中普遍盛行。
 systemic-1|sistémico|Hay un problema sistémico en el proceso.|구조적인|그 과정에는 구조적인 문제가 있습니다.|系统性|这个流程存在系统性问题。
-adherence-1|cumplimiento estricto|Exigimos el cumplimiento estricto de las normas de seguridad.|준수|안전 규칙의 엄격한 준수를 요구합니다.|遵守|我们要求严格遵守安全规定。
+adherence-1|observancia|Exigimos el cumplimiento estricto de las normas de seguridad.|준수|안전 규칙의 엄격한 준수를 요구합니다.|遵守|我们要求严格遵守安全规定。
 allocation-1|asignación|La asignación del presupuesto para formación aumentó.|배정|교육 예산 배정이 늘었습니다.|拨款|培训方面的预算拨款增加了。
-amalgamation-1|fusión de bancos|La fusión de los dos bancos se ha completado.|합병 은행의|두 은행의 합병이 완료되었습니다.|合并重组|两家银行的合并已经完成。
+amalgamation-1|fusión|La fusión de los dos bancos se ha completado.|합병|두 은행의 합병이 완료되었습니다.|合并|两家银行的合并已经完成。
 arbitrator-1|árbitro|Un árbitro resolverá la disputa.|중재인|중재인이 분쟁을 해결할 것입니다.|仲裁员|仲裁员将解决这起纠纷。
 benchmarking-1|evaluación comparativa|La evaluación comparativa nos ayuda a mejorar la calidad.|벤치마킹|벤치마킹은 품질 향상에 도움이 됩니다.|对标|对标有助于我们提高质量。
 complacency-1|autocomplacencia|La autocomplacencia es peligrosa en los negocios.|안일함|사업에서 안일함은 위험합니다.|自满情绪|自满情绪在商业中很危险。
 conformity-1|conformidad|El producto está en conformidad con las normas europeas.|적합성|그 제품은 유럽 규정에 적합합니다.|符合|该产品符合欧盟规定。
-consolidation-1|consolidación|El sector está en plena consolidación.|통합 재편|그 업계는 통합 재편 중입니다.|整合|这个行业正在经历整合。
+consolidation-1|consolidación|El sector está en plena consolidación.|통합|그 업계는 통합 재편 중입니다.|整合|这个行业正在经历整合。
 depletion-1|agotamiento|El agotamiento de los recursos es preocupante.|고갈|자원 고갈이 우려됩니다.|枯竭|资源枯竭令人担忧。
 deterrent-1|elemento disuasorio|Las cámaras actúan como elemento disuasorio.|억지력|카메라는 억지 효과가 있습니다.|威慑作用|摄像头起到威慑作用。
-disbursement-1|desembolso|El desembolso de fondos se ha retrasado.|지급|자금 지급이 늦어지고 있습니다.|拨付款项|资金的拨付被推迟了。
-dissemination-1|difusión|La difusión de información es importante.|보급 전달|정보의 전달은 중요합니다.|传播信息|信息的传播很重要。
+disbursement-1|desembolso|El desembolso de fondos se ha retrasado.|지급|자금 지급이 늦어지고 있습니다.|支付|资金的拨付被推迟了。
+dissemination-1|difusión|La difusión de información es importante.|보급|정보의 전달은 중요합니다.|传播|信息的传播很重要。
 efficacy-1|eficacia|Las pruebas demostraron la eficacia del fármaco.|효능|시험으로 그 약의 효능이 입증되었습니다.|疗效|试验证明了这种药的疗效。
 enactment-1|promulgación|La promulgación de la ley tardó dos años.|제정|그 법의 제정에는 2년이 걸렸습니다.|制定颁布|这部法律的制定花了两年。
 encumbrance-1|carga|La propiedad está libre de cargas.|부담|그 부동산에는 아무런 부담이 없습니다.|产权负担|这处房产没有任何产权负担。
@@ -78,50 +78,50 @@ hindrance-1|estorbo|Las normas antiguas son un estorbo para el progreso.|방해�
 implementation-1|implementación|La implementación del plan empieza en mayo.|실행|그 계획의 실행은 5월에 시작됩니다.|实施|计划将于五月开始实施。
 inducement-1|incentivo|El regalo es un incentivo para comprar.|유인|그 선물은 구매를 유도하는 미끼입니다.|诱因|赠品是吸引购买的诱因。
 infringement-1|infracción|Demandaron a la empresa por infracción de patente.|침해|그 회사는 특허 침해로 고소당했습니다.|侵犯|公司因侵犯专利被起诉。
-infringe-1|infringir|El producto infringe nuestros derechos de autor.|침해하다|그 제품은 우리의 저작권을 침해합니다.|侵犯版权|这个产品侵犯了我们的版权。
+infringe-1|infringir|El producto infringe nuestros derechos de autor.|침해하다|그 제품은 우리의 저작권을 침해합니다.|侵犯|这个产品侵犯了我们的版权。
 mediation-1|mediación|La disputa se resolvió mediante mediación.|조정|그 분쟁은 조정을 통해 해결되었습니다.|调解|纠纷通过调解解决了。
 mitigation-1|mitigación|La mitigación de riesgos forma parte del plan.|완화|위험 완화가 계획의 일부입니다.|缓解措施|降低风险是计划的一部分。
 noncompliance-1|incumplimiento|El incumplimiento puede acarrear una multa.|위반|위반 시 벌금이 부과될 수 있습니다.|违规|违规可能会被罚款。
 optimization-1|optimización|La optimización del sitio web aumentó las ventas.|최적화|웹사이트 최적화로 매출이 늘었습니다.|优化|网站优化提高了销售额。
-predecessor-1|predecesor|El nuevo modelo es más ligero que su predecesor.|이전 모델|새 모델은 이전 모델보다 가볍습니다.|前代|新型号比前代更轻。
-prospectus-1|folleto informativo|Lea el folleto informativo antes de invertir.|투자 설명서|투자하기 전에 설명서를 읽으세요.|招股说明书|投资前请阅读招股说明书。
+predecessor-1|predecesor|El nuevo modelo es más ligero que su predecesor.|전임자|새 모델은 이전 모델보다 가볍습니다.|前代|新型号比前代更轻。
+prospectus-1|prospecto|Lea el folleto informativo antes de invertir.|투자 설명서|투자하기 전에 설명서를 읽으세요.|招股说明书|投资前请阅读招股说明书。
 ratification-1|ratificación|El tratado espera su ratificación.|비준|그 조약은 비준을 기다리고 있습니다.|批准|该条约正在等待批准。
-reconciliation-1|conciliación bancaria|La conciliación bancaria se hace cada mes.|대사|은행 대사는 매달 실시됩니다.|对账|每月进行一次银行对账。
+reconciliation-1|conciliación|La conciliación bancaria se hace cada mes.|대사|은행 대사는 매달 실시됩니다.|对账|每月进行一次银行对账。
 redundancy-1|despido|La fábrica anunció cien despidos.|감원|그 공장은 100명 감원을 발표했습니다.|裁员|工厂宣布裁员一百人。
 remediation-1|saneamiento|El saneamiento del suelo llevará un año.|정화|토양 정화에는 1년이 걸릴 것입니다.|治理|土壤治理需要一年时间。
 stratification-1|estratificación|La estratificación del mercado ayuda a llegar a los clientes.|계층화|시장 계층화는 고객을 공략하는 데 도움이 됩니다.|分层|市场分层有助于锁定客户。
 succession-1|sucesión|La junta habló de la sucesión del director ejecutivo.|승계|이사회는 최고 경영자 승계를 논의했습니다.|继任|董事会讨论了首席执行官的继任问题。
 surveillance-1|vigilancia|El edificio está bajo videovigilancia.|감시|그 건물은 영상 감시를 받고 있습니다.|监控|这栋楼有视频监控。
 underpinning-1|fundamento|La teoría tiene fundamentos sólidos.|토대|그 이론은 탄탄한 토대를 갖고 있습니다.|理论基础|这个理论有坚实的基础。
-upsurge-1|repunte|Hubo un repunte de la demanda.|급증 수요의|수요가 급증했습니다.|激增|需求激增。
+upsurge-1|repunte|Hubo un repunte de la demanda.|급증|수요가 급증했습니다.|激增|需求激增。
 validation-1|validación|Los datos necesitan validación.|검증|그 데이터는 검증이 필요합니다.|验证|这些数据需要验证。
-abridge-1|resumir|El libro se resumió para lectores más jóvenes.|요약하다 책을|그 책은 어린 독자를 위해 축약되었습니다.|删节|这本书为年轻读者做了删节。
+abridge-1|resumir|El libro se resumió para lectores más jóvenes.|축약하다|그 책은 어린 독자를 위해 축약되었습니다.|删节|这本书为年轻读者做了删节。
 accentuate-1|resaltar|La iluminación resalta los productos.|두드러지게 하다|조명이 제품을 돋보이게 합니다.|突出|灯光突出了产品。
 adulate-1|adular|Los fans adulan al cantante.|떠받들다|팬들은 그 가수를 떠받듭니다.|吹捧|歌迷们吹捧这位歌手。
 alienate-1|alejar|Los precios altos pueden alejar a los clientes.|멀어지게 하다|높은 가격은 고객을 멀어지게 할 수 있습니다.|疏远|高价可能会使顾客疏远。
-appropriate-2|consignar fondos|La ciudad consignó fondos para el parque.|충당하다|시는 공원에 자금을 충당했습니다.|拨出|市政府为公园拨出了资金。
+appropriate-2|consignar|La ciudad consignó fondos para el parque.|충당하다|시는 공원에 자금을 충당했습니다.|拨出|市政府为公园拨出了资金。
 arbitrate-1|arbitrar|Una parte neutral arbitrará la disputa.|중재하다|중립적인 제삼자가 분쟁을 중재할 것입니다.|仲裁|由中立方仲裁这起纠纷。
 ascribe-1|achacar|Achacan la caída de las ventas al tiempo.|탓으로 돌리다|그들은 매출 하락을 날씨 탓으로 돌립니다.|归因于|他们把销量下降归因于天气。
 assimilate-1|asimilarse|El personal nuevo se asimila rápido al equipo.|동화되다|신입 직원들은 팀에 빠르게 적응합니다.|融入|新员工很快融入了团队。
 chastise-1|reprochar|El entrenador reprochó a los jugadores.|나무라다|코치가 선수들을 나무랐습니다.|责骂|教练责骂了球员们。
-circumscribe-1|circunscribir|Su poder está circunscrito por la junta.|제약하다|그의 권한은 이사회에 의해 제한됩니다.|限制权力|他的权力受到董事会的限制。
-commiserate-1|compadecerse|Nos compadecemos de su pérdida.|위로하다 함께 슬퍼하다|상심이 크시겠습니다.|表示同情|对您的损失我们深表同情。
-condense-1|condensar informe|Condense el informe en una página.|압축하다|보고서를 한 쪽으로 압축해 주세요.|浓缩|请把报告浓缩成一页。
-contravene-1|contravenir|El plan contraviene las normas municipales.|위반하다 규정을|그 계획은 시 규정을 위반합니다.|违反|这个计划违反了市里的规定。
+circumscribe-1|circunscribir|Su poder está circunscrito por la junta.|제약하다|그의 권한은 이사회에 의해 제한됩니다.|限制|他的权力受到董事会的限制。
+commiserate-1|compadecerse|Nos compadecemos de su pérdida.|위로하다|상심이 크시겠습니다.|表示同情|对您的损失我们深表同情。
+condense-1|condensar|Condense el informe en una página.|압축하다|보고서를 한 쪽으로 압축해 주세요.|浓缩|请把报告浓缩成一页。
+contravene-1|contravenir|El plan contraviene las normas municipales.|위반하다|그 계획은 시 규정을 위반합니다.|违反|这个计划违反了市里的规定。
 convoke-1|convocar|La presidenta convocará una reunión especial.|소집하다|의장이 임시 회의를 소집할 것입니다.|召集|主席将召集一次特别会议。
 debrief-1|recibir el informe|El gerente recibirá el informe del equipo tras el viaje.|보고를 받다|관리자는 출장 후 팀의 보고를 받을 것입니다.|听取汇报|出差回来后,经理将听取团队的汇报。
 decimate-1|diezmar|La tormenta diezmó la cosecha.|큰 피해를 주다|폭풍이 농작물에 큰 피해를 주었습니다.|大量毁坏|暴风雨毁坏了大量庄稼。
 defray-1|sufragar|La empresa sufragará sus gastos de viaje.|부담하다|회사가 출장비를 부담할 것입니다.|承担费用|公司将承担您的差旅费用。
 delve-1|profundizar|Profundicemos en los detalles.|파고들다|세부 사항을 파고들어 봅시다.|深入探讨|我们来深入探讨一下细节。
 disband-1|disolverse|El comité se disolverá tras el proyecto.|해산하다|위원회는 프로젝트 후 해산할 것입니다.|解散|项目结束后委员会将解散。
-dispel-1|despejar dudas|Queremos despejar cualquier duda.|불식시키다|모든 의심을 불식시키고 싶습니다.|消除疑虑|我们想消除一切疑虑。
-encumber-1|lastrar de deudas|La empresa está lastrada por las deudas.|짐을 지우다|그 회사는 빚에 짓눌려 있습니다.|拖累|公司被债务拖累。
+dispel-1|disipar|Queremos despejar cualquier duda.|불식시키다|모든 의심을 불식시키고 싶습니다.|消除疑虑|我们想消除一切疑虑。
+encumber-1|lastrar|La empresa está lastrada por las deudas.|짐을 지우다|그 회사는 빚에 짓눌려 있습니다.|拖累|公司被债务拖累。
 entrench-1|arraigar|Los viejos hábitos están muy arraigados.|뿌리박다|옛 습관이 깊이 뿌리박혀 있습니다.|根深蒂固|旧习惯根深蒂固。
 equivocate-1|andarse con rodeos|Él se anduvo con rodeos cuando le preguntaron por el presupuesto.|얼버무리다|그는 예산에 대해 질문받자 얼버무렸습니다.|含糊其辞|被问到预算时他含糊其辞。
-exhort-1|exhortar|El entrenador exhortó al equipo a esforzarse más.|촉구하다|코치는 팀에게 더 노력하라고 촉구했습니다.|激励鼓劲|教练激励队员更加努力。
-exploit-1|aprovechar|Debemos aprovechar esta oportunidad.|활용하다 기회를|이 기회를 활용해야 합니다.|把握|我们必须把握这次机会。
+exhort-1|exhortar|El entrenador exhortó al equipo a esforzarse más.|촉구하다|코치는 팀에게 더 노력하라고 촉구했습니다.|劝勉|教练激励队员更加努力。
+exploit-1|aprovechar|Debemos aprovechar esta oportunidad.|활용하다|이 기회를 활용해야 합니다.|把握|我们必须把握这次机会。
 fathom-1|comprender|No logro comprender por qué cayeron las ventas.|헤아리다|매출이 왜 떨어졌는지 도무지 알 수 없습니다.|想不通|我想不通为什么销量下降了。
-forge-1|forjar|Forjamos una alianza con una empresa coreana.|구축하다|한국 기업과 제휴를 맺었습니다.|建立合作|我们与一家韩国公司建立了合作关系。
+forge-1|forjar|Forjamos una alianza con una empresa coreana.|구축하다|한국 기업과 제휴를 맺었습니다.|建立|我们与一家韩国公司建立了合作关系。
 glean-1|recabar|Recabamos información útil de la encuesta.|수집하다|설문에서 유용한 정보를 얻었습니다.|搜集|我们从调查中搜集到了有用的信息。
 hone-1|pulir|Ella está puliendo sus habilidades de venta.|연마하다|그녀는 영업 기술을 연마하고 있습니다.|磨练|她正在磨练自己的销售技巧。
 interject-1|intervenir|¿Puedo intervenir con un comentario?|끼어들다|한마디 끼어들어도 될까요?|插话|我可以插一句话吗?
@@ -130,13 +130,13 @@ peruse-1|leer con detenimiento|Lea el contrato con detenimiento.|정독하다|�
 pinpoint-1|localizar con precisión|Localizamos con precisión la causa del problema.|정확히 찾아내다|문제의 원인을 정확히 찾아냈습니다.|准确找出|我们准确找出了问题的原因。
 reinvigorate-1|revitalizar|El nuevo menú revitalizó el restaurante.|되살리다|새 메뉴가 식당에 활기를 되찾아 주었습니다.|重振|新菜单重振了这家餐厅。
 renege-1|incumplir|El comprador incumplió el acuerdo.|어기다|구매자가 거래 약속을 어겼습니다.|食言|买家对这笔交易食言了。
-repudiate-1|rechazar acusaciones|El director ejecutivo rechazó las acusaciones.|부인하다|최고 경영자는 그 주장을 부인했습니다.|否认|首席执行官否认了这些说法。
+repudiate-1|rechazar|El director ejecutivo rechazó las acusaciones.|부인하다|최고 경영자는 그 주장을 부인했습니다.|否认|首席执行官否认了这些说法。
 reverberate-1|repercutir|La crisis repercutió en todo el sector.|반향을 일으키다|그 위기는 업계 전체에 파장을 일으켰습니다.|波及|这场危机波及了整个行业。
 tout-1|promocionar|La empresa promociona su nuevo teléfono como el mejor.|내세우다|그 회사는 새 휴대폰을 최고라고 내세웁니다.|吹嘘|公司吹嘘其新手机是最好的。
-underpin-1|sustentar|Las buenas ventas sustentan nuestro crecimiento.|떠받치다|탄탄한 매출이 우리의 성장을 떠받칩니다.|支撑增长|强劲的销售支撑着我们的增长。
+underpin-1|sustentar|Las buenas ventas sustentan nuestro crecimiento.|떠받치다|탄탄한 매출이 우리의 성장을 떠받칩니다.|支撑|强劲的销售支撑着我们的增长。
 amenable-1|dispuesto a aceptar|El cliente está dispuesto a aceptar una fecha posterior.|순순히 받아들이는|고객은 날짜를 늦추는 데 동의합니다.|愿意接受|客户愿意接受推迟日期。
-averse-1|reacio al riesgo|Muchos inversores son reacios al riesgo.|싫어하는|많은 투자자가 위험을 싫어합니다.|厌恶|很多投资者厌恶风险。
-conversant-1|familiarizado|Ella está familiarizada con el nuevo programa.|잘 아는|그녀는 새 소프트웨어를 잘 압니다.|熟悉软件|她很熟悉新软件。
+averse-1|reacio|Muchos inversores son reacios al riesgo.|싫어하는|많은 투자자가 위험을 싫어합니다.|厌恶|很多投资者厌恶风险。
+conversant-1|familiarizado|Ella está familiarizada con el nuevo programa.|잘 아는|그녀는 새 소프트웨어를 잘 압니다.|熟悉|她很熟悉新软件。
 cognizant-1|consciente|Somos conscientes de los riesgos.|인식하고 있는|우리는 위험을 인식하고 있습니다.|意识到|我们意识到了风险。
 oblivious-1|ajeno|Él era ajeno al problema.|알아차리지 못하는|그는 그 문제를 알아차리지 못했습니다.|浑然不觉|他对这个问题浑然不觉。
 lax-1|laxo|La seguridad en el lugar era laxa.|느슨한|현장의 보안이 느슨했습니다.|松懈|现场的安保很松懈。
@@ -145,11 +145,11 @@ remedial-1|correctivo|Tomamos medidas correctivas.|개선을 위한|개선 조�
 preventive-1|preventivo|Hacemos mantenimiento preventivo cada mes.|예방의|매달 예방 정비를 합니다.|预防性|我们每月进行预防性维护。
 retroactive-1|retroactivo|La subida salarial es retroactiva a abril.|소급 적용되는|임금 인상은 4월부터 소급 적용됩니다.|追溯|加薪追溯至四月。
 contractual-1|contractual|Tenemos una obligación contractual.|계약상의|우리에게는 계약상의 의무가 있습니다.|合同规定的|我们有合同规定的义务。
-statutory-1|legal de vacaciones|Los empleados tienen días festivos legales.|법정의|직원들은 법정 휴일을 받습니다.|法定|员工享有法定假日。
+statutory-1|legal|Los empleados tienen días festivos legales.|법정의|직원들은 법정 휴일을 받습니다.|法定|员工享有法定假日。
 regulatory-1|regulatorio|El acuerdo necesita aprobación regulatoria.|규제 당국의|그 거래는 규제 당국의 승인이 필요합니다.|监管|这笔交易需要监管部门批准。
 clandestine-1|clandestino|Celebraron una reunión clandestina.|은밀한|그들은 은밀한 모임을 가졌습니다.|秘密的|他们举行了一次秘密会议。
 covert-1|encubierto|La empresa hizo una encuesta encubierta.|비밀리의|그 회사는 비밀리에 설문 조사를 했습니다.|暗中|公司暗中进行了一项调查。
-overt-1|abierto de oposición|No hubo oposición abierta.|공공연한|공공연한 반대는 없었습니다.|公开|没有公开的反对。
+overt-1|abierto|No hubo oposición abierta.|공공연한|공공연한 반대는 없었습니다.|公开|没有公开的反对。
 discretionary-1|discrecional|Las primas son discrecionales.|재량에 따른|상여금은 재량에 따라 지급됩니다.|酌情发放|奖金是酌情发放的。
 nonbinding-1|no vinculante|El acuerdo no es vinculante.|구속력 없는|그 합의는 구속력이 없습니다.|无约束力|这项协议没有约束力。
 irrevocable-1|irrevocable|La decisión es irrevocable.|취소할 수 없는|그 결정은 번복할 수 없습니다.|不可撤销|这个决定不可撤销。

@@ -1,8 +1,8 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
 guide-1|guía|Nuestro guía hablaba tres idiomas.|안내원|우리 안내원은 세 개 언어를 했습니다.|导游|我们的导游会说三种语言。
 souvenir-1|recuerdo|Compré recuerdos para mis colegas.|기념품|동료들에게 줄 기념품을 샀습니다.|纪念品|我给同事们买了纪念品。
-schedule-2|programar|La reunión está programada para el viernes.|일정을 잡다|회의는 금요일로 일정이 잡혀 있습니다.|安排时间|会议安排在星期五。
-timetable-1|horario de autobuses|Consulta el horario de autobuses en línea.|시간표|버스 시간표는 온라인에서 확인하세요.|时刻表|请在网上查看公交时刻表。
+schedule-2|programar|La reunión está programada para el viernes.|일정을 잡다|회의는 금요일로 일정이 잡혀 있습니다.|安排|会议安排在星期五。
+timetable-1|horario|Consulta el horario de autobuses en línea.|시간표|버스 시간표는 온라인에서 확인하세요.|时刻表|请在网上查看公交时刻表。
 late-1|tarde|Perdón, llego tarde.|늦은|죄송합니다, 제가 늦었습니다.|迟到|对不起,我迟到了。
 early-1|temprano|Tomé un tren temprano.|이른|저는 이른 기차를 탔습니다.|早|我坐了早班火车。
 on-time-1|puntualmente|El vuelo llegó puntualmente.|제시간에|항공편이 제시간에 도착했습니다.|准时|航班准时到达。
@@ -51,7 +51,7 @@ location-1|ubicación|La nueva ubicación está cerca de la estación.|위치|�
 move-1|mudarse|Nos mudaremos a una oficina más grande.|이전하다|더 큰 사무실로 이전할 것입니다.|搬|我们要搬到一个更大的办公室。
 apartment-1|apartamento|Ella vive en un apartamento cerca del parque.|아파트|그녀는 공원 근처 아파트에 삽니다.|公寓|她住在公园附近的一套公寓里。
 house-1|casa|Compraron una casa en las afueras.|집|그들은 교외에 집을 샀습니다.|房子|他们在郊区买了一栋房子。
-rent-2|alquiler mensual|El alquiler mensual se paga el día uno.|집세|집세는 매달 1일에 냅니다.|房租|房租每月一号交。
+rent-2|alquiler|El alquiler mensual se paga el día uno.|집세|집세는 매달 1일에 냅니다.|房租|房租每月一号交。
 property-1|propiedad|La propiedad está en venta.|부동산|그 부동산은 매물로 나와 있습니다.|房产|这处房产正在出售。
 real-estate-1|bienes raíces|Ella trabaja en una empresa de bienes raíces.|부동산업|그녀는 부동산업 회사에서 일합니다.|房地产|她在一家房地产公司工作。
 furniture-1|muebles|Necesitamos muebles nuevos para el vestíbulo.|가구|로비에 새 가구가 필요합니다.|家具|大堂需要新家具。
@@ -147,7 +147,7 @@ see-1|ver|Te veré mañana.|보다|내일 봬요.|见|明天见。
 watch-1|mirar|Mire este breve vídeo, por favor.|시청하다|이 짧은 영상을 시청해 주세요.|看|请看这段短视频。
 listen-1|escuchar|Escuche atentamente las instrucciones.|듣다|안내를 주의 깊게 들어 주세요.|听|请仔细听说明。
 talk-1|hablar|¿Puedo hablar contigo un minuto?|이야기하다|잠깐 이야기할 수 있을까요?|谈|我能和你谈一下吗?
-speak-1|hablar idiomas|Ella habla tres idiomas.|말하다|그녀는 세 개 언어를 말합니다.|说|她会说三种语言。
+speak-1|hablar|Ella habla tres idiomas.|말하다|그녀는 세 개 언어를 말합니다.|说|她会说三种语言。
 say-1|decir|¿Qué dijo el gerente?|말하다|부장님이 뭐라고 말했나요?|说|经理说了什么?
 tell-1|contar|Dígame su nombre, por favor.|알려 주다|성함을 알려 주세요.|告诉|请告诉我您的名字。
 write-1|escribir|Escriba su nombre aquí.|쓰다|여기에 이름을 써 주세요.|写|请在这里写上您的名字。

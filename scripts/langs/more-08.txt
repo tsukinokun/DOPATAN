@@ -32,7 +32,7 @@ most-1|la mayoría de|La mayoría de los empleados toman el tren.|대부분의|�
 several-1|varios|Recibimos varios correos.|여러|여러 통의 이메일을 받았습니다.|几个|我们收到了几封邮件。
 both-1|ambos|Ambas habitaciones tienen vista al mar.|양쪽의|두 방 모두 바다가 보입니다.|两个都|两个房间都能看到海。
 either-1|cualquiera de los dos|Puede sentarse en cualquiera de los dos lados.|어느 쪽이든|어느 쪽이든 앉으셔도 됩니다.|任何一边|您可以坐在任何一边。
-another-1|otra más|¿Quiere otra taza más?|또 하나의|한 잔 더 드시겠어요?|另一|您要再来一杯吗?
+another-1|otro|¿Quiere otra taza más?|또 하나의|한 잔 더 드시겠어요?|另一|您要再来一杯吗?
 single-1|individual|Quisiera una habitación individual.|일인용의|일인실로 부탁드립니다.|单人|我想要一间单人房。
 round-trip-1|de ida y vuelta|Un billete de ida y vuelta es más barato.|왕복의|왕복 표가 더 쌉니다.|往返|往返票更便宜。
 one-way-1|de ida|Necesito un billete de ida a Boston.|편도의|보스턴행 편도 표가 필요합니다.|单程|我需要一张去波士顿的单程票。
@@ -47,19 +47,19 @@ thick-1|grueso|Este libro es muy grueso.|두꺼운|이 책은 아주 두껍습�
 thin-1|delgado|Las paredes son delgadas.|얇은|벽이 얇습니다.|薄|墙很薄。
 soft-1|blando|Esta almohada es muy blanda.|부드러운|이 베개는 아주 부드럽습니다.|软|这个枕头很软。
 clear-1|claro|Las instrucciones son muy claras.|분명한|설명이 아주 분명합니다.|清楚|说明写得很清楚。
-loud-1|fuerte|La música está demasiado fuerte.|시끄러운 소리의|음악 소리가 너무 큽니다.|大声|音乐太大声了。
+loud-1|fuerte|La música está demasiado fuerte.|시끄러운|음악 소리가 너무 큽니다.|大声|音乐太大声了。
 wet-1|mojado|Cuidado, el suelo está mojado.|젖은|조심하세요, 바닥이 젖어 있습니다.|湿|小心,地板是湿的。
 dry-1|seco|Guarde la caja en un lugar seco.|건조한|상자는 건조한 곳에 보관하세요.|干燥|请把箱子放在干燥的地方。
-fine-1|bien de salud|Estoy bien, gracias.|괜찮은|저는 괜찮아요, 감사합니다.|很好|我很好,谢谢。
+fine-1|bien|Estoy bien, gracias.|괜찮은|저는 괜찮아요, 감사합니다.|很好|我很好,谢谢。
 beautiful-1|hermoso|La vista desde el hotel es hermosa.|아름다운|호텔에서 보는 경치가 아름답습니다.|美丽|从酒店看出去的景色很美丽。
-nice-1|agradable|Fue agradable conocerle.|좋은 느낌의|만나서 정말 좋았습니다.|愉快|很高兴认识您。
-wonderful-1|maravilloso|Lo pasamos de maravilla.|멋진 시간의|정말 멋진 시간을 보냈습니다.|美好|我们度过了美好的时光。
+nice-1|agradable|Fue agradable conocerle.|좋은|만나서 정말 좋았습니다.|愉快|很高兴认识您。
+wonderful-1|maravilloso|Lo pasamos de maravilla.|멋진|정말 멋진 시간을 보냈습니다.|美好|我们度过了美好的时光。
 terrible-1|terrible|El tráfico estaba terrible esta mañana.|끔찍한|오늘 아침 교통 체증이 끔찍했습니다.|糟糕|今天早上的交通很糟糕。
 strange-1|extraño|La máquina hace un ruido extraño.|이상한|기계에서 이상한 소리가 납니다.|奇怪|机器发出奇怪的声音。
 usual-1|habitual|Nos vemos en el lugar habitual.|평소의|평소 만나던 곳에서 만나요.|平常|我们在平常的地方见吧。
 normal-1|normal|El horario ha vuelto a la normalidad.|정상적인|영업시간이 정상으로 돌아왔습니다.|正常|营业时间恢复正常了。
 ready-made-1|confeccionado|Vendemos cortinas confeccionadas.|기성품의|기성품 커튼을 판매합니다.|现成|我们卖现成的窗帘。
-alone-1|solo de viaje|Ella viajó sola a Londres.|혼자|그녀는 혼자 런던에 갔습니다.|独自|她独自去了伦敦。
+alone-1|solo|Ella viajó sola a Londres.|혼자|그녀는 혼자 런던에 갔습니다.|独自|她独自去了伦敦。
 instead-1|en cambio|No hay té, así que tomaré café en cambio.|대신에|차가 없으니 대신에 커피를 마실게요.|代替|没有茶,我就喝咖啡代替吧。
 maybe-1|quizás|Quizás podamos vernos la próxima semana.|아마|아마 다음 주에 만날 수 있을 거예요.|也许|也许我们下周可以见面。
 perhaps-1|tal vez|Tal vez el tren llegue tarde.|어쩌면|어쩌면 기차가 늦을지도 모릅니다.|或许|或许火车晚点了。
@@ -94,7 +94,7 @@ itinerary-1|itinerario|Le envié el itinerario por correo.|여행 일정표|여�
 board-2|junta directiva|La junta directiva aprobó el plan.|이사회|이사회가 계획을 승인했습니다.|董事会|董事会批准了计划。
 accommodation-1|alojamiento|El precio incluye el alojamiento.|숙박 시설|가격에는 숙박이 포함됩니다.|住宿|价格包括住宿。
 customs-1|aduana|Pasamos la aduana rápido.|세관|세관을 빨리 통과했습니다.|海关|我们很快就过了海关。
-reception-2|cóctel de bienvenida|Habrá un cóctel de bienvenida después de la charla.|환영회|강연 후에 환영회가 열립니다.|招待会|讲座之后将举行招待会。
+reception-2|recepción|Habrá un cóctel de bienvenida después de la charla.|환영회|강연 후에 환영회가 열립니다.|招待会|讲座之后将举行招待会。
 inventory-1|inventario|Revisamos el inventario cada mes.|재고|매달 재고를 확인합니다.|库存|我们每个月盘点库存。
 assemble-1|ensamblar|Los trabajadores ensamblan los coches a mano.|조립하다|작업자들이 자동차를 손으로 조립합니다.|组装|工人们手工组装汽车。
 inspection-1|inspección|Las máquinas pasaron la inspección de seguridad.|검사|기계는 안전 검사를 통과했습니다.|检验|机器通过了安全检验。
@@ -111,11 +111,11 @@ condition-1|estado|El coche está en excelente estado.|상태|그 차는 상태�
 clause-1|cláusula|Esta cláusula trata de los pagos atrasados.|조항|이 조항은 연체에 관한 것입니다.|条款|这一条款涉及逾期付款。
 draft-1|borrador|Le envié el primer borrador del contrato.|초안|계약서 초안을 보냈습니다.|草稿|我把合同的初稿发给你了。
 draft-2|redactar|Nuestro abogado redactará el acuerdo.|작성하다|우리 변호사가 합의서를 작성할 것입니다.|起草|我们的律师会起草协议。
-revise-1|revisar un plan|Revisamos el plan después de la reunión.|수정하다|회의 후 계획을 수정했습니다.|修订|会后我们修订了计划。
+revise-1|revisar|Revisamos el plan después de la reunión.|수정하다|회의 후 계획을 수정했습니다.|修订|会后我们修订了计划。
 amend-1|enmendar|El contrato se enmendó para incluir una nueva cláusula.|개정하다|새 조항을 넣기 위해 계약서를 개정했습니다.|修改|合同经过修改,加入了一项新条款。
 modify-1|modificar|Modificamos el diseño para reducir costes.|변경하다|비용을 줄이려고 디자인을 변경했습니다.|改动|为了降低成本,我们改动了设计。
 finalize-1|ultimar|Ultimaremos los detalles la próxima semana.|확정하다|다음 주에 세부 사항을 확정하겠습니다.|敲定|我们下周敲定细节。
-renew-1|renovar contrato|Pensamos renovar el contrato un año más.|갱신하다|계약을 1년 더 갱신할 계획입니다.|续签|我们计划把合同再续签一年。
+renew-1|renovar|Pensamos renovar el contrato un año más.|갱신하다|계약을 1년 더 갱신할 계획입니다.|续签|我们计划把合同再续签一年。
 expire-1|caducar|Mi pasaporte caduca el próximo mes.|만료되다|제 여권은 다음 달에 만료됩니다.|到期|我的护照下个月到期。
 valid-1|válido|Este billete es válido durante una semana.|유효한|이 표는 일주일 동안 유효합니다.|有效|这张票一周内有效。
 terminate-1|rescindir|Cualquiera de las partes puede rescindir el contrato.|해지하다|어느 쪽이든 계약을 해지할 수 있습니다.|终止|任何一方都可以终止合同。

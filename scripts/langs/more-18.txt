@@ -5,16 +5,16 @@ tolerance-1|tolerancia|La pieza tiene una tolerancia de una décima de milímetr
 defect-1|desperfecto|Se revisa cada producto en busca de desperfectos.|결함|모든 제품의 결함 여부를 검사합니다.|瑕疵|每件产品都要检查有无瑕疵。
 faulty-1|averiado|Se cambió la pieza averiada.|불량의|불량 부품을 교체했습니다.|有毛病|有毛病的零件已经换掉了。
 rectify-1|rectificar|Rectificaremos el problema de inmediato.|바로잡다|즉시 문제를 바로잡겠습니다.|纠正|我们会立即纠正这个问题。
-remedy-1|remediar|Intentamos remediar la situación.|개선하다 상황을|상황을 개선하려고 노력하고 있습니다.|补救|我们正在设法补救。
+remedy-1|remediar|Intentamos remediar la situación.|개선하다|상황을 개선하려고 노력하고 있습니다.|补救|我们正在设法补救。
 hazard-1|peligro|Los suelos mojados son un peligro para la seguridad.|위험 요소|젖은 바닥은 안전 위험 요소입니다.|隐患|湿地板是一个安全隐患。
 toxic-1|tóxico|La fábrica maneja productos químicos tóxicos.|유독한|그 공장은 유독 화학 물질을 다룹니다.|有毒|工厂处理有毒化学品。
 flammable-1|inflamable|Mantenga los objetos inflamables lejos del calor.|가연성의|가연성 물품은 열에서 멀리 두세요.|易燃|请让易燃物品远离热源。
 ergonomic-1|ergonómico|Compramos sillas ergonómicas para la oficina.|인체 공학적인|사무실에 인체 공학 의자를 샀습니다.|人体工学|我们为办公室买了人体工学椅。
 machinery-1|maquinaria|La fábrica compró maquinaria nueva.|기계류|그 공장은 새 기계류를 샀습니다.|机械设备|工厂购买了新的机械设备。
-apparatus-1|aparato respiratorio|El laboratorio tiene aparatos respiratorios especiales.|장치|실험실에는 특수 호흡 장치가 있습니다.|装置|实验室有专门的呼吸装置。
+apparatus-1|aparato|El laboratorio tiene aparatos respiratorios especiales.|장치|실험실에는 특수 호흡 장치가 있습니다.|装置|实验室有专门的呼吸装置。
 fixture-1|instalación fija|Las instalaciones del baño son nuevas.|붙박이 설비|욕실 설비는 새것입니다.|固定装置|浴室的固定装置是新的。
-gauge-1|indicador de nivel|Compruebe el indicador de combustible antes de salir.|계기|출발 전에 연료 계기를 확인하세요.|仪表|出发前请检查油表。
-gauge-2|calibrar el interés|Usamos una encuesta para calibrar el interés.|가늠하다|관심도를 가늠하려고 설문 조사를 했습니다.|估量|我们用调查来估量大家的兴趣。
+gauge-1|indicador|Compruebe el indicador de combustible antes de salir.|계기|출발 전에 연료 계기를 확인하세요.|仪表|出发前请检查油表。
+gauge-2|calibrar|Usamos una encuesta para calibrar el interés.|가늠하다|관심도를 가늠하려고 설문 조사를 했습니다.|估量|我们用调查来估量大家的兴趣。
 sensor-1|sensor|Las luces tienen un sensor de movimiento.|센서|조명에는 동작 센서가 있습니다.|传感器|灯上装有运动传感器。
 circuit-1|circuito|Un electricista arregló el circuito.|회로|전기 기사가 회로를 고쳤습니다.|电路|电工修好了电路。
 voltage-1|voltaje|Compruebe el voltaje antes de usar el aparato.|전압|기기를 사용하기 전에 전압을 확인하세요.|电压|使用设备前请检查电压。
@@ -39,38 +39,38 @@ inventory-control-1|control de inventario|Un buen control de inventario ahorra d
 replenish-1|reabastecer|Reabastecemos las existencias cada semana.|보충하다|매주 재고를 보충합니다.|补充|我们每周补充库存。
 alleviate-1|aliviar|La nueva carretera aliviará el tráfico.|완화하다|새 도로가 교통을 완화할 것입니다.|缓解|新公路将缓解交通压力。
 ease-1|calmar|La medicina calmará el dolor.|덜어 주다|그 약이 통증을 덜어 줄 것입니다.|减轻|这药能减轻疼痛。
-mitigate-1|mitigar|Tomamos medidas para mitigar el riesgo.|경감하다|위험을 경감하기 위한 조치를 취했습니다.|降低风险|我们采取措施降低风险。
+mitigate-1|mitigar|Tomamos medidas para mitigar el riesgo.|경감하다|위험을 경감하기 위한 조치를 취했습니다.|减轻|我们采取措施降低风险。
 exacerbate-1|exacerbar|La lluvia exacerbó el problema del tráfico.|악화시키다|비가 교통 문제를 악화시켰습니다.|加剧|雨水加剧了交通问题。
 deteriorate-1|deteriorarse|El edificio se ha deteriorado con el tiempo.|악화되다|그 건물은 시간이 지나며 낡았습니다.|恶化|这栋楼随着时间推移逐渐破旧。
 aggravate-1|agravar|El estrés puede agravar la enfermedad.|심해지게 하다|스트레스는 병을 심해지게 할 수 있습니다.|加重|压力会加重病情。
-augment-1|incrementar|Ella trabaja a tiempo parcial para incrementar sus ingresos.|늘리다|그녀는 수입을 늘리려고 시간제로 일합니다.|增加收入|她做兼职来增加收入。
+augment-1|incrementar|Ella trabaja a tiempo parcial para incrementar sus ingresos.|늘리다|그녀는 수입을 늘리려고 시간제로 일합니다.|增加|她做兼职来增加收入。
 bolster-1|reforzar|La campaña publicitaria reforzó las ventas.|북돋우다|광고 캠페인이 매출을 북돋웠습니다.|提振|广告宣传提振了销售。
 foster-1|fomentar|Queremos fomentar el trabajo en equipo.|조성하다|팀워크를 조성하고 싶습니다.|培养|我们想培养团队合作精神。
-cultivate-1|cultivar relaciones|Cultivamos buenas relaciones con los proveedores.|쌓다|공급업체와 좋은 관계를 쌓고 있습니다.|建立|我们与供应商建立良好的关系。
+cultivate-1|cultivar|Cultivamos buenas relaciones con los proveedores.|쌓다|공급업체와 좋은 관계를 쌓고 있습니다.|建立|我们与供应商建立良好的关系。
 nurture-1|nutrir|Los buenos gerentes nutren el talento.|키우다|좋은 관리자는 인재를 키웁니다.|培育|好的经理会培育人才。
 stimulate-1|estimular|Bajar los impuestos puede estimular la economía.|자극하다|세금을 낮추면 경제가 활성화될 수 있습니다.|刺激|减税可能会刺激经济。
 accelerate-1|acelerar|Tenemos que acelerar la producción.|가속하다|생산을 가속해야 합니다.|加快|我们需要加快生产。
 hinder-1|entorpecer|El mal tiempo entorpeció el trabajo.|지장을 주다|악천후가 작업에 지장을 주었습니다.|妨碍|恶劣天气妨碍了工作。
 impede-1|impedir|Los altos costes impiden el crecimiento.|가로막다|높은 비용이 성장을 가로막습니다.|阻碍|高成本阻碍了发展。
-hamper-1|obstaculizar|La huelga obstaculizó las entregas.|방해하다 배송을|파업이 배송을 방해했습니다.|阻挠|罢工影响了送货。
+hamper-1|obstaculizar|La huelga obstaculizó las entregas.|방해하다|파업이 배송을 방해했습니다.|阻挠|罢工影响了送货。
 deter-1|disuadir|Las cámaras disuaden los robos.|억제하다|카메라는 도난을 억제합니다.|威慑|摄像头能威慑偷窃行为。
 curb-1|frenar|El gobierno quiere frenar la inflación.|억누르다|정부는 인플레이션을 억누르려 합니다.|抑制|政府想抑制通货膨胀。
 curtail-1|cercenar|Tuvimos que cercenar el presupuesto de viajes.|축소하다|출장 예산을 축소해야 했습니다.|缩减|我们不得不缩减差旅预算。
-trim-2|ajustar costes|La empresa piensa ajustar los costes.|절감하다|그 회사는 비용을 절감할 계획입니다.|削减开支|公司计划削减开支。
+trim-2|ajustar|La empresa piensa ajustar los costes.|절감하다|그 회사는 비용을 절감할 계획입니다.|削减|公司计划削减开支。
 slash-1|rebajar drásticamente|La tienda rebajó drásticamente los precios a la mitad.|대폭 삭감하다|그 가게는 가격을 반으로 대폭 낮췄습니다.|大幅削减|商店把价格大幅削减了一半。
-allot-1|adjudicar|A cada ponente se le adjudican diez minutos.|할당하다|각 연사에게 10분씩 할당됩니다.|分配时间|每位演讲者分配十分钟。
-earmark-1|reservar fondos|El dinero está reservado para reparaciones.|배정하다|그 돈은 수리비로 배정되어 있습니다.|专款专用|这笔钱专门用于维修。
+allot-1|adjudicar|A cada ponente se le adjudican diez minutos.|할당하다|각 연사에게 10분씩 할당됩니다.|分配|每位演讲者分配十分钟。
+earmark-1|reservar|El dinero está reservado para reparaciones.|배정하다|그 돈은 수리비로 배정되어 있습니다.|指定用途|这笔钱专门用于维修。
 disburse-1|desembolsar|Los fondos se desembolsarán el próximo mes.|지출하다|자금은 다음 달에 지출됩니다.|拨付|资金将于下个月拨付。
 conform-1|ajustarse|El edificio debe ajustarse a la normativa contra incendios.|부합하다|그 건물은 소방 규정에 부합해야 합니다.|符合规定|这栋楼必须符合消防规定。
 deviate-1|desviarse|No se desvíe del plan, por favor.|벗어나다|계획에서 벗어나지 마세요.|偏离|请不要偏离计划。
 uphold-1|defender|Defendemos altos estándares éticos.|지키다|우리는 높은 윤리 기준을 지킵니다.|坚持|我们坚持高的道德标准。
-endorse-2|endosar|Endose el cheque por detrás.|배서하다|수표 뒷면에 배서해 주세요.|背书签名|请在支票背面签名。
-validate-1|validar|Valide su tique de aparcamiento en el mostrador.|인증받다|카운터에서 주차권을 인증받으세요.|盖章确认|请在柜台给停车票盖章确认。
+endorse-2|endosar|Endose el cheque por detrás.|배서하다|수표 뒷면에 배서해 주세요.|背书|请在支票背面签名。
+validate-1|validar|Valide su tique de aparcamiento en el mostrador.|인증받다|카운터에서 주차권을 인증받으세요.|确认|请在柜台给停车票盖章确认。
 corroborate-1|corroborar|Los datos corroboran nuestra teoría.|뒷받침하다|데이터가 우리 이론을 뒷받침합니다.|证实|数据证实了我们的理论。
 substantiate-1|fundamentar|¿Puede fundamentar su afirmación?|입증하다|주장을 입증할 수 있나요?|证明|你能证明你的说法吗?
-ascertain-1|averiguar los hechos|Tenemos que averiguar los hechos.|확인 규명하다|사실을 확인해야 합니다.|查明事实|我们需要查明事实。
+ascertain-1|averiguar|Tenemos que averiguar los hechos.|규명하다|사실을 확인해야 합니다.|查明|我们需要查明事实。
 discern-1|discernir|Es difícil discernir la diferencia.|분간하다|차이를 분간하기 어렵습니다.|辨别|很难辨别其中的差别。
-deduce-1|deducir causa|Podemos deducir la causa a partir de los datos.|추론하다|데이터로부터 원인을 추론할 수 있습니다.|推断|我们可以从数据中推断原因。
+deduce-1|deducir|Podemos deducir la causa a partir de los datos.|추론하다|데이터로부터 원인을 추론할 수 있습니다.|推断|我们可以从数据中推断原因。
 infer-1|inferir|¿Qué podemos inferir de estos resultados?|추측하다|이 결과에서 무엇을 추측할 수 있을까요?|推论|我们能从这些结果中推论出什么?
 speculate-1|especular|Es demasiado pronto para especular.|짐작하다|짐작하기에는 너무 이릅니다.|猜测|现在猜测还为时过早。
 contemplate-1|contemplar|Ella está contemplando un cambio de carrera.|숙고하다|그녀는 진로 변경을 숙고하고 있습니다.|考虑|她正在考虑转行。
@@ -83,12 +83,12 @@ convey-1|transmitir|Transmita mi agradecimiento a su equipo.|전하다|팀원들
 outline-2|esbozar|El director ejecutivo esbozó la nueva estrategia.|개요를 설명하다|최고 경영자가 새 전략의 개요를 설명했습니다.|概述|首席执行官概述了新战略。
 underscore-1|subrayar|El informe subraya la necesidad de cambio.|역설하다|그 보고서는 변화의 필요성을 역설합니다.|凸显|报告凸显了变革的必要性。
 stress-1|recalcar|Ella recalcó la importancia de la seguridad.|힘주어 말하다|그녀는 안전의 중요성을 힘주어 말했습니다.|着重强调|她着重强调了安全的重要性。
-concede-1|admitir a regañadientes|Él admitió que el plan tenía problemas.|인정하다 마지못해|그는 계획에 문제가 있음을 인정했습니다.|承认|他承认计划有问题。
+concede-1|admitir a regañadientes|Él admitió que el plan tenía problemas.|인정하다|그는 계획에 문제가 있음을 인정했습니다.|承认|他承认计划有问题。
 dispute-2|impugnar|El cliente impugnó el cargo.|이의를 제기하다|고객이 그 요금에 이의를 제기했습니다.|质疑|顾客对这笔费用提出了质疑。
 refute-1|refutar|La empresa refutó las acusaciones.|반박하다|그 회사는 주장을 반박했습니다.|驳斥|公司驳斥了这些说法。
 contradict-1|contradecir|Los dos informes se contradicen.|모순되다|두 보고서는 서로 모순됩니다.|矛盾|这两份报告相互矛盾。
 comprehensive-1|integral|Ofrecemos un programa de formación integral.|포괄적인|포괄적인 교육 프로그램을 제공합니다.|全面|我们提供全面的培训计划。
-exhaustive-1|exhaustivo|El equipo hizo una búsqueda exhaustiva.|철저한 조사의|팀은 철저하게 조사했습니다.|详尽|团队进行了详尽的搜查。
+exhaustive-1|exhaustivo|El equipo hizo una búsqueda exhaustiva.|철저한|팀은 철저하게 조사했습니다.|详尽|团队进行了详尽的搜查。
 thorough-1|minucioso|El inspector hizo una revisión minuciosa.|면밀한|검사관이 면밀하게 점검했습니다.|彻底|检查员做了彻底的检查。
 thoroughly-1|a fondo|Lea el contrato a fondo.|철저히|계약서를 철저히 읽어 주세요.|彻底地|请彻底读一遍合同。
 concise-1|conciso|Que su informe sea conciso.|간결한|보고서를 간결하게 써 주세요.|简洁|请让报告简洁一些。
@@ -101,19 +101,19 @@ vague-1|vago|Su respuesta fue vaga.|막연한|그의 대답은 막연했습니�
 preliminary-1|preliminar|Los resultados preliminares parecen buenos.|예비의|예비 결과가 좋아 보입니다.|初步|初步结果看起来不错。
 interim-1|interino|Ella es la gerente interina.|임시의|그녀는 임시 관리자입니다.|临时代理|她是临时代理经理。
 definitive-1|definitivo|Daremos una respuesta definitiva la próxima semana.|최종적인|다음 주에 최종 답변을 드리겠습니다.|最终答复|我们下周给出最终答复。
-conclusive-1|concluyente|No hay pruebas concluyentes.|결정적인 증거의|결정적인 증거는 없습니다.|确凿|没有确凿的证据。
-pertinent-1|relevante|Incluya toda la información relevante.|적절한 관련의|관련 정보를 모두 포함해 주세요.|有关|请附上所有有关信息。
+conclusive-1|concluyente|No hay pruebas concluyentes.|결정적인|결정적인 증거는 없습니다.|确凿|没有确凿的证据。
+pertinent-1|relevante|Incluya toda la información relevante.|관련 있는|관련 정보를 모두 포함해 주세요.|有关|请附上所有有关信息。
 applicable-1|aplicable|Rellene todas las secciones aplicables.|해당하는|해당하는 항목을 모두 작성해 주세요.|适用|请填写所有适用的部分。
 entitled-1|con derecho|Usted tiene derecho a un reembolso completo.|권리가 있는|전액 환불을 받으실 권리가 있습니다.|有权|您有权获得全额退款。
-liable-1|responsable legal|La empresa es responsable de los daños.|책임이 있는|그 회사는 손해에 대해 책임이 있습니다.|负有责任|公司对损失负有责任。
-accountable-1|responsable ante|Los gerentes son responsables de sus equipos.|책임을 지는|관리자는 자신의 팀에 대해 책임을 집니다.|问责|经理要对自己的团队负责。
-authentic-1|auténtico de sabor|El restaurante sirve comida tailandesa auténtica.|정통의|그 식당은 정통 태국 음식을 제공합니다.|正宗|这家餐厅供应正宗的泰国菜。
+liable-1|responsable|La empresa es responsable de los daños.|책임이 있는|그 회사는 손해에 대해 책임이 있습니다.|负有责任|公司对损失负有责任。
+accountable-1|responsable|Los gerentes son responsables de sus equipos.|책임을 지는|관리자는 자신의 팀에 대해 책임을 집니다.|问责|经理要对自己的团队负责。
+authentic-1|auténtico|El restaurante sirve comida tailandesa auténtica.|정통의|그 식당은 정통 태국 음식을 제공합니다.|正宗|这家餐厅供应正宗的泰国菜。
 genuine-1|genuino|Este bolso es de cuero genuino.|진품의|이 가방은 진짜 가죽으로 만들었습니다.|真皮|这个包是真皮做的。
 legitimate-1|legítimo|¿Es este un negocio legítimo?|합법적인|이것은 합법적인 사업인가요?|合法|这是合法的生意吗?
 credible-1|creíble|Necesitamos fuentes creíbles.|신뢰할 만한|신뢰할 만한 출처가 필요합니다.|可信|我们需要可信的来源。
 reputable-1|de buena reputación|Compre siempre a un distribuidor de buena reputación.|평판 좋은|항상 평판 좋은 판매업자에게서 사세요.|信誉好|一定要从信誉好的经销商那里买。
 acclaimed-1|aclamado|Ella es una autora aclamada.|호평받는|그녀는 호평받는 작가입니다.|广受赞誉|她是一位广受赞誉的作家。
-esteemed-1|estimado|Él es un miembro estimado de nuestro equipo.|존경받는 구성원의|그는 우리 팀의 존경받는 일원입니다.|备受尊敬|他是我们团队中备受尊敬的一员。
+esteemed-1|estimado|Él es un miembro estimado de nuestro equipo.|존경받는|그는 우리 팀의 존경받는 일원입니다.|备受尊敬|他是我们团队中备受尊敬的一员。
 distinguished-1|distinguido|Damos la bienvenida a nuestros distinguidos invitados.|저명한|저명한 손님들을 환영합니다.|尊贵|我们欢迎尊贵的来宾。
 notable-1|destacable|Hubo un aumento destacable de las ventas.|주목할 만한|매출이 주목할 만큼 늘었습니다.|明显|销售额有明显增长。
 noteworthy-1|digno de mención|Su trabajo es especialmente digno de mención.|눈여겨볼 만한|그녀의 작품은 특히 눈여겨볼 만합니다.|值得注意|她的工作尤其值得注意。
@@ -125,7 +125,7 @@ tangible-1|tangible|Necesitamos resultados tangibles.|가시적인|가시적인 
 intangible-1|intangible|El valor de marca es un activo intangible.|무형의|브랜드 가치는 무형 자산입니다.|无形|品牌价值是一种无形资产。
 prosperous-1|próspero|Es un pueblo próspero.|번영하는|그곳은 번영하는 마을입니다.|繁荣的|这是一个繁荣的小镇。
 thriving-1|floreciente|Ella dirige un negocio floreciente.|번창하는|그녀는 번창하는 사업을 운영합니다.|兴旺|她经营着一家兴旺的企业。
-sluggish-1|lento en ventas|Las ventas han estado flojas este año.|부진한|올해 매출이 부진했습니다.|低迷|今年的销售一直很低迷。
+sluggish-1|flojo|Las ventas han estado flojas este año.|부진한|올해 매출이 부진했습니다.|低迷|今年的销售一直很低迷。
 stagnant-1|estancado|Los salarios llevan años estancados.|정체된|임금이 수년째 정체되어 있습니다.|停滞|工资多年来一直停滞不前。
 robust-1|sólido|La economía es sólida.|견실한|경제가 견실합니다.|强劲|经济很强劲。
 resilient-1|resiliente|El sector turístico es resiliente.|회복력 있는|관광 산업은 회복력이 있습니다.|有韧性|旅游业很有韧性。
@@ -133,12 +133,12 @@ imperative-1|imprescindible|Es imprescindible que actuemos ya.|긴요한|지금 
 indispensable-1|indispensable|Ella es indispensable para el equipo.|없어서는 안 될|그녀는 팀에 없어서는 안 될 사람입니다.|不可或缺|她对团队来说不可或缺。
 pivotal-1|fundamental|Él tuvo un papel fundamental en el acuerdo.|중추적인|그는 그 거래에서 중추적인 역할을 했습니다.|举足轻重|他在这笔交易中起了举足轻重的作用。
 paramount-1|supremo|La seguridad es lo supremo.|최우선의|안전이 최우선입니다.|至高无上|安全是至高无上的。
-integral-1|esencial del trabajo|La formación es una parte esencial del trabajo.|필수 구성의|교육은 업무의 필수적인 부분입니다.|不可分割|培训是工作中不可分割的一部分。
+integral-1|esencial|La formación es una parte esencial del trabajo.|필수적인|교육은 업무의 필수적인 부분입니다.|不可分割|培训是工作中不可分割的一部分。
 inherent-1|inherente|Toda inversión tiene riesgos inherentes.|내재된|모든 투자에는 내재된 위험이 있습니다.|固有|每项投资都有固有的风险。
 intrinsic-1|intrínseco|El valor intrínseco de la moneda es bajo.|본질적인|그 동전의 본질적 가치는 낮습니다.|内在|这枚硬币的内在价值很低。
 inevitable-1|inevitable|Algunos retrasos son inevitables.|불가피한|일부 지연은 불가피합니다.|不可避免|有些延误是不可避免的。
 imminent-1|inminente|El lanzamiento es inminente.|임박한|출시가 임박했습니다.|即将发生|产品即将发布。
-impending-1|que se avecina|Nos preparamos para la tormenta que se avecina.|다가오는 위협의|다가오는 폭풍에 대비했습니다.|迫近|我们为迫近的暴风雨做了准备。
+impending-1|que se avecina|Nos preparamos para la tormenta que se avecina.|다가오는|다가오는 폭풍에 대비했습니다.|迫近|我们为迫近的暴风雨做了准备。
 subsequent-1|posterior|Las reuniones posteriores serán en línea.|이후의|이후 회의는 온라인으로 열립니다.|随后的|随后的会议将在线上举行。
 subsequently-1|posteriormente|Él entró en dos mil diez y posteriormente fue director ejecutivo.|그 후|그는 2010년에 입사했고 그 후 최고 경영자가 되었습니다.|随后|他二〇一〇年入职,随后成为首席执行官。
 prior-1|previo|No se necesita experiencia previa.|사전의|사전 경험은 필요 없습니다.|事先|不需要事先有经验。
@@ -150,12 +150,12 @@ deliberation-1|deliberación|Tras mucha deliberación, elegimos el segundo plan.
 quorum-1|quórum|No podemos votar sin quórum.|정족수|정족수가 없으면 투표할 수 없습니다.|法定人数|没有达到法定人数就不能投票。
 motion-1|moción|La junta aprobó la moción.|안건 동의|이사회가 그 동의안을 통과시켰습니다.|动议|董事会通过了这项动议。
 adjourn-1|levantar la sesión|Se levantó la sesión a las cinco.|휴회하다|회의는 5시에 휴회했습니다.|休会|会议于五点休会。
-preside-1|presidir|El director ejecutivo presidirá la reunión.|주재하다|최고 경영자가 회의를 주재할 것입니다.|主持会议|首席执行官将主持会议。
+preside-1|presidir|El director ejecutivo presidirá la reunión.|주재하다|최고 경영자가 회의를 주재할 것입니다.|主持|首席执行官将主持会议。
 rapport-1|buena relación|Ella tiene buena relación con los clientes.|친밀한 관계|그녀는 고객들과 친밀한 관계를 맺고 있습니다.|融洽关系|她和客户关系融洽。
 diplomacy-1|diplomacia|El asunto requiere diplomacia.|외교적 수완|그 문제에는 외교적 수완이 필요합니다.|外交手腕|这件事需要外交手腕。
 diplomatic-1|diplomático|Ella dio una respuesta diplomática.|외교적인|그녀는 외교적인 대답을 했습니다.|圆滑|她给出了一个圆滑的回答。
 tactful-1|discreto|Sea discreto con el cliente, por favor.|요령 있는|고객에게 요령 있게 대해 주세요.|得体|请对客户说话得体一些。
-candid-1|cándido en opinión|Gracias por sus comentarios tan francos.|솔직한|솔직한 의견 감사합니다.|坦诚|感谢您坦诚的反馈。
+candid-1|sincero|Gracias por sus comentarios tan francos.|솔직한|솔직한 의견 감사합니다.|坦诚|感谢您坦诚的反馈。
 frank-1|franco|Déjeme ser franco con usted.|숨김없는|숨김없이 말씀드리겠습니다.|坦率|我坦率地跟您说吧。
 constructive-1|constructivo|Tuvimos una discusión constructiva.|건설적인|건설적인 토론을 했습니다.|建设性|我们进行了建设性的讨论。
 dialogue-1|diálogo|Necesitamos un diálogo abierto con el personal.|대화|직원들과 열린 대화가 필요합니다.|对话|我们需要和员工开展开放的对话。

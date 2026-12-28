@@ -10,7 +10,7 @@ method-1|método|Usamos un nuevo método para probar los productos.|방식|제�
 system-1|sistema|El nuevo sistema nos ahorra tiempo.|시스템|새 시스템 덕분에 시간이 절약됩니다.|系统|新系统为我们节省了时间。
 process-1|proceso|El proceso de contratación dura dos semanas.|절차|채용 절차는 2주가 걸립니다.|流程|招聘流程需要两周。
 work-1|funcionar|La impresora no funciona.|작동하다|프린터가 작동하지 않습니다.|运行|打印机不运行了。
-work-2|trabajo diario|Voy al trabajo en bicicleta.|일터|저는 자전거로 일터에 갑니다.|上班|我骑自行车去上班。
+work-2|trabajo|Voy al trabajo en bicicleta.|일터|저는 자전거로 일터에 갑니다.|上班|我骑自行车去上班。
 workplace-1|lugar de trabajo|Queremos un lugar de trabajo seguro para todos.|직장|모두에게 안전한 직장을 원합니다.|工作场所|我们希望每个人都有安全的工作场所。
 coworker-1|compañero de trabajo|Mis compañeros de trabajo me regalaron un pastel.|직장 동료|직장 동료들이 생일 케이크를 주었습니다.|同事|同事们送给我一个生日蛋糕。
 boss-1|jefe|Mi jefe está de viaje de negocios.|상관|제 상관은 출장 중입니다.|老板|我的老板在出差。
@@ -56,7 +56,7 @@ sport-1|deporte|¿Cuál es tu deporte favorito?|스포츠|가장 좋아하는 �
 game-1|partido|Nuestro equipo ganó el partido.|경기|우리 팀이 경기에서 이겼습니다.|比赛|我们队赢了比赛。
 rest-1|descanso|Necesitas descanso después del viaje.|휴식|여행 후에는 휴식이 필요합니다.|休息|旅行后你需要休息一下。
 sleep-1|dormir|No pude dormir en el avión.|자다|비행기에서 잠을 잘 수 없었습니다.|睡觉|我在飞机上睡不着觉。
-food-1|comida preparada|La comida del evento estaba deliciosa.|음식|행사 음식이 맛있었습니다.|食物|活动上的食物很好吃。
+food-1|comida|La comida del evento estaba deliciosa.|음식|행사 음식이 맛있었습니다.|食物|活动上的食物很好吃。
 drink-1|bebida|Las bebidas son gratis para todos los invitados.|음료|모든 손님에게 음료는 무료입니다.|饮料|所有客人的饮料都免费。
 fruit-1|fruta|La tienda vende fruta fresca.|과일|그 가게는 신선한 과일을 팝니다.|水果|这家店卖新鲜水果。
 vegetable-1|verdura|Cultivamos nuestras propias verduras.|채소|우리는 채소를 직접 기릅니다.|蔬菜|我们自己种蔬菜。
@@ -71,7 +71,7 @@ clothes-1|ropa|Ella vende ropa en línea.|옷|그녀는 온라인으로 옷을 �
 shoes-1|zapatos|Estos zapatos son cómodos.|신발|이 신발은 편합니다.|鞋|这双鞋很舒服。
 bag-1|bolsa|¿Necesita una bolsa?|가방|봉투 필요하세요?|袋子|您需要袋子吗?
 gift-1|regalo|Compramos un regalo por su jubilación.|선물|그녀의 은퇴 선물을 샀습니다.|礼物|我们为她的退休买了礼物。
-present-1|obsequio|Gracias por el obsequio de cumpleaños.|생일 선물|생일 선물 고마워요.|礼品|谢谢你的生日礼品。
+present-1|obsequio|Gracias por el obsequio de cumpleaños.|선물|생일 선물 고마워요.|礼品|谢谢你的生日礼品。
 flower-1|flor|Enviamos flores al cliente.|꽃|고객에게 꽃을 보냈습니다.|花|我们给客户送了花。
 environment-1|medio ambiente|Queremos proteger el medio ambiente.|환경|우리는 환경을 보호하고 싶습니다.|环境|我们想保护环境。
 nature-1|naturaleza|El hotel está rodeado de naturaleza.|자연|그 호텔은 자연에 둘러싸여 있습니다.|大自然|酒店被大自然环绕。
@@ -84,7 +84,7 @@ community-1|comunidad|La empresa apoya a la comunidad local.|지역 사회|그 �
 neighbor-1|vecino|Nuestros vecinos son muy amables.|이웃|우리 이웃들은 아주 친절합니다.|邻居|我们的邻居很友善。
 resident-1|residente|Los residentes pueden aparcar gratis.|주민|주민은 무료로 주차할 수 있습니다.|居民|居民可以免费停车。
 town-1|pueblo|Ella creció en un pueblo pequeño.|마을|그녀는 작은 마을에서 자랐습니다.|小镇|她在一个小镇长大。
-village-1|aldea|La excursión visita una aldea de pescadores.|시골 마을|투어는 어촌 시골 마을을 방문합니다.|村庄|游览行程包括参观一个渔村。
+village-1|aldea|La excursión visita una aldea de pescadores.|마을|투어는 어촌 시골 마을을 방문합니다.|村庄|游览行程包括参观一个渔村。
 school-1|escuela|La empresa donó computadoras a la escuela.|학교|그 회사는 학교에 컴퓨터를 기증했습니다.|学校|公司向学校捐赠了电脑。
 university-1|universidad|Ella se graduó en la universidad el año pasado.|대학교|그녀는 작년에 대학교를 졸업했습니다.|大学|她去年大学毕业。
 student-1|estudiante|Los estudiantes tienen descuento en las entradas.|학생|학생은 표를 할인받습니다.|学生|学生买票有折扣。
@@ -94,14 +94,14 @@ lesson-1|lección|La primera lección es gratis.|레슨|첫 레슨은 무료입�
 teacher-1|profesor|Nuestro profesor es de Canadá.|선생님|우리 선생님은 캐나다 출신입니다.|老师|我们的老师来自加拿大。
 newspaper-1|periódico|Lo leí en el periódico.|신문|신문에서 그 기사를 읽었습니다.|报纸|我在报纸上看到了这件事。
 magazine-1|revista|Nuestro producto salió en una revista popular.|잡지|우리 제품이 인기 잡지에 실렸습니다.|杂志|我们的产品登上了一本热门杂志。
-article-1|artículo de prensa|¿Leíste el artículo de prensa sobre nuestra empresa?|기사|우리 회사에 관한 기사 읽었어요?|文章|你看了那篇关于我们公司的文章吗?
+article-1|artículo|¿Leíste el artículo de prensa sobre nuestra empresa?|기사|우리 회사에 관한 기사 읽었어요?|文章|你看了那篇关于我们公司的文章吗?
 news-1|noticias|Escuché las noticias en la radio.|뉴스|라디오에서 뉴스를 들었습니다.|新闻|我在收音机里听到了新闻。
 radio-1|radio|El anuncio saldrá en la radio.|라디오|그 광고는 라디오에 나올 것입니다.|收音机|这则广告将在电台播出。
 television-1|televisión|La entrevista salió en televisión.|텔레비전|그 인터뷰는 텔레비전에 방송되었습니다.|电视|这次采访在电视上播出了。
 movie-1|película|Veamos una película este fin de semana.|영화|이번 주말에 영화 봐요.|电影|我们这个周末去看电影吧。
 music-1|música|Ponen música suave en el vestíbulo.|음악|로비에는 잔잔한 음악이 흐릅니다.|音乐|大堂里播放着轻柔的音乐。
 picture-1|foto|¿Puedo sacar una foto aquí?|사진|여기서 사진 찍어도 되나요?|照片|我可以在这里拍照片吗?
-photo-1|fotografía|Envíeme una fotografía del producto.|사진 이미지|제품 사진 이미지를 보내 주세요.|相片|请给我发一张产品的相片。
+photo-1|fotografía|Envíeme una fotografía del producto.|사진|제품 사진 이미지를 보내 주세요.|相片|请给我发一张产品的相片。
 camera-1|cámara|La cámara es fácil de usar.|카메라|그 카메라는 사용하기 쉽습니다.|相机|这台相机很好用。
 art-1|arte|El museo tiene una gran colección de arte.|예술|그 박물관에는 예술 작품이 많습니다.|艺术|博物馆有大量艺术收藏。
 story-1|historia|La revista publicó una historia sobre nuestro director general.|이야기|잡지에 우리 사장님에 관한 이야기가 실렸습니다.|故事|杂志刊登了一篇关于我们总裁的故事。
@@ -121,7 +121,7 @@ world-1|mundo|La empresa vende productos en todo el mundo.|세계|그 회사는 
 language-1|idioma|¿Cuántos idiomas hablas?|언어|몇 개 언어를 하세요?|语言|你会说几种语言?
 english-1|inglés|En nuestras reuniones se usa el inglés.|영어|우리 회의에서는 영어를 사용합니다.|英语|我们开会时用英语。
 culture-1|cultura|Los visitantes disfrutan de la cultura local.|문화|방문객들은 현지 문화를 즐깁니다.|文化|游客们很享受当地文化。
-history-1|historia del lugar|El pueblo tiene una larga historia.|역사|그 마을은 역사가 깁니다.|历史|这个小镇历史悠久。
+history-1|historia|El pueblo tiene una larga historia.|역사|그 마을은 역사가 깁니다.|历史|这个小镇历史悠久。
 center-1|centro|El centro comercial abre a las diez.|센터|쇼핑센터는 10시에 문을 엽니다.|中心|购物中心十点开门。
 post-office-1|oficina de correos|Tengo que ir a la oficina de correos.|우체국|우체국에 가야 합니다.|邮局|我得去一趟邮局。
 police-1|policía|Llame a la policía, por favor.|경찰|경찰에 신고해 주세요.|警察|请报警。
@@ -158,4 +158,4 @@ device-1|dispositivo|Apaguen todos los dispositivos electrónicos.|기기|모든
 electronic-1|electrónico|Vendemos productos electrónicos.|전자의|우리는 전자 제품을 판매합니다.|电子|我们销售电子产品。
 link-1|enlace|Haga clic en el enlace para ver los detalles.|링크|자세한 내용은 링크를 클릭하세요.|链接|点击链接查看详情。
 click-1|hacer clic|Haga clic aquí para iniciar el vídeo.|클릭하다|동영상을 시작하려면 여기를 클릭하세요.|点击|点击这里播放视频。
-search-1|buscar en línea|Puede buscar productos en nuestro sitio web.|검색하다|저희 웹사이트에서 제품을 검색할 수 있습니다.|搜索|您可以在我们的网站上搜索产品。
+search-1|buscar|Puede buscar productos en nuestro sitio web.|검색하다|저희 웹사이트에서 제품을 검색할 수 있습니다.|搜索|您可以在我们的网站上搜索产品。

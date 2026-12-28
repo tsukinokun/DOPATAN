@@ -45,7 +45,7 @@ left-1|izquierdo|El ascensor está a su izquierda.|왼쪽의|엘리베이터는 
 wrong-1|equivocado|Creo que este número está equivocado.|틀린|이 숫자가 틀린 것 같습니다.|错|我觉得这个数字错了。
 true-1|verdadero|¿Es verdad que la tienda va a cerrar?|사실인|그 가게가 문을 닫는다는 게 사실인가요?|真的|这家店要关门是真的吗?
 real-1|auténtico|Este es un bolso de cuero auténtico.|진짜의|이것은 진짜 가죽 가방입니다.|真正|这是真正的皮包。
-sure-1|seguro de algo|¿Está seguro de la fecha?|확실한|날짜가 확실한가요?|确定|你确定是这个日期吗?
+sure-1|seguro|¿Está seguro de la fecha?|확실한|날짜가 확실한가요?|确定|你确定是这个日期吗?
 free-2|libre|¿Está libre el jueves por la tarde?|한가한|목요일 오후에 한가하세요?|空闲|你星期四下午空闲吗?
 able-1|capaz|¿Podrás venir a la fiesta?|할 수 있는|파티에 올 수 있겠어요?|能够|你能够来参加聚会吗?
 late-2|hasta tarde|Ella trabaja hasta tarde a menudo.|늦게까지|그녀는 자주 늦게까지 일합니다.|很晚|她经常工作到很晚。
@@ -69,14 +69,14 @@ afford-1|permitirse|No podemos permitirnos un coche nuevo este año.|여유가 �
 borrow-1|pedir prestado|¿Puedo pedirte prestada la grapadora?|빌리다|스테이플러 좀 빌릴 수 있을까요?|借|我可以借一下你的订书机吗?
 lend-1|prestar|El banco nos prestó dinero para la nueva tienda.|빌려주다|은행이 새 가게를 위해 돈을 빌려주었습니다.|借给|银行借给我们钱开新店。
 owe-1|deber|¿Cuánto te debo?|빚지다|제가 얼마를 빚졌죠?|欠|我欠你多少钱?
-receipt-2|recepción de envío|Confirme la recepción de este correo, por favor.|수령|이 이메일의 수령을 확인해 주세요.|收到确认|请确认收到这封邮件。
+receipt-2|recepción|Confirme la recepción de este correo, por favor.|수령|이 이메일의 수령을 확인해 주세요.|收到|请确认收到这封邮件。
 order-number-1|número de pedido|Tenga listo su número de pedido.|주문 번호|주문 번호를 준비해 주세요.|订单号|请准备好您的订单号。
 customer-number-1|número de cliente|Introduzca su número de cliente.|고객 번호|고객 번호를 입력하세요.|客户编号|请输入您的客户编号。
-tip-1|consejo práctico|Aquí tiene algunos consejos prácticos para su viaje.|요령|여행에 도움이 되는 요령을 알려 드립니다.|窍门|这里有一些旅行小窍门。
+tip-1|consejo|Aquí tiene algunos consejos prácticos para su viaje.|요령|여행에 도움이 되는 요령을 알려 드립니다.|窍门|这里有一些旅行小窍门。
 advice-1|consejo|Gracias por tu consejo.|조언|조언 감사합니다.|建议|谢谢你的建议。
 plan-3|tarifa|Esta tarifa de teléfono incluye llamadas gratis.|요금제|이 휴대폰 요금제에는 무료 통화가 포함되어 있습니다.|套餐|这个手机套餐包含免费通话。
 option-1|opción|Hay tres opciones de pago.|선택 사항|결제 선택 사항은 세 가지입니다.|选项|有三种付款选项。
-choice-1|surtido|La tienda tiene un amplio surtido de zapatos.|선택의 폭|그 가게는 신발 선택의 폭이 넓습니다.|选择|这家店的鞋子选择很多。
+choice-1|surtido|La tienda tiene un amplio surtido de zapatos.|선택|그 가게는 신발 선택의 폭이 넓습니다.|选择|这家店的鞋子选择很多。
 order-4|ordenar|El gerente ordenó a todos salir del edificio.|명령하다|부장님은 모두에게 건물에서 나가라고 명령했습니다.|命令|经理命令所有人离开大楼。
 manage-1|dirigir|Ella dirige un equipo de diez personas.|관리하다|그녀는 열 명으로 된 팀을 관리합니다.|管理|她管理着一个十人团队。
 lead-1|encabezar|Él encabezará el nuevo proyecto.|이끌다|그가 새 프로젝트를 이끌 것입니다.|带领|他将带领新项目。
@@ -134,7 +134,7 @@ editor-1|editor|El editor revisó el artículo.|편집자|편집자가 기사를
 receptionist-1|recepcionista|El recepcionista le dará una tarjeta de visitante.|접수원|접수원이 방문객 명찰을 드릴 것입니다.|接待员|接待员会给您一个访客证。
 salesperson-1|vendedor|El vendedor explicó las características.|판매원|판매원이 기능을 설명해 주었습니다.|销售员|销售员介绍了产品的功能。
 security-guard-1|guardia de seguridad|Muestre su identificación al guardia de seguridad.|경비원|경비원에게 신분증을 보여 주세요.|保安|请向保安出示您的证件。
-security-1|seguridad aeroportuaria|La seguridad es estricta en el aeropuerto.|보안|공항 보안이 철저합니다.|安保|机场的安保很严。
+security-1|seguridad|La seguridad es estricta en el aeropuerto.|보안|공항 보안이 철저합니다.|安保|机场的安保很严。
 breakfast-1|desayuno|El desayuno se sirve desde las siete.|아침 식사|아침 식사는 7시부터 제공됩니다.|早餐|早餐七点开始供应。
 snack-1|tentempié|Habrá tentempiés en el taller.|간식|워크숍에서 간식이 제공됩니다.|点心|研习会上会提供点心。
 dessert-1|postre|¿Quiere postre?|디저트|디저트 드시겠어요?|甜点|您要甜点吗?

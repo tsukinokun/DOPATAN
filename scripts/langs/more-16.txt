@@ -5,7 +5,7 @@ implement-1|implementar|Implementaremos la nueva política en abril.|시행하�
 comply-1|cumplir con|Todos los productos cumplen con las normas de seguridad.|준수하다|모든 제품은 안전 규정을 준수합니다.|符合|所有产品都符合安全规定。
 complimentary-1|de cortesía|El desayuno es de cortesía para los huéspedes.|무료로 제공되는|투숙객에게는 아침 식사가 무료로 제공됩니다.|赠送的|早餐是免费赠送给客人的。
 exceed-1|superar|Las ventas superaron nuestras expectativas.|초과하다|매출이 우리 기대를 초과했습니다.|超过|销售额超过了我们的预期。
-enterprise-1|empresa pequeña|El programa apoya a las pequeñas empresas.|기업체|그 프로그램은 소기업을 지원합니다.|企业单位|这个项目支持小型企业。
+enterprise-1|empresa|El programa apoya a las pequeñas empresas.|기업체|그 프로그램은 소기업을 지원합니다.|企业单位|这个项目支持小型企业。
 conglomerate-1|conglomerado|La empresa forma parte de un gran conglomerado.|대기업 집단|그 회사는 큰 대기업 집단의 일부입니다.|企业集团|这家公司隶属于一个大型企业集团。
 venture-1|empresa nueva|La nueva empresa fue un gran éxito.|벤처 사업|새 벤처 사업은 큰 성공을 거두었습니다.|新事业|这项新事业非常成功。
 joint-venture-1|empresa conjunta|Las dos empresas formaron una empresa conjunta en China.|합작 회사|두 회사는 중국에 합작 회사를 세웠습니다.|合资企业|两家公司在中国成立了合资企业。
@@ -41,11 +41,11 @@ outlook-1|perspectivas|Las perspectivas para el próximo año son buenas.|전망
 prospect-1|expectativa|Las expectativas de crecimiento son excelentes.|가망|성장 가망이 아주 큽니다.|前途|增长的前途非常好。
 feasible-1|factible|¿Es el plan factible económicamente?|실현 가능한|그 계획은 재정적으로 실현 가능한가요?|可行|这个计划在财务上可行吗?
 viable-1|viable|Necesitamos un plan de negocio viable.|실행 가능한|실행 가능한 사업 계획이 필요합니다.|切实可行|我们需要一个切实可行的商业计划。
-contingency-1|contingencia|Tenemos un plan de contingencia para el mal tiempo.|비상사태 대비|악천후에 대비한 비상 계획이 있습니다.|应急|我们有一个应对恶劣天气的应急计划。
+contingency-1|contingencia|Tenemos un plan de contingencia para el mal tiempo.|비상 대책|악천후에 대비한 비상 계획이 있습니다.|应急|我们有一个应对恶劣天气的应急计划。
 benchmark-1|referente|Este producto es el referente de calidad.|기준점|이 제품은 품질의 기준점입니다.|标杆|这款产品是质量的标杆。
-criterion-1|criterio|La experiencia es el criterio principal para este trabajo.|판단 기준|경력이 이 일의 주요 판단 기준입니다.|标准条件|经验是这份工作的主要标准。
-metric-1|indicador|La satisfacción del cliente es un indicador clave.|지표|고객 만족도는 핵심 지표입니다.|指标数据|顾客满意度是一个关键指标。
-leverage-1|aprovechar marca|Podemos aprovechar nuestra marca para entrar en nuevos mercados.|활용하다|브랜드를 활용해 새 시장에 진출할 수 있습니다.|借助|我们可以借助品牌进入新市场。
+criterion-1|criterio|La experiencia es el criterio principal para este trabajo.|판단 기준|경력이 이 일의 주요 판단 기준입니다.|标准|经验是这份工作的主要标准。
+metric-1|indicador|La satisfacción del cliente es un indicador clave.|지표|고객 만족도는 핵심 지표입니다.|指标|顾客满意度是一个关键指标。
+leverage-1|aprovechar|Podemos aprovechar nuestra marca para entrar en nuevos mercados.|활용하다|브랜드를 활용해 새 시장에 진출할 수 있습니다.|借助|我们可以借助品牌进入新市场。
 capitalize-on-1|sacar partido de|Deberíamos sacar partido de esta tendencia.|기회로 삼다|이 추세를 기회로 삼아야 합니다.|充分利用|我们应该充分利用这一趋势。
 diversify-1|diversificar|La empresa piensa diversificar sus productos.|다각화하다|그 회사는 제품을 다각화할 계획입니다.|多元化|公司计划使产品多元化。
 downsize-1|reducir plantilla|La empresa tuvo que reducir su plantilla.|감원하다|그 회사는 인원을 감원해야 했습니다.|缩减规模|公司不得不缩减员工规模。
@@ -90,7 +90,7 @@ probation-1|período de prueba|Los empleados nuevos están en período de prueba
 seniority-1|antigüedad|Los ascensos no se basan en la antigüedad.|연공서열|승진은 연공서열에 따르지 않습니다.|资历|升职不以资历为依据。
 hierarchy-1|jerarquía|La empresa tiene una jerarquía plana.|위계|그 회사는 위계가 수평적입니다.|等级制度|这家公司的等级制度很扁平。
 subordinate-1|subordinado|Ella trata a sus subordinados con justicia.|부하 직원|그녀는 부하 직원들을 공정하게 대합니다.|下属|她公平对待下属。
-superior-2|superior jerárquico|Informe a su superior jerárquico.|상사|상사에게 보고해 주세요.|上级|请向您的上级汇报。
+superior-2|superior|Informe a su superior jerárquico.|상사|상사에게 보고해 주세요.|上级|请向您的上级汇报。
 peer-1|colega|Ella es respetada por sus colegas.|동료 집단|그녀는 동료들에게 존경받습니다.|同行|她受到同行的尊重。
 liaison-1|enlace|Él hace de enlace entre los dos equipos.|연락 담당자|그는 두 팀 사이의 연락 담당자 역할을 합니다.|联络人|他担任两个团队之间的联络人。
 intermediary-1|intermediario|El banco actuó como intermediario.|중개자|은행이 중개자 역할을 했습니다.|中间人|银行充当了中间人。
@@ -104,7 +104,7 @@ misconduct-1|mala conducta|La mala conducta puede llevar al despido.|비위 행�
 grievance-1|agravio|Los empleados pueden presentar un agravio a recursos humanos.|고충|직원들은 인사부에 고충을 제기할 수 있습니다.|申诉|员工可以向人力资源部提出申诉。
 harassment-1|acoso|La empresa tiene una política estricta contra el acoso.|괴롭힘|그 회사는 괴롭힘에 대해 엄격한 방침이 있습니다.|骚扰|公司对骚扰行为有严格的规定。
 discrimination-1|discriminación|No se permite ningún tipo de discriminación.|차별|어떤 종류의 차별도 허용되지 않습니다.|歧视|不允许任何形式的歧视。
-diversity-1|diversidad|Valoramos la diversidad en el lugar de trabajo.|다양성 존중|우리는 직장 내 다양성을 중시합니다.|多元化发展|我们重视工作场所的多元化。
+diversity-1|diversidad|Valoramos la diversidad en el lugar de trabajo.|다양성|우리는 직장 내 다양성을 중시합니다.|多样性|我们重视工作场所的多元化。
 inclusive-1|inclusivo|Queremos un lugar de trabajo inclusivo.|포용적인|포용적인 직장을 원합니다.|包容|我们希望打造一个包容的工作场所。
 morale-1|moral|La bonificación levantó la moral del personal.|사기|상여금이 직원들의 사기를 높였습니다.|士气|奖金提升了员工的士气。
 burnout-1|agotamiento|Las jornadas largas pueden causar agotamiento.|번아웃|장시간 근무는 번아웃을 일으킬 수 있습니다.|职业倦怠|长时间工作会导致职业倦怠。
@@ -115,8 +115,8 @@ fringe-benefit-1|prestación adicional|Las prestaciones adicionales incluyen un 
 stipend-1|estipendio|Los becarios reciben un estipendio mensual.|지원금|인턴들은 매달 지원금을 받습니다.|补助金|实习生每月领取补助金。
 remuneration-1|retribución|El paquete de retribución es muy atractivo.|보수|보수 조건이 아주 매력적입니다.|报酬|报酬待遇非常有吸引力。
 severance-pay-1|indemnización por despido|Los trabajadores despedidos reciben una indemnización por despido.|퇴직 수당|해고된 직원들은 퇴직 수당을 받습니다.|遣散费|被裁员工可以领取遣散费。
-workshop-2|taller de carpintería|Los muebles se hacen en nuestro taller de carpintería.|작업장|가구는 우리 작업장에서 만듭니다.|作坊|家具是在我们的作坊里制作的。
-apprentice-1|aprendiz de oficio|Él empezó como aprendiz en la panadería.|견습생|그는 빵집 견습생으로 시작했습니다.|学徒|他最初在面包店当学徒。
+workshop-2|taller|Los muebles se hacen en nuestro taller de carpintería.|작업장|가구는 우리 작업장에서 만듭니다.|作坊|家具是在我们的作坊里制作的。
+apprentice-1|aprendiz|Él empezó como aprendiz en la panadería.|견습생|그는 빵집 견습생으로 시작했습니다.|学徒|他最初在面包店当学徒。
 internship-1|prácticas|Ella hizo prácticas en un banco.|인턴십|그녀는 은행에서 인턴십을 했습니다.|实习|她在一家银行实习过。
 fellowship-1|beca de investigación|Él recibió una beca de investigación.|연구 장학금|그는 연구 장학금을 받았습니다.|研究奖学金|他获得了研究奖学金。
 sabbatical-1|año sabático|El profesor está de año sabático este año.|안식년|그 교수는 올해 안식년입니다.|学术休假|这位教授今年在学术休假。
@@ -133,7 +133,7 @@ etiquette-1|etiqueta|Siga la etiqueta básica del correo electrónico.|예절|�
 code-of-conduct-1|código de conducta|Todo el personal debe firmar el código de conducta.|행동 강령|모든 직원은 행동 강령에 서명해야 합니다.|行为准则|全体员工必须签署行为准则。
 compliance-1|cumplimiento normativo|Nos tomamos muy en serio el cumplimiento normativo.|법규 준수|우리는 법규 준수를 매우 중요하게 여깁니다.|合规|我们非常重视合规。
 adhere-1|atenerse|Todo el personal debe atenerse a las normas.|고수하다|모든 직원은 규칙을 지켜야 합니다.|遵守|全体员工必须遵守规定。
-abide-by-1|acatar|Los visitantes deben acatar las normas de seguridad.|따르다 규칙을|방문객은 안전 규칙을 따라야 합니다.|遵照|访客必须遵照安全规定。
+abide-by-1|acatar|Los visitantes deben acatar las normas de seguridad.|따르다|방문객은 안전 규칙을 따라야 합니다.|遵照|访客必须遵照安全规定。
 legislation-1|legislación|La nueva legislación protegerá a los consumidores.|법률 제정|새 법률이 소비자를 보호할 것입니다.|立法|新的立法将保护消费者。
 statute-1|estatuto|El estatuto se aprobó en dos mil diez.|법령|그 법령은 2010년에 통과되었습니다.|法令|该法令于二〇一〇年通过。
 ordinance-1|ordenanza|Una ordenanza municipal prohíbe fumar en los parques.|조례|시 조례로 공원 내 흡연이 금지됩니다.|条例|市里的条例禁止在公园吸烟。
@@ -155,7 +155,7 @@ litigation-1|litigio|El caso sigue en litigio.|소송 절차|그 사건은 아�
 arbitration-1|arbitraje|La disputa irá a arbitraje.|중재|그 분쟁은 중재로 넘어갈 것입니다.|仲裁|这起纠纷将提交仲裁。
 mediate-1|mediar|Un abogado mediará entre las dos partes.|조정하다|변호사가 양측 사이를 조정할 것입니다.|调解|一位律师将在双方之间调解。
 verdict-1|veredicto|El jurado llegó a un veredicto.|평결|배심원단이 평결에 이르렀습니다.|裁决|陪审团作出了裁决。
-attorney-1|abogado defensor|Póngase en contacto con nuestro abogado defensor.|변호인|저희 변호인에게 연락하세요.|代理律师|请联系我们的律师。
+attorney-1|abogado|Póngase en contacto con nuestro abogado defensor.|변호인|저희 변호인에게 연락하세요.|代理律师|请联系我们的律师。
 legal-counsel-1|asesor jurídico|Pedimos consejo a nuestro asesor jurídico.|법률 고문|법률 고문에게 조언을 구했습니다.|法律顾问|我们向法律顾问征求了意见。
 notary-1|notario|El documento debe firmarse ante notario.|공증인|그 서류는 공증인 앞에서 서명해야 합니다.|公证人|这份文件必须在公证人面前签署。
 affidavit-1|declaración jurada|Él firmó una declaración jurada.|진술서|그는 진술서에 서명했습니다.|宣誓书|他签署了一份宣誓书。

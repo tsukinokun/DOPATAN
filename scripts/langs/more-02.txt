@@ -69,7 +69,7 @@ catalog-1|catálogo|Envíeme su último catálogo, por favor.|카탈로그|최�
 website-1|sitio web|Puede hacer su pedido en nuestro sitio web.|웹사이트|저희 웹사이트에서 주문하실 수 있습니다.|网站|您可以在我们的网站上订购。
 online-1|en línea|Cada vez más gente compra en línea.|온라인으로|요즘은 더 많은 사람들이 온라인으로 쇼핑합니다.|在线|现在越来越多的人在线购物。
 order-3|pedir|Pedí tres cajas de papel.|주문하다|종이 세 상자를 주문했습니다.|订购|我订购了三箱纸。
-deliver-1|entregar a domicilio|Entregamos a domicilio en cualquier dirección de la ciudad.|배달하다|시내 어느 주소로든 배달합니다.|送|我们可以送到市内任何地址。
+deliver-1|entregar|Entregamos a domicilio en cualquier dirección de la ciudad.|배달하다|시내 어느 주소로든 배달합니다.|送|我们可以送到市内任何地址。
 package-1|paquete|Llegó un paquete para ti esta mañana.|소포|오늘 아침에 소포가 왔습니다.|包裹|今天早上有你的一个包裹。
 parcel-1|bulto|Firme por este bulto, por favor.|택배|이 택배를 받으셨다고 서명해 주세요.|邮包|请签收这个邮包。
 mail-1|enviar por correo|Envié los documentos por correo ayer.|우편으로 보내다|어제 서류를 우편으로 보냈습니다.|邮寄|我昨天邮寄了文件。
@@ -142,8 +142,8 @@ building-1|edificio|Nuestra oficina está en un edificio alto.|건물|우리 사
 floor-1|piso|La sala de reuniones está en el tercer piso.|층|회의실은 3층에 있습니다.|楼层|会议室在三楼。
 elevator-1|ascensor|Tome el ascensor hasta el décimo piso.|엘리베이터|엘리베이터를 타고 10층으로 가세요.|电梯|请坐电梯到十楼。
 stairs-1|escaleras|Use las escaleras durante la inspección.|계단|점검 중에는 계단을 이용해 주세요.|楼梯|检查期间请走楼梯。
-entrance-1|entrada principal|Use la entrada principal, por favor.|입구|정문 입구를 이용해 주세요.|入口|请走正门入口。
-exit-1|salida de emergencia|La salida de emergencia está al final del pasillo.|출구|비상 출구는 복도 끝에 있습니다.|出口|紧急出口在走廊尽头。
+entrance-1|entrada|Use la entrada principal, por favor.|입구|정문 입구를 이용해 주세요.|入口|请走正门入口。
+exit-1|salida|La salida de emergencia está al final del pasillo.|출구|비상 출구는 복도 끝에 있습니다.|出口|紧急出口在走廊尽头。
 lobby-1|vestíbulo|Te esperaré en el vestíbulo.|로비|로비에서 기다리겠습니다.|大堂|我在大堂等你。
 hallway-1|pasillo|La fotocopiadora está en el pasillo.|복도|복사기는 복도에 있습니다.|走廊|复印机在走廊里。
 conference-room-1|sala de reuniones|La sala de reuniones está reservada hasta el mediodía.|회의실|회의실은 정오까지 예약되어 있습니다.|会议室|会议室到中午都被预订了。

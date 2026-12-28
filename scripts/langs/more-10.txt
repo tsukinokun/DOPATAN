@@ -34,14 +34,14 @@ backorder-1|pedido pendiente|Este artículo está en pedido pendiente.|입고 �
 crate-1|cajón de madera|Las botellas están embaladas en cajones de madera.|나무 상자|병들은 나무 상자에 포장되어 있습니다.|木箱|瓶子装在木箱里。
 pallet-1|palé|Las cajas están apiladas en palés.|팔레트|상자들은 팔레트 위에 쌓여 있습니다.|托板|箱子堆放在托板上。
 forklift-1|carretilla elevadora|Solo el personal formado puede conducir la carretilla elevadora.|지게차|교육받은 직원만 지게차를 운전할 수 있습니다.|叉车|只有受过培训的员工才能开叉车。
-unload-1|descargar camión|Los trabajadores están descargando el camión.|짐을 내리다|작업자들이 트럭에서 짐을 내리고 있습니다.|卸货|工人们正在卸货。
+unload-1|descargar|Los trabajadores están descargando el camión.|짐을 내리다|작업자들이 트럭에서 짐을 내리고 있습니다.|卸货|工人们正在卸货。
 fragile-1|frágil|Maneje esta caja con cuidado. Es frágil.|깨지기 쉬운|이 상자는 깨지기 쉬우니 조심해서 다뤄 주세요.|易碎|请小心搬运这个箱子,里面是易碎品。
 damaged-1|dañado|El paquete llegó dañado.|파손된|소포가 파손된 채 도착했습니다.|损坏的|包裹到的时候已经损坏了。
 damage-1|daño|La tormenta causó muchos daños.|피해|폭풍으로 피해가 컸습니다.|损害|暴风雨造成了很大损害。
 assembly-line-1|línea de montaje|Los coches avanzan por la línea de montaje.|조립 라인|자동차가 조립 라인을 따라 움직입니다.|装配线|汽车沿着装配线移动。
 component-1|componente|Compramos componentes en Alemania.|구성품|우리는 독일에서 구성품을 삽니다.|部件|我们从德国购买部件。
 raw-material-1|materia prima|El precio de las materias primas ha subido.|원자재|원자재 가격이 올랐습니다.|原材料|原材料的价格上涨了。
-output-1|producción total|La fábrica duplicó su producción total.|생산량|그 공장은 생산량을 두 배로 늘렸습니다.|产量|工厂的产量翻了一番。
+output-1|producción|La fábrica duplicó su producción total.|생산량|그 공장은 생산량을 두 배로 늘렸습니다.|产量|工厂的产量翻了一番。
 capacity-1|capacidad|La sala tiene capacidad para quinientas personas.|수용 인원|그 홀의 수용 인원은 500명입니다.|容量|大厅可容纳五百人。
 operate-1|operar|Solo el personal formado puede operar esta máquina.|조작하다|교육받은 직원만 이 기계를 조작할 수 있습니다.|操作|只有受过培训的员工才能操作这台机器。
 operation-1|funcionamiento|La nueva planta entrará en funcionamiento en mayo.|가동|새 공장은 5월에 가동을 시작합니다.|投产|新工厂将于五月投产。
@@ -51,13 +51,13 @@ automatic-1|automático|Las puertas son automáticas.|자동의|문이 자동입
 maintenance-1|mantenimiento|El ascensor está cerrado por mantenimiento.|정비|엘리베이터는 정비 중이라 운행하지 않습니다.|维护|电梯因维护而停用。
 maintain-1|mantener|Mantenemos altos estándares de calidad.|유지하다|우리는 높은 품질 기준을 유지합니다.|保持|我们保持高质量标准。
 malfunction-1|avería|Una avería paró la línea de producción.|오작동|오작동으로 생산 라인이 멈췄습니다.|故障|一个故障导致生产线停了下来。
-breakdown-1|avería del coche|Tuvimos una avería en la autopista.|고장|고속도로에서 차가 고장 났습니다.|抛锚|我们的车在高速公路上抛锚了。
+breakdown-1|avería|Tuvimos una avería en la autopista.|고장|고속도로에서 차가 고장 났습니다.|抛锚|我们的车在高速公路上抛锚了。
 out-of-order-1|fuera de servicio|La fotocopiadora está fuera de servicio.|고장 난|복사기가 고장 났습니다.|出故障|复印机出故障了。
 upgrade-1|actualizar|Actualizamos todos los ordenadores.|업그레이드하다|모든 컴퓨터를 업그레이드했습니다.|升级|我们升级了所有电脑。
-standard-1|norma de calidad|Todos los productos cumplen las normas de seguridad.|기준|모든 제품이 안전 기준을 충족합니다.|标准|所有产品都符合安全标准。
+standard-1|norma|Todos los productos cumplen las normas de seguridad.|기준|모든 제품이 안전 기준을 충족합니다.|标准|所有产品都符合安全标准。
 standard-2|estándar|La entrega estándar tarda cinco días.|표준의|표준 배송은 5일이 걸립니다.|标准的|标准配送需要五天。
 quality-control-1|control de calidad|Cada artículo pasa por control de calidad.|품질 관리|모든 제품은 품질 관리를 거칩니다.|质量控制|每件商品都要经过质量控制。
-inspect-1|inspeccionar|El inspector inspecciona las máquinas cada mes.|점검하다|검사관이 매달 기계를 점검합니다.|检查设备|检查员每月检查机器。
+inspect-1|inspeccionar|El inspector inspecciona las máquinas cada mes.|점검하다|검사관이 매달 기계를 점검합니다.|检查|检查员每月检查机器。
 inspector-1|inspector|El inspector de seguridad visitó la planta.|검사관|안전 검사관이 공장을 방문했습니다.|检查员|安全检查员视察了工厂。
 flaw-1|defecto|Encontramos un defecto en el diseño.|결점|디자인에서 결점을 발견했습니다.|缺陷|我们发现设计上有缺陷。
 fault-1|culpa|El retraso no fue culpa tuya.|잘못|지연은 당신 잘못이 아니었습니다.|过错|延误不是你的过错。
@@ -82,7 +82,7 @@ innovative-1|innovador|Son conocidos por sus productos innovadores.|혁신적인
 innovation-1|innovación|La innovación es clave para nuestro éxito.|혁신|혁신은 우리 성공의 열쇠입니다.|创新|创新是我们成功的关键。
 patent-1|patente|La empresa tiene la patente de este diseño.|특허|그 회사가 이 디자인의 특허를 갖고 있습니다.|专利|公司拥有这项设计的专利。
 marketing-1|marketing|Ella es la jefa de marketing.|마케팅|그녀는 마케팅 책임자입니다.|市场营销|她是市场营销主管。
-market-2|comercializar|El producto se comercializa para gente joven.|판매하다|그 제품은 젊은 층을 대상으로 판매됩니다.|面向市场销售|这款产品面向年轻人销售。
+market-2|comercializar|El producto se comercializa para gente joven.|판매하다|그 제품은 젊은 층을 대상으로 판매됩니다.|推销|这款产品面向年轻人销售。
 advertising-1|publicidad|Gastamos mucho en publicidad.|광고|우리는 광고에 많은 돈을 씁니다.|广告|我们在广告上花了很多钱。
 commercial-1|anuncio televisivo|El nuevo anuncio televisivo se emitirá esta noche.|광고 방송|새 광고 방송이 오늘 밤 텔레비전에 나갑니다.|电视广告|新的电视广告今晚播出。
 commercial-2|comercial|La zona está llena de edificios comerciales.|상업의|그 지역은 상업 건물로 가득합니다.|商业|这个区域到处都是商业建筑。
@@ -94,11 +94,11 @@ target-1|público objetivo|Nuestro público objetivo son las familias jóvenes.|
 consumer-1|consumidor|Los consumidores quieren productos más baratos.|소비자|소비자들은 더 싼 제품을 원합니다.|消费者|消费者想要更便宜的产品。
 consume-1|consumir|Esta máquina consume menos energía.|소비하다|이 기계는 에너지를 덜 소비합니다.|消耗|这台机器消耗的能源更少。
 demand-1|demanda|La demanda de coches eléctricos está creciendo.|수요|전기차 수요가 늘고 있습니다.|需求|电动汽车的需求在增长。
-demand-2|exigir|Los clientes exigen una entrega rápida.|요구하다|고객들은 빠른 배송을 요구합니다.|要求速度|顾客要求快速送货。
+demand-2|exigir|Los clientes exigen una entrega rápida.|요구하다|고객들은 빠른 배송을 요구합니다.|要求|顾客要求快速送货。
 trend-1|tendencia|Seguimos las últimas tendencias de la moda.|추세|우리는 최신 패션 추세를 따릅니다.|趋势|我们紧跟最新的时尚趋势。
 market-share-1|cuota de mercado|Aumentamos nuestra cuota de mercado al veinte por ciento.|시장 점유율|시장 점유율을 20퍼센트로 높였습니다.|市场份额|我们把市场份额提高到了百分之二十。
 competition-1|competencia|Hay mucha competencia en este mercado.|경쟁|이 시장은 경쟁이 치열합니다.|竞争|这个市场竞争激烈。
-compete-1|competir|Competimos con empresas más grandes.|경쟁하다|우리는 더 큰 회사들과 경쟁합니다.|竞争对手|我们与更大的公司竞争。
+compete-1|competir|Competimos con empresas más grandes.|경쟁하다|우리는 더 큰 회사들과 경쟁합니다.|竞争|我们与更大的公司竞争。
 competitive-1|competitivo|Ofrecemos precios competitivos.|경쟁력 있는|저희는 경쟁력 있는 가격을 제공합니다.|有竞争力|我们提供有竞争力的价格。
 advantage-1|ventaja|Nuestra principal ventaja es la entrega rápida.|장점|우리의 가장 큰 장점은 빠른 배송입니다.|优势|我们的主要优势是送货快。
 feature-1|función|Este teléfono tiene muchas funciones nuevas.|기능|이 휴대폰에는 새 기능이 많습니다.|功能|这款手机有很多新功能。
@@ -110,7 +110,7 @@ exclusive-1|exclusivo|Los socios reciben ofertas exclusivas.|독점적인|회원
 limited-1|limitado|Esta oferta es solo por tiempo limitado.|한정된|이 혜택은 한정된 기간에만 제공됩니다.|限时|这个优惠只是限时的。
 range-1|gama|Vendemos una amplia gama de productos.|범위|다양한 범위의 제품을 판매합니다.|系列|我们销售一系列丰富的产品。
 variety-1|variedad|La cafetería ofrece una variedad de bebidas.|다양성|그 카페에는 다양한 음료가 있습니다.|多样|这家咖啡馆提供多样的饮品。
-various-1|varios colores|Las camisas vienen en varios colores.|다양한|셔츠는 다양한 색상이 있습니다.|各种|衬衫有各种颜色。
+various-1|varios|Las camisas vienen en varios colores.|다양한|셔츠는 다양한 색상이 있습니다.|各种|衬衫有各种颜色。
 merchandise-1|mercancía|Toda la mercancía tiene un veinte por ciento de descuento.|상품|모든 상품이 20퍼센트 할인됩니다.|商品|所有商品八折。
 pricing-1|fijación de precios|Nuestra fijación de precios es sencilla y clara.|가격 책정|저희의 가격 책정은 간단하고 명확합니다.|定价|我们的定价简单明了。
 price-2|fijar el precio|El nuevo modelo tiene un precio de quinientos dólares.|가격을 매기다|새 모델은 500달러로 가격이 매겨졌습니다.|定价为|新款定价为五百美元。
@@ -128,7 +128,7 @@ logo-1|logotipo|La empresa cambió su logotipo.|로고|그 회사는 로고를 �
 slogan-1|eslogan|Necesitamos un eslogan pegadizo.|슬로건|기억하기 쉬운 슬로건이 필요합니다.|口号|我们需要一个朗朗上口的口号。
 sales-figures-1|cifras de ventas|Las cifras de ventas de mayo fueron sólidas.|매출액|5월 매출액이 좋았습니다.|销售额|五月的销售额很高。
 quota-1|cuota|Ella cumplió su cuota de ventas antes de tiempo.|할당량|그녀는 판매 할당량을 일찍 달성했습니다.|指标|她提前完成了销售指标。
-prospective-1|futuro cliente|Nos reunimos con un futuro cliente.|예비의|예비 고객과 만났습니다.|潜在客户|我们和一位潜在客户见了面。
+prospective-1|futuro|Nos reunimos con un futuro cliente.|예비의|예비 고객과 만났습니다.|潜在客户|我们和一位潜在客户见了面。
 potential-1|potencial|Buscamos compradores potenciales.|잠재적인|잠재적인 구매자를 찾고 있습니다.|潜在|我们正在寻找潜在买家。
 pitch-1|presentación de ventas|Ella hizo una presentación de ventas estupenda.|홍보 발표|그녀는 훌륭한 판매 홍보 발표를 했습니다.|推销|她的推销做得很好。
 persuade-1|persuadir|Persuadimos al cliente para que firmara el contrato.|설득하다|고객을 설득해 계약서에 서명하게 했습니다.|说服|我们说服客户签了合同。
@@ -148,7 +148,7 @@ publish-1|editar|La empresa edita guías de viaje.|출판하다|그 회사는 �
 publisher-1|editorial|La editorial publicará su nuevo libro en mayo.|출판사|출판사는 5월에 그녀의 새 책을 냅니다.|出版社|出版社将在五月出版她的新书。
 edition-1|edición|La nueva edición tiene más fotos.|판|새 판에는 사진이 더 많습니다.|版本|新版本有更多照片。
 release-1|estrenar|La película se estrenará en julio.|개봉하다|그 영화는 7월에 개봉합니다.|上映|这部电影七月上映。
-upcoming-1|próximo evento|No se pierda nuestra próxima rebaja.|다가오는|다가오는 세일을 놓치지 마세요.|即将到来|别错过我们即将到来的特卖。
+upcoming-1|próximo|No se pierda nuestra próxima rebaja.|다가오는|다가오는 세일을 놓치지 마세요.|即将到来|别错过我们即将到来的特卖。
 anniversary-1|aniversario|Celebramos nuestro cincuenta aniversario.|기념일|창립 50주년을 기념하고 있습니다.|周年纪念|我们正在庆祝五十周年纪念。
 brief-1|informar brevemente|El gerente nos informó brevemente del nuevo plan.|브리핑하다|부장님이 새 계획을 브리핑했습니다.|简要介绍|经理向我们简要介绍了新计划。
 briefly-1|brevemente|Permítame explicar brevemente el horario.|간단히|일정을 간단히 설명하겠습니다.|简单地|我简单地说明一下日程。
