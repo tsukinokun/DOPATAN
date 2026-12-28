@@ -1,8 +1,11 @@
 import { ja } from "@/lib/i18n";
 export type ScoreBand = 600 | 730 | 860 | 990;
 
-/** 学ぶ言語。英語以外は英単語の一部を訳したもの(絵・和訳は元の英単語と同じ) */
-export type Lang = "en" | "tr" | "ru" | "es" | "ko" | "zh";
+/**
+ * 学ぶ言語。英語以外は英単語を訳したもの(絵・和訳は元の英単語と同じ)。
+ * 日本語は、自分の言語が日本語以外の人が学ぶ(読みを ipa 欄に持ち、ふりがなを付けて出す)
+ */
+export type Lang = "en" | "tr" | "ru" | "es" | "ko" | "zh" | "ja";
 
 export const LANGS: { value: Lang; label: string; flag: string; speech: string }[] = [
   { value: "en", label: "英語", flag: "🇬🇧", speech: "en-US" },
@@ -11,12 +14,13 @@ export const LANGS: { value: Lang; label: string; flag: string; speech: string }
   { value: "es", label: "スペイン語", flag: "🇪🇸", speech: "es-ES" },
   { value: "ko", label: "韓国語", flag: "🇰🇷", speech: "ko-KR" },
   { value: "zh", label: "中国語", flag: "🇨🇳", speech: "zh-CN" },
+  { value: "ja", label: "日本語", flag: "🇯🇵", speech: "ja-JP" },
 ];
 
 export const langInfo = (lang: Lang = "en") => LANGS.find((l) => l.value === lang)!;
 
-/** 自分の言語(画面の言葉と、単語の意味・例文の訳に使う)。日本語のほかは、学べる言語と同じ */
-export type BaseLang = "ja" | Lang;
+/** 自分の言語(画面の言葉と、単語の意味・例文の訳に使う)。学べる言語と同じ(自分の言語と同じ言語は学べない) */
+export type BaseLang = Lang;
 
 export const BASE_LANGS: { value: BaseLang; native: string; flag: string; html: string }[] = [
   { value: "ja", native: "日本語", flag: "🇯🇵", html: "ja" }, // i18n-ignore(その言語での名前)

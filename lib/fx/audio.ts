@@ -1,5 +1,6 @@
 import { skinOf, type SoundLook } from "@/lib/skins";
-import { langInfo, type Lang } from "@/lib/types";
+import { langInfo, type Lang, type WordSense } from "@/lib/types";
+import { kanaOf } from "@/lib/furigana";
 
 /**
  * 効果音と BGM を Web Audio API で合成する(素材ファイル不要)。
@@ -241,6 +242,11 @@ export function canSpeak(lang: Lang = "en"): boolean {
   const voices = window.speechSynthesis.getVoices();
   if (voices.length === 0) return true;
   return voices.some((v) => v.lang.toLowerCase().startsWith(lang));
+}
+
+/** 単語の発音を再生する。日本語は読み(かな)を読ませる(漢字の読み違いを防ぐ) */
+export function speakWord(w: Pick<WordSense, "word" | "lang" | "ipa">): void {
+  speak(kanaOf(w), w.lang);
 }
 
 /** 発音を再生する。英語以外と、音声ファイルが無い・読み込めないときはブラウザの読み上げを使う */

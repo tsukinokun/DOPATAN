@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion, type PanInfo } from "framer-motion";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { speak } from "@/lib/fx/audio";
+import { speakWord } from "@/lib/fx/audio";
 import { hiddenOptions, maxHints, type HintUse } from "@/lib/hints";
 import type { Question } from "@/lib/session";
 import type { WordSense } from "@/lib/types";
@@ -220,7 +220,7 @@ export function QuestionBoard({
             const hit = hitTest(info);
             if (hit) answer(hit);
           }}
-          onTap={mode === "listening" ? () => speak(target.word, target.lang) : undefined}
+          onTap={mode === "listening" ? () => speakWord(target) : undefined}
           className={`relative cursor-grab touch-none active:cursor-grabbing ${
             mode === "pictureToWord" ? "h-40 w-40" : "min-w-44"
           }`}

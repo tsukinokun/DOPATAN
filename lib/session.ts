@@ -2,6 +2,7 @@ import { pickDistractors } from "./distractors";
 import { shuffle, type Rng } from "./random";
 import { choiceCountFor, isDue, isForgetting, overdueRatio, type SenseProgress } from "./srs";
 import type { Lang, QuestionMode, WordSense } from "./types";
+import { kanaOf } from "./furigana";
 
 export type Question = {
   /** 何問目か(React の key にも使う) */
@@ -35,17 +36,30 @@ export type SessionOptions = {
  * つづり並べ替えに出せる単語。英語・トルコ語・ロシア語・スペイン語は3〜10文字で、その言語の文字だけ
  * (英語の résumé のようなアクセント付きは出さない)。
  * 韓国語・中国語は1音節(1字)が1枚のタイルなので3〜6字(2字だと並べ替えが簡単すぎる)。
+ * 日本語は読みのかな1字が1枚のタイルで3〜7字。
  */
 export function isSpellable(word: string, lang: Lang = "en"): boolean {
+  // 日本語は読みのかな(ひらがなだけ、またはカタカナだけ)を並べる
+  if (lang === "ja") return /^(?:[\u3041-\u3096ー]{3,7}|[\u30a1-\u30faー]{3,7})$/u.test(word);
   if (lang === "ko") return /^[\uac00-\ud7a3]{3,6}$/u.test(word);
   if (lang === "zh") return /^[\u4e00-\u9fff]{3,6}$/u.test(word);
   if (lang === "es") return /^[a-záéíóúüñ]{3,10}$/iu.test(word);
   return /^[a-zçğıöşüâîûа-яё]{3,10}$/iu.test(word);
 }
 
+/**
+ * つづり並べ替えで並べる文字列(並べられない単語は null)。日本語は読みのかな。
+ * カタカナ混じりの語(「コピー機」)は、読みのひらがなと見た目が合わないので出さない
+ */
+export function spellingOf(w: Pick<WordSense, "word" | "lang" | "ipa">): string | null {
+  if (w.lang === "ja" && /[\u30a1-\u30fa]/u.test(w.word) && !/^[\u30a1-\u30faー]+$/u.test(w.word)) return null;
+  const text = kanaOf(w);
+  return isSpellable(text, w.lang) ? text : null;
+}
+
 /** その単語・その段階で出せる出題形式か */
 export function modeFits(mode: QuestionMode, target: WordSense, exposures: number): boolean {
-  if (mode === "spelling") return exposures >= 2 && isSpellable(target.word, target.lang);
+  if (mode === "spelling") return exposures >= 2 && spellingOf(target) !== null;
   return true;
 }
 

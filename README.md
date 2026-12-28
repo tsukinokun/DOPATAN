@@ -46,6 +46,7 @@ node scripts/build-images.mjs    # 単語の絵(Fluent Emoji)を public/emoji �
 - 翻訳は `lib/i18n`。画面の日本語をそのまま鍵にして、`t("あと{n}語", { n })` のように書きます。lib の表や保存する文は `ja()` で日本語のまま作り、画面に出すときに `tData()` で訳します。
 - 訳は `scripts/i18n/*.jsonl`(`[日本語, en, es, ko, zh, tr, ru]` の行)に書き、`node scripts/i18n/build.mjs` で `lib/i18n/messages/*.json` を作ります。文言を足したら訳も足してください。抜けは `lib/i18n/messages.test.ts` が見つけます。
 - 自分の言語は端末ごとの設定で、クラウドには保存しません。
+- 自分の言語が日本語以外なら、日本語の単語も学べます(`data/words/ja.json`)。漢字には常にふりがな(`lib/furigana.ts` と `components/WordText.tsx`)が付き、つづり並べ替えは読みのかなを並べ、発音は読みを読み上げます。見出し語と読みは `scripts/langs/ja-*.txt` の表(`scripts/ja-words.py` で下書きを作り、全部を目で見直したもの)から `node scripts/add-lang.mjs` で作ります。
 
 ## 報酬とガチャ
 

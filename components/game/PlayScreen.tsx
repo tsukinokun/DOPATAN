@@ -3,7 +3,7 @@
 import { motion, useAnimationControls } from "framer-motion";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Bgm, canSpeak, preloadVoice, sfx, speak, unlockAudio } from "@/lib/fx/audio";
+import { Bgm, canSpeak, preloadVoice, sfx, speakWord, unlockAudio } from "@/lib/fx/audio";
 import { burstConfetti, feverConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { applyLevelBonus } from "@/lib/economy/levelBonus";
 import { hintMultiplier, type HintUse } from "@/lib/hints";
@@ -138,12 +138,12 @@ export function PlayScreen() {
       setQuestion(q);
       preloadVoice(q.target.word, q.target.lang);
       // リスニングは問題が出たらすぐ聞かせる(効果音の設定とは関係なく、聞かないと答えられないため)
-      if (q.mode === "listening") speak(q.target.word, q.target.lang);
+      if (q.mode === "listening") speakWord(q.target);
       if (q.isIntro) {
         showBanner({ text: "NEW!", sub: t("新しい単語"), className: "rainbow-text" }, 800);
         playSound(() => {
           sfx.intro();
-          speak(q.target.word, q.target.lang);
+          speakWord(q.target);
         });
       }
     },
@@ -272,7 +272,7 @@ export function PlayScreen() {
         stats.current.maxCombo = Math.max(stats.current.maxCombo, nextCombo);
         playSound(() => {
           sfx.correct(nextCombo);
-          setTimeout(() => speak(question.target.word, question.target.lang), 120);
+          setTimeout(() => speakWord(question.target), 120);
         });
         vibrate(25);
         if (rect) {
@@ -308,7 +308,7 @@ export function PlayScreen() {
         playSound(() => {
           sfx.wrong();
           // 間違えたときも、正解の単語の発音を聞かせる
-          setTimeout(() => speak(question.target.word, question.target.lang), 400);
+          setTimeout(() => speakWord(question.target), 400);
         });
         vibrate([70, 40, 70]);
         const amplitude = level === "max" ? 18 : level === "standard" ? 8 : 0;

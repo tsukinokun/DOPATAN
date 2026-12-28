@@ -78,7 +78,7 @@ export function AboutContent({ total, levels }: { total: number; levels: { score
             </li>
           ))}
         </ul>
-        <p className="text-xs text-slate-500">{t("スペイン語・韓国語・中国語・トルコ語・ロシア語の単語も、入門〜上級のレベル別に学べます。")}</p>
+        <p className="text-xs text-slate-500">{t("スペイン語・韓国語・中国語・トルコ語・ロシア語の単語も、入門〜上級のレベル別に学べます。自分の言語が日本語以外なら、日本語の単語も学べます。")}</p>
       </Section>
 
       <Section title={t("遊び方")}>
