@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useSyncExternalStore } from "react";
-import { isLoaded, loadWords, subscribeWords } from "@/lib/words";
+import type { Lang, WordSense } from "@/lib/types";
+import { getWords, isLoaded, loadWords, subscribeWords } from "@/lib/words";
 import { useNews } from "./news";
 import { useProgress } from "./progress";
 import { useSettings } from "./settings";
@@ -24,9 +25,7 @@ function subscribe(onChange: () => void) {
   const unsubNews = useNews.persist.onFinishHydration(onChange);
   const unsubTutorial = useTutorial.persist.onFinishHydration(onChange);
   const unsubWords = subscribeWords(onChange);
-  const unsubLang = useSettings.subscribe((s, prev) => s.lang !== prev.lang && onChange());
   return () => {
-    unsubLang();
     unsubWords();
     unsubSettings();
     unsubProgress();
@@ -36,16 +35,29 @@ function subscribe(onChange: () => void) {
   };
 }
 
+/** 一度そろったら、あとで学ぶ言語を切り替えても読み込み中の画面には戻さない(開いていた画面が閉じないように) */
+let everHydrated = false;
+
 function isHydrated() {
-  return (
+  everHydrated ||=
     useSettings.persist.hasHydrated() &&
     useProgress.persist.hasHydrated() &&
     useWallet.persist.hasHydrated() &&
     useNews.persist.hasHydrated() &&
     useTutorial.persist.hasHydrated() &&
     isLoaded("en") &&
-    isLoaded(useSettings.getState().lang)
-  );
+    isLoaded(useSettings.getState().lang);
+  return everHydrated;
+}
+
+const NO_WORDS: readonly WordSense[] = [];
+
+/**
+ * その言語の単語。読み込みが終わると描き直す(言語を切り替えた直後は、まだ空のことがある)。
+ * getWords と違い、読み込みを待つ画面ではこちらを使う。
+ */
+export function useWords(lang: Lang): readonly WordSense[] {
+  return useSyncExternalStore(subscribeWords, () => getWords(lang), () => NO_WORDS);
 }
 
 /**

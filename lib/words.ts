@@ -20,6 +20,7 @@ const LOADERS: Record<Lang, () => Promise<{ default: unknown }[]>> = {
 };
 
 const byLang: Partial<Record<Lang, readonly WordSense[]>> = {};
+const EMPTY: readonly WordSense[] = [];
 const loading: Partial<Record<Lang, Promise<readonly WordSense[]>>> = {};
 let words: readonly WordSense[] = [];
 const listeners = new Set<() => void>();
@@ -58,7 +59,7 @@ export function isLoaded(lang: Lang = "en"): boolean {
 
 /** 読み込み済みの、その言語の単語(省略すると英語)。読み込みが終わる前は空 */
 export function getWords(lang: Lang = "en"): readonly WordSense[] {
-  return byLang[lang] ?? [];
+  return byLang[lang] ?? EMPTY;
 }
 
 /** 読み込み済みの全言語の単語(結果画面や実績など、言語をまたいで ID から探すとき) */

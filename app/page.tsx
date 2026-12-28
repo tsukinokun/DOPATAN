@@ -8,7 +8,8 @@ import { unlockAudio } from "@/lib/fx/audio";
 import { isDue, isForgetting, isMastered } from "@/lib/srs";
 import { allBandsLabel, bandLabel, SCORE_BANDS, THEMES, type Lang, type ScoreBand, type Theme } from "@/lib/types";
 import { MIN_WEAK, weakWords } from "@/lib/weak";
-import { getWords, wordsInScope } from "@/lib/words";
+import { filterScope } from "@/lib/words";
+import { useWords } from "@/stores/hydration";
 import { CurrencyBar } from "@/components/economy/CurrencyBar";
 import { DailyMissions } from "@/components/economy/DailyMissions";
 import { LoginBonus } from "@/components/economy/LoginBonus";
@@ -39,13 +40,14 @@ function toggle<T>(list: readonly T[], value: T): T[] {
 function Home() {
   const { bands, themes, tapToAnswer, lang, update } = useSettings();
   const { progress, bestScore, bestCombo } = useProgress();
-  const scope = wordsInScope(lang, bands, themes);
+  const words = useWords(lang);
+  const scope = filterScope(words, bands, themes);
   const [now] = useState(Date.now);
   const learned = scope.filter((w) => (progress[w.id]?.exposures ?? 0) > 0).length;
   const mastered = scope.filter((w) => isMastered(progress[w.id])).length;
   const due = scope.filter((w) => isDue(progress[w.id], now)).length;
   const forgetting = scope.filter((w) => isForgetting(progress[w.id], now)).length;
-  const weak = weakWords(getWords(lang), progress).length;
+  const weak = weakWords(words, progress).length;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col gap-5 px-4 py-6">
