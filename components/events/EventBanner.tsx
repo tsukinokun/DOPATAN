@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { AnimatedBar } from "@/components/fx/AnimatedBar";
 import { timeLeftLabel } from "@/lib/events/week";
 import { useCurrentEvent } from "./useEvent";
+import { t, tData } from "@/lib/i18n";
 
 /** ホームに出す今週のイベント */
 export function EventBanner() {
@@ -31,18 +32,18 @@ export function EventBanner() {
         <div className="flex min-w-0 flex-1 flex-col">
           {/* せまい画面でもイベント名が折り返さないよう、残り時間は上の小さい行にまとめる */}
           <span className="flex items-center gap-1.5 text-xs font-black text-white text-stroke">
-            今週のイベント
+            {t("今週のイベント")}
             <span className="pop-border rounded-full bg-white px-2 py-0.5 text-[11px] text-slate-900 [text-shadow:none]">
-              ⏰ {timeLeftLabel(ev.end, now)}
+              ⏰ {tData(timeLeftLabel(ev.end, now))}
             </span>
           </span>
-          <span className="whitespace-nowrap text-2xl font-black text-white text-stroke-lg">{rules.name}</span>
-          <span className="truncate text-xs font-black text-slate-900">{rules.tagline}</span>
+          <span className="whitespace-nowrap text-2xl font-black text-white text-stroke-lg">{tData(rules.name)}</span>
+          <span className="truncate text-xs font-black text-slate-900">{tData(rules.tagline)}</span>
         </div>
       </div>
       <AnimatedBar ratio={progress.value / progress.max} className="bg-gradient-to-r from-yellow-300 to-pink-400" />
       <span className="text-right text-sm font-black text-white text-stroke" data-testid="event-banner-progress">
-        {progress.text} ▶
+        {tData(progress.text)} ▶
       </span>
     </Link>
   );

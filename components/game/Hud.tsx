@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
+import { t } from "@/lib/i18n";
 
 export const FEVER_EVERY = 10;
 
@@ -33,7 +34,7 @@ export function Hud({
         <button
           type="button"
           onClick={onExit}
-          aria-label="一時停止"
+          aria-label={t("一時停止")}
           data-testid="pause"
           className="pop-border grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white text-lg font-black text-slate-900"
         >

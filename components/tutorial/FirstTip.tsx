@@ -6,6 +6,7 @@ import { sfx } from "@/lib/fx/audio";
 import { TIPS, type TipId } from "@/lib/tutorial/tips";
 import { useSettings } from "@/stores/settings";
 import { useTutorial } from "@/stores/tutorial";
+import { t, tData } from "@/lib/i18n";
 
 /** その画面を初めて開いたときだけ、ガイドが一言説明する */
 export function FirstTip({ id, delay = 500 }: { id: TipId; delay?: number }) {
@@ -41,7 +42,7 @@ export function FirstTip({ id, delay = 500 }: { id: TipId; delay?: number }) {
         >
           <motion.div
             role="dialog"
-            aria-label={tip.title}
+            aria-label={tData(tip.title)}
             className="pop-border flex w-full max-w-sm flex-col gap-3 rounded-3xl bg-white p-4"
             initial={{ y: 80, scale: 0.8 }}
             animate={{ y: 0, scale: 1 }}
@@ -58,13 +59,13 @@ export function FirstTip({ id, delay = 500 }: { id: TipId; delay?: number }) {
               >
                 🐥
               </motion.span>
-              <span className="text-2xl font-black">{tip.title}</span>
+              <span className="text-2xl font-black">{tData(tip.title)}</span>
             </div>
             <ul className="flex flex-col gap-1.5">
               {tip.lines.map((line) => (
                 <li key={line} className="flex gap-1.5 text-sm font-bold leading-snug">
                   <span aria-hidden>✨</span>
-                  <span>{line}</span>
+                  <span>{tData(line)}</span>
                 </li>
               ))}
             </ul>
@@ -74,7 +75,7 @@ export function FirstTip({ id, delay = 500 }: { id: TipId; delay?: number }) {
               data-testid="first-tip-ok"
               className="pop-border rounded-2xl bg-yellow-300 py-3 text-xl font-black"
             >
-              わかった!
+              {t("わかった!")}
             </button>
           </motion.div>
         </motion.div>

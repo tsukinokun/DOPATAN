@@ -2,6 +2,7 @@ import { RarityBadge } from "@/components/skins/SkinCard";
 import { TICKET_KINDS, type Tickets } from "@/lib/economy/ledger";
 import { TICKET_LABEL } from "@/lib/economy/tickets";
 import { getSkin } from "@/lib/skins";
+import { tData } from "@/lib/i18n";
 
 export type RewardContents = { coins?: number; gems?: number; xp?: number; skin?: string; tickets?: Tickets };
 
@@ -16,13 +17,13 @@ export function RewardChips({ coins, gems, xp, skin, tickets, small = false }: R
       {xp ? <span className={chip}>⭐ {xp.toLocaleString()} XP</span> : null}
       {TICKET_KINDS.filter((k) => (tickets?.[k] ?? 0) > 0).map((k) => (
         <span key={k} className={chip}>
-          🎫 {TICKET_LABEL[k]}
+          🎫 {tData(TICKET_LABEL[k])}
           {tickets![k]! > 1 ? ` ×${tickets![k]}` : ""}
         </span>
       ))}
       {s && (
         <span className={`${chip} flex items-center gap-1`}>
-          <RarityBadge rarity={s.rarity} /> {s.name}
+          <RarityBadge rarity={s.rarity} /> {tData(s.name)}
         </span>
       )}
     </div>

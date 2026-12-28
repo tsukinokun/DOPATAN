@@ -1,5 +1,7 @@
+import { getLocale } from "./i18n";
 import { shuffle, type Rng } from "./random";
 import type { WordSense } from "./types";
+import { meaningOf } from "./words";
 
 /**
  * 同じ問題の選択肢に並べてはいけない組み合わせか。
@@ -10,6 +12,8 @@ export function conflicts(a: WordSense, b: WordSense): boolean {
     a.word === b.word ||
     (a.synonymGroup !== undefined && a.synonymGroup === b.synonymGroup) ||
     a.ja === b.ja ||
+    // 自分の言語が日本語以外なら、その言語での意味が同じものも並べない
+    (getLocale() !== "ja" && meaningOf(a) === meaningOf(b)) ||
     a.emoji === b.emoji
   );
 }

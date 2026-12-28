@@ -12,6 +12,7 @@ import { getSupabase } from "@/lib/supabase/client";
 import { useAuth } from "@/stores/auth";
 import { useSocial } from "@/stores/social";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function LeaguePage() {
   return (
@@ -22,7 +23,7 @@ export default function LeaguePage() {
           <PopButton href="/" color="white" className="px-3 py-2">
             ←
           </PopButton>
-          <h1 className="text-3xl font-black text-white text-stroke">リーグ</h1>
+          <h1 className="text-3xl font-black text-white text-stroke">{t("リーグ")}</h1>
         </header>
         <League />
       </main>
@@ -32,14 +33,14 @@ export default function LeaguePage() {
 
 function League() {
   const status = useAuth((s) => s.status);
-  if (status === "loading") return <Panel>読み込み中…</Panel>;
-  if (status !== "signedIn") return <LoginRequired feature="週ごとのリーグ" />;
+  if (status === "loading") return <Panel>{t("読み込み中…")}</Panel>;
+  if (status !== "signedIn") return <LoginRequired feature={t("週ごとのリーグ")} />;
   return <Standings />;
 }
 
 function formatRemaining(ms: number): string {
   const hours = Math.floor(ms / 3_600_000);
-  return hours >= 24 ? `残り${Math.floor(hours / 24)}日${hours % 24}時間` : `残り${hours}時間${Math.floor((ms % 3_600_000) / 60_000)}分`;
+  return hours >= 24 ? t("残り{floor}日{v}時間", { floor: Math.floor(hours / 24), v: hours % 24 }) : t("残り{hours}時間{floor}分", { hours, floor: Math.floor((ms % 3_600_000) / 60_000) });
 }
 
 const SEEN_KEY = "dopatan-league-result-seen";
@@ -56,7 +57,7 @@ function Standings() {
     socialApi
       .leagueStandings(supabase)
       .then(setData)
-      .catch((e: Error) => setError(e.message));
+      .catch((e: Error) => setError(tData(e.message)));
     void useSocial.getState().refresh().catch(() => {});
     const tick = () => setRemaining(msUntilWeekEnd(Date.now()));
     const timer = setInterval(tick, 30_000);
@@ -68,7 +69,7 @@ function Standings() {
   }, []);
 
   if (error) return <Panel className="font-black text-pink-600">{error}</Panel>;
-  if (!data) return <Panel>読み込み中…</Panel>;
+  if (!data) return <Panel>{t("読み込み中…")}</Panel>;
 
   const tier = tierOf(data.tier);
   return (
@@ -85,10 +86,10 @@ function Standings() {
           {tier.emoji}
         </motion.span>
         <span className="text-2xl font-black" style={{ color: tier.color }} data-testid="league-tier">
-          {tier.name}リーグ
+          {t("{name}リーグ", { name: tier.name })}
         </span>
         <span className="text-sm font-black text-slate-500">
-          {remaining !== null && formatRemaining(remaining)}・上位7人が昇格 / 下位5人が降格
+          {remaining !== null && formatRemaining(remaining)}{t("・上位7人が昇格 / 下位5人が降格")}
         </span>
       </Panel>
 
@@ -115,7 +116,7 @@ function Standings() {
             );
           })}
         </ol>
-        <p className="mt-2 text-center text-xs text-slate-500">遊ぶほどXPが入ります(1回のプレイで最大600XP)</p>
+        <p className="mt-2 text-center text-xs text-slate-500">{t("遊ぶほどXPが入ります(1回のプレイで最大600XP)")}</p>
       </Panel>
       <ProfileModal code={profileCode} onClose={() => setProfileCode(null)} />
     </>
@@ -151,11 +152,11 @@ function LastWeekResult({ week }: { week: string }) {
   if (!last) return null;
   const from = tierOf(last.tier);
   const to = tierOf(last.newTier);
-  const message = last.newTier > last.tier ? `${to.name}リーグに昇格!` : last.newTier < last.tier ? `${to.name}リーグに降格…` : `${to.name}リーグに残留`;
+  const message = last.newTier > last.tier ? t("{name}リーグに昇格!", { name: to.name }) : last.newTier < last.tier ? t("{name}リーグに降格…", { name: to.name }) : t("{name}リーグに残留", { name: to.name });
   return (
     <Modal open={open} onClose={close}>
-      <span className="text-lg font-black text-slate-500">先週の結果</span>
-      <span className="text-5xl font-black">{last.rank}位</span>
+      <span className="text-lg font-black text-slate-500">{t("先週の結果")}</span>
+      <span className="text-5xl font-black">{t("{rank}位", { rank: last.rank })}</span>
       <span className="text-2xl font-black">
         {from.emoji} → {to.emoji}
       </span>

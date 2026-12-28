@@ -2,6 +2,7 @@ import { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from "@/lib/site";
 import type { Metadata, Viewport } from "next";
 import { M_PLUS_Rounded_1c } from "next/font/google";
 import { AuthSync } from "@/components/AuthSync";
+import { LocaleRoot } from "@/components/LocaleRoot";
 import { UiSounds } from "@/components/UiSounds";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { SkinApplier } from "@/components/SkinApplier";
@@ -47,7 +48,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ja" className={`${rounded.variable} antialiased`}>
       <body className="min-h-dvh">
-        {children}
+        {/* 画面の言語を変えると描き直すのは画面だけ(同期や通知の見張りは続ける) */}
+        <LocaleRoot>{children}</LocaleRoot>
         <AuthSync />
         <SkinApplier />
         <SocialSync />

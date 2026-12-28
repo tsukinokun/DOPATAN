@@ -1,5 +1,6 @@
 import type { Ledger, LedgerEvent, Tickets } from "./ledger";
 import { dateKey, shiftDate } from "./rewards";
+import { ja } from "@/lib/i18n";
 
 /**
  * 継続報酬:1回でも遊んだ日を数え、7日で1周するカレンダーと節目の報酬を渡す。
@@ -142,7 +143,7 @@ export function streakRewardEvents(
   const freezeEvents: LedgerEvent[] = freezesToUse(ledger, today).map((date) => ({
     id: freezeEventId(date),
     at: now,
-    label: `お休み券で連続を守った(${shortDate(date)})`,
+    label: ja("お休み券で連続を守った({shortDate})", { shortDate: shortDate(date) }),
     freezes: -1,
   }));
   const next: Ledger = { ...ledger, ...Object.fromEntries(freezeEvents.map((e) => [e.id, e])) };
@@ -158,7 +159,7 @@ export function streakRewardEvents(
   const event: LedgerEvent = {
     id: streakEventId(today),
     at: now,
-    label: milestone ? `継続ボーナス(${days}日達成!)` : `継続ボーナス(${days}日目)`,
+    label: milestone ? ja("継続ボーナス({days}日達成!)", { days }) : ja("継続ボーナス({days}日目)", { days }),
     ...(reward.coins && { coins: reward.coins }),
     ...(reward.gems && { gems: reward.gems }),
     ...(reward.tickets && { tickets: reward.tickets }),

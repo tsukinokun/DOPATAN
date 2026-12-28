@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect } from "react";
 import { PopButton } from "@/components/ui";
+import { t, tData } from "@/lib/i18n";
 
 /** 画面中央にドンと出る文字 */
 export function BigBanner({
@@ -83,7 +84,7 @@ export function ScorePopup({ popup }: { popup: { id: number; x: number; y: numbe
           animate={{ y: -80, opacity: 0, scale: 1.3 }}
           transition={{ duration: 0.9, ease: "easeOut" }}
         >
-          {popup.text}
+          {tData(popup.text)}
         </motion.span>
       )}
     </AnimatePresence>
@@ -123,14 +124,14 @@ export function PauseDialog({ open, onResume, onQuit }: { open: boolean; onResum
           >
             <p className="text-4xl">⏸</p>
             <h2 id="pause-title" className="text-2xl font-black">
-              一時停止中
+              {t("一時停止中")}
             </h2>
-            <p className="text-sm font-bold text-slate-600">本当にやめる?このプレイのスコアと報酬は残りません(覚えた単語の記録は残ります)。</p>
+            <p className="text-sm font-bold text-slate-600">{t("本当にやめる?このプレイのスコアと報酬は残りません(覚えた単語の記録は残ります)。")}</p>
             <PopButton color="yellow" onClick={onResume} className="text-xl" testId="pause-resume">
-              ▶ 続ける
+              {t("▶ 続ける")}
             </PopButton>
             <PopButton color="white" onClick={onQuit} testId="pause-quit">
-              やめる
+              {t("やめる")}
             </PopButton>
           </motion.div>
         </motion.div>

@@ -10,6 +10,7 @@ import { INVITE_GEMS } from "@/lib/social/rewards";
 import { getSupabase } from "@/lib/supabase/client";
 import { useAuth } from "@/stores/auth";
 import { PENDING_INVITE_KEY, useSocial } from "@/stores/social";
+import { t } from "@/lib/i18n";
 
 export default function InvitePage() {
   return (
@@ -45,27 +46,29 @@ function Invite() {
 
   return (
     <Panel className="flex flex-col items-center gap-3 text-center" >
-      <span className="rainbow-text text-3xl font-black">招待が届きました!</span>
+      <span className="rainbow-text text-3xl font-black">{t("招待が届きました!")}</span>
       {inviter && <Avatar person={inviter} size={72} />}
       <p className="text-lg font-black" data-testid="invite-from">
-        {inviter ? `${displayName(inviter)}さんから` : "友だちから"}DOPATANへの招待です
+        {inviter
+          ? t("{name}さんからDOPATANへの招待です", { name: displayName(inviter) })
+          : t("友だちからDOPATANへの招待です")}
       </p>
       <p className="font-black">
-        登録すると<span className="text-sky-500">2人とも💎{INVITE_GEMS}</span>もらえて、すぐフレンドになれます
+        {t("登録すると2人とも💎{INVITE_GEMS}もらえて、すぐフレンドになれます", { INVITE_GEMS })}
       </p>
       {status === "signedIn" ? (
         <PopButton href="/" className="w-full text-xl">
-          ホームへ(招待を受け取りました)
+          {t("ホームへ(招待を受け取りました)")}
         </PopButton>
       ) : (
         <>
           <PopButton href="/account" className="w-full text-xl" testId="invite-signup">
-            登録して受け取る
+            {t("登録して受け取る")}
           </PopButton>
           <PopButton href="/" color="white" className="w-full">
-            まずはゲストで遊んでみる
+            {t("まずはゲストで遊んでみる")}
           </PopButton>
-          <p className="text-xs text-slate-500">あとでログインしても、7日以内なら招待を受け取れます</p>
+          <p className="text-xs text-slate-500">{t("あとでログインしても、7日以内なら招待を受け取れます")}</p>
         </>
       )}
     </Panel>

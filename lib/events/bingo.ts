@@ -1,6 +1,7 @@
 import type { PlayStats } from "@/lib/economy/ledger";
 import { hashString, seededRng, shuffle } from "@/lib/random";
 import { accuracy, type EventRules, type Milestone } from "./types";
+import { ja } from "@/lib/i18n";
 
 export const SIZE = 4;
 export const CELLS = SIZE * SIZE;
@@ -91,7 +92,7 @@ const LINE_REWARDS: Milestone["reward"][] = [
 ];
 
 const MILESTONES: Milestone[] = [
-  ...LINE_REWARDS.map((reward, i) => ({ id: `lines${i + 1}`, label: `${i + 1}列そろう`, reward })),
+  ...LINE_REWARDS.map((reward, i) => ({ id: `lines${i + 1}`, label: ja("{v}列そろう", { v: i + 1 }), reward })),
   { id: "full", label: "全部のマスを開ける", reward: { skin: "ev-bingo", gems: 100, tickets: { SR: 1 } }, final: true },
 ];
 
@@ -132,6 +133,6 @@ export const bingo: EventRules<BingoState, BingoStep> = {
   },
   progress: (state) => {
     const open = state.opened.filter(Boolean).length;
-    return { value: open, max: CELLS, text: `${open} / ${CELLS} マス・${completedLines(state.opened).length}列` };
+    return { value: open, max: CELLS, text: ja("{open} / {CELLS} マス・{length}列", { open, CELLS, length: completedLines(state.opened).length }) };
   },
 };

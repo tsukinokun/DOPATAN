@@ -24,6 +24,7 @@ import { usePlayMode } from "@/stores/playMode";
 import { useSocial } from "@/stores/social";
 import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
+import { t, tData } from "@/lib/i18n";
 
 export default function HomePage() {
   return (
@@ -91,7 +92,7 @@ function Home() {
       </motion.div>
 
       <p className="-mt-2 text-center text-sm font-black text-white">
-        1回90秒・{tapToAnswer ? "スワイプかタップ" : "スワイプ"}で答えよう
+        {tapToAnswer ? t("1回90秒・スワイプかタップで答えよう") : t("1回90秒・スワイプで答えよう")}
       </p>
 
       {forgetting > 0 && (
@@ -101,7 +102,7 @@ function Home() {
           className="pop-border mx-auto -mt-2 rounded-full bg-lime-200 px-4 py-1 text-center text-sm font-black"
           data-testid="home-forgetting"
         >
-          🧠 忘れかけの単語 {forgetting}語を復習しよう!
+          {t("🧠 忘れかけの単語 {forgetting}語を復習しよう!", { forgetting })}
         </motion.p>
       )}
 
@@ -117,7 +118,7 @@ function Home() {
             className="px-4 py-2 text-sm"
             testId="home-weak"
           >
-            🔥 苦手復習({weak}語)
+            {t("🔥 苦手復習({weak}語)", { weak })}
           </PopButton>
         </div>
       )}
@@ -127,17 +128,17 @@ function Home() {
 
       <div className="grid grid-cols-2 gap-3">
         <PopButton href="/gacha" color="pink" className="whitespace-nowrap px-2 py-4 text-lg sm:text-xl" testId="open-gacha">
-          🎰 ガチャ
+          {t("🎰 ガチャ")}
         </PopButton>
         <PopButton href="/collection" color="mint" className="whitespace-nowrap px-2 py-4 text-lg sm:text-xl" testId="open-collection">
-          🎒 コレクション
+          {t("🎒 コレクション")}
         </PopButton>
         <PopButton href="/league" color="yellow" className="whitespace-nowrap px-2 py-4 text-lg sm:text-xl" testId="open-league">
-          🏆 リーグ
+          {t("🏆 リーグ")}
         </PopButton>
         <FriendsButton />
         <PopButton href="/words" color="white" className="col-span-2 whitespace-nowrap px-2 py-3 text-lg sm:text-xl" testId="open-words">
-          📖 単語帳
+          {t("📖 単語帳")}
         </PopButton>
       </div>
 
@@ -145,20 +146,20 @@ function Home() {
 
       <Panel className="flex flex-col gap-3">
         <div className="grid grid-cols-3 gap-2 text-center">
-          <Stat label="学習した" value={`${learned}`} unit={`/ ${scope.length}`} />
-          <Stat label="マスター" value={`${mastered}`} unit="語" />
-          <Stat label="復習待ち" value={`${due}`} unit="語" highlight={due > 0} />
+          <Stat label={t("学習した")} value={`${learned}`} unit={`/ ${scope.length}`} />
+          <Stat label={t("マスター")} value={`${mastered}`} unit={t("語")} />
+          <Stat label={t("復習待ち")} value={`${due}`} unit={t("語")} highlight={due > 0} />
         </div>
         <div className="grid grid-cols-2 gap-2 border-t-2 border-slate-200 pt-2 text-center">
-          <Stat label="ハイスコア" value={bestScore.toLocaleString()} />
-          <Stat label="最大コンボ" value={`${bestCombo}`} />
+          <Stat label={t("ハイスコア")} value={bestScore.toLocaleString()} />
+          <Stat label={t("最大コンボ")} value={`${bestCombo}`} />
         </div>
       </Panel>
 
       <Panel>
         <details data-testid="scope">
           <summary className="flex cursor-pointer items-center justify-between gap-2 font-black">
-            <span>出題範囲</span>
+            <span>{t("出題範囲")}</span>
             <span className="truncate text-sm text-slate-500" data-testid="scope-summary">
               {scopeSummary(bands, themes, lang)} ▼
             </span>
@@ -166,21 +167,21 @@ function Home() {
           <div className="mt-3 flex flex-col gap-3">
             <div className="flex flex-wrap gap-2">
               <Chip active={bands.length === 0} onClick={() => update({ bands: [] })}>
-                {allBandsLabel(lang)}
+                {tData(allBandsLabel(lang))}
               </Chip>
               {SCORE_BANDS.map((b) => (
                 <Chip key={b} active={bands.includes(b)} onClick={() => update({ bands: toggle(bands, b) })}>
-                  {bandLabel(b, lang)}
+                  {tData(bandLabel(b, lang))}
                 </Chip>
               ))}
             </div>
             <div className="flex flex-wrap gap-2">
               <Chip active={themes.length === 0} onClick={() => update({ themes: [] })}>
-                全テーマ
+                {t("全テーマ")}
               </Chip>
-              {(Object.keys(THEMES) as Theme[]).map((t) => (
-                <Chip key={t} active={themes.includes(t)} onClick={() => update({ themes: toggle(themes, t) })}>
-                  {THEMES[t]}
+              {(Object.keys(THEMES) as Theme[]).map((th) => (
+                <Chip key={th} active={themes.includes(th)} onClick={() => update({ themes: toggle(themes, th) })}>
+                  {t(THEMES[th])}
                 </Chip>
               ))}
             </div>
@@ -189,7 +190,7 @@ function Home() {
       </Panel>
 
       <Link href="/about" className="self-center text-xs font-black text-white/80 underline" data-testid="open-about">
-        DOPATAN について
+        {t("DOPATAN について")}
       </Link>
 
       <LoginBonus />
@@ -205,10 +206,10 @@ function scopeSummary(bands: readonly ScoreBand[], themes: readonly Theme[], lan
     bands.length === 0
       ? allBandsLabel(lang)
       : lang === "en"
-        ? `${sorted.join("・")}点`
-        : sorted.map((x) => bandLabel(x, lang)).join("・");
-  const t = themes.length === 0 ? "全テーマ" : themes.length <= 2 ? themes.map((x) => THEMES[x]).join("・") : `${themes.length}テーマ`;
-  return `${b} / ${t}`;
+        ? t("{join}点", { join: sorted.join(t("・")) })
+        : sorted.map((x) => bandLabel(x, lang)).join(t("・"));
+  const th = themes.length === 0 ? t("全テーマ") : themes.length <= 2 ? themes.map((x) => t(THEMES[x])).join(t("・")) : t("{length}テーマ", { length: themes.length });
+  return `${b} / ${th}`;
 }
 
 function Stat({
@@ -291,7 +292,7 @@ function FriendsButton() {
   const incoming = useSocial((s) => s.inbox?.incomingRequests.length ?? 0);
   return (
     <PopButton href="/friends" color="white" className="relative whitespace-nowrap px-2 py-4 text-lg sm:text-xl" testId="open-friends">
-      👥 フレンド
+      {t("👥 フレンド")}
       {incoming > 0 && (
         <span className="absolute -right-2 -top-2 grid h-7 w-7 place-items-center rounded-full border-2 border-slate-900 bg-pink-500 text-sm text-white">
           {incoming}

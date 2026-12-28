@@ -69,6 +69,7 @@ beforeAll(async () => {
   await db.exec(migration("0005_presents.sql"));
   await db.exec(migration("0006_news_push.sql"));
   await db.exec(migration("0007_security.sql"));
+  await db.exec(migration("0008_push_lang.sql"));
   // Supabase の「Automatically expose new tables」がオンの状態を再現する(RLS だけで守れているかを見る)
   await db.exec(`grant usage on schema public to authenticated; grant all on all tables in schema public to authenticated;`);
 }, 60_000);
@@ -84,6 +85,7 @@ describe("migration", () => {
     await db.exec(migration("0005_presents.sql"));
     await db.exec(migration("0006_news_push.sql"));
     await db.exec(migration("0007_security.sql"));
+    await db.exec(migration("0008_push_lang.sql"));
   });
 });
 
@@ -478,5 +480,35 @@ describe("security fixes (0007)", () => {
     const found = await rpc<{ friendCode: string } | null>(a, "get_profile", [codeB]);
     expect(found?.friendCode).toBe(codeB);
     expect(codeA).not.toBe(codeB);
+  });
+});
+
+describe("push language (0008)", () => {
+  const P256 = `B${"A".repeat(86)}`;
+  const AUTH = "A".repeat(22);
+  const SECRET = "test-push-secret-123456";
+  async function asAnon<T = Record<string, unknown>>(sql: string, params: unknown[] = []): Promise<T[]> {
+    await db.exec(`set role anon`);
+    try {
+      return (await db.query<T>(sql, params)).rows;
+    } finally {
+      await db.exec(`reset role`);
+    }
+  }
+
+  it("remembers each device's language and hands it to the daily batch", async () => {
+    await db.query(`insert into dopatan_private.push_config (secret) values ($1) on conflict do nothing`, [SECRET]);
+    await asAnon(`select public.save_push_subscription('https://fcm.googleapis.com/fcm/send/lang-ko', '${P256}', '${AUTH}', 'ko')`);
+    await asAnon(`select public.save_push_subscription('https://fcm.googleapis.com/fcm/send/lang-bad', '${P256}', '${AUTH}', 'xx')`);
+    // 古い形(言語なし)で登録した端末は日本語
+    await asAnon(`select public.save_push_subscription('https://fcm.googleapis.com/fcm/send/lang-old', '${P256}', '${AUTH}')`);
+    await expect(asAnon(`select public.save_push_subscription('javascript:alert(1)', '${P256}', '${AUTH}', 'en')`)).rejects.toThrow(/invalid_endpoint/);
+
+    type Batch = { subscriptions: { endpoint: string; lang: string }[] };
+    const batch = (await asAnon<{ r: Batch }>(`select public.push_batch($1) as r`, [SECRET]))[0].r;
+    const langOf = (name: string) => batch.subscriptions.find((s) => s.endpoint.endsWith(name))?.lang;
+    expect(langOf("lang-ko")).toBe("ko");
+    expect(langOf("lang-bad")).toBe("ja");
+    expect(langOf("lang-old")).toBe("ja");
   });
 });

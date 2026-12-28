@@ -3,6 +3,7 @@ import type { Present } from "@/lib/presents/presents";
 import { playsBetween, REWARD_DAYS_AFTER_END } from "./index";
 import { tree, type TreeState, type TreeStep } from "./tree";
 import { runEvent, type Play, type Run, type SeasonId } from "./types";
+import { ja } from "@/lib/i18n";
 
 /** 期間限定の季節イベント。週イベントとは別に、同じプレイで同時に進む */
 export type SeasonEvent = {
@@ -51,7 +52,7 @@ export function seasonPresents(ledger: Ledger, now: number): Present[] {
           id: `${s.id}:${id}`,
           source: "event",
           title: `${s.rules.emoji} ${s.rules.name}:${m.label}`,
-          message: m.reward.skin ? "限定スキンをお届けします。メリークリスマス!" : "クリスマスイベントの報酬です。",
+          message: m.reward.skin ? ja("限定スキンをお届けします。メリークリスマス!") : ja("クリスマスイベントの報酬です。"),
           ...m.reward,
           startsAt: s.start,
           expiresAt: s.end + REWARD_DAYS_AFTER_END * DAY_MS,

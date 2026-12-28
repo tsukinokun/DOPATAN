@@ -1,7 +1,15 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { appStorage } from "@/lib/storage";
-import { QUESTION_MODES, type EffectIntensity, type Lang, type QuestionMode, type ScoreBand, type Theme } from "@/lib/types";
+import {
+  QUESTION_MODES,
+  type BaseLang,
+  type EffectIntensity,
+  type Lang,
+  type QuestionMode,
+  type ScoreBand,
+  type Theme,
+} from "@/lib/types";
 
 export type Settings = {
   showJapanese: boolean;
@@ -16,6 +24,11 @@ export type Settings = {
   modes: QuestionMode[];
   /** 学ぶ言語 */
   lang: Lang;
+  /**
+   * 自分の言語(画面の言葉と、単語の意味・例文の訳)。学ぶ言語とは別の言語にする。
+   * null はまだ決めていない(初めて開いたとき、端末の言語から決める)。端末ごとの設定で、クラウドには保存しない
+   */
+  base: BaseLang | null;
   /** 今の言語の出題範囲。空なら全範囲 */
   bands: ScoreBand[];
   themes: Theme[];
@@ -31,7 +44,17 @@ type SettingsStore = Settings & {
   update: (patch: Partial<Settings>) => void;
   /** 学ぶ言語を切り替える。出題範囲は言語ごとに覚えておく */
   setLang: (lang: Lang) => void;
+  /** 自分の言語を切り替える。学ぶ言語と同じなら、学ぶ言語をほかに移す */
+  setBase: (base: BaseLang) => void;
 };
+
+/** 自分の言語と同じ言語は学べないので、そのときに代わりに学ぶ言語 */
+export const fallbackLang = (base: BaseLang): Lang => (base === "en" ? "es" : "en");
+
+/** 自分の言語を決めたときの設定の変化 */
+export function switchBase(s: Settings, base: BaseLang): Partial<Settings> {
+  return s.lang === base ? { base, ...switchLang(s, fallbackLang(base)) } : { base };
+}
 
 /** 言語を切り替えたときの設定の変化(今の範囲をしまい、切り替え先の範囲を取り出す) */
 export function switchLang(s: Settings, next: Lang): Pick<Settings, "lang" | "bands" | "themes" | "scopes"> {
@@ -51,6 +74,7 @@ export const DEFAULT_SETTINGS: Settings = {
   hints: true,
   modes: [...QUESTION_MODES],
   lang: "en",
+  base: null,
   bands: [],
   themes: [],
   scopes: {},
@@ -62,13 +86,14 @@ export const useSettings = create<SettingsStore>()(
     (set) => ({
       ...DEFAULT_SETTINGS,
       update: (patch) => set(patch),
-      setLang: (lang) => set((s) => switchLang(s, lang)),
+      setLang: (lang) => set((s) => (lang === s.base ? s : switchLang(s, lang))),
+      setBase: (base) => set((s) => switchBase(s, base)),
     }),
     {
       name: "dopatan-settings",
       storage: appStorage,
       skipHydration: true,
-      version: 2,
+      version: 3,
       migrate: (persisted, version) => migrateSettings(persisted as Partial<Settings>, version) as SettingsStore,
     },
   ),
@@ -86,5 +111,7 @@ export function migrateSettings(state: Partial<Settings>, version: number): Part
     if (state.lang && state.lang !== "en") state.bands = [];
     state.scopes = {};
   }
+  // version 2 までは日本語の画面しかなかったので、保存してある人は日本語のまま
+  if (version < 3) state.base ??= "ja";
   return state;
 }

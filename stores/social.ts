@@ -11,6 +11,7 @@ import { useAuth } from "./auth";
 import { useProgress } from "./progress";
 import { useSettings } from "./settings";
 import { useWallet } from "./wallet";
+import { ja } from "@/lib/i18n";
 
 /** 招待リンクから来たときに、ログインするまでコードを覚えておく場所 */
 export const PENDING_INVITE_KEY = "dopatan-invite-code";
@@ -59,9 +60,9 @@ async function acceptInvite(set: (patch: Partial<SocialStore>) => void): Promise
   if (!supabase || !code) return;
   try {
     const inviter = await socialApi.acceptInvite(supabase, code);
-    set({ inviteMessage: `${inviter.nickname ?? "招待した人"}さんとフレンドになりました!` });
+    set({ inviteMessage: ja("{v}さんとフレンドになりました!", { v: inviter.nickname ?? ja("招待した人") }) });
   } catch (e) {
-    set({ inviteMessage: e instanceof Error ? e.message : "招待を受け取れませんでした" });
+    set({ inviteMessage: e instanceof Error ? e.message : ja("招待を受け取れませんでした") });
   } finally {
     try {
       localStorage.removeItem(PENDING_INVITE_KEY);

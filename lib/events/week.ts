@@ -1,4 +1,5 @@
 import type { EventId } from "./types";
+import { ja } from "@/lib/i18n";
 
 export const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 const JST_OFFSET = 9 * 60 * 60 * 1000;
@@ -31,6 +32,6 @@ export function eventForWeek(start: number): EventId {
 export function timeLeftLabel(end: number, now: number): string {
   const left = Math.max(0, end - now);
   const hours = Math.ceil(left / (60 * 60 * 1000));
-  if (hours <= 24) return `あと${Math.max(1, hours)}時間`;
-  return `あと${Math.ceil(hours / 24)}日`;
+  if (hours <= 24) return ja("あと{max}時間", { max: Math.max(1, hours) });
+  return ja("あと{ceil}日", { ceil: Math.ceil(hours / 24) });
 }

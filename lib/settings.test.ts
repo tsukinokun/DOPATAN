@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { DEFAULT_SETTINGS, migrateSettings, switchLang, type Settings } from "@/stores/settings";
-import { allBandsLabel, bandLabel, bandRangeLabel } from "./types";
+import { DEFAULT_SETTINGS, migrateSettings, switchBase, switchLang, type Settings } from "@/stores/settings";
+import { allBandsLabel, bandLabel, bandRangeLabel, detectBase } from "./types";
 
 describe("scopes per language", () => {
   it("puts the current scope away and takes out the next language's scope", () => {
@@ -26,12 +26,14 @@ describe("scopes per language", () => {
       bands: [600],
       themes: ["hr"],
       scopes: {},
+      base: "ja",
     });
     expect(migrateSettings({ lang: "tr", bands: [600], themes: ["hr"] }, 1)).toEqual({
       lang: "tr",
       bands: [],
       themes: ["hr"],
       scopes: {},
+      base: "ja",
     });
   });
 });
@@ -43,5 +45,27 @@ describe("level labels", () => {
     expect(allBandsLabel("ru")).toBe("全レベル");
     expect(bandRangeLabel("en")).toBe("TOEIC 600〜990点");
     expect(bandRangeLabel("ru")).toBe("入門〜上級");
+  });
+});
+
+describe("your own language", () => {
+  it("is picked from the device languages, falling back to English", () => {
+    expect(detectBase(["ko-KR", "en-US"])).toBe("ko");
+    expect(detectBase(["zh-TW"])).toBe("zh");
+    expect(detectBase(["fr-FR", "ja"])).toBe("ja");
+    expect(detectBase(["fr-FR"])).toBe("en");
+    expect(detectBase([])).toBe("en");
+  });
+
+  it("moves away from the language you were learning if it becomes your own language", () => {
+    const s: Settings = { ...DEFAULT_SETTINGS, lang: "es", bands: [600] };
+    expect(switchBase(s, "es")).toMatchObject({ base: "es", lang: "en" });
+    expect(switchBase({ ...s, lang: "en" }, "en")).toMatchObject({ base: "en", lang: "es" });
+    expect(switchBase(s, "ko")).toEqual({ base: "ko" });
+  });
+
+  it("keeps people who saved settings before version 3 on Japanese", () => {
+    expect(migrateSettings({ lang: "en" }, 2)).toMatchObject({ base: "ja" });
+    expect(migrateSettings({ lang: "en", base: "ru" }, 3)).toMatchObject({ base: "ru" });
   });
 });

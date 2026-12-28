@@ -8,6 +8,7 @@ import { useProgress } from "@/stores/progress";
 import { useSettings, type Settings } from "@/stores/settings";
 import { useTutorial } from "@/stores/tutorial";
 import { useRouter } from "next/navigation";
+import { t } from "@/lib/i18n";
 
 export default function SettingsPage() {
   return (
@@ -44,7 +45,7 @@ function SettingsView() {
   };
 
   const reset = () => {
-    if (!confirm("学習記録とスコアをすべて消しますか?")) return;
+    if (!confirm(t("学習記録とスコアをすべて消しますか?"))) return;
     useProgress.setState({ progress: {}, sessions: 0, bestScore: 0, bestCombo: 0, lastResult: null });
   };
 
@@ -54,26 +55,26 @@ function SettingsView() {
         <PopButton href="/" color="white" className="px-3 py-2">
           ←
         </PopButton>
-        <h1 className="text-3xl font-black text-white text-stroke">設定</h1>
+        <h1 className="text-3xl font-black text-white text-stroke">{t("設定")}</h1>
       </header>
 
       <Panel className="flex flex-col divide-y-2 divide-slate-200">
-        <Toggle label="日本語を表示する" setting="showJapanese" settings={settings} testId="toggle-japanese" />
-        <Toggle label="効果音" setting="sound" settings={settings} />
+        <Toggle label={t("意味を表示する")} setting="showJapanese" settings={settings} testId="toggle-japanese" />
+        <Toggle label={t("効果音")} setting="sound" settings={settings} />
         <Toggle label="BGM" setting="bgm" settings={settings} />
-        <Toggle label="振動(スマホ)" setting="vibration" settings={settings} />
+        <Toggle label={t("振動(スマホ)")} setting="vibration" settings={settings} />
         <div className="py-1">
-          <Toggle label="タップで答える" setting="tapToAnswer" settings={settings} testId="toggle-tap" />
-          <p className="-mt-2 pb-2 text-xs text-slate-500">オフにすると、カードをスワイプして重ねたときだけ答えます。</p>
+          <Toggle label={t("タップで答える")} setting="tapToAnswer" settings={settings} testId="toggle-tap" />
+          <p className="-mt-2 pb-2 text-xs text-slate-500">{t("オフにすると、カードをスワイプして重ねたときだけ答えます。")}</p>
         </div>
         <div className="py-1">
-          <Toggle label="迷うとヒントを出す" setting="hints" settings={settings} testId="toggle-hints" />
-          <p className="-mt-2 pb-2 text-xs text-slate-500">答えずに3秒たつと、ハズレが消えたり次の文字が光ったりします(点は減ります)。</p>
+          <Toggle label={t("迷うとヒントを出す")} setting="hints" settings={settings} testId="toggle-hints" />
+          <p className="-mt-2 pb-2 text-xs text-slate-500">{t("答えずに3秒たつと、ハズレが消えたり次の文字が光ったりします(点は減ります)。")}</p>
         </div>
       </Panel>
 
       <Panel className="flex flex-col gap-2">
-        <h2 className="font-black">演出の強さ</h2>
+        <h2 className="font-black">{t("演出の強さ")}</h2>
         <div className="grid grid-cols-3 gap-2">
           {INTENSITIES.map((i) => (
             <button
@@ -85,17 +86,17 @@ function SettingsView() {
                 settings.effectIntensity === i.value ? "bg-slate-900 text-yellow-300" : "bg-white"
               }`}
             >
-              {i.label}
+              {t(i.label)}
             </button>
           ))}
         </div>
         <p className="text-xs text-slate-500">
-          端末の「視差効果を減らす」がオンのときは、自動で「控えめ」になります。
+          {t("端末の「視差効果を減らす」がオンのときは、自動で「控えめ」になります。")}
         </p>
       </Panel>
 
       <Panel className="flex flex-col gap-2">
-        <h2 className="font-black">出題形式</h2>
+        <h2 className="font-black">{t("出題形式")}</h2>
         {MODES.map((m) => (
           <label key={m.value} className="flex items-center gap-3 py-1 font-black">
             <input
@@ -105,8 +106,8 @@ function SettingsView() {
               onChange={() => toggleMode(m.value)}
               data-testid={`mode-${m.value}`}
             />
-            {m.label}
-            {m.note && <span className="text-xs font-normal text-slate-500">{m.note}</span>}
+            {t(m.label)}
+            {m.note && <span className="text-xs font-normal text-slate-500">{t(m.note)}</span>}
           </label>
         ))}
       </Panel>
@@ -114,8 +115,8 @@ function SettingsView() {
       <PushCard />
 
       <Panel className="flex flex-col gap-2">
-        <h2 className="font-black">チュートリアル</h2>
-        <p className="text-xs text-slate-500">遊び方の練習と、各画面の説明をもう一度見られます。</p>
+        <h2 className="font-black">{t("チュートリアル")}</h2>
+        <p className="text-xs text-slate-500">{t("遊び方の練習と、各画面の説明をもう一度見られます。")}</p>
         <PopButton
           color="yellow"
           className="py-3"
@@ -125,18 +126,18 @@ function SettingsView() {
             router.push("/tutorial");
           }}
         >
-          🐥 チュートリアルをもう一度
+          {t("🐥 チュートリアルをもう一度")}
         </PopButton>
       </Panel>
 
       <Panel>
         <button type="button" onClick={reset} className="font-black text-pink-600">
-          学習記録をリセット
+          {t("学習記録をリセット")}
         </button>
       </Panel>
 
       <Link href="/about" className="self-center text-xs font-black text-white/80 underline">
-        DOPATAN について
+        {t("DOPATAN について")}
       </Link>
     </main>
   );

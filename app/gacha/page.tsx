@@ -12,6 +12,7 @@ import { unlockAudio } from "@/lib/fx/audio";
 import { CATEGORY_LABEL, PERK_LABEL } from "@/lib/skins";
 import { useWallet } from "@/stores/wallet";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function GachaPage() {
   return (
@@ -44,7 +45,7 @@ function Gacha() {
         <PopButton href="/" color="white" className="px-3 py-2">
           ←
         </PopButton>
-        <h1 className="text-3xl font-black text-white text-stroke">ガチャ</h1>
+        <h1 className="text-3xl font-black text-white text-stroke">{t("ガチャ")}</h1>
       </header>
 
       <CurrencyBar now={now} />
@@ -59,7 +60,7 @@ function Gacha() {
             data-testid={`gacha-tab-${k}`}
             className={`pop-border rounded-2xl py-2 font-black ${kind === k ? "bg-slate-900 text-yellow-300" : "bg-white"}`}
           >
-            {GACHAS[k].name}
+            {tData(GACHAS[k].name)}
           </button>
         ))}
       </div>
@@ -67,9 +68,9 @@ function Gacha() {
       <Panel className="flex flex-col items-center gap-4">
         <MachineArt kind={kind} />
         <p className="text-center text-sm font-black text-slate-600">
-          {kind === "normal" ? "プレイでもらえるコインで回せる" : "ジェムで回せる。SSR が出るのはこちらだけ!"}
+          {kind === "normal" ? t("プレイでもらえるコインで回せる") : t("ジェムで回せる。SSR が出るのはこちらだけ!")}
           <br />
-          10連は SR 以上が1つ確定
+          {t("10連は SR 以上が1つ確定")}
         </p>
         <div className="grid w-full grid-cols-2 gap-3">
           {([1, 10] as const).map((count) => {
@@ -84,9 +85,9 @@ function Gacha() {
                 data-testid={`gacha-pull-${count}`}
                 className="pop-border flex flex-col items-center rounded-2xl bg-yellow-300 py-3 font-black disabled:bg-slate-200 disabled:text-slate-400"
               >
-                <span className="text-xl">{count === 1 ? "1回" : "10連"}</span>
+                <span className="text-xl">{count === 1 ? t("1回") : t("10連")}</span>
                 <span className="text-sm">{priceLabel(price)}</span>
-                {!ok && <span className="text-[11px]">足りない…</span>}
+                {!ok && <span className="text-[11px]">{t("足りない…")}</span>}
               </button>
             );
           })}
@@ -95,16 +96,16 @@ function Gacha() {
 
       <Panel>
         <details>
-          <summary className="cursor-pointer font-black">提供割合</summary>
+          <summary className="cursor-pointer font-black">{t("提供割合")}</summary>
           <ul className="mt-2 flex flex-col gap-1 text-sm">
             {skinRates(kind).map(({ skin, rate }) => (
               <li key={skin.id} className="flex items-center justify-between gap-2">
                 <span className="flex items-center gap-2">
                   <RarityBadge rarity={skin.rarity} />
-                  {skin.name}
+                  {tData(skin.name)}
                   <span className="text-xs text-slate-500">
-                    ({CATEGORY_LABEL[skin.category]}
-                    {skin.perk && ` / ${PERK_LABEL[skin.perk]}`})
+                    ({tData(CATEGORY_LABEL[skin.category])}
+                    {skin.perk && ` / ${tData(PERK_LABEL[skin.perk])}`})
                   </span>
                 </span>
                 <span className="tabular-nums">{(rate * 100).toFixed(2)}%</span>
@@ -112,8 +113,9 @@ function Gacha() {
             ))}
           </ul>
           <p className="mt-2 text-xs text-slate-500">
-            持っているスキンが出るとレベルが上がり、効果が強くなります(Lv.MAX まで)。Lv.MAX
-            のスキンが出たときは、{kind === "normal" ? "コイン" : "ジェム"}が一部戻ってきます。
+            {kind === "normal"
+              ? t("持っているスキンが出るとレベルが上がり、効果が強くなります(Lv.MAX まで)。Lv.MAX のスキンが出たときは、コインが一部戻ってきます。")
+              : t("持っているスキンが出るとレベルが上がり、効果が強くなります(Lv.MAX まで)。Lv.MAX のスキンが出たときは、ジェムが一部戻ってきます。")}
           </p>
         </details>
       </Panel>

@@ -10,6 +10,7 @@ import { timeLeftLabel } from "@/lib/events/week";
 import type { Milestone } from "@/lib/events/types";
 import { presentEventId } from "@/lib/presents/presents";
 import { getSkin } from "@/lib/skins";
+import { t, tData } from "@/lib/i18n";
 
 export default function SeasonPage() {
   return (
@@ -27,11 +28,11 @@ function Season() {
       <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col items-center justify-center gap-4 px-4 py-6">
         <Panel className="flex flex-col items-center gap-2 text-center" testId="season-closed">
           <span className="text-5xl">🎄</span>
-          <span className="font-black">期間限定イベントは終わりました</span>
-          <span className="text-xs text-slate-500">届いた報酬は、期限までプレゼントボックスで受け取れます。</span>
+          <span className="font-black">{t("期間限定イベントは終わりました")}</span>
+          <span className="text-xs text-slate-500">{t("届いた報酬は、期限までプレゼントボックスで受け取れます。")}</span>
         </Panel>
         <PopButton href="/" color="white" className="px-4 py-2">
-          ホームへ
+          {t("ホームへ")}
         </PopButton>
       </main>
     );
@@ -54,9 +55,9 @@ function Season() {
           ←
         </PopButton>
         <div className="flex flex-col">
-          <span className="text-xs font-black text-white text-stroke">期間限定・⏰ {timeLeftLabel(season.end, now)}</span>
+          <span className="text-xs font-black text-white text-stroke">{t("期間限定・⏰ {timeLeftLabel}", { timeLeftLabel: timeLeftLabel(season.end, now) })}</span>
           <h1 className="text-3xl font-black text-white text-stroke" data-testid="season-title">
-            {rules.emoji} {rules.name}
+            {rules.emoji} {tData(rules.name)}
           </h1>
         </div>
       </header>
@@ -68,29 +69,29 @@ function Season() {
       <NextGoal goal={upcoming[0]} progressText={progress.text} />
 
       <Panel className="flex flex-col gap-2">
-        <span className="font-black">🎁 限定スキン3種</span>
+        <span className="font-black">{t("🎁 限定スキン3種")}</span>
         <div className="grid grid-cols-3 gap-2">
           {season.skins.map((id) => {
             const skin = getSkin(id)!;
             return (
               <div key={id} className="flex flex-col items-center gap-1">
                 <SkinCard skin={skin} copies={copies.get(id)} />
-                <span className="text-center text-[11px] font-black text-slate-500">{skinAt.get(id)}</span>
+                <span className="text-center text-[11px] font-black text-slate-500">{tData(skinAt.get(id) ?? "")}</span>
               </div>
             );
           })}
         </div>
-        <span className="text-xs text-slate-500">ガチャでは手に入りません。このイベントだけの限定です。</span>
+        <span className="text-xs text-slate-500">{t("ガチャでは手に入りません。このイベントだけの限定です。")}</span>
       </Panel>
 
       <Panel className="flex flex-col gap-2">
         <div className="flex items-center justify-between gap-2">
-          <h2 className="shrink-0 font-black">報酬</h2>
+          <h2 className="shrink-0 font-black">{t("報酬")}</h2>
           <PopButton href="/presents" color="white" className="whitespace-nowrap px-3 py-1 text-sm">
-            🎁 プレゼントボックスへ
+            {t("🎁 プレゼントボックスへ")}
           </PopButton>
         </div>
-        <p className="text-xs text-slate-500">報酬はプレゼントボックスに届きます(イベント終了から7日以内に受け取ってね)。</p>
+        <p className="text-xs text-slate-500">{t("報酬はプレゼントボックスに届きます(イベント終了から7日以内に受け取ってね)。")}</p>
         <ul className="flex flex-col gap-1.5" data-testid="season-milestones">
           {upcoming.map((m) => (
             <MilestoneRow key={m.id} m={m} got={false} received={false} />
@@ -99,7 +100,7 @@ function Season() {
             <li>
               <details>
                 <summary className="cursor-pointer rounded-xl bg-emerald-100 px-2 py-1.5 text-sm font-black">
-                  ✅ 達成済み {done.length}件 ▼
+                  {t("✅ 達成済み {length}件 ▼", { length: done.length })}
                 </summary>
                 <ul className="mt-1.5 flex flex-col gap-1.5">
                   {done.map((m) => (
@@ -114,12 +115,12 @@ function Season() {
 
       <Panel>
         <details>
-          <summary className="cursor-pointer font-black">ルール</summary>
+          <summary className="cursor-pointer font-black">{t("ルール")}</summary>
           <ul className="mt-2 flex list-disc flex-col gap-1 pl-5 text-sm">
             {rules.rules.map((r) => (
-              <li key={r}>{r}</li>
+              <li key={r}>{tData(r)}</li>
             ))}
-            <li>期間は12月22日〜28日(日本時間)。週替わりのイベントとは別に、同じプレイで同時に進みます。</li>
+            <li>{t("期間は12月22日〜28日(日本時間)。週替わりのイベントとは別に、同じプレイで同時に進みます。")}</li>
           </ul>
         </details>
       </Panel>

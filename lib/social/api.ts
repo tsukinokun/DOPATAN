@@ -1,5 +1,6 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Present } from "@/lib/presents/presents";
+import { ja } from "@/lib/i18n";
 
 /** 公開用の数値(publish_stats で自分が出したもの) */
 export type PublicStats = {
@@ -63,7 +64,7 @@ async function call<T>(supabase: SupabaseClient, fn: string, args?: Record<strin
   const { data, error } = await supabase.rpc(fn, args);
   if (error) {
     const code = Object.keys(MESSAGES).find((c) => error.message.includes(c)) ?? "unknown";
-    throw new SocialError(code, MESSAGES[code] ?? `通信できませんでした(${error.message})`);
+    throw new SocialError(code, MESSAGES[code] ?? ja("通信できませんでした({message})", { message: error.message }));
   }
   return data as T;
 }

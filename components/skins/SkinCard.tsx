@@ -5,6 +5,7 @@ import { FillBar } from "@/components/fx/FillBar";
 import { useEffectLevel } from "@/lib/fx/effects";
 import type { FillPoint } from "@/lib/fx/fill";
 import { LEVEL_COPIES, levelProgress, MAX_SKIN_LEVEL, PERK_LABEL, perkPercent, skinLevel, type Rarity, type Skin } from "@/lib/skins";
+import { t, tData } from "@/lib/i18n";
 
 export const RARITY_STYLE: Record<Rarity, string> = {
   N: "bg-slate-200 text-slate-700",
@@ -70,10 +71,10 @@ export function LevelBadge({ level }: { level: number }) {
 
 /** 効果の説明。level を渡すとそのレベルでの値、渡さなければ Lv1 の値を出す */
 export function PerkText({ skin, level = 1 }: { skin: Skin; level?: number }) {
-  if (!skin.perk) return <span className="text-[11px] font-black text-slate-400">効果なし</span>;
+  if (!skin.perk) return <span className="text-[11px] font-black text-slate-400">{t("効果なし")}</span>;
   return (
     <span className="text-[11px] font-black text-emerald-700" data-testid="perk-text">
-      {PERK_LABEL[skin.perk]} +{perkPercent(skin, level)}%
+      {tData(PERK_LABEL[skin.perk])} +{perkPercent(skin, level)}%
     </span>
   );
 }

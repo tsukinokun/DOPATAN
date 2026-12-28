@@ -6,6 +6,7 @@ import { stamp, type StampState, type StampStep } from "./stamp";
 import { sugoroku, type SugorokuState, type SugorokuStep } from "./sugoroku";
 import { runEvent, type EventId, type EventRules, type Play, type Run } from "./types";
 import { eventForWeek, WEEK_MS, weekKey, weekStart } from "./week";
+import { ja } from "@/lib/i18n";
 
 export const EVENTS = { sugoroku, bingo, boss, stamp } as const;
 
@@ -66,7 +67,7 @@ function presentsOfWeek(ledger: Ledger, ev: WeekEvent): Present[] {
       id: `${ev.week}:${id}`,
       source: "event",
       title: `${rules.emoji} ${rules.name}:${m.label}`,
-      message: m.final ? "完走おめでとう!限定スキンをお届けします。" : "イベントの報酬です。",
+      message: m.final ? ja("完走おめでとう!限定スキンをお届けします。") : ja("イベントの報酬です。"),
       ...m.reward,
       startsAt: ev.start,
       expiresAt: ev.end + REWARD_DAYS_AFTER_END * 24 * 60 * 60 * 1000,

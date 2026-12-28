@@ -1,3 +1,4 @@
+import { ja } from "@/lib/i18n";
 export type ScoreBand = 600 | 730 | 860 | 990;
 
 /** 学ぶ言語。英語以外は英単語の一部を訳したもの(絵・和訳は元の英単語と同じ) */
@@ -13,6 +14,31 @@ export const LANGS: { value: Lang; label: string; flag: string; speech: string }
 ];
 
 export const langInfo = (lang: Lang = "en") => LANGS.find((l) => l.value === lang)!;
+
+/** 自分の言語(画面の言葉と、単語の意味・例文の訳に使う)。日本語のほかは、学べる言語と同じ */
+export type BaseLang = "ja" | Lang;
+
+export const BASE_LANGS: { value: BaseLang; native: string; flag: string; html: string }[] = [
+  { value: "ja", native: "日本語", flag: "🇯🇵", html: "ja" }, // i18n-ignore(その言語での名前)
+  { value: "en", native: "English", flag: "🇬🇧", html: "en" },
+  { value: "es", native: "Español", flag: "🇪🇸", html: "es" },
+  { value: "ko", native: "한국어", flag: "🇰🇷", html: "ko" },
+  { value: "zh", native: "中文", flag: "🇨🇳", html: "zh-CN" }, // i18n-ignore
+  { value: "tr", native: "Türkçe", flag: "🇹🇷", html: "tr" },
+  { value: "ru", native: "Русский", flag: "🇷🇺", html: "ru" },
+];
+
+export const baseInfo = (base: BaseLang) => BASE_LANGS.find((l) => l.value === base) ?? BASE_LANGS[0];
+
+/** 端末の言語から、自分の言語を決める(どれにも当たらなければ英語) */
+export function detectBase(languages: readonly string[]): BaseLang {
+  for (const tag of languages) {
+    const code = tag.toLowerCase().split("-")[0];
+    const hit = BASE_LANGS.find((l) => l.value === code);
+    if (hit) return hit.value;
+  }
+  return "en";
+}
 
 export const THEMES = {
   office: "オフィス",
@@ -37,17 +63,17 @@ export const LEVEL_NAMES = ["入門", "初級", "中級", "上級"] as const;
  * それ以外の言語では、同じ値(600〜990)が、その言語でよく使われる順に分けた4段階(入門〜上級)を表す。
  */
 export function bandLabel(band: ScoreBand, lang: Lang = "en"): string {
-  return lang === "en" ? `${band}点` : LEVEL_NAMES[SCORE_BANDS.indexOf(band)];
+  return lang === "en" ? ja("{band}点", { band }) : LEVEL_NAMES[SCORE_BANDS.indexOf(band)];
 }
 
 /** 区分を全部選んだときの表示名 */
 export function allBandsLabel(lang: Lang = "en"): string {
-  return lang === "en" ? "全スコア" : "全レベル";
+  return lang === "en" ? ja("全スコア") : ja("全レベル");
 }
 
 /** 区分全体の呼び方(言語を選ぶシートで添える) */
 export function bandRangeLabel(lang: Lang): string {
-  return lang === "en" ? "TOEIC 600〜990点" : `${LEVEL_NAMES[0]}〜${LEVEL_NAMES[LEVEL_NAMES.length - 1]}`;
+  return lang === "en" ? ja("TOEIC 600〜990点") : "入門〜上級";
 }
 
 export type PartOfSpeech = "noun" | "verb" | "adjective" | "adverb";

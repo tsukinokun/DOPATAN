@@ -1,5 +1,6 @@
 import type { PlayStats } from "@/lib/economy/ledger";
 import { accuracy, type EventRules, type Milestone } from "./types";
+import { ja } from "@/lib/i18n";
 
 export const TIER_SIZE = 10;
 export const TIERS = 5;
@@ -40,10 +41,10 @@ const MILESTONES: Milestone[] = Object.entries(REWARDS).map(([n, reward]) => {
     id: `t${count}`,
     label:
       count === TOTAL_ORNAMENTS
-        ? "ツリーを完成させる⭐"
+        ? ja("ツリーを完成させる⭐")
         : count % TIER_SIZE === 0
-          ? `${count / TIER_SIZE}段目まで飾る`
-          : `オーナメント${count}個`,
+          ? ja("{v}段目まで飾る", { v: count / TIER_SIZE })
+          : ja("オーナメント{count}個", { count }),
     reward,
     final: count === TOTAL_ORNAMENTS,
   };
@@ -79,6 +80,6 @@ export const tree: EventRules<TreeState, TreeStep> = {
   progress: (state) => ({
     value: state.ornaments,
     max: TOTAL_ORNAMENTS,
-    text: `${state.ornaments} / ${TOTAL_ORNAMENTS} 個`,
+    text: ja("{ornaments} / {TOTAL_ORNAMENTS} 個", { ornaments: state.ornaments, TOTAL_ORNAMENTS }),
   }),
 };

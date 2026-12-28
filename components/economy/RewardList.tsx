@@ -9,6 +9,7 @@ import { TICKET_LABEL } from "@/lib/economy/tickets";
 import { sfx } from "@/lib/fx/audio";
 import { useEffectLevel } from "@/lib/fx/effects";
 import { useSettings } from "@/stores/settings";
+import { t, tData } from "@/lib/i18n";
 
 const STEP_SECONDS = 0.35;
 const FIRST_DELAY_SECONDS = 0.4;
@@ -26,8 +27,8 @@ function iconFor(e: LedgerEvent): string {
 export function extrasText(e: LedgerEvent): string {
   const parts = Object.entries(e.tickets ?? {})
     .filter(([, n]) => n > 0)
-    .map(([k, n]) => ` 🎫${TICKET_LABEL[k as TicketKind]}×${n}`);
-  if (e.freezes && e.freezes > 0) parts.push(` 🛡️お休み券×${e.freezes}`);
+    .map(([k, n]) => ` 🎫${tData(TICKET_LABEL[k as TicketKind])}×${n}`);
+  if (e.freezes && e.freezes > 0) parts.push(t(" 🛡️お休み券×{freezes}", { freezes: e.freezes }));
   return parts.join("");
 }
 
@@ -78,7 +79,7 @@ export function RewardList({ events }: { events: LedgerEvent[] }) {
   return (
     <Panel className="flex flex-col gap-2">
       <div className="flex items-baseline justify-between">
-        <h2 className="font-black">獲得した報酬</h2>
+        <h2 className="font-black">{t("獲得した報酬")}</h2>
         <span className="font-black" data-testid="reward-total">
           {xp > 0 && (
             <span className="mr-2">
@@ -111,12 +112,12 @@ export function RewardList({ events }: { events: LedgerEvent[] }) {
             >
               <span className="flex min-w-0 flex-col">
                 <span className="truncate">
-                  {iconFor(e)} {e.label}
+                  {iconFor(e)} {tData(e.label)}
                 </span>
                 {(e.bonusCoins || e.bonusXp) && (
                   <PopAmount delay={delay + 0.25}>
                     <span className="text-[11px] text-emerald-700" data-testid="skin-bonus">
-                      ✨ スキン効果 {e.bonusCoins ? `🪙+${e.bonusCoins} ` : ""}
+                      {t("✨ スキン効果")} {e.bonusCoins ? `🪙+${e.bonusCoins} ` : ""}
                       {e.bonusXp ? `⭐+${e.bonusXp}XP` : ""}
                     </span>
                   </PopAmount>

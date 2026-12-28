@@ -16,6 +16,7 @@ import { getSkin } from "@/lib/skins";
 import { useSettings } from "@/stores/settings";
 import { useWallet } from "@/stores/wallet";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function PresentsPage() {
   return (
@@ -65,7 +66,7 @@ function Presents() {
         <PopButton href="/" color="white" className="px-3 py-2">
           ←
         </PopButton>
-        <h1 className="text-3xl font-black text-white text-stroke">プレゼント</h1>
+        <h1 className="text-3xl font-black text-white text-stroke">{t("プレゼント")}</h1>
       </header>
 
       <CurrencyBar now={now} />
@@ -73,8 +74,8 @@ function Presents() {
       <div className="grid grid-cols-2 gap-2">
         {(
           [
-            ["pending", `🎁 未受け取り (${pending.length})`],
-            ["received", "📜 受け取り済み"],
+            ["pending", t("🎁 未受け取り ({length})", { length: pending.length })],
+            ["received", t("📜 受け取り済み")],
           ] as const
         ).map(([key, label]) => (
           <button
@@ -99,10 +100,10 @@ function Presents() {
             data-testid="presents-receive-all"
             className="pop-border rounded-2xl bg-pink-400 py-3 text-lg font-black text-white disabled:bg-slate-200 disabled:text-slate-400"
           >
-            すべて受け取る
+            {t("すべて受け取る")}
           </button>
           {pending.length === 0 ? (
-            <Panel className="py-10 text-center font-black text-slate-500">プレゼントはありません</Panel>
+            <Panel className="py-10 text-center font-black text-slate-500">{t("プレゼントはありません")}</Panel>
           ) : (
             <ul className="flex flex-col gap-3">
               <AnimatePresence initial={false}>
@@ -120,7 +121,7 @@ function Presents() {
           )}
         </>
       ) : history.length === 0 ? (
-        <Panel className="py-10 text-center font-black text-slate-500">まだ受け取ったプレゼントはありません</Panel>
+        <Panel className="py-10 text-center font-black text-slate-500">{t("まだ受け取ったプレゼントはありません")}</Panel>
       ) : (
         <ul className="flex flex-col gap-2" data-testid="presents-history">
           {history.map((e) => (
@@ -128,7 +129,7 @@ function Presents() {
               <Panel className="flex flex-col gap-1 py-3">
                 <div className="flex items-baseline justify-between gap-2">
                   <span className="min-w-0 font-black leading-tight">{e.label.replace(/^プレゼント:/, "")}</span>
-                  <span className="shrink-0 text-xs font-black text-slate-500">{formatDate(e.at)} 受け取り</span>
+                  <span className="shrink-0 text-xs font-black text-slate-500">{t("{formatDate} 受け取り", { formatDate: formatDate(e.at) })}</span>
                 </div>
                 <RewardChips coins={e.coins} gems={e.gems} xp={e.xp} skin={e.skin} tickets={e.tickets} />
               </Panel>
@@ -164,13 +165,13 @@ function PresentCard({ present: p, now, onReceive }: { present: Present; now: nu
           🎁
         </motion.span>
         <div className="flex min-w-0 flex-1 flex-col gap-1">
-          <span className="font-black leading-tight">{p.title}</span>
+          <span className="font-black leading-tight">{tData(p.title)}</span>
           {p.message && (
-            <p className={`whitespace-pre-wrap text-sm text-slate-600 ${long && !open ? "line-clamp-2" : ""}`}>{p.message}</p>
+            <p className={`whitespace-pre-wrap text-sm text-slate-600 ${long && !open ? "line-clamp-2" : ""}`}>{tData(p.message)}</p>
           )}
           {long && (
             <button type="button" onClick={() => setOpen((o) => !o)} className="self-start text-xs font-black text-sky-600">
-              {open ? "とじる" : "もっと見る"}
+              {open ? t("とじる") : t("もっと見る")}
             </button>
           )}
         </div>
@@ -178,7 +179,7 @@ function PresentCard({ present: p, now, onReceive }: { present: Present; now: nu
       <RewardChips coins={p.coins} gems={p.gems} xp={p.xp} skin={p.skin} tickets={p.tickets} />
       <div className="flex items-center justify-between gap-2">
         <span className={`text-xs font-black ${isUrgent(p.expiresAt, now) ? "text-pink-600" : "text-slate-500"}`}>
-          {expiry ? `⏰ ${expiry}` : "期限なし"}
+          {expiry ? `⏰ ${expiry}` : t("期限なし")}
         </span>
         <button
           type="button"
@@ -186,7 +187,7 @@ function PresentCard({ present: p, now, onReceive }: { present: Present; now: nu
           data-testid={`present-receive-${p.id}`}
           className="pop-border rounded-xl bg-yellow-300 px-5 py-1.5 font-black"
         >
-          受け取る
+          {t("受け取る")}
         </button>
       </div>
     </Panel>
@@ -220,7 +221,7 @@ function ReceivedDialog({ items, onClose }: { items: Received[]; onClose: () => 
         transition={{ type: "spring", stiffness: 400, damping: 15 }}
         onClick={(e) => e.stopPropagation()}
       >
-        <span className="rainbow-text text-2xl font-black">プレゼントを受け取りました!</span>
+        <span className="rainbow-text text-2xl font-black">{t("プレゼントを受け取りました!")}</span>
         <motion.span
           className="text-6xl"
           aria-hidden
@@ -255,7 +256,7 @@ function ReceivedDialog({ items, onClose }: { items: Received[]; onClose: () => 
                   fromCopies={i.skinFrom ? i.skinFrom : undefined}
                   fillDelay={0.8 + n * 0.2}
                   footer={
-                    <span className="text-xs font-black text-pink-600">{i.skinFrom ? "かぶり +1" : "NEW!"}</span>
+                    <span className="text-xs font-black text-pink-600">{i.skinFrom ? t("かぶり +1") : "NEW!"}</span>
                   }
                 />
               );
@@ -270,7 +271,7 @@ function ReceivedDialog({ items, onClose }: { items: Received[]; onClose: () => 
         <ul className="w-full text-left text-sm font-black text-slate-600">
           {items.map(({ present }) => (
             <li key={`${present.source}:${present.id}`} className="truncate">
-              🎁 {present.title}
+              🎁 {tData(present.title)}
             </li>
           ))}
         </ul>

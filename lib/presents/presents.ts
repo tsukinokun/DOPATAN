@@ -1,5 +1,6 @@
 import { TICKET_KINDS, type Ledger, type LedgerEvent, type Tickets } from "@/lib/economy/ledger";
 import { getSkin } from "@/lib/skins";
+import { ja } from "@/lib/i18n";
 
 /**
  * プレゼントボックスに届くもの。
@@ -45,7 +46,7 @@ export function presentEvent(p: Present, now: number): LedgerEvent {
   return {
     id: presentEventId(p),
     at: now,
-    label: `プレゼント:${p.title}`,
+    label: ja("プレゼント:{title}", { title: p.title }),
     ...(p.coins ? { coins: p.coins } : {}),
     ...(p.gems ? { gems: p.gems } : {}),
     ...(p.xp ? { xp: p.xp } : {}),
@@ -70,10 +71,10 @@ const DAY = 24 * HOUR;
 export function expiryLabel(expiresAt: number | null | undefined, now: number): string | null {
   if (expiresAt == null) return null;
   const left = expiresAt - now;
-  if (left <= DAY) return `あと${Math.max(1, Math.ceil(left / HOUR))}時間`;
-  if (left <= 7 * DAY) return `あと${Math.ceil(left / DAY)}日`;
+  if (left <= DAY) return ja("あと{max}時間", { max: Math.max(1, Math.ceil(left / HOUR)) });
+  if (left <= 7 * DAY) return ja("あと{ceil}日", { ceil: Math.ceil(left / DAY) });
   const d = new Date(expiresAt);
-  return `${d.getMonth() + 1}/${d.getDate()}まで`;
+  return ja("{v}/{getDate}まで", { v: d.getMonth() + 1, getDate: d.getDate() });
 }
 
 /** 期限が3日以内なら急ぎ(赤く出す) */

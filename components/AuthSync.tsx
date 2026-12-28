@@ -9,14 +9,17 @@ import { getSupabase } from "@/lib/supabase/client";
 import { useAuth } from "@/stores/auth";
 import { useStoresHydrated } from "@/stores/hydration";
 import { useProgress } from "@/stores/progress";
-import { DEFAULT_SETTINGS, migrateSettings, useSettings, type Settings } from "@/stores/settings";
+import { DEFAULT_SETTINGS, migrateSettings, switchBase, useSettings, type Settings } from "@/stores/settings";
 import { EMPTY_WALLET } from "@/lib/economy/walletData";
 import { useWallet, walletSnapshot } from "@/stores/wallet";
 
 const SAVE_DELAY_MS = 2000;
 
-/** クラウドに保存する設定。ゲストの名前は端末だけのもの(ログイン後はクラウドのニックネームを使う) */
-type CloudSettings = Omit<Settings, "guestName">;
+/**
+ * クラウドに保存する設定。ゲストの名前は端末だけのもの(ログイン後はクラウドのニックネームを使う)。
+ * 自分の言語も端末ごと(同じアカウントでも、端末によって画面の言語を変えられる)
+ */
+type CloudSettings = Omit<Settings, "guestName" | "base">;
 
 function snapshot(): SyncedData<CloudSettings> {
   const { progress, sessions, bestScore, bestCombo } = useProgress.getState();
@@ -34,14 +37,17 @@ function apply(data: SyncedData<CloudSettings>) {
   if (data.settings) {
     // 言語ごとの出題範囲(scopes)が無いのは、それより前に保存した設定
     const settings = data.settings.scopes ? data.settings : migrateSettings({ ...data.settings }, 1);
-    useSettings.setState({ ...DEFAULT_SETTINGS, ...settings, guestName: useSettings.getState().guestName });
+    const { guestName, base } = useSettings.getState();
+    const next = { ...DEFAULT_SETTINGS, ...settings, guestName, base };
+    // クラウドの学ぶ言語が、この端末の自分の言語と同じなら、学ぶ言語をほかに移す
+    useSettings.setState(base && next.lang === base ? { ...next, ...switchBase(next, base) } : next);
   }
   if (data.wallet) useWallet.setState(data.wallet);
 }
 
 function clearLocal() {
   useProgress.setState({ progress: {}, sessions: 0, bestScore: 0, bestCombo: 0, lastResult: null });
-  useSettings.setState(DEFAULT_SETTINGS);
+  useSettings.setState({ ...DEFAULT_SETTINGS, base: useSettings.getState().base });
   useWallet.setState({ ...EMPTY_WALLET, lastRewards: [] });
 }
 

@@ -12,6 +12,7 @@ import {
   type AchievementGroup,
 } from "@/lib/economy/rewards";
 import { achievementContext, useWallet } from "@/stores/wallet";
+import { t, tData } from "@/lib/i18n";
 
 type Mode = "locked" | "all";
 
@@ -35,9 +36,9 @@ export function Achievements() {
       <div className="flex flex-col gap-1">
         <div className="flex items-baseline justify-between">
           <p className="font-black" data-testid="achievements-count">
-            {unlocked} / {ACHIEVEMENTS.length} 個を達成
+            {t("{unlocked} / {length} 個を達成", { unlocked, length: ACHIEVEMENTS.length })}
           </p>
-          {gemsLeft > 0 && <span className="text-xs font-black text-slate-500">のこり 💎{gemsLeft.toLocaleString()}</span>}
+          {gemsLeft > 0 && <span className="text-xs font-black text-slate-500">{t("のこり 💎{gemsLeft}", { gemsLeft: gemsLeft.toLocaleString() })}</span>}
         </div>
         <AnimatedBar ratio={unlocked / ACHIEVEMENTS.length} className="bg-amber-400" height="h-2.5" />
       </div>
@@ -45,8 +46,8 @@ export function Achievements() {
       <div className="grid grid-cols-2 gap-2" role="tablist">
         {(
           [
-            ["locked", `🔒 未取得(${locked.length})`],
-            ["all", `🏆 すべて(${ACHIEVEMENTS.length})`],
+            ["locked", t("🔒 未取得({length})", { length: locked.length })],
+            ["all", t("🏆 すべて({length})", { length: ACHIEVEMENTS.length })],
           ] as const
         ).map(([key, label]) => (
           <button
@@ -69,7 +70,7 @@ export function Achievements() {
         {mode === "locked" ? (
           locked.length === 0 ? (
             <p className="py-4 text-center font-black" data-testid="achievements-complete">
-              🎉 すべての実績を達成しました!
+              {t("🎉 すべての実績を達成しました!")}
             </p>
           ) : (
             <ul className="flex flex-col gap-3">
@@ -123,16 +124,16 @@ function Item({
     <li className={`flex flex-col gap-1 ${done ? "" : "opacity-90"}`} data-testid="achievement" data-done={done}>
       <div className="flex items-center justify-between gap-2">
         <span className="font-black">
-          {done ? "🏆" : "🔒"} {a.label}
+          {done ? "🏆" : "🔒"} {tData(a.label)}
         </span>
         <span className={`shrink-0 text-sm font-black ${done ? "text-amber-500" : "text-slate-500"}`}>
-          {done ? "達成!" : `💎${a.gems}`}
+          {done ? t("達成!") : `💎${a.gems}`}
         </span>
       </div>
       <span className="flex justify-between gap-2 text-xs text-slate-500">
         <span>
           {showGroup && <span className="mr-1">{ACHIEVEMENT_GROUPS[a.group].split(" ")[0]}</span>}
-          {a.description}
+          {tData(a.description)}
         </span>
         {!done && (
           <span className="shrink-0 tabular-nums">

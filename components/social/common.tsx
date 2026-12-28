@@ -14,6 +14,7 @@ import { Panel, PopButton } from "@/components/ui";
 import { useAuth } from "@/stores/auth";
 import { useSocial } from "@/stores/social";
 import { useWallet } from "@/stores/wallet";
+import { t, tData } from "@/lib/i18n";
 
 /** ランク・レベルと、次のレベルまでの XP バー */
 export function LevelBar() {
@@ -33,7 +34,7 @@ export function LevelBar() {
             {rank.title} <span className="text-pink-500" data-testid="level">Lv.{level}</span>
           </span>
           <span className="text-xs font-black text-slate-500">
-            あと {to - xp} XP
+            {t("あと {v} XP", { v: to - xp })}
           </span>
         </div>
         <AnimatedBar ratio={(xp - from) / (to - from)} className="bg-gradient-to-r from-sky-400 to-violet-500" delay={0.2} />
@@ -64,9 +65,9 @@ export function LoginRequired({ feature }: { feature: string }) {
     <Panel className="flex flex-col items-center gap-3 text-center" >
       <span className="text-5xl">🔒</span>
       <p className="font-black" data-testid="login-required">
-        {status === "disabled" ? `${feature}は準備中です` : `ログインすると${feature}に参加できます`}
+        {status === "disabled" ? t("{feature}は準備中です", { feature }) : t("ログインすると{feature}に参加できます", { feature })}
       </p>
-      {status !== "disabled" && <PopButton href="/account">ログインする</PopButton>}
+      {status !== "disabled" && <PopButton href="/account">{t("ログインする")}</PopButton>}
     </Panel>
   );
 }
@@ -116,7 +117,7 @@ export function NicknameForm({
   const save = async () => {
     const result = validateNickname(value);
     if (!result.ok) {
-      setError(result.reason);
+      setError(tData(result.reason));
       return;
     }
     setBusy(true);
@@ -125,7 +126,7 @@ export function NicknameForm({
       setError(null);
       onDone?.();
     } catch (e) {
-      setError(e instanceof Error ? e.message : "保存できませんでした");
+      setError(e instanceof Error ? e.message : t("保存できませんでした"));
     } finally {
       setBusy(false);
     }
@@ -137,7 +138,7 @@ export function NicknameForm({
         value={value}
         onChange={(e) => setValue(e.target.value)}
         maxLength={20}
-        placeholder="ニックネーム(2〜12文字)"
+        placeholder={t("ニックネーム(2〜12文字)")}
         data-testid="nickname-input"
         className="rounded-xl border-[3px] border-slate-900 px-3 py-2 font-black"
       />
@@ -148,9 +149,9 @@ export function NicknameForm({
         onClick={() => void save()}
         className="pop-border rounded-2xl bg-yellow-300 py-2 font-black disabled:opacity-50"
       >
-        保存する
+        {t("保存する")}
       </button>
-      <p className="text-xs text-slate-500">ランキングやフレンドに表示されます。本名は入れないでください。</p>
+      <p className="text-xs text-slate-500">{t("ランキングやフレンドに表示されます。本名は入れないでください。")}</p>
     </div>
   );
 }
@@ -162,13 +163,13 @@ export function NicknameGate() {
   const open = profile !== null && profile.nickname === null && !skipped;
   return (
     <Modal open={open} onClose={() => setSkipped(true)}>
-      <span className="text-2xl font-black">ニックネームを決めよう</span>
+      <span className="text-2xl font-black">{t("ニックネームを決めよう")}</span>
       <p className="text-sm text-slate-600">
-        今は「{profile ? displayName(profile) : ""}」と表示されています。
+        {t("今は「{name}」と表示されています。", { name: profile ? displayName(profile) : "" })}
       </p>
       <NicknameForm onDone={() => setSkipped(true)} />
       <button type="button" onClick={() => setSkipped(true)} className="text-sm font-black text-slate-500">
-        あとで
+        {t("あとで")}
       </button>
     </Modal>
   );
@@ -203,17 +204,17 @@ export function ProfileModal({ code, onClose }: { code: string | null; onClose: 
           <Avatar person={profile} size={72} />
           <span className="text-2xl font-black">{displayName(profile)}</span>
           <span className="font-black text-slate-600">
-            {rank.emoji} {rank.title} Lv.{level}
+            {rank.emoji} {tData(rank.title)} Lv.{level}
           </span>
           <div className="grid w-full grid-cols-2 gap-2 text-sm font-black">
-            <Stat label="リーグ" value={`${tierOf(profile.tier).emoji} ${tierOf(profile.tier).name}`} />
-            <Stat label="今週のXP" value={`${profile.weekXp}`} />
-            <Stat label="マスター" value={`${stats.mastered ?? 0}語`} />
-            <Stat label="連続ログイン" value={`${stats.streak ?? 0}日`} />
+            <Stat label={t("リーグ")} value={`${tierOf(profile.tier).emoji} ${tData(tierOf(profile.tier).name)}`} />
+            <Stat label={t("今週のXP")} value={`${profile.weekXp}`} />
+            <Stat label={t("マスター")} value={t("{v}語", { v: stats.mastered ?? 0 })} />
+            <Stat label={t("連続ログイン")} value={t("{v}日", { v: stats.streak ?? 0 })} />
           </div>
-          <span className="text-xs text-slate-500">フレンドコード:{profile.friendCode}</span>
+          <span className="text-xs text-slate-500">{t("フレンドコード:{friendCode}", { friendCode: profile.friendCode })}</span>
           <button type="button" onClick={onClose} className="pop-border w-full rounded-2xl bg-yellow-300 py-2 font-black">
-            閉じる
+            {t("閉じる")}
           </button>
         </>
       )}
@@ -241,7 +242,7 @@ export function SocialNotices() {
   const gems = rewards.reduce((sum, e) => sum + (e.gems ?? 0), 0);
   return (
     <Modal open={open} onClose={dismiss}>
-      <span className="rainbow-text text-3xl font-black">お知らせ</span>
+      <span className="rainbow-text text-3xl font-black">{t("お知らせ")}</span>
       {inviteMessage && <p className="font-black">{inviteMessage}</p>}
       {rewards.length > 0 && (
         <>
@@ -249,7 +250,7 @@ export function SocialNotices() {
           <ul className="w-full text-left text-sm font-black text-slate-600">
             {rewards.map((e) => (
               <li key={e.id} className="flex justify-between gap-2">
-                <span>{e.label}</span>
+                <span>{tData(e.label)}</span>
                 <span className="shrink-0">💎{e.gems}</span>
               </li>
             ))}

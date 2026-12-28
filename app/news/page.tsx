@@ -8,6 +8,7 @@ import { Hydrated, Panel, PopButton } from "@/components/ui";
 import { safeInternalPath, type News } from "@/lib/news/news";
 import { useNews } from "@/stores/news";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function NewsPage() {
   return (
@@ -40,13 +41,13 @@ function NewsList() {
         <PopButton href="/" color="white" className="px-3 py-2">
           ←
         </PopButton>
-        <h1 className="text-3xl font-black text-white text-stroke">お知らせ</h1>
+        <h1 className="text-3xl font-black text-white text-stroke">{t("お知らせ")}</h1>
       </header>
 
       <PushCard />
 
       {news.length === 0 ? (
-        <Panel className="py-10 text-center font-black text-slate-500">お知らせはありません</Panel>
+        <Panel className="py-10 text-center font-black text-slate-500">{t("お知らせはありません")}</Panel>
       ) : (
         <ul className="flex flex-col gap-3" data-testid="news-list">
           {news.map((n, i) => (
@@ -74,21 +75,21 @@ function NewsCard({ news: n, unread }: { news: News; unread: boolean }) {
             {formatDate(n.at)}
             {unread && <span className="ml-2 rounded-full bg-pink-500 px-1.5 text-white">NEW</span>}
           </span>
-          <span className="font-black leading-tight">{n.title}</span>
+          <span className="font-black leading-tight">{tData(n.title)}</span>
         </div>
       </div>
-      <p className={`whitespace-pre-wrap text-sm text-slate-600 ${long && !open ? "line-clamp-3" : ""}`}>{n.body}</p>
+      <p className={`whitespace-pre-wrap text-sm text-slate-600 ${long && !open ? "line-clamp-3" : ""}`}>{tData(n.body)}</p>
       <div className="flex items-center justify-between">
         {long ? (
           <button type="button" onClick={() => setOpen((o) => !o)} className="text-xs font-black text-sky-600">
-            {open ? "とじる" : "もっと見る"}
+            {open ? t("とじる") : t("もっと見る")}
           </button>
         ) : (
           <span />
         )}
         {safeInternalPath(n.link) && (
           <PopButton href={safeInternalPath(n.link)!} color="yellow" className="px-3 py-1 text-sm">
-            {n.link === "/event" || n.link === "/season" ? "イベントを見る ▶" : "ひらく ▶"}
+            {n.link === "/event" || n.link === "/season" ? t("イベントを見る ▶") : t("ひらく ▶")}
           </PopButton>
         )}
       </div>

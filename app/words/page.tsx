@@ -13,6 +13,8 @@ import { useWords } from "@/stores/hydration";
 import { usePlayMode } from "@/stores/playMode";
 import { useProgress } from "@/stores/progress";
 import { useSettings } from "@/stores/settings";
+import { t, tData } from "@/lib/i18n";
+import { baseLabel, derivativeLabel, exampleOf, meaningOf } from "@/lib/words";
 
 export default function WordsPage() {
   return (
@@ -73,7 +75,7 @@ function WordBook() {
       (w) =>
         matchesTab(tab, progress[w.id]) &&
         (bands.length === 0 || bands.includes(w.band)) &&
-        (q === "" || w.word.toLocaleLowerCase(langInfo(lang).speech).includes(q) || w.ja.includes(q)),
+        (q === "" || w.word.toLocaleLowerCase(langInfo(lang).speech).includes(q) || meaningOf(w).toLocaleLowerCase().includes(q)),
     );
   }, [bands, lang, progress, query, tab, weak, words]);
 
@@ -91,19 +93,19 @@ function WordBook() {
         <PopButton href="/" color="white" className="px-3 py-2">
           ←
         </PopButton>
-        <h1 className="text-3xl font-black text-white text-stroke">📖 単語帳</h1>
+        <h1 className="text-3xl font-black text-white text-stroke">{t("📖 単語帳")}</h1>
         {lang !== "en" && (
           <span className="rounded-full border-2 border-slate-900 bg-white px-2 text-sm font-black" data-testid="words-lang">
-            {langInfo(lang).flag} {langInfo(lang).label}
+            {langInfo(lang).flag} {tData(langInfo(lang).label)}
           </span>
         )}
       </header>
 
       <Panel className="flex flex-col gap-3">
         <div className="grid grid-cols-3 text-center">
-          <Count label="学習した" value={learned} unit={`/ ${words.length}`} />
-          <Count label="マスター" value={mastered} />
-          <Count label="苦手" value={weak.length} highlight={weak.length > 0} />
+          <Count label={t("学習した")} value={learned} unit={`/ ${words.length}`} />
+          <Count label={t("マスター")} value={mastered} />
+          <Count label={t("苦手")} value={weak.length} highlight={weak.length > 0} />
         </div>
         <PopButton
           color={weak.length >= MIN_WEAK ? "pink" : "white"}
@@ -111,10 +113,10 @@ function WordBook() {
           onClick={weak.length >= MIN_WEAK ? startWeak : undefined}
           testId="weak-practice"
         >
-          🔥 苦手だけ練習({weak.length}語)
+          {t("🔥 苦手だけ練習({length}語)", { length: weak.length })}
         </PopButton>
         {weak.length < MIN_WEAK && (
-          <p className="-mt-1 text-center text-xs text-slate-500">まちがえた単語が{MIN_WEAK}語たまると練習できます</p>
+          <p className="-mt-1 text-center text-xs text-slate-500">{t("まちがえた単語が{MIN_WEAK}語たまると練習できます", { MIN_WEAK })}</p>
         )}
       </Panel>
 
@@ -128,7 +130,7 @@ function WordBook() {
                 reset();
               }}
             >
-              <span data-testid={`words-tab-${t.id}`}>{t.label}</span>
+              <span data-testid={`words-tab-${t.id}`}>{tData(t.label)}</span>
             </Chip>
           </span>
         ))}
@@ -142,7 +144,7 @@ function WordBook() {
             setQuery(e.target.value);
             reset();
           }}
-          placeholder={`🔍 ${langInfo(lang).label}か日本語で探す`}
+          placeholder={t("🔍 {label}か{base}で探す", { label: langInfo(lang).label, base: baseLabel() })}
           className="rounded-xl border-2 border-slate-900 px-3 py-2 font-bold"
           data-testid="words-search"
         />
@@ -156,14 +158,14 @@ function WordBook() {
                 reset();
               }}
             >
-              {bandLabel(b, lang)}
+              {tData(bandLabel(b, lang))}
             </Chip>
           ))}
         </div>
       </Panel>
 
       <p className="text-sm font-black text-white" data-testid="words-count">
-        {list.length.toLocaleString()}語
+        {t("{length}語", { length: list.length.toLocaleString() })}
       </p>
       <ul className="flex flex-col gap-2" data-testid="words-list">
         {list.slice(0, limit).map((w) => (
@@ -171,11 +173,11 @@ function WordBook() {
         ))}
       </ul>
       {list.length === 0 && (
-        <Panel className="text-center text-sm font-bold text-slate-500">見つかりませんでした</Panel>
+        <Panel className="text-center text-sm font-bold text-slate-500">{t("見つかりませんでした")}</Panel>
       )}
       {list.length > limit && (
         <PopButton color="white" className="py-3" onClick={() => setLimit((n) => n + PAGE)} testId="words-more">
-          もっと見る(残り{(list.length - limit).toLocaleString()}語)
+          {t("もっと見る(残り{toLocaleString}語)", { toLocaleString: (list.length - limit).toLocaleString() })}
         </PopButton>
       )}
 
@@ -199,7 +201,7 @@ function Count({ label, value, unit, highlight = false }: { label: string; value
 function Stars({ progress }: { progress: SenseProgress | undefined }) {
   const n = stars(progress);
   return (
-    <span className="whitespace-nowrap text-[10px] tracking-tighter" aria-label={`覚え具合 ${n} / 5`}>
+    <span className="whitespace-nowrap text-[10px] tracking-tighter" aria-label={t("覚え具合 {n} / 5", { n })}>
       {Array.from({ length: 5 }, (_, i) => (
         <span key={i} className={i < n ? "" : "opacity-20 grayscale"}>
           ⭐
@@ -213,7 +215,7 @@ function SpeakButton({ word, lang }: { word: string; lang?: Lang }) {
   return (
     <button
       type="button"
-      aria-label={`${word} の発音`}
+      aria-label={t("{word} の発音", { word })}
       onClick={(e) => {
         e.stopPropagation();
         unlockAudio();
@@ -244,12 +246,12 @@ function WordRow({ word: w, progress, onOpen }: { word: WordSense; progress: Sen
         <div className="flex min-w-0 flex-1 flex-col">
           <span className="truncate text-lg font-black leading-tight">{w.word}</span>
           <span className="truncate text-xs font-bold text-slate-500">
-            <span className="mr-1 rounded bg-slate-900 px-1 text-[10px] text-white">{POS_LABEL[w.pos]}</span>
-            {w.ja}
+            <span className="mr-1 rounded bg-slate-900 px-1 text-[10px] text-white">{tData(POS_LABEL[w.pos])}</span>
+            {meaningOf(w)}
           </span>
           <span className="flex items-center gap-1.5">
             <Stars progress={progress} />
-            {isWeak(progress) && <span className="text-[10px] font-black text-pink-600">苦手</span>}
+            {isWeak(progress) && <span className="text-[10px] font-black text-pink-600">{t("苦手")}</span>}
           </span>
         </div>
         <SpeakButton word={w.word} lang={w.lang} />
@@ -261,13 +263,13 @@ function WordRow({ word: w, progress, onOpen }: { word: WordSense; progress: Sen
 /** マスターした単語も、次に復習する日(忘れかけた頃)を見せる */
 function nextReviewText(progress: SenseProgress, now: number): string {
   if (!isMastered(progress)) return formatDue(progress.due, now);
-  if (progress.due <= now) return "マスター!(今が復習どき)";
+  if (progress.due <= now) return t("マスター!(今が復習どき)");
   const d = new Date(progress.due);
-  return `マスター!(${d.getMonth() + 1}/${d.getDate()})`;
+  return t("マスター!({v}/{getDate})", { v: d.getMonth() + 1, getDate: d.getDate() });
 }
 
 const formatDue = (due: number, now: number) => {
-  if (due <= now) return "今すぐ";
+  if (due <= now) return t("今すぐ");
   const d = new Date(due);
   return `${d.getMonth() + 1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2, "0")}`;
 };
@@ -315,43 +317,43 @@ function WordSheet({
           <SpeakButton word={w.word} lang={w.lang} />
         </div>
         <p className="font-black">
-          <span className="mr-1 rounded bg-slate-900 px-1 text-xs text-white">{POS_LABEL[w.pos]}</span>
-          {w.ja}
+          <span className="mr-1 rounded bg-slate-900 px-1 text-xs text-white">{tData(POS_LABEL[w.pos])}</span>
+          {meaningOf(w)}
           <span className="ml-2 text-xs text-slate-400">
-            {(w.lang ?? "en") === "en" ? `${w.band}点レベル` : bandLabel(w.band, w.lang)}
+            {(w.lang ?? "en") === "en" ? t("{band}点レベル", { band: w.band }) : tData(bandLabel(w.band, w.lang))}
           </span>
         </p>
         <div className="rounded-xl bg-yellow-50 p-3">
-          <p className="font-bold">{w.example.en}</p>
-          <p className="text-sm text-slate-600">{w.example.ja}</p>
+          <p className="font-bold">{exampleOf(w).text}</p>
+          <p className="text-sm text-slate-600">{exampleOf(w).translation}</p>
         </div>
         {w.derivatives.length > 0 && (
           <div className="flex flex-wrap gap-1.5">
             {w.derivatives.map((d) => (
               <span key={d} className="rounded-full border-2 border-slate-900 px-2 text-xs font-bold">
-                {d}
+                {derivativeLabel(d)}
               </span>
             ))}
           </div>
         )}
         <div className="grid grid-cols-3 gap-2 rounded-xl bg-slate-100 p-2 text-center text-xs font-black">
           <div className="flex flex-col">
-            <span className="text-slate-500">覚え具合</span>
+            <span className="text-slate-500">{t("覚え具合")}</span>
             <Stars progress={progress} />
           </div>
           <div className="flex flex-col">
-            <span className="text-slate-500">正解 / ミス</span>
+            <span className="text-slate-500">{t("正解 / ミス")}</span>
             <span data-testid="word-record">
               {progress?.correct ?? 0} / {progress?.wrong ?? 0}
             </span>
           </div>
           <div className="flex flex-col">
-            <span className="text-slate-500">次の復習</span>
-            <span data-testid="word-next-review">{learned ? nextReviewText(progress!, now) : "まだ"}</span>
+            <span className="text-slate-500">{t("次の復習")}</span>
+            <span data-testid="word-next-review">{learned ? nextReviewText(progress!, now) : t("まだ")}</span>
           </div>
         </div>
         <PopButton color="yellow" className="py-3" onClick={onClose} testId="word-sheet-close">
-          とじる
+          {t("とじる")}
         </PopButton>
       </motion.div>
     </motion.div>

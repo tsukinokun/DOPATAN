@@ -5,7 +5,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import { sfx, speak } from "@/lib/fx/audio";
 import { burstConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { POS_LABEL, type Lang } from "@/lib/types";
-import { getAllWords, langOfId, loadWords, subscribeWords } from "@/lib/words";
+import { derivativeLabel, exampleOf, getAllWords, langOfId, loadWords, meaningOf, subscribeWords } from "@/lib/words";
 import { RewardList } from "@/components/economy/RewardList";
 import { WordImage } from "@/components/game/cards";
 import { totalXp, type LedgerEvent } from "@/lib/economy/ledger";
@@ -19,6 +19,7 @@ import { useWallet } from "@/stores/wallet";
 import { StreakPopup } from "@/components/economy/StreakPopup";
 import { useProgress, type SessionResult } from "@/stores/progress";
 import { FirstTip } from "@/components/tutorial/FirstTip";
+import { t, tData } from "@/lib/i18n";
 
 export default function ResultPage() {
   return (
@@ -34,7 +35,7 @@ function Result() {
   if (!result) {
     return (
       <main className="mx-auto flex min-h-dvh max-w-xl flex-col items-center justify-center gap-4 px-4">
-        <p className="text-xl font-black text-white">まだプレイ記録がありません</p>
+        <p className="text-xl font-black text-white">{t("まだプレイ記録がありません")}</p>
         <PopButton href="/play">▶ PLAY</PopButton>
       </main>
     );
@@ -82,9 +83,9 @@ function ResultView({ result }: { result: SessionResult }) {
       <Panel className="flex flex-col items-center gap-1">
         <ScoreWithBonus result={result} />
         <div className="mt-2 grid w-full grid-cols-3 text-center">
-          <Mini label="正解率" value={`${accuracy}%`} />
-          <Mini label="最大コンボ" value={`${result.maxCombo}`} />
-          <Mini label="フィーバー" value={`${result.feverCount}回`} />
+          <Mini label={t("正解率")} value={`${accuracy}%`} />
+          <Mini label={t("最大コンボ")} value={`${result.maxCombo}`} />
+          <Mini label={t("フィーバー")} value={t("{feverCount}回", { feverCount: result.feverCount })} />
         </div>
       </Panel>
 
@@ -94,14 +95,14 @@ function ResultView({ result }: { result: SessionResult }) {
 
       <div className="flex gap-3">
         <PopButton href="/play" className="flex-1 text-xl" testId="play-again">
-          もう一回!
+          {t("もう一回!")}
         </PopButton>
         <PopButton href="/" color="white" className="flex-1 text-xl">
-          ホーム
+          {t("ホーム")}
         </PopButton>
       </div>
 
-      <h2 className="mt-2 text-xl font-black text-white text-stroke">今回の単語</h2>
+      <h2 className="mt-2 text-xl font-black text-white text-stroke">{t("今回の単語")}</h2>
       <ul className="flex flex-col gap-3" data-testid="result-words">
         {[...words].map(([id, mark]) => {
           const ok = mark !== "miss";
@@ -120,23 +121,25 @@ function ResultView({ result }: { result: SessionResult }) {
                     <button
                       type="button"
                       onClick={() => speak(w.word, w.lang)}
-                      aria-label={`${w.word} を再生`}
+                      aria-label={t("{word} を再生", { word: w.word })}
                       className="text-lg"
                     >
                       🔊
                     </button>
                   </div>
                   <span className="font-black">
-                    <span className="mr-1 rounded bg-slate-900 px-1 text-xs text-white">{POS_LABEL[w.pos]}</span>
-                    {w.ja}
+                    <span className="mr-1 rounded bg-slate-900 px-1 text-xs text-white">{tData(POS_LABEL[w.pos])}</span>
+                    {meaningOf(w)}
                   </span>
                   <p className="text-sm text-slate-700">
-                    {w.example.en}
+                    {exampleOf(w).text}
                     <br />
-                    <span className="text-slate-500">{w.example.ja}</span>
+                    <span className="text-slate-500">{exampleOf(w).translation}</span>
                   </p>
                   {w.derivatives.length > 0 && (
-                    <p className="text-xs text-slate-500">派生語: {w.derivatives.join(" / ")}</p>
+                    <p className="text-xs text-slate-500">
+                      {t("派生語: {join}", { join: w.derivatives.map((d) => derivativeLabel(d)).join(" / ") })}
+                    </p>
                   )}
                 </div>
               </Panel>
@@ -238,13 +241,13 @@ function ScoreWithBonus({ result }: { result: SessionResult }) {
           data-testid="level-bonus"
         >
           <span className="rainbow-text text-2xl font-black">
-            Lv.{bonus.level} ボーナス +{bonus.percent}%!
+            {t("Lv.{level} ボーナス +{percent}%!", { level: bonus.level, percent: bonus.percent })}
           </span>
         </motion.div>
       )}
       {bonus && stage === "done" && (
         <span className="mt-2 text-xs font-black text-slate-500" data-testid="score-breakdown">
-          基本 {base.toLocaleString()} + Lv.{bonus.level} ボーナス {bonus.points.toLocaleString()}
+          {t("基本 {base} + Lv.{level} ボーナス {points}", { base: base.toLocaleString(), level: bonus.level, points: bonus.points.toLocaleString() })}
         </span>
       )}
     </>
@@ -285,7 +288,7 @@ function XpGain({ events }: { events: LedgerEvent[] }) {
   return (
     <Panel className="flex flex-col gap-3" testId="xp-bar">
       <div className="flex items-baseline justify-between">
-        <h2 className="font-black">経験値</h2>
+        <h2 className="font-black">{t("経験値")}</h2>
         <span className="text-xl font-black text-amber-500">
           ⭐ +<Ticker value={gained} from={0} delay={XP_FILL_DELAY_S} duration={1.2} testId="xp-gained" className="tabular-nums" />
           XP
@@ -301,7 +304,7 @@ function XpGain({ events }: { events: LedgerEvent[] }) {
         count={xpCount}
       />
       <span className="text-right text-xs font-black text-slate-500">
-        次のレベルまで あと {xpForLevel(levelFromXp(total) + 1) - total} XP
+        {t("次のレベルまで あと {v} XP", { v: xpForLevel(levelFromXp(total) + 1) - total })}
       </span>
     </Panel>
   );
@@ -331,7 +334,7 @@ function LevelUp({ events }: { events: LedgerEvent[] }) {
       </span>
       {rankUp && (
         <span className="text-lg font-black text-yellow-300">
-          {rank.emoji} ランクアップ:{rank.title}
+          {t("{emoji} ランクアップ:{title}", { emoji: rank.emoji, title: rank.title })}
         </span>
       )}
     </motion.div>
