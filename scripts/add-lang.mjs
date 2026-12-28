@@ -3,6 +3,9 @@
 // 表の1行が1語。列は「|」区切り(# で始まる行と空行は無視):
 //   scripts/langs/table-*.txt … 英単語のID  トルコ語  ロシア語(アクセント記号付き)  トルコ語の例文  ロシア語の例文  例文の和訳
 //   scripts/langs/more-*.txt  … 英単語のID  スペイン語  その例文  韓国語  その例文  中国語(簡体字)  その例文
+//   scripts/langs/ja-*.txt    … 英単語のID  日本語の見出し語  その読み(ひらがな。カタカナだけの語はカタカナ)
+//     日本語は scripts/ja-words.py で下書きを作り、全部を目で見直して直した表。例文は元の英単語の例文の和訳を使う。
+//     読みは ipa 欄に入れる(カードでふりがなとして出し、つづり並べ替えでは読みのかなを並べる)。
 // 例文の和訳が空欄(more-*.txt には列が無い)なら、元の英単語の例文の和訳を使う(例文は英語の例文を訳したもの)。
 // 韓国語のローマ字と中国語のピンインは scripts/lang-readings.py が作る scripts/langs/readings.json から読み、
 // ロシア語のアクセント付きのつづりと同じく ipa 欄に入れる(カードで単語の下に出る)。
@@ -10,7 +13,7 @@
 //
 // 絵・和訳・テーマは元の英単語から写す。レベル(band)は、その言語でのよく使われる順に分けたもの
 // (scripts/lang-levels.py が作る scripts/langs/levels.json。600=入門・730=初級・860=中級・990=上級)。ID は「tr-budget-1」のように言語を前に付ける。
-// 出力: data/words/{tr,ru,es,ko,zh}.json(何度実行しても同じ結果になる)
+// 出力: data/words/{tr,ru,es,ko,zh,ja}.json(何度実行しても同じ結果になる)
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -25,7 +28,10 @@ const LETTERS = {
   es: /^[a-záéíóúüñ]+(?:[ '-][a-záéíóúüñ]+)*$/,
   ko: /^[\uac00-\ud7a3]+(?: [\uac00-\ud7a3]+)*$/, // ハングルの音節(数字は使わない)
   zh: /^[\u4e00-\u9fff]+$/, // 漢字だけ
+  ja: /^[\u4e00-\u9fff々\u3041-\u3096\u30a1-\u30faー]+$/, // 漢字・ひらがな・カタカナ・ー・々
 };
+/** 日本語の読み: ひらがなだけ、またはカタカナだけ */
+const JA_READING = /^(?:[\u3041-\u3096ー]+|[\u30a1-\u30faー]+)$/;
 const LANGS = Object.keys(LETTERS);
 /** ロシア語のアクセント記号(結合用アキュート)を外す */
 const plain = (s) => s.normalize("NFD").replace(/\u0301/g, "").normalize("NFC");
@@ -90,6 +96,21 @@ for (const { line, where } of tableRows(/^more-\d+\.txt$/)) {
     if (ipa === undefined) errors.push(`${where}: ${lang}-${id} の読みがありません(lang-readings.py を実行する)`);
     out[lang].push({ id: `${lang}-${id}`, word, lang, ...common(lang, id, base), ipa: ipa ?? "", example: { en: example, ja } });
   }
+}
+
+const seenJa = new Set();
+for (const { line, where } of tableRows(/^ja-\d+\.txt$/)) {
+  const [id, word, reading, ...rest] = line.split("|").map((c) => c.trim());
+  const base = english.get(id);
+  if (!base) errors.push(`${where}: 英単語の ID「${id}」がありません`);
+  else if (rest.length || !word || !reading) errors.push(`${where}: 列の数が違います`);
+  else if (seenJa.has(id)) errors.push(`${where}: ${id} が2回あります`);
+  if (!base) continue;
+  seenJa.add(id);
+  checkLetters(where, "ja", word);
+  if (!JA_READING.test(reading)) errors.push(`${where}: 読み「${reading}」はひらがなかカタカナだけで書きます`);
+  const example = base.example.ja;
+  out.ja.push({ id: `ja-${id}`, word, lang: "ja", ...common("ja", id, base), ipa: reading, example: { en: example, ja: example } });
 }
 
 // 英語のデータと同じ並び(レベル順)にそろえる

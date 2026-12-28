@@ -1,10 +1,11 @@
 # 英語以外の単語を、その言語でのよく使われる順に4段階(入門・初級・中級・上級)に分ける
 #
-#   python3 -m venv .venv && .venv/bin/pip install wordfreq jieba
+#   python3 -m venv .venv && .venv/bin/pip install wordfreq jieba "wordfreq[mecab]"
 #   .venv/bin/python scripts/lang-levels.py && node scripts/add-lang.mjs
 #
 # 頻度は wordfreq(各言語のウェブ・字幕・ニュースなどから集めた頻度)の Zipf 値を使う。
 # 熟語は wordfreq が熟語全体の頻度を出すので、それをそのまま使う(中国語は jieba で語に区切って同じように出す)。
+# 日本語は wordfreq が MeCab(ipadic)で語に区切って出す。
 # 韓国語だけは wordfreq が MeCab を要るので、wordfreq の頻度表を直接引く(korean_frequency)。
 # 各段階の語数は、英語(TOEIC の 600/730/860/990点)と同じ割合にする。
 # 頻度が同じ単語は ID の順に並べるので、何度実行しても同じ結果になる。
@@ -18,7 +19,7 @@ from wordfreq import get_frequency_dict, zipf_frequency
 ROOT = Path(__file__).resolve().parent.parent
 WORDS = ROOT / "data" / "words"
 BANDS = [600, 730, 860, 990]
-LANGS = ["tr", "ru", "es", "ko", "zh"]
+LANGS = ["tr", "ru", "es", "ko", "zh", "ja"]
 
 # 韓国語の頻度表は形態素(名詞・語幹・語尾など)に分かれている。
 # 単語は「語尾を外した形」をいくつか試し、それぞれを表にある形態素へ左から最長一致で分けて、
