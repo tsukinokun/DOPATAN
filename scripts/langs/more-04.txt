@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+think-1|pensar|Pienso que este plan funcionará.|생각하다|이 계획이 잘될 거라고 생각합니다.|认为|我认为这个计划会成功。
+believe-1|creer|Creemos en nuestro producto.|믿다|우리는 우리 제품을 믿습니다.|相信|我们相信我们的产品。
+know-1|saber|¿Sabes dónde está la sala de reuniones?|알다|회의실이 어디인지 아세요?|知道|你知道会议室在哪儿吗?
+choose-1|elegir|Puede elegir entre tres colores.|고르다|세 가지 색 중에서 고를 수 있습니다.|挑选|您可以从三种颜色中挑选。
+select-1|seleccionar|Seleccione un asiento, por favor.|선택하다|좌석을 선택해 주세요.|选择|请选择一个座位。
+compare-1|comparar|Compare precios antes de comprar.|비교하다|사기 전에 가격을 비교하세요.|比较|买之前比较一下价格。
+count-1|contar dinero|Cuente el dinero otra vez, por favor.|세다|돈을 다시 세어 주세요.|数|请再数一遍钱。
+calculate-1|calcular|Calcule el coste total, por favor.|계산하다|총비용을 계산해 주세요.|计算|请计算一下总费用。
+add-1|añadir|Añada mi nombre a la lista, por favor.|추가하다|명단에 제 이름을 추가해 주세요.|加|请把我的名字加到名单上。
+include-1|incluir|El precio incluye el desayuno.|포함하다|가격에는 아침 식사가 포함됩니다.|包括|价格包括早餐。
+open-2|abrir|Quisiera abrir una cuenta.|개설하다|계좌를 개설하고 싶습니다.|开设|我想开设一个账户。
+lock-1|cerrar con llave|Cierre la puerta con llave al salir.|잠그다|나가실 때 문을 잠가 주세요.|锁|离开时请锁门。
+save-2|guardar archivo|No olvides guardar el archivo.|저장하다|파일 저장하는 것을 잊지 마세요.|保存|别忘了保存文件。
+delete-1|borrar|Borre los archivos viejos, por favor.|삭제하다|오래된 파일을 삭제해 주세요.|删除|请删除旧文件。
+download-1|descargar|Puede descargar el formulario de nuestro sitio web.|내려받다|저희 웹사이트에서 양식을 내려받을 수 있습니다.|下载|您可以从我们的网站下载表格。
+install-1|instalar|El técnico instaló un programa nuevo.|설치하다|기술자가 새 프로그램을 설치했습니다.|安装|技术员安装了新软件。
+connect-1|conectar|Conecte el portátil al proyector.|연결하다|노트북을 프로젝터에 연결해 주세요.|连接|请把笔记本电脑连接到投影仪上。
+set-up-1|montar|¿Puedes montar la sala para la reunión?|준비해 두다|회의를 위해 방을 준비해 둘 수 있어요?|布置|你能为会议布置一下房间吗?
+put-1|poner|Ponga las cajas en la esquina.|놓다|상자를 구석에 놓아 주세요.|放|请把箱子放在角落里。
+place-1|hacer un pedido|Quisiera hacer un pedido.|넣다|주문을 넣고 싶습니다.|下单|我想下单。
+keep-1|conservar|Conserve su recibo, por favor.|보관해 두다|영수증을 보관해 두세요.|保留|请保留好收据。
+grow-1|crecer|Nuestro negocio está creciendo rápido.|성장하다|우리 사업은 빠르게 성장하고 있습니다.|成长|我们的生意正在快速成长。
+improve-1|mejorar|Queremos mejorar nuestro servicio.|개선하다|서비스를 개선하고 싶습니다.|改善|我们想改善服务。
+reduce-1|reducir|Tenemos que reducir costes.|줄이다|비용을 줄여야 합니다.|降低|我们需要降低成本。
+cut-1|recortar|La empresa recortó sus precios un diez por ciento.|삭감하다|그 회사는 가격을 10퍼센트 삭감했습니다.|削减|公司把价格削减了百分之十。
+win-1|ganar contrato|Esperamos ganar el contrato.|따내다|그 계약을 따내기를 바랍니다.|赢得|我们希望赢得这份合同。
+lose-1|perder|Perdí mi tarjeta de identificación.|잃어버리다|사원증을 잃어버렸습니다.|丢|我把工作证丢了。
+miss-1|perder tren|Perdí el último tren.|놓치다|막차를 놓쳤습니다.|错过|我错过了末班车。
+catch-1|alcanzar|Tenemos que darnos prisa para alcanzar el autobús.|잡다|버스를 잡으려면 서둘러야 합니다.|赶上|我们得快点才能赶上公交车。
+hurry-1|darse prisa|Date prisa, el tren está saliendo.|서두르다|서두르세요, 기차가 떠나요.|赶快|快点,火车要开了。
+return-2|volver|Él volverá de su viaje el lunes.|돌아오다|그는 월요일에 출장에서 돌아옵니다.|回来|他星期一出差回来。
+enter-1|introducir|Introduzca su contraseña.|입력하다|비밀번호를 입력하세요.|输入|请输入您的密码。
+celebrate-1|celebrar aniversario|Celebramos el décimo aniversario de la empresa.|축하하다|회사 창립 10주년을 축하했습니다.|庆祝|我们庆祝了公司成立十周年。
+thank-1|agradecer|Le agradezco que haya venido hoy.|감사하다|오늘 와 주셔서 감사합니다.|感谢|感谢您今天光临。
+apologize-1|disculparse|Nos disculpamos por las molestias.|사과하다|불편을 드려 사과드립니다.|道歉|给您带来不便,我们深表歉意。
+worry-1|preocuparse|No te preocupes por el plazo.|걱정하다|마감은 걱정하지 마세요.|担心|别担心截止日期。
+popular-1|popular|Este modelo es muy popular entre los estudiantes.|인기 있는|이 모델은 학생들에게 아주 인기 있습니다.|受欢迎|这款很受学生欢迎。
+famous-1|famoso|El restaurante es famoso por su pasta.|유명한|그 식당은 파스타로 유명합니다.|有名|这家餐厅以意大利面出名。
+well-known-1|conocido|Ella es una diseñadora conocida.|잘 알려진|그녀는 잘 알려진 디자이너입니다.|知名|她是一位知名设计师。
+excellent-1|excelente|La comida estaba excelente.|훌륭한|음식이 훌륭했습니다.|极好|饭菜极好。
+great-1|estupendo|Hiciste un trabajo estupendo.|멋진|멋진 일을 해냈어요.|棒|你干得很棒。
+good-1|bueno|Este es un buen lugar para una reunión.|좋은|여기는 회의하기에 좋은 장소입니다.|好|这是个开会的好地方。
+bad-1|malo|El tiempo fue malo el lunes.|나쁜|월요일에는 날씨가 나빴습니다.|坏|星期一天气很坏。
+best-1|mejor|Este es el mejor hotel de la ciudad.|최고의|이곳은 시내 최고의 호텔입니다.|最好|这是城里最好的酒店。
+favorite-1|favorito|¿Cuál es tu restaurante favorito?|가장 좋아하는|가장 좋아하는 식당이 어디예요?|最喜欢|你最喜欢的餐厅是哪家?
+happy-1|feliz|Estamos felices de ayudarle.|기쁜|도와드릴 수 있어 기쁩니다.|乐意|我们很乐意帮助您。
+pleased-1|complacido|Nos complace anunciar nuestro nuevo producto.|기쁘게 생각하는|신제품을 발표하게 되어 기쁘게 생각합니다.|高兴|我们很高兴宣布推出新产品。
+sorry-1|apenado|Siento mucho el retraso.|미안한|늦어서 미안합니다.|抱歉|抱歉来晚了。
+glad-1|contento|Me alegra que hayas podido venir.|반가운|와 주셔서 반갑습니다.|开心|你能来我很开心。
+interested-1|interesado|¿Está interesado en esta oferta?|관심 있는|이 제안에 관심 있으세요?|感兴趣|您对这个优惠感兴趣吗?
+interesting-1|interesante|La charla fue muy interesante.|재미있는|그 강연은 아주 재미있었습니다.|有趣|那个讲座非常有趣。
+tired-1|cansado|Estoy cansado después del largo vuelo.|피곤한|긴 비행 후라 피곤합니다.|累|长途飞行之后我很累。
+sick-1|enfermo|Él llamó diciendo que estaba enfermo.|아픈|그는 오늘 아파서 쉰다고 연락했습니다.|生病|他今天打电话请了病假。
+healthy-1|saludable|El comedor ofrece comidas saludables.|건강한|구내식당은 건강한 식사를 제공합니다.|健康|食堂提供健康的饭菜。
+friendly-1|amable|El personal es muy amable.|친절한|직원들이 아주 친절합니다.|友好|工作人员非常友好。
+kind-1|bondadoso|Gracias por sus palabras tan amables.|다정한|다정한 말씀 감사합니다.|亲切|谢谢您亲切的话语。
+polite-1|educado|Sea educado con todos los clientes.|예의 바른|모든 고객에게 예의 바르게 대해 주세요.|有礼貌|请对每位顾客都有礼貌。
+helpful-1|útil|Gracias por el consejo tan útil.|도움이 되는|도움이 되는 조언 감사합니다.|有帮助|谢谢你有帮助的建议。
+useful-1|práctico|Esta aplicación es muy práctica para los viajeros.|유용한|이 앱은 여행자에게 아주 유용합니다.|有用|这个应用对旅行者很有用。
+possible-1|posible|Responda lo antes posible.|가능한|가능한 한 빨리 답장해 주세요.|可能|请尽可能快地回复。
+impossible-1|imposible|Es imposible terminar hoy.|불가능한|오늘 끝내는 것은 불가능합니다.|不可能|今天不可能完成。
+same-1|mismo|Nos alojamos en el mismo hotel.|같은|우리는 같은 호텔에 묵었습니다.|同样|我们住在同一家酒店。
+different-1|diferente|Ahora tenemos un plan diferente.|다른|이제 다른 계획이 있습니다.|不同|我们现在有一个不同的计划。
+main-1|principal|La oficina principal está en Nueva York.|주된|주된 사무소는 뉴욕에 있습니다.|主要|主要办公室在纽约。
+whole-1|entero|El equipo entero vino a la fiesta.|전체의|팀 전체가 파티에 왔습니다.|整个|整个团队都来参加聚会了。
+other-1|otro|¿Tiene alguna otra pregunta?|다른|다른 질문 있으세요?|其他|您还有其他问题吗?
+extra-1|adicional|Hay un cargo adicional por el servicio de habitaciones.|추가의|룸서비스에는 추가 요금이 있습니다.|额外|客房服务要额外收费。
+enough-1|suficiente|¿Tenemos suficientes sillas?|충분한|의자가 충분한가요?|足够|我们的椅子够吗?
+few-1|pocos|Solo vinieron unas pocas personas.|몇몇의|몇몇 사람만 왔습니다.|少数|只来了少数几个人。
+many-1|muchos|Muchos clientes preguntaron por la rebaja.|많은|많은 고객이 할인에 대해 물었습니다.|很多|很多顾客询问了特卖的事。
+each-1|cada|Cada habitación tiene un escritorio y una silla.|각각의|각각의 방에는 책상과 의자가 있습니다.|每个|每个房间都有一张桌子和一把椅子。
+every-1|todos los|Nos reunimos todos los lunes por la mañana.|매|우리는 매주 월요일 아침에 모입니다.|每|我们每个星期一早上开会。
+next-1|próximo|La próxima reunión es el viernes.|다음|다음 회의는 금요일입니다.|下一个|下一次会议在星期五。
+last-1|último|Hablamos de esto en la última reunión.|지난|지난 회의에서 이것을 논의했습니다.|上一个|我们在上次会议上讨论过这个。
+first-1|primero|Esta es mi primera visita a Tokio.|첫|이번이 저의 첫 도쿄 방문입니다.|第一|这是我第一次来东京。
+final-1|definitivo|Esta es la versión definitiva del informe.|최종의|이것이 보고서의 최종본입니다.|最终|这是报告的最终版本。
+recent-1|reciente|¿Leíste el artículo reciente?|최근의|최근 기사를 읽었나요?|最近|你看了最近那篇文章吗?
+current-1|actual|¿Cuál es su dirección actual?|현재의|현재 주소가 어떻게 되세요?|目前|您目前的地址是什么?
+daily-1|diario|Ella revisa el informe diario de ventas.|매일의|그녀는 매일의 매출 보고서를 확인합니다.|每天|她每天查看销售日报。
+weekly-1|semanal|Tenemos una reunión semanal del equipo.|매주의|우리는 매주 팀 회의를 합니다.|每周|我们每周开一次团队会议。
+monthly-1|mensual|Entregue su informe mensual, por favor.|매월의|월간 보고서를 제출해 주세요.|每月|请提交您的月度报告。
+annual-1|anual|La reunión anual se celebra en junio.|연례의|연례 회의는 6월에 열립니다.|年度|年度会议在六月举行。
+today-1|hoy|La tienda está cerrada hoy.|오늘|가게는 오늘 문을 닫습니다.|今天|商店今天不营业。
+tomorrow-1|mañana|El paquete llegará mañana.|내일|소포는 내일 도착합니다.|明天|包裹明天到。
+yesterday-1|ayer|Lo llamé ayer.|어제|어제 그에게 전화했습니다.|昨天|我昨天给他打了电话。
+tonight-1|esta noche|La fiesta es esta noche a las siete.|오늘 밤|파티는 오늘 밤 7시입니다.|今晚|聚会在今晚七点。
+soon-1|pronto|El gerente volverá pronto.|곧|부장님은 곧 돌아오실 겁니다.|很快|经理很快就回来。
+later-1|más tarde|Te llamaré más tarde.|나중에|나중에 전화할게요.|稍后|我稍后给你打电话。
+now-1|ahora|La tienda está abierta ahora.|지금|가게는 지금 열려 있습니다.|现在|商店现在开着。
+already-1|ya|Ya he enviado el correo.|이미|이미 이메일을 보냈습니다.|已经|我已经发了邮件。
+still-1|todavía|La impresora todavía está rota.|아직|프린터가 아직 고장 나 있습니다.|还|打印机还坏着。
+again-1|otra vez|Inténtelo otra vez más tarde.|다시|나중에 다시 시도해 주세요.|再|请稍后再试。
+always-1|siempre|Ella siempre llega temprano.|항상|그녀는 항상 일찍 옵니다.|总是|她总是来得很早。
+usually-1|normalmente|Normalmente tomo el autobús.|보통|저는 보통 버스를 탑니다.|通常|我通常坐公交车。
+often-1|a menudo|Él trabaja hasta tarde a menudo.|자주|그는 자주 늦게까지 일합니다.|经常|他经常工作到很晚。
+sometimes-1|a veces|A veces almorzamos afuera.|가끔|우리는 가끔 밖에서 점심을 먹습니다.|有时|我们有时在外面吃午饭。
+never-1|nunca|Él nunca llega tarde al trabajo.|결코|그는 결코 지각하지 않습니다.|从不|他上班从不迟到。
+only-1|solo|La rebaja es solo para socios.|오직|세일은 오직 회원만 해당됩니다.|只|特卖只限会员。
+also-1|también|Ella también habla francés.|또한|그녀는 또한 프랑스어도 합니다.|也|她也会说法语。
+together-1|juntos|Trabajemos juntos en este proyecto.|함께|이 프로젝트를 함께 합시다.|一起|我们一起做这个项目吧。
+quickly-1|rápidamente|Responda rápidamente, por favor.|빨리|빨리 답장해 주세요.|快|请快点回复。
+carefully-1|con atención|Lea el contrato con atención.|주의 깊게|계약서를 주의 깊게 읽어 주세요.|仔细|请仔细阅读合同。
+directly-1|directamente|Contacte directamente con el gerente.|직접|부장님께 직접 연락하세요.|直接|请直接联系经理。
+nearly-1|casi|El proyecto está casi terminado.|거의|프로젝트가 거의 끝났습니다.|差不多|项目差不多完成了。
+almost-1|prácticamente|Prácticamente todos vinieron a la reunión.|대부분|대부분의 사람이 회의에 왔습니다.|几乎|几乎所有人都来开会了。
+week-1|semana|La conferencia dura una semana.|주|회의는 일주일 동안 계속됩니다.|星期|大会持续一个星期。
+month-1|mes|Las ventas fueron altas el mes pasado.|달|지난달 매출이 높았습니다.|月|上个月销售额很高。
+year-1|año|La empresa se fundó hace diez años.|년|그 회사는 10년 전에 설립되었습니다.|年|公司是十年前成立的。
+weekend-1|fin de semana|La tienda tiene mucho movimiento los fines de semana.|주말|가게는 주말에 붐빕니다.|周末|商店周末很忙。
+holiday-1|día festivo|La oficina cierra los días festivos nacionales.|공휴일|사무실은 국경일에 쉽니다.|节假日|办公室在法定节假日关闭。
+morning-1|mañana|La reunión es por la mañana.|아침|회의는 아침에 있습니다.|早上|会议在早上。
+afternoon-1|tarde|Estoy libre esta tarde.|오후|오늘 오후에는 시간이 있습니다.|下午|我今天下午有空。
+evening-1|noche|La cena empieza a las seis de la tarde.|저녁|저녁 식사는 저녁 6시에 시작합니다.|晚上|晚宴晚上六点开始。
+hour-1|hora|La reunión duró una hora.|시간|회의는 한 시간 동안 했습니다.|小时|会议开了一个小时。
+minute-1|minuto|El autobús pasa cada diez minutos.|분|버스는 10분마다 옵니다.|分钟|公交车每十分钟一班。
+date-1|fecha|Escriba la fecha arriba.|날짜|맨 위에 날짜를 써 주세요.|日期|请在顶部写上日期。
+time-1|hora del día|¿A qué hora abre la tienda?|시각|가게는 몇 시에 문을 여나요?|时间|商店几点开门?
+period-1|período|La oferta es válida por un período limitado.|기간|이 할인은 한정된 기간 동안만 유효합니다.|期间|优惠在限定期间内有效。
+season-1|temporada|El verano es temporada alta para los hoteles.|철|여름은 호텔의 성수기 철입니다.|季节|夏天是酒店的旺季。
+future-1|futuro|Pensamos abrir más tiendas en el futuro.|미래|앞으로 미래에 가게를 더 열 계획입니다.|将来|我们计划将来开更多的店。
+past-1|pasado|Las ventas eran más bajas en el pasado.|과거|과거에는 매출이 더 낮았습니다.|过去|过去的销售额比较低。
+business-1|negocio|El negocio va bien este año.|사업|올해는 사업이 잘됩니다.|生意|今年生意很好。
+company-1|empresa|Él trabaja para una gran empresa.|회사|그는 큰 회사에서 일합니다.|公司|他在一家大公司工作。
+firm-1|bufete|Ella trabaja en un bufete de abogados.|사무소|그녀는 법률 사무소에서 일합니다.|事务所|她在一家律师事务所工作。
+corporation-1|corporación|La corporación tiene oficinas en diez países.|기업|그 기업은 10개국에 사무소가 있습니다.|企业|这家企业在十个国家设有办事处。
+industry-1|industria|La industria del automóvil cambia rápido.|산업|자동차 산업은 빠르게 변하고 있습니다.|行业|汽车行业变化很快。
+partner-1|socio|Encontramos un nuevo socio comercial.|협력사|새로운 협력사를 찾았습니다.|合作伙伴|我们找到了新的合作伙伴。
+owner-1|dueño|El dueño de la tienda es muy amable.|주인|그 가게 주인은 아주 친절합니다.|老板|这家店的老板很和气。
+own-1|poseer|La familia posee tres restaurantes.|소유하다|그 가족은 식당 세 곳을 소유하고 있습니다.|拥有|这家人拥有三家餐厅。
+customer-base-1|clientela|Queremos ampliar nuestra clientela.|고객층|고객층을 넓히고 싶습니다.|客户群|我们想扩大客户群。
+deal-1|trato|Cerramos un gran trato con un nuevo cliente.|거래|새 고객과 큰 거래를 성사시켰습니다.|交易|我们和新客户谈成了一笔大交易。
+agreement-1|acuerdo|Ambas empresas firmaron el acuerdo.|합의|두 회사가 합의서에 서명했습니다.|协议|两家公司签署了协议。
+meeting-room-1|sala de juntas|La sala de juntas tiene una pantalla grande.|회의 공간|회의 공간에는 큰 화면이 있습니다.|会议厅|会议厅里有一块大屏幕。
+schedule-3|programa|Aquí está el programa de la visita.|일정표|여기 투어 일정표가 있습니다.|日程表|这是参观的日程表。
+appointment-1|cita|Tengo cita con el dentista.|약속|치과 예약이 있습니다.|约会|我约了牙医。
+visit-2|visita|Gracias por su visita de hoy.|방문|오늘 방문해 주셔서 감사합니다.|来访|感谢您今天的来访。
+call-2|llamada|Tengo una llamada con un cliente a las tres.|통화|3시에 고객과 통화가 있습니다.|通话|我三点要和客户通话。
+conference-call-1|teleconferencia|Tenemos una teleconferencia con Londres.|전화 회의|런던과 전화 회의가 있습니다.|电话会议|我们要和伦敦开电话会议。
+video-1|vídeo|Hicimos un vídeo sobre nuestro producto.|동영상|우리 제품에 관한 동영상을 만들었습니다.|视频|我们做了一个介绍产品的视频。
+idea-1|idea|Es una idea estupenda.|아이디어|좋은 아이디어네요.|主意|这是个好主意。
+question-1|pregunta|¿Alguien tiene una pregunta?|질문|질문 있는 분 계세요?|问题|有人有问题吗?
+answer-2|respuesta|Esperamos una respuesta del cliente.|대답|고객의 대답을 기다리고 있습니다.|答复|我们在等客户的答复。
+information-1|información|Para más información, visite nuestro sitio web.|정보|더 많은 정보는 웹사이트를 방문하세요.|信息|更多信息请访问我们的网站。
+detail-1|detalle|Envíeme los detalles por correo electrónico.|세부 사항|세부 사항을 이메일로 보내 주세요.|细节|请把细节用邮件发给我。
+data-1|datos|Recogimos datos de quinientos clientes.|데이터|고객 500명의 데이터를 모았습니다.|数据|我们收集了五百位顾客的数据。
+list-1|lista|Añada su nombre a la lista.|명단|명단에 이름을 추가해 주세요.|名单|请把您的名字加到名单上。
+chart-1|cuadro|El cuadro muestra las ventas por región.|도표|도표는 지역별 매출을 보여 줍니다.|图表|图表显示了各地区的销售额。
+graph-1|gráfico|Mire el gráfico de la página tres.|그래프|3페이지의 그래프를 보세요.|曲线图|请看第三页的曲线图。
+page-1|página|Vayan a la página cinco.|페이지|5페이지를 펴 주세요.|页|请翻到第五页。
+example-1|ejemplo|¿Me puede dar un ejemplo?|예|예를 하나 들어 주시겠어요?|例子|您能举个例子吗?
+reason-1|razón|¿Cuál es la razón del retraso?|이유|지연된 이유가 뭔가요?|原因|延误的原因是什么?
+purpose-1|propósito|¿Cuál es el propósito de su visita?|목적|방문 목적이 무엇입니까?|目的|您来访的目的是什么?
+point-1|punto|Ese es un buen punto.|요점|좋은 요점입니다.|要点|这是个很好的要点。
+topic-1|tema|El tema principal de hoy es el presupuesto.|주제|오늘의 주요 주제는 예산입니다.|话题|今天的主要话题是预算。
+subject-1|asunto|Escriba con claridad el asunto del correo.|제목|이메일 제목을 명확하게 써 주세요.|主题|请把邮件主题写清楚。
+title-1|título|¿Cuál es el título de su presentación?|제목|발표 제목이 무엇인가요?|标题|您的演示标题是什么?
+name-1|nombre|Escriba su nombre aquí.|이름|여기에 이름을 써 주세요.|名字|请在这里写您的名字。
+card-1|tarjeta|Aquí tiene mi tarjeta de visita.|명함|제 명함입니다.|名片|这是我的名片。
+badge-1|credencial|Los visitantes deben llevar una credencial.|명찰|방문객은 명찰을 달아야 합니다.|胸牌|访客必须佩戴胸牌。
+id-1|documento de identidad|Muestre su documento de identidad en la entrada.|신분증|입구에서 신분증을 보여 주세요.|身份证|请在门口出示您的身份证。

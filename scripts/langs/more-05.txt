@@ -1,0 +1,161 @@
+# 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
+rule-1|norma|Siga las normas de seguridad.|규칙|안전 규칙을 지켜 주세요.|规则|请遵守安全规则。
+policy-1|política|Nuestra política de devoluciones permite treinta días.|방침|저희 반품 방침은 30일까지 허용합니다.|政策|我们的退货政策允许三十天内退货。
+follow-1|seguir|Siga las instrucciones, por favor.|따르다|지시에 따라 주세요.|遵循|请遵循说明。
+instruction-1|instrucciones|Lea las instrucciones antes de usar la máquina.|지시|기계를 사용하기 전에 지시 사항을 읽으세요.|说明|使用机器前请阅读说明。
+manual-1|manual|El manual está en el cajón de arriba.|설명서|설명서는 맨 위 서랍에 있습니다.|手册|手册在最上面的抽屉里。
+step-1|paso|Siga estos tres pasos sencillos.|단계|이 세 가지 쉬운 단계를 따르세요.|步骤|请按照这三个简单的步骤操作。
+way-1|manera|¿Hay una manera más rápida de hacer esto?|방법|이걸 더 빨리 하는 방법이 있나요?|办法|有更快的办法做这个吗?
+method-1|método|Usamos un nuevo método para probar los productos.|방식|제품을 시험하는 새 방식을 사용합니다.|方法|我们用一种新方法测试产品。
+system-1|sistema|El nuevo sistema nos ahorra tiempo.|시스템|새 시스템 덕분에 시간이 절약됩니다.|系统|新系统为我们节省了时间。
+process-1|proceso|El proceso de contratación dura dos semanas.|절차|채용 절차는 2주가 걸립니다.|流程|招聘流程需要两周。
+work-1|funcionar|La impresora no funciona.|작동하다|프린터가 작동하지 않습니다.|运行|打印机不运行了。
+work-2|trabajo diario|Voy al trabajo en bicicleta.|일터|저는 자전거로 일터에 갑니다.|上班|我骑自行车去上班。
+workplace-1|lugar de trabajo|Queremos un lugar de trabajo seguro para todos.|직장|모두에게 안전한 직장을 원합니다.|工作场所|我们希望每个人都有安全的工作场所。
+coworker-1|compañero de trabajo|Mis compañeros de trabajo me regalaron un pastel.|직장 동료|직장 동료들이 생일 케이크를 주었습니다.|同事|同事们送给我一个生日蛋糕。
+boss-1|jefe|Mi jefe está de viaje de negocios.|상관|제 상관은 출장 중입니다.|老板|我的老板在出差。
+member-1|miembro|Los miembros tienen un diez por ciento de descuento.|회원|회원은 10퍼센트 할인을 받습니다.|会员|会员享受九折优惠。
+membership-1|membresía|Puede renovar su membresía en línea.|회원 자격|회원 자격은 온라인으로 갱신할 수 있습니다.|会员资格|您可以在网上续订会员资格。
+group-1|grupo|Las visitas en grupo empiezan a las diez.|단체|단체 투어는 10시에 시작합니다.|团体|团体游十点开始。
+public-1|público|El parque está abierto al público.|공공의|그 공원은 일반 대중에게 공개되어 있습니다.|公共|公园向公众开放。
+private-1|privado|Esta es una reunión privada.|사적인|이것은 사적인 모임입니다.|私人|这是一次私人会议。
+personal-1|personal|No use el teléfono para llamadas personales.|개인의|개인 통화에는 전화를 사용하지 마세요.|个人|请不要用电话打私人电话。
+international-1|internacional|Ella trabaja en una empresa internacional.|국제적인|그녀는 국제적인 회사에서 일합니다.|国际|她在一家国际公司工作。
+global-1|mundial|Somos una marca mundial.|세계적인|우리는 세계적인 브랜드입니다.|全球|我们是一个全球品牌。
+foreign-1|extranjero|Vienen muchos visitantes extranjeros.|외국의|많은 외국 방문객이 이곳에 옵니다.|外国|很多外国游客来这里。
+national-1|nacional|La empresa tiene una red nacional de tiendas.|전국의|그 회사는 전국에 매장망이 있습니다.|全国|公司在全国都有门店。
+city-1|ciudad|La ciudad tiene un gran sistema de transporte público.|도시|그 도시는 대중교통이 훌륭합니다.|城市|这座城市的公共交通很好。
+country-1|país|Vendemos nuestros productos en veinte países.|나라|우리는 20개 나라에서 제품을 팝니다.|国家|我们的产品在二十个国家销售。
+area-1|zona|Esta zona es famosa por su vino.|지역|이 지역은 와인으로 유명합니다.|地区|这个地区以葡萄酒闻名。
+region-1|región|Las ventas crecieron en todas las regiones.|지방|모든 지방에서 매출이 늘었습니다.|区域|各个区域的销售额都增长了。
+downtown-1|al centro|El autobús va al centro cada diez minutos.|시내로|버스는 10분마다 시내로 갑니다.|市中心|公交车每十分钟开往市中心一班。
+nearby-1|cercano|Hay un hotel cercano.|근처의|근처의 호텔이 있습니다.|附近|附近有一家酒店。
+near-1|cerca|La estación está muy cerca.|가까운|역은 아주 가깝습니다.|近|车站很近。
+far-1|lejos|El aeropuerto está lejos de la ciudad.|먼|공항은 도시에서 멉니다.|远|机场离城市很远。
+across-1|enfrente|El banco está enfrente, al otro lado de la calle.|건너편에|은행은 길 건너편에 있습니다.|对面|银行在街对面。
+inside-1|dentro|Espere dentro, por favor.|안에서|안에서 기다려 주세요.|里面|请在里面等。
+outside-1|afuera|Almorcemos afuera.|밖에서|밖에서 점심 먹어요.|外面|我们在外面吃午饭吧。
+upstairs-1|arriba|La sala de reuniones está arriba.|위층에|회의실은 위층에 있습니다.|楼上|会议室在楼上。
+downstairs-1|abajo|El comedor está abajo.|아래층에|구내식당은 아래층에 있습니다.|楼下|食堂在楼下。
+front-1|frente|Nos vemos frente a la estación.|앞|역 앞에서 만나요.|前面|我们在车站前面见。
+corner-1|esquina|La tienda está en la esquina.|모퉁이|가게는 모퉁이에 있습니다.|拐角|商店在拐角处。
+side-1|lado|Camine por el lado izquierdo.|쪽|왼쪽으로 걸어 주세요.|边|请靠左边走。
+middle-1|medio|La fuente está en medio del parque.|한가운데|분수는 공원 한가운데에 있습니다.|中间|喷泉在公园中间。
+top-1|parte superior|Escriba su nombre en la parte superior de la página.|맨 위|페이지 맨 위에 이름을 쓰세요.|顶部|请在页面顶部写上您的名字。
+bottom-1|parte inferior|Firme en la parte inferior, por favor.|맨 아래|맨 아래에 서명해 주세요.|底部|请在底部签名。
+health-1|salud|El ejercicio es bueno para la salud.|건강|운동은 건강에 좋습니다.|健康|锻炼对健康有益。
+hospital-1|hospital|Lo llevaron al hospital.|병원|그는 병원으로 옮겨졌습니다.|医院|他被送到了医院。
+doctor-1|médico|Deberías ir al médico.|의사|의사에게 진찰을 받아 보세요.|医生|你应该去看医生。
+nurse-1|enfermero|La enfermera me tomó la temperatura.|간호사|간호사가 제 체온을 쟀습니다.|护士|护士给我量了体温。
+medicine-1|medicina|Tome esta medicina después de las comidas.|약|이 약은 식후에 드세요.|药|饭后服用这种药。
+dentist-1|dentista|Tengo cita con el dentista a las cuatro.|치과 의사|4시에 치과 의사와 예약이 있습니다.|牙医|我四点约了牙医。
+clinic-1|clínica|La clínica abre los sábados.|진료소|그 진료소는 토요일에도 엽니다.|诊所|诊所星期六也开门。
+exercise-1|ejercicio|El ejercicio diario te ayuda a dormir bien.|운동|매일 운동하면 잠을 잘 잡니다.|锻炼|每天锻炼有助于睡个好觉。
+gym-1|gimnasio|El hotel tiene gimnasio y piscina.|체육관|그 호텔에는 체육관과 수영장이 있습니다.|健身房|酒店有健身房和游泳池。
+sport-1|deporte|¿Cuál es tu deporte favorito?|스포츠|가장 좋아하는 스포츠가 뭐예요?|运动|你最喜欢什么运动?
+game-1|partido|Nuestro equipo ganó el partido.|경기|우리 팀이 경기에서 이겼습니다.|比赛|我们队赢了比赛。
+rest-1|descanso|Necesitas descanso después del viaje.|휴식|여행 후에는 휴식이 필요합니다.|休息|旅行后你需要休息一下。
+sleep-1|dormir|No pude dormir en el avión.|자다|비행기에서 잠을 잘 수 없었습니다.|睡觉|我在飞机上睡不着觉。
+food-1|comida preparada|La comida del evento estaba deliciosa.|음식|행사 음식이 맛있었습니다.|食物|活动上的食物很好吃。
+drink-1|bebida|Las bebidas son gratis para todos los invitados.|음료|모든 손님에게 음료는 무료입니다.|饮料|所有客人的饮料都免费。
+fruit-1|fruta|La tienda vende fruta fresca.|과일|그 가게는 신선한 과일을 팝니다.|水果|这家店卖新鲜水果。
+vegetable-1|verdura|Cultivamos nuestras propias verduras.|채소|우리는 채소를 직접 기릅니다.|蔬菜|我们自己种蔬菜。
+fresh-1|fresco|Solo usamos ingredientes frescos.|신선한|우리는 신선한 재료만 사용합니다.|新鲜|我们只用新鲜的食材。
+delicious-1|delicioso|El pastel estaba delicioso.|맛있는|케이크가 맛있었습니다.|好吃|蛋糕很好吃。
+hungry-1|hambriento|¿Tienes hambre?|배고픈|배고파요?|饿|你饿吗?
+bread-1|pan|La panadería vende pan fresco cada mañana.|빵|그 빵집은 매일 아침 갓 구운 빵을 팝니다.|面包|面包店每天早上卖新鲜面包。
+bakery-1|panadería|Hay una panadería en la esquina.|빵집|모퉁이에 빵집이 있습니다.|面包店|拐角处有一家面包店。
+grocery-store-1|tienda de comestibles|Pasé por la tienda de comestibles después del trabajo.|식료품점|퇴근 후 식료품점에 들렀습니다.|杂货店|我下班后去了一趟杂货店。
+supermarket-1|supermercado|El supermercado abre hasta medianoche.|슈퍼마켓|슈퍼마켓은 자정까지 엽니다.|超市|超市营业到午夜。
+clothes-1|ropa|Ella vende ropa en línea.|옷|그녀는 온라인으로 옷을 팝니다.|衣服|她在网上卖衣服。
+shoes-1|zapatos|Estos zapatos son cómodos.|신발|이 신발은 편합니다.|鞋|这双鞋很舒服。
+bag-1|bolsa|¿Necesita una bolsa?|가방|봉투 필요하세요?|袋子|您需要袋子吗?
+gift-1|regalo|Compramos un regalo por su jubilación.|선물|그녀의 은퇴 선물을 샀습니다.|礼物|我们为她的退休买了礼物。
+present-1|obsequio|Gracias por el obsequio de cumpleaños.|생일 선물|생일 선물 고마워요.|礼品|谢谢你的生日礼品。
+flower-1|flor|Enviamos flores al cliente.|꽃|고객에게 꽃을 보냈습니다.|花|我们给客户送了花。
+environment-1|medio ambiente|Queremos proteger el medio ambiente.|환경|우리는 환경을 보호하고 싶습니다.|环境|我们想保护环境。
+nature-1|naturaleza|El hotel está rodeado de naturaleza.|자연|그 호텔은 자연에 둘러싸여 있습니다.|大自然|酒店被大自然环绕。
+tree-1|árbol|Plantaron árboles alrededor de la oficina.|나무|사무실 주변에 나무를 심었습니다.|树|他们在办公室周围种了树。
+garden-1|jardín|El hotel tiene un jardín precioso.|정원|그 호텔에는 아름다운 정원이 있습니다.|花园|酒店有一个漂亮的花园。
+air-1|aire|El aire de la ciudad está limpio.|공기|그 도시의 공기는 깨끗합니다.|空气|这座城市的空气很干净。
+pollution-1|contaminación|La fábrica redujo la contaminación del aire.|오염|그 공장은 대기 오염을 줄였습니다.|污染|工厂减少了空气污染。
+waste-1|residuos|Intentamos reducir los residuos.|폐기물|폐기물을 줄이려고 노력합니다.|废物|我们努力减少废物。
+community-1|comunidad|La empresa apoya a la comunidad local.|지역 사회|그 회사는 지역 사회를 지원합니다.|社区|公司支持当地社区。
+neighbor-1|vecino|Nuestros vecinos son muy amables.|이웃|우리 이웃들은 아주 친절합니다.|邻居|我们的邻居很友善。
+resident-1|residente|Los residentes pueden aparcar gratis.|주민|주민은 무료로 주차할 수 있습니다.|居民|居民可以免费停车。
+town-1|pueblo|Ella creció en un pueblo pequeño.|마을|그녀는 작은 마을에서 자랐습니다.|小镇|她在一个小镇长大。
+village-1|aldea|La excursión visita una aldea de pescadores.|시골 마을|투어는 어촌 시골 마을을 방문합니다.|村庄|游览行程包括参观一个渔村。
+school-1|escuela|La empresa donó computadoras a la escuela.|학교|그 회사는 학교에 컴퓨터를 기증했습니다.|学校|公司向学校捐赠了电脑。
+university-1|universidad|Ella se graduó en la universidad el año pasado.|대학교|그녀는 작년에 대학교를 졸업했습니다.|大学|她去年大学毕业。
+student-1|estudiante|Los estudiantes tienen descuento en las entradas.|학생|학생은 표를 할인받습니다.|学生|学生买票有折扣。
+class-1|clase|Tomo una clase de inglés los martes.|수업|화요일마다 영어 수업을 듣습니다.|课|我每周二上英语课。
+course-1|curso|El curso dura seis semanas.|강좌|그 강좌는 6주 동안 진행됩니다.|课程|这门课程持续六周。
+lesson-1|lección|La primera lección es gratis.|레슨|첫 레슨은 무료입니다.|课时|第一节课时免费。
+teacher-1|profesor|Nuestro profesor es de Canadá.|선생님|우리 선생님은 캐나다 출신입니다.|老师|我们的老师来自加拿大。
+newspaper-1|periódico|Lo leí en el periódico.|신문|신문에서 그 기사를 읽었습니다.|报纸|我在报纸上看到了这件事。
+magazine-1|revista|Nuestro producto salió en una revista popular.|잡지|우리 제품이 인기 잡지에 실렸습니다.|杂志|我们的产品登上了一本热门杂志。
+article-1|artículo de prensa|¿Leíste el artículo de prensa sobre nuestra empresa?|기사|우리 회사에 관한 기사 읽었어요?|文章|你看了那篇关于我们公司的文章吗?
+news-1|noticias|Escuché las noticias en la radio.|뉴스|라디오에서 뉴스를 들었습니다.|新闻|我在收音机里听到了新闻。
+radio-1|radio|El anuncio saldrá en la radio.|라디오|그 광고는 라디오에 나올 것입니다.|收音机|这则广告将在电台播出。
+television-1|televisión|La entrevista salió en televisión.|텔레비전|그 인터뷰는 텔레비전에 방송되었습니다.|电视|这次采访在电视上播出了。
+movie-1|película|Veamos una película este fin de semana.|영화|이번 주말에 영화 봐요.|电影|我们这个周末去看电影吧。
+music-1|música|Ponen música suave en el vestíbulo.|음악|로비에는 잔잔한 음악이 흐릅니다.|音乐|大堂里播放着轻柔的音乐。
+picture-1|foto|¿Puedo sacar una foto aquí?|사진|여기서 사진 찍어도 되나요?|照片|我可以在这里拍照片吗?
+photo-1|fotografía|Envíeme una fotografía del producto.|사진 이미지|제품 사진 이미지를 보내 주세요.|相片|请给我发一张产品的相片。
+camera-1|cámara|La cámara es fácil de usar.|카메라|그 카메라는 사용하기 쉽습니다.|相机|这台相机很好用。
+art-1|arte|El museo tiene una gran colección de arte.|예술|그 박물관에는 예술 작품이 많습니다.|艺术|博物馆有大量艺术收藏。
+story-1|historia|La revista publicó una historia sobre nuestro director general.|이야기|잡지에 우리 사장님에 관한 이야기가 실렸습니다.|故事|杂志刊登了一篇关于我们总裁的故事。
+party-1|fiesta|La fiesta de la empresa es el viernes por la noche.|파티|회사 파티는 금요일 밤입니다.|聚会|公司聚会在星期五晚上。
+birthday-1|cumpleaños|Celebramos su cumpleaños en el almuerzo.|생일|점심 때 그녀의 생일을 축하했습니다.|生日|我们在午饭时给她庆祝了生日。
+wedding-1|boda|El hotel celebra muchas bodas.|결혼식|그 호텔에서는 결혼식이 많이 열립니다.|婚礼|这家酒店举办过很多婚礼。
+family-1|familia|Él se tomó un día libre para estar con su familia.|가족|그는 가족과 함께하려고 하루 쉬었습니다.|家人|他请了一天假陪家人。
+friend-1|amigo|Fui al concierto con un amigo.|친구|친구와 함께 음악회에 갔습니다.|朋友|我和一个朋友去听了音乐会。
+child-1|niño|Los niños menores de seis años entran gratis.|어린이|6세 미만 어린이는 무료 입장입니다.|孩子|六岁以下的孩子免费入场。
+people-1|gente|Mucha gente visitó el puesto.|사람들|많은 사람들이 부스를 방문했습니다.|人们|很多人参观了展位。
+person-1|persona|Las entradas cuestan diez dólares por persona.|사람|표는 1인당 10달러입니다.|人|票价每人十美元。
+woman-1|mujer|La mujer del mostrador le ayudará.|여자|데스크에 있는 여자분이 도와드릴 겁니다.|女士|前台的女士会帮您。
+man-1|hombre|Un hombre espera en el vestíbulo.|남자|로비에서 한 남자가 기다리고 있습니다.|男士|一位男士在大堂等候。
+age-1|edad|No hay límite de edad para este trabajo.|나이|이 일에는 나이 제한이 없습니다.|年龄|这份工作没有年龄限制。
+life-1|vida|La vida en la ciudad puede ser ajetreada.|생활|도시 생활은 바쁠 수 있습니다.|生活|城市生活可能很忙碌。
+world-1|mundo|La empresa vende productos en todo el mundo.|세계|그 회사는 전 세계에 제품을 팝니다.|世界|公司在全世界销售产品。
+language-1|idioma|¿Cuántos idiomas hablas?|언어|몇 개 언어를 하세요?|语言|你会说几种语言?
+english-1|inglés|En nuestras reuniones se usa el inglés.|영어|우리 회의에서는 영어를 사용합니다.|英语|我们开会时用英语。
+culture-1|cultura|Los visitantes disfrutan de la cultura local.|문화|방문객들은 현지 문화를 즐깁니다.|文化|游客们很享受当地文化。
+history-1|historia del lugar|El pueblo tiene una larga historia.|역사|그 마을은 역사가 깁니다.|历史|这个小镇历史悠久。
+center-1|centro|El centro comercial abre a las diez.|센터|쇼핑센터는 10시에 문을 엽니다.|中心|购物中心十点开门。
+post-office-1|oficina de correos|Tengo que ir a la oficina de correos.|우체국|우체국에 가야 합니다.|邮局|我得去一趟邮局。
+police-1|policía|Llame a la policía, por favor.|경찰|경찰에 신고해 주세요.|警察|请报警。
+fire-1|incendio|Habrá un simulacro de incendio a las dos.|화재|2시에 화재 대피 훈련이 있습니다.|火灾|两点有火灾演习。
+emergency-1|emergencia|En caso de emergencia, llame a este número.|비상사태|비상사태 시에는 이 번호로 전화하세요.|紧急情况|遇到紧急情况请拨打这个号码。
+accident-1|accidente|Hubo un accidente en la autopista.|사고|고속도로에서 사고가 났습니다.|事故|高速公路上发生了一起事故。
+help-2|ayuda|Gracias por tu ayuda.|도움|도와주셔서 감사합니다.|帮助|谢谢你的帮助。
+chance-1|ocasión|Es una gran ocasión para aprender.|기회|배우기에 아주 좋은 기회입니다.|机会|这是个学习的好机会。
+opportunity-1|oportunidad|El trabajo ofrece muchas oportunidades de viajar.|기회|그 일은 여행할 기회가 많습니다.|机遇|这份工作有很多出差的机遇。
+internet-1|internet|Internet no funciona esta mañana.|인터넷|오늘 아침에 인터넷이 안 됩니다.|互联网|今天早上互联网断了。
+network-1|red|La red de la oficina es muy rápida.|네트워크|사무실 네트워크는 아주 빠릅니다.|网络|办公室的网络非常快。
+software-1|software|Compramos un nuevo software de contabilidad.|소프트웨어|새 회계 소프트웨어를 샀습니다.|软件|我们买了新的会计软件。
+program-1|programa|El programa de formación dura tres meses.|프로그램|교육 프로그램은 3개월 동안 진행됩니다.|项目|培训项目为期三个月。
+app-1|aplicación|Puede hacer su pedido con nuestra aplicación.|앱|저희 앱으로 주문하실 수 있습니다.|应用|您可以通过我们的应用下单。
+smartphone-1|teléfono inteligente|La mayoría de los clientes compran con el teléfono inteligente.|스마트폰|대부분의 고객은 스마트폰으로 쇼핑합니다.|智能手机|大多数顾客用智能手机购物。
+laptop-1|portátil|Traiga su portátil a la reunión.|노트북|회의에 노트북을 가져오세요.|笔记本电脑|开会时请带上笔记本电脑。
+screen-1|pantalla|La pantalla es demasiado pequeña para leer.|화면|화면이 너무 작아서 읽기 어렵습니다.|屏幕|屏幕太小了,看不清。
+keyboard-1|teclado|Este teclado está roto.|키보드|이 키보드는 고장 났습니다.|键盘|这个键盘坏了。
+mouse-1|ratón|Mi ratón no funciona.|마우스|제 마우스가 작동하지 않습니다.|鼠标|我的鼠标不好用了。
+battery-1|batería|Me queda poca batería en el teléfono.|배터리|휴대폰 배터리가 얼마 없습니다.|电池|我手机的电池快没电了。
+charger-1|cargador|¿Trajiste el cargador del teléfono?|충전기|휴대폰 충전기 가져왔어요?|充电器|你带手机充电器了吗?
+cable-1|cable|Necesitamos un cable más largo.|케이블|더 긴 케이블이 필요합니다.|电缆|我们需要一根更长的电缆。
+projector-1|proyector|El proyector está listo para la presentación.|프로젝터|발표를 위한 프로젝터가 준비되었습니다.|投影仪|投影仪已经为演示准备好了。
+microphone-1|micrófono|Hable por el micrófono, por favor.|마이크|마이크에 대고 말씀해 주세요.|麦克风|请对着麦克风讲话。
+speaker-1|ponente|El primer ponente es de Japón.|연사|첫 번째 연사는 일본 분입니다.|演讲者|第一位演讲者来自日本。
+account-3|cuenta de usuario|Cree una cuenta de usuario para hacer pedidos.|계정|주문하려면 계정을 만드세요.|账号|下单前请先注册账号。
+log-in-1|iniciar sesión|Inicie sesión con su número de empleado.|로그인하다|사원 번호로 로그인하세요.|登录|请用员工编号登录。
+user-1|usuario|La aplicación tiene dos millones de usuarios.|사용자|그 앱의 사용자는 200만 명입니다.|用户|这个应用有两百万用户。
+online-2|virtual|Tenemos reuniones virtuales cada semana.|온라인의|우리는 매주 온라인 회의를 합니다.|线上|我们每周开线上会议。
+digital-1|digital|Ofrecemos una versión digital de la revista.|디지털의|잡지의 디지털 버전을 제공합니다.|数字|我们提供杂志的数字版。
+technology-1|tecnología|La nueva tecnología facilita nuestro trabajo.|기술|새 기술 덕분에 일이 쉬워졌습니다.|技术|新技术让我们的工作更轻松。
+robot-1|robot|La fábrica usa robots para empaquetar cajas.|로봇|그 공장은 로봇으로 상자를 포장합니다.|机器人|工厂用机器人包装箱子。
+device-1|dispositivo|Apaguen todos los dispositivos electrónicos.|기기|모든 전자 기기를 꺼 주세요.|设备|请关闭所有电子设备。
+electronic-1|electrónico|Vendemos productos electrónicos.|전자의|우리는 전자 제품을 판매합니다.|电子|我们销售电子产品。
+link-1|enlace|Haga clic en el enlace para ver los detalles.|링크|자세한 내용은 링크를 클릭하세요.|链接|点击链接查看详情。
+click-1|hacer clic|Haga clic aquí para iniciar el vídeo.|클릭하다|동영상을 시작하려면 여기를 클릭하세요.|点击|点击这里播放视频。
+search-1|buscar en línea|Puede buscar productos en nuestro sitio web.|검색하다|저희 웹사이트에서 제품을 검색할 수 있습니다.|搜索|您可以在我们的网站上搜索产品。
