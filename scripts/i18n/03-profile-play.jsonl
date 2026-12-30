@@ -196,3 +196,4 @@
 ["このブラウザは通知に対応していません。", "This browser doesn't support notifications.", "Este navegador no admite notificaciones.", "이 브라우저는 알림을 지원하지 않습니다.", "此浏览器不支持通知。", "Bu tarayıcı bildirimleri desteklemiyor.", "Этот браузер не поддерживает уведомления."]
 ["通知は準備中です。もうしばらくお待ちください。", "Notifications are coming soon. Please wait a little longer.", "Las notificaciones llegarán pronto. Espera un poco más.", "알림은 준비 중입니다. 조금만 기다려 주세요.", "通知功能正在准备中,请稍候。", "Bildirimler yakında geliyor. Biraz daha bekle.", "Уведомления скоро появятся. Подождите немного."]
 ["通知をオンにできませんでした。時間をおいてもう一度試してください。", "Couldn't turn on notifications. Please try again later.", "No se pudieron activar las notificaciones. Inténtalo más tarde.", "알림을 켜지 못했습니다. 잠시 후 다시 시도해 주세요.", "未能开启通知,请稍后再试。", "Bildirimler açılamadı. Daha sonra tekrar dene.", "Не удалось включить уведомления. Попробуйте позже."]
+["ピンインを表示する", "Show pinyin", "Mostrar pinyin", "병음 표시", "显示拼音", "Pinyin'i göster", "Показывать пиньинь"]

@@ -60,6 +60,9 @@ function SettingsView() {
 
       <Panel className="flex flex-col divide-y-2 divide-slate-200">
         <Toggle label={t("意味を表示する")} setting="showJapanese" settings={settings} testId="toggle-japanese" />
+        {settings.lang === "zh" && (
+          <Toggle label={t("ピンインを表示する")} setting="showPinyin" settings={settings} testId="toggle-pinyin" />
+        )}
         <Toggle label={t("効果音")} setting="sound" settings={settings} />
         <Toggle label="BGM" setting="bgm" settings={settings} />
         <Toggle label={t("振動(スマホ)")} setting="vibration" settings={settings} />

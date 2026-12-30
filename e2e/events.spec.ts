@@ -94,6 +94,21 @@ async function openSugorokuProgress(page: Page) {
   await expect(page.getByTestId("event-progress")).toContainText("すごろく");
 }
 
+test("after the week's event is finished, a play goes straight to the result", async ({ page }) => {
+  // クリスマスの期間外。30回の調子のいいプレイで、どのイベントでも完走している
+  await page.clock.setSystemTime(new Date("2026-12-30T12:00:00+09:00"));
+  await seed(page, { plays: 31 });
+  await page.addInitScript(() => {
+    const raw = JSON.parse(localStorage.getItem("dopatan-wallet")!);
+    if (raw.state.lastRewards.length === 0) {
+      raw.state.lastRewards = [raw.state.ledger["session:seed-30"]];
+      localStorage.setItem("dopatan-wallet", JSON.stringify(raw));
+    }
+  });
+  await page.goto("/event/progress");
+  await expect(page).toHaveURL(/\/result$/, { timeout: 10_000 });
+});
+
 test("the sugoroku dice stop and show their faces before the token moves", async ({ page }) => {
   await openSugorokuProgress(page);
   const dice = page.getByTestId("sugoroku-dice");

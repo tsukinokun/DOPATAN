@@ -3,6 +3,7 @@ import { POS_LABEL, type Theme, type WordSense } from "@/lib/types";
 import { t, tData } from "@/lib/i18n";
 import { meaningOf } from "@/lib/words";
 import { WordText } from "@/components/WordText";
+import { useSettings } from "@/stores/settings";
 
 const THEME_COLORS: Record<Theme, string> = {
   office: "from-sky-300 to-cyan-200",
@@ -71,6 +72,7 @@ export function PictureCard({
   revealWord?: boolean;
   size?: "md" | "lg";
 }) {
+  const showPinyin = useSettings((s) => s.showPinyin);
   return (
     <div
       className={`pop-border relative flex h-full w-full flex-col items-center justify-center gap-1 rounded-3xl bg-gradient-to-br p-2 transition-transform duration-150 ${THEME_COLORS[sense.theme]} ${STATE_RING[state]}`}
@@ -86,7 +88,7 @@ export function PictureCard({
       )}
       {revealWord && (
         <span className="absolute -top-4 rounded-full bg-lime-300 px-3 py-0.5 text-sm font-black text-slate-900 pop-border">
-          <WordText sense={sense} />
+          <WordText sense={sense} reading={showPinyin} />
         </span>
       )}
     </div>
@@ -98,6 +100,7 @@ export function PictureCard({
  * それでも入らない長い語(ロシア語など)は、はみ出さないよう語の途中で折り返す。
  */
 export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: CardState }) {
+  const showPinyin = useSettings((s) => s.showPinyin);
   // キリル文字はラテン文字より幅が広いので、長さを多めに数える。日本語(全角)はさらに広い
   const width = sense.lang === "ru" ? 1.25 : sense.lang === "ja" ? 2.1 : 1;
   const longest = Math.max(...sense.word.split(/[ -]/).map((part) => part.length)) * width;
@@ -121,10 +124,10 @@ export function WordChip({ sense, state = "idle" }: { sense: WordSense; state?: 
       <span
         lang={sense.lang ?? "en"}
         className={`min-w-0 text-balance font-black text-slate-900 [overflow-wrap:anywhere] hyphens-auto ${
-          sense.lang === "ja" ? "leading-[1.7] [line-break:strict]" : "leading-tight"
+          sense.lang === "ja" || (sense.lang === "zh" && showPinyin) ? "leading-[1.7] [line-break:strict]" : "leading-tight"
         } ${step >= 2 ? "tracking-normal" : "tracking-wide"} ${size}`}
       >
-        <WordText sense={sense} />
+        <WordText sense={sense} reading={showPinyin} />
       </span>
       {state === "reveal" && (
         <span className="absolute -top-4 rounded-full bg-lime-300 px-3 py-0.5 text-sm font-black text-slate-900 pop-border">

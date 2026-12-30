@@ -57,6 +57,22 @@ test("Turkish can be chosen on the home screen and played", async ({ page }) => 
   await expect.poll(() => score(page)).toBeGreaterThan(0);
 });
 
+test("switching the language after quitting a game starts the next game in the new language", async ({ page }) => {
+  await useModes(page, ["wordToPicture"]);
+  await onlyReviewIn(page, tr.map((w) => w.id), "tr-budget-1");
+  await openHome(page);
+  // 英語で始めて、途中でやめる
+  await page.getByTestId("play").click({ force: true });
+  await expect(page.getByTestId("drag-source")).toBeVisible({ timeout: 10_000 });
+  await page.getByTestId("pause").click();
+  await page.getByTestId("pause-quit").click();
+  await expect(page).toHaveURL(/\/$/);
+  // トルコ語に切り替えて、もう一度始めると、トルコ語の単語が出る
+  await pickLang(page, "tr");
+  await page.getByTestId("play").click({ force: true });
+  await expect(page.getByTestId("drag-source")).toHaveText(/bütçe/, { timeout: 10_000 });
+});
+
 test("Russian spelling uses Cyrillic letter tiles", async ({ page }) => {
   await useModes(page, ["spelling"]);
   await onlyReviewIn(page, ru.map((w) => w.id), "ru-budget-1");
@@ -153,6 +169,24 @@ test("Chinese spelling uses one tile per character", async ({ page }) => {
   await expect(page.getByTestId("spelling-board")).toBeVisible({ timeout: 10_000 });
   for (const letter of "复印机") await page.getByTestId(`tile-${letter}`).click();
   await expect.poll(() => score(page)).toBeGreaterThan(0);
+});
+
+test("Chinese words show pinyin in the game, and it can be turned off", async ({ page }) => {
+  await useModes(page, ["wordToPicture"]);
+  await onlyReviewIn(page, zh.map((w) => w.id), "zh-budget-1");
+  await openHome(page);
+  await pickLang(page, "zh");
+  await page.getByTestId("play").click({ force: true });
+  const word = page.getByTestId("drag-source");
+  await expect(word).toContainText("预算", { timeout: 10_000 });
+  await expect(word.locator("ruby rt")).toHaveText("yùsuàn");
+  // 設定でオフにすると、ピンインは出ない
+  await page.goto("/settings");
+  await page.getByTestId("toggle-pinyin").click();
+  await expect(page.getByTestId("toggle-pinyin")).toHaveAttribute("aria-checked", "false");
+  await page.goto("/play");
+  await expect(word).toContainText("预算", { timeout: 10_000 });
+  await expect(word.locator("ruby")).toHaveCount(0);
 });
 
 test("the word book shows pinyin for Chinese and romanization for Korean", async ({ page }) => {

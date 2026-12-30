@@ -11,7 +11,7 @@ import { SEASON_EVENTS, seasonAt, seasonPlays, seasonPresents, simulateSeason } 
 import { stamp, stampsOf } from "./stamp";
 import { isChristmasDay, ornamentsOf, TOTAL_ORNAMENTS, tree } from "./tree";
 import { BOARD, diceCount, sugoroku } from "./sugoroku";
-import { runEvent, type EventId, type Play } from "./types";
+import { isFinished, runEvent, type EventId, type Play } from "./types";
 import { eventForWeek, timeLeftLabel, weekKey, weekStart } from "./week";
 
 const WEEK = "2026-11-02";
@@ -269,5 +269,17 @@ describe("christmas season", () => {
     const weekly = eventPresents(ledger, Date.parse("2026-12-24T12:00:00+09:00")).map((p) => p.id);
     expect(weekly.some((id) => id.startsWith("xmas2026:"))).toBe(false);
     expect(eventAt(Date.parse("2026-12-24T12:00:00+09:00")).id).toBe("sugoroku");
+  });
+});
+
+describe("isFinished", () => {
+  it("is true only once the final milestone is reached", () => {
+    const milestones = [
+      { id: "a", label: "", reward: {} },
+      { id: "goal", label: "", reward: {}, final: true },
+    ];
+    expect(isFinished([], milestones)).toBe(false);
+    expect(isFinished(["a"], milestones)).toBe(false);
+    expect(isFinished(["a", "goal"], milestones)).toBe(true);
   });
 });

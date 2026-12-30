@@ -11,18 +11,25 @@ export function BigBanner({
   text,
   sub,
   className = "",
+  position = "center",
 }: {
   show: boolean;
   text: string;
   sub?: string;
   className?: string;
+  /** top は画面の上のほう(問題のあたり)に出し、下の選択肢に出す正解を隠さない */
+  position?: "center" | "top";
 }) {
   return (
     <AnimatePresence>
       {show && (
         <motion.div
           key={text}
-          className="pointer-events-none fixed inset-0 z-40 flex flex-col items-center justify-center"
+          className={`pointer-events-none fixed inset-0 z-40 flex flex-col items-center ${
+            position === "top" ? "justify-start pt-[18dvh]" : "justify-center"
+          }`}
+          data-testid="big-banner"
+          data-position={position}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -32,7 +39,7 @@ export function BigBanner({
             animate={{ scale: 1, rotate: -4 }}
             exit={{ scale: 0.4 }}
             transition={{ type: "spring", stiffness: 500, damping: 14 }}
-            className={`text-center text-7xl font-black text-stroke-lg sm:text-8xl ${className}`}
+            className={`text-center font-black text-stroke-lg ${position === "top" ? "text-6xl sm:text-7xl" : "text-7xl sm:text-8xl"} ${className}`}
           >
             {text}
           </motion.span>

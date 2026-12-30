@@ -7,6 +7,7 @@ import { spellingOf, type Question } from "@/lib/session";
 import { PictureCard } from "./cards";
 import type { Feedback } from "./QuestionBoard";
 import { useHintLevel } from "./useHints";
+import { QuestionSpeakButton } from "./SpeakButton";
 import type { HintUse } from "@/lib/hints";
 import { langInfo } from "@/lib/types";
 import { t } from "@/lib/i18n";
@@ -95,8 +96,10 @@ export function SpellingBoard({ question, showJapanese, feedback, onAnswer, onPi
   const revealed = feedback && !feedback.correct;
   return (
     <div className="flex flex-1 flex-col items-center justify-between gap-6 px-4 pb-8 pt-4" data-testid="spelling-board" data-sfx="off">
-      <div className="h-40 w-40">
+      <div className="relative h-40 w-40">
         <PictureCard sense={question.target} showJapanese={showJapanese} size="lg" />
+        {/* 聞くと答えが分かるので、答えたあとだけ */}
+        {feedback && <QuestionSpeakButton target={question.target} className="absolute -right-14 top-1/2 -translate-y-1/2" />}
       </div>
 
       <div ref={slotsRef} className="flex flex-wrap justify-center gap-1.5" data-testid="spelling-slots">

@@ -13,6 +13,8 @@ import {
 
 export type Settings = {
   showJapanese: boolean;
+  /** 中国語を学ぶとき、ゲーム中の単語にピンインを付ける */
+  showPinyin: boolean;
   effectIntensity: EffectIntensity;
   sound: boolean;
   bgm: boolean;
@@ -66,6 +68,7 @@ export function switchLang(s: Settings, next: Lang): Pick<Settings, "lang" | "ba
 
 export const DEFAULT_SETTINGS: Settings = {
   showJapanese: true,
+  showPinyin: true,
   effectIntensity: "max",
   sound: true,
   bgm: true,

@@ -8,6 +8,7 @@ import type { Question } from "@/lib/session";
 import type { WordSense } from "@/lib/types";
 import { PictureCard, WordChip, type CardState } from "./cards";
 import { useHintLevel } from "./useHints";
+import { QuestionSpeakButton } from "./SpeakButton";
 import { t } from "@/lib/i18n";
 import { meaningOf } from "@/lib/words";
 
@@ -158,6 +159,8 @@ export function QuestionBoard({
   };
 
   const sourceHidden = feedback?.correct === true;
+  // 発音を聞くボタン。リスニングは出題そのものを押すと聞ける。絵 → 単語は聞くと答えが分かるので、答えたあとだけ
+  const canListen = mode === "wordToPicture" || isIntro || (mode === "pictureToWord" && feedback !== null);
   /** 下の選択肢が絵か(英単語→絵、リスニング)、英単語か(絵→英単語) */
   const picturesBelow = mode !== "pictureToWord";
   const grid =
@@ -180,6 +183,9 @@ export function QuestionBoard({
             </motion.span>
           )}
         </AnimatePresence>
+        {canListen && !dragging && (
+          <QuestionSpeakButton target={target} className="absolute left-0 top-1/2 z-10 -translate-y-1/2" />
+        )}
         {/* ドラッグ中は元の場所に「ここで離すとキャンセル」の枠を出す */}
         <AnimatePresence>
           {dragging && !locked && (

@@ -102,7 +102,7 @@ export function PlayScreen() {
   const [score, setScore] = useState(0);
   const [combo, setCombo] = useState(0);
   const [fever, setFever] = useState(false);
-  const [banner, setBanner] = useState<{ text: string; sub?: string; className?: string } | null>(null);
+  const [banner, setBanner] = useState<{ text: string; sub?: string; className?: string; position?: "center" | "top" } | null>(null);
   const [popup, setPopup] = useState<{ id: number; x: number; y: number; text: string } | null>(null);
   const [paused, setPaused] = useState(false);
 
@@ -125,7 +125,7 @@ export function PlayScreen() {
   }, []);
 
   const showBanner = useCallback(
-    (b: { text: string; sub?: string; className?: string }, ms = 900) => {
+    (b: { text: string; sub?: string; className?: string; position?: "center" | "top" }, ms = 900) => {
       setBanner(b);
       later(() => setBanner((cur) => (cur === b ? null : cur)), ms);
     },
@@ -177,7 +177,8 @@ export function PlayScreen() {
     setPhase("timeup");
     bgm.current?.stop();
     playSound(() => sfx.timeUp());
-    showBanner({ text: "TIME UP!", className: "text-pink-300" }, TIME_UP_DELAY);
+    // 時間切れのときは正解を見せるので、それに被らないよう上のほうに出す
+    showBanner({ text: "TIME UP!", className: "text-pink-300", position: "top" }, TIME_UP_DELAY);
     later(() => {
       const now = Date.now();
       // レベル × 1% のボーナスを足した合計を、ハイスコア・ミッション・実績・イベントのすべてに使う
@@ -382,7 +383,13 @@ export function PlayScreen() {
         text={countdown === 0 ? "" : String(countdown)}
         className="text-white"
       />
-      <BigBanner show={banner !== null} text={banner?.text ?? ""} sub={banner?.sub} className={banner?.className} />
+      <BigBanner
+        show={banner !== null}
+        text={banner?.text ?? ""}
+        sub={banner?.sub}
+        className={banner?.className}
+        position={banner?.position}
+      />
       <ScorePopup popup={popup} />
       <PauseDialog open={paused} onResume={resume} onQuit={() => router.push("/")} />
     </motion.main>

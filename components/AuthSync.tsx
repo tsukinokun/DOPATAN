@@ -23,11 +23,11 @@ type CloudSettings = Omit<Settings, "guestName" | "base">;
 
 function snapshot(): SyncedData<CloudSettings> {
   const { progress, sessions, bestScore, bestCombo } = useProgress.getState();
-  const { showJapanese, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes, scopes } = useSettings.getState();
+  const { showJapanese, showPinyin, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes, scopes } = useSettings.getState();
   return {
     progress,
     stats: { sessions, bestScore, bestCombo },
-    settings: { showJapanese, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes, scopes },
+    settings: { showJapanese, showPinyin, effectIntensity, sound, bgm, vibration, tapToAnswer, hints, modes, lang, bands, themes, scopes },
     wallet: walletSnapshot(),
   };
 }

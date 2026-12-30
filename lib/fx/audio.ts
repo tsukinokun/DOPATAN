@@ -9,9 +9,19 @@ import { kanaOf } from "@/lib/furigana";
 
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
+let watching = false;
 
+/**
+ * 音を鳴らす AudioContext。アプリを裏に回して戻ると、iPhone などでは止まったまま
+ * (suspended や interrupted)になったり、閉じられたり(closed)するので、使うたびに確かめて戻す。
+ */
 function audio(): { ctx: AudioContext; out: GainNode } | null {
   if (typeof window === "undefined") return null;
+  if (ctx?.state === "closed") {
+    // 閉じられたら作り直す。前のものに読み込んだ発音は使えないので、読み直す
+    ctx = null;
+    voiceCache.clear();
+  }
   if (!ctx) {
     const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
     if (!Ctor) return null;
@@ -19,9 +29,23 @@ function audio(): { ctx: AudioContext; out: GainNode } | null {
     master = ctx.createGain();
     master.gain.value = 0.5;
     master.connect(ctx.destination);
+    watchResume();
   }
-  if (ctx.state === "suspended") void ctx.resume();
+  if (ctx.state !== "running") void ctx.resume().catch(() => {});
   return { ctx, out: master! };
+}
+
+/** 画面に戻ったときと、次にタップしたときに、止まった音を戻す(1回だけ登録する) */
+function watchResume() {
+  if (watching) return;
+  watching = true;
+  const wake = () => {
+    if (ctx && ctx.state !== "running" && !document.hidden) audio();
+  };
+  document.addEventListener("visibilitychange", wake);
+  window.addEventListener("pageshow", wake);
+  window.addEventListener("pointerdown", wake, { capture: true });
+  window.addEventListener("keydown", wake, { capture: true });
 }
 
 /** ブラウザは操作の中でしか音を鳴らせないので、最初のタップで呼ぶ */
@@ -150,6 +174,8 @@ export class Bgm {
   start() {
     const a = audio();
     if (!a || this.timer) return;
+    // 音の出力先は、作り直した AudioContext のものを使う
+    this.gain?.disconnect();
     this.gain = a.ctx.createGain();
     this.gain.gain.value = 0.35;
     this.gain.connect(a.out);
@@ -180,6 +206,14 @@ export class Bgm {
 
   private tick() {
     if (!this.gain) return;
+    // 鳴らしている間に AudioContext が作り直されたら、出力先も作り直す
+    const a = audio();
+    if (a && this.gain.context !== a.ctx) {
+      this.gain.disconnect();
+      this.gain = a.ctx.createGain();
+      this.gain.gain.value = 0.35;
+      this.gain.connect(a.out);
+    }
     const i = this.stepIndex++ % Bgm.BASS.length;
     const root = this.fever ? 220 : 165;
     tone({ freq: semitone(root / 2, Bgm.BASS[i]), duration: 0.16, type: "triangle", volume: 0.3 }, this.gain);

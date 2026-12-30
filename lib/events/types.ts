@@ -55,3 +55,9 @@ export function accuracy(s: PlayStats, minAnswers = 10): number {
   const total = s.correct + s.wrong;
   return total < minAnswers ? 0 : Math.round((s.correct / total) * 100);
 }
+
+/** 最後の段階(完走)まで届いているか */
+export function isFinished(reached: readonly string[], milestones: readonly Milestone[]): boolean {
+  const done = new Set(reached);
+  return milestones.some((m) => m.final && done.has(m.id));
+}
