@@ -15,7 +15,7 @@ order-1|pedido|Su pedido llegará mañana.|주문|주문하신 상품은 내일 
 purchase-1|comprar|Puede comprar las entradas en línea.|구매하다|표는 온라인으로 구매할 수 있습니다.|购买|您可以在网上购买门票。
 receipt-1|recibo|Por favor, guarde su recibo.|영수증|영수증을 보관해 주세요.|收据|请保管好您的收据。
 refund-1|reembolso|Puede obtener un reembolso completo en 30 días.|환불|30일 이내에 전액 환불을 받을 수 있습니다.|退款|三十天内可以全额退款。
-discount-1|descuento|Los socios tienen un descuento del diez por ciento.|할인|회원은 10퍼센트 할인을 받습니다.|折扣|会员可享受九折优惠。
+discount-1|descuento|Los socios tienen un descuento del diez por ciento.|할인|회원은 10퍼센트 할인을 받습니다.|折扣|会员可享受九折的折扣优惠。
 customer-1|cliente|El cliente pidió un reembolso.|고객|고객이 환불을 요청했습니다.|顾客|顾客要求退款。
 client-1|cliente|Tenemos una reunión con un nuevo cliente.|거래처|새 거래처와 회의가 있습니다.|客户|我们要和一位新客户开会。
 employee-1|empleado|La empresa tiene doscientos empleados.|직원|그 회사에는 직원이 200명 있습니다.|员工|公司有两百名员工。
@@ -70,7 +70,7 @@ department-1|departamento|Ella trabaja en el departamento de ventas.|부서|그�
 division-1|división|La división de marketing tiene un nuevo jefe.|사업부|마케팅 사업부에 새 책임자가 왔습니다.|事业部|市场事业部来了一位新负责人。
 headquarters-1|sede central|Nuestra sede central está en Tokio.|본사|저희 본사는 도쿄에 있습니다.|总部|我们的总部在东京。
 branch-1|sucursal|El banco abrió una nueva sucursal en el centro.|지점|그 은행은 시내에 새 지점을 열었습니다.|分行|银行在市中心开了一家新分行。
-desk-1|escritorio|Deje los archivos en mi escritorio.|책상|서류는 제 책상 위에 두세요.|书桌|请把文件放在我的桌子上。
+desk-1|escritorio|Deje los archivos en mi escritorio.|책상|서류는 제 책상 위에 두세요.|书桌|请把文件放在我的书桌上。
 file-1|archivo|Guardé el archivo en la unidad compartida.|파일|공유 드라이브에 파일을 저장했습니다.|文件|我把文件存在了共享盘上。
 folder-1|carpeta|Ponga los recibos en la carpeta azul.|폴더|영수증은 파란 폴더에 넣어 주세요.|文件夹|请把收据放进蓝色文件夹。
 memo-1|memorando|El memorando explica las nuevas reglas.|메모|그 메모에 새 규칙이 설명되어 있습니다.|备忘录|备忘录说明了新规定。
@@ -79,7 +79,7 @@ announcement-1|anuncio|El director general hizo un anuncio importante.|발표|�
 email-1|correo electrónico|Te enviaré un correo electrónico más tarde.|이메일|나중에 이메일을 보내 드리겠습니다.|电子邮件|我稍后给你发电子邮件。
 message-1|mensaje|¿Puedo dejar un mensaje para la señora Kim?|메시지|김 선생님께 메시지를 남길 수 있을까요?|留言|我可以给金女士留个言吗?
 phone-1|teléfono|Ella contestó el teléfono con cortesía.|전화|그녀는 공손하게 전화를 받았습니다.|电话|她礼貌地接了电话。
-call-1|llamar|Llámame después del almuerzo, por favor.|전화하다|점심 후에 다시 전화해 주세요.|打电话|午饭后请给我回电话。
+call-1|llamar|Llámame después del almuerzo, por favor.|전화하다|점심 후에 다시 전화해 주세요.|打电话|午饭后请再给我打电话。
 printer-1|impresora|La impresora de este piso está rota.|프린터|이 층의 프린터가 고장 났습니다.|打印机|这层楼的打印机坏了。
 computer-1|computadora|Hay que actualizar mi computadora.|컴퓨터|제 컴퓨터를 업데이트해야 합니다.|电脑|我的电脑需要更新。
 password-1|contraseña|No comparta su contraseña con nadie.|비밀번호|비밀번호를 아무에게도 알려 주지 마세요.|密码|不要把密码告诉任何人。
@@ -126,10 +126,10 @@ assistant-1|asistente|Mi asistente le enviará los detalles.|조수|제 조수�
 secretary-1|secretario|Hable con mi secretaria, por favor.|비서|제 비서에게 말씀해 주세요.|秘书|请跟我的秘书说。
 intern-1|becario|El becario ayudó con la encuesta.|인턴|인턴이 설문 조사를 도왔습니다.|实习生|实习生帮忙做了调查。
 volunteer-1|voluntario|Necesitamos voluntarios para el evento.|자원봉사자|행사에 자원봉사자가 필요합니다.|志愿者|这次活动需要志愿者。
-shift-1|turno|Él trabaja en el turno de noche.|교대 근무|그는 야간 교대 근무를 합니다.|班次|他上夜班。
+shift-1|turno|Él trabaja en el turno de noche.|교대 근무|그는 야간 교대 근무를 합니다.|班次|他的班次是夜班。
 overtime-1|horas extra|Ella hizo horas extra para terminar el informe.|초과 근무|그녀는 보고서를 끝내려고 초과 근무를 했습니다.|加班|她加班完成了报告。
 vacation-1|vacaciones|Él está de vacaciones hasta el viernes.|휴가|그는 금요일까지 휴가입니다.|假期|他休假到星期五。
-leave-1|permiso|Ella está de permiso por enfermedad esta semana.|휴가|그녀는 이번 주에 병으로 휴가 중입니다.|休假|她这周请病假。
+leave-1|permiso|Ella está de permiso por enfermedad esta semana.|휴가|그녀는 이번 주에 병으로 휴가 중입니다.|休假|她这周因病休假。
 leave-2|salir|El tren sale a las nueve.|출발하다|기차는 9시에 출발합니다.|出发|火车九点出发。
 wage-1|salario|El salario mínimo subirá el próximo año.|임금|최저 임금이 내년에 오릅니다.|工资|最低工资明年将上调。
 pay-1|paga|El trabajo ofrece buena paga.|보수|그 일은 보수가 좋습니다.|报酬|这份工作报酬不错。
@@ -138,7 +138,7 @@ bonus-1|bonificación|Todos recibieron una bonificación de fin de año.|상여�
 benefit-1|prestación|La empresa ofrece buenas prestaciones.|복리후생|그 회사는 복리후생이 좋습니다.|福利|公司提供良好的福利。
 quit-1|dejar|Él dejó su trabajo el mes pasado.|그만두다|그는 지난달에 일을 그만두었습니다.|辞职|他上个月辞职了。
 resign-1|dimitir|El gerente dimitió por motivos personales.|사임하다|부장은 개인적인 이유로 사임했습니다.|辞去职务|经理因个人原因辞去了职务。
-transfer-1|trasladar|La trasladaron a la oficina de Osaka.|전근시키다|그녀는 오사카 사무소로 전근되었습니다.|调动|她被调到了大阪办事处。
+transfer-1|trasladar|La trasladaron a la oficina de Osaka.|전근시키다|그녀는 오사카 사무소로 전근되었습니다.|调动|她被调动到了大阪办事处。
 evaluate-1|evaluar|Los gerentes evalúan al personal cada año.|평가하다|관리자들은 매년 직원을 평가합니다.|评估|经理们每年评估员工。
 performance-1|rendimiento|Su rendimiento este año fue excelente.|실적|그녀의 올해 실적은 훌륭했습니다.|业绩|她今年的业绩非常出色。
 award-1|premio|Él ganó un premio por su diseño.|상|그는 디자인으로 상을 받았습니다.|奖|他因设计获了奖。

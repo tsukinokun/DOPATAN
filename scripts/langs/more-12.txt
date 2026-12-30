@@ -53,12 +53,12 @@ transfer-2|transferir|Le transfiero al departamento de ventas.|연결하다|영�
 put-through-1|pasar la llamada|La operadora le pasará la llamada.|연결하다|교환원이 전화를 연결해 드릴 것입니다.|接通|接线员会帮您接通电话。
 get-back-to-1|volver a contactar|Volveré a contactarle mañana.|나중에 연락하다|내일 다시 연락드리겠습니다.|回复您|我明天回复您。
 reach-1|localizar|Puede localizarme en este número.|연락이 닿다|이 번호로 저에게 연락하실 수 있습니다.|联系到|您可以打这个号码联系到我。
-assistance-1|asistencia|Avísenos si necesita asistencia.|도움|도움이 필요하시면 알려 주세요.|协助服务|如需协助请告诉我们。
+assistance-1|asistencia|Avísenos si necesita asistencia.|도움|도움이 필요하시면 알려 주세요.|协助|如需协助请告诉我们。
 accommodate-1|dar cabida|La sala puede dar cabida a trescientas personas.|수용하다|그 홀은 300명을 수용할 수 있습니다.|容纳|大厅可以容纳三百人。
 preference-1|preferencia|¿Tiene alguna preferencia de asiento?|선호|선호하는 좌석이 있으세요?|偏好|您对座位有什么偏好吗?
 prefer-1|preferir|Prefiero un asiento de ventanilla.|선호하다|저는 창가 좌석을 선호합니다.|更喜欢|我更喜欢靠窗的座位。
 convenience-1|conveniencia|Responda según su conveniencia.|편의|편하실 때 답장해 주세요.|方便时|请在您方便时回复。
-courtesy-1|cortesía|El hotel ofrece un autobús de cortesía.|호의|그 호텔은 무료 버스를 제공합니다.|礼遇|酒店提供免费接送巴士。
+courtesy-1|cortesía|El hotel ofrece un autobús de cortesía.|호의|그 호텔은 무료 버스를 제공합니다.|礼遇|作为礼遇,酒店提供免费接送巴士。
 courteous-1|cortés|El personal fue muy cortés.|정중한|직원들이 아주 정중했습니다.|彬彬有礼|工作人员非常彬彬有礼。
 attentive-1|atento|Los camareros fueron muy atentos.|세심한|종업원들이 아주 세심했습니다.|周到|服务员非常周到。
 patient-1|paciente|Gracias por ser paciente.|참을성 있는|참고 기다려 주셔서 감사합니다.|耐心的|谢谢你这么耐心。
@@ -106,7 +106,7 @@ boost-1|impulsar|La campaña publicitaria impulsó las ventas.|끌어올리다|�
 enhance-1|realzar|Las nuevas luces realzan el aspecto de la tienda.|돋보이게 하다|새 조명이 매장을 돋보이게 합니다.|提升|新灯光提升了商店的外观。
 strengthen-1|fortalecer|Queremos fortalecer nuestra marca.|강화하다|브랜드를 강화하고 싶습니다.|加强|我们想加强我们的品牌。
 maximize-1|maximizar|Queremos maximizar los beneficios.|극대화하다|이익을 극대화하고 싶습니다.|最大化|我们想使利润最大化。
-minimize-1|minimizar|Debemos minimizar el riesgo.|최소화하다|위험을 최소화해야 합니다.|最小化|我们必须把风险降到最低。
+minimize-1|minimizar|Debemos minimizar el riesgo.|최소화하다|위험을 최소화해야 합니다.|最小化|我们必须把风险最小化。
 eliminate-1|eliminar|El nuevo sistema eliminará los errores.|없애다|새 시스템이 오류를 없앨 것입니다.|消除|新系统将消除错误。
 simplify-1|simplificar|Simplificamos el proceso de pedidos.|간소화하다|주문 절차를 간소화했습니다.|简化|我们简化了订购流程。
 streamline-1|racionalizar|Queremos racionalizar nuestras operaciones.|효율화하다|업무를 효율화하고 싶습니다.|精简|我们想精简业务流程。
@@ -131,12 +131,12 @@ obtain-1|obtener|Primero debe obtener un permiso.|얻다|먼저 허가를 얻어
 gain-2|ganar|Ganamos muchos clientes nuevos.|확보하다|새 고객을 많이 확보했습니다.|赢得|我们赢得了很多新客户。
 secure-1|asegurar|Aseguramos la financiación del proyecto.|마련하다|프로젝트 자금을 마련했습니다.|争取到|我们为项目争取到了资金。
 retain-1|retener|Queremos retener a nuestros mejores empleados.|붙잡아 두다|우수한 직원을 붙잡아 두고 싶습니다.|留住|我们想留住最优秀的员工。
-pursue-1|perseguir|Ella quiere perseguir una carrera en derecho.|추구하다|그녀는 법조계 경력을 추구하고 싶어 합니다.|追求|她想从事法律方面的职业。
+pursue-1|perseguir|Ella quiere perseguir una carrera en derecho.|추구하다|그녀는 법조계 경력을 추구하고 싶어 합니다.|追求|她想追求法律方面的职业。
 seek-1|buscar|Buscamos un nuevo gerente.|구하다|새 관리자를 구하고 있습니다.|寻找|我们正在寻找一位新经理。
 undergo-1|someterse|El edificio se someterá a reparaciones.|받다|그 건물은 수리를 받을 것입니다.|进行|这栋楼将进行维修。
 conduct-1|realizar|Realizamos una encuesta a nuestros clientes.|실시하다|고객 대상 설문 조사를 실시했습니다.|开展|我们对顾客开展了一项调查。
 carry-out-1|llevar a cabo|Los trabajadores llevarán a cabo las reparaciones.|수행하다|작업자들이 수리를 수행할 것입니다.|执行|工人们将执行维修工作。
-perform-1|actuar|La banda actuará esta noche.|공연하다|밴드가 오늘 밤 공연합니다.|表演|乐队今晚演出。
+perform-1|actuar|La banda actuará esta noche.|공연하다|밴드가 오늘 밤 공연합니다.|表演|乐队今晚表演。
 execute-1|ejecutar|Debemos ejecutar el plan con cuidado.|실행하다|계획을 신중하게 실행해야 합니다.|实施|我们必须谨慎地实施计划。
 undertake-1|emprender|Emprenderemos el proyecto el próximo año.|착수하다|내년에 그 프로젝트에 착수할 것입니다.|承担|我们明年将承担这个项目。
 initiate-1|iniciar|La empresa inició un nuevo programa.|개시하다|그 회사는 새 프로그램을 개시했습니다.|启动|公司启动了一个新项目。
@@ -154,7 +154,7 @@ rely-1|confiar|Puede confiar en nuestro servicio.|의지하다|저희 서비스�
 depend-1|depender|El precio depende del tamaño.|달려 있다|가격은 크기에 달려 있습니다.|取决于|价格取决于尺寸。
 benefit-2|beneficiarse|Todos se beneficiarán del nuevo sistema.|혜택을 받다|모두가 새 시스템의 혜택을 받을 것입니다.|受益|每个人都将从新系统中受益。
 qualify-1|tener derecho|Usted tiene derecho a un descuento.|자격이 되다|할인받을 자격이 되십니다.|有资格|您有资格享受折扣。
-deserve-1|merecer|Te mereces un descanso.|받을 만하다|당신은 휴식을 받을 만합니다.|值得|你应该好好休息一下。
+deserve-1|merecer|Te mereces un descanso.|받을 만하다|당신은 휴식을 받을 만합니다.|值得|你值得好好休息一下。
 encourage-1|animar|Animamos al personal a tomar descansos.|권장하다|직원들에게 휴식을 권장합니다.|鼓励|我们鼓励员工适当休息。
 urge-1|instar|Le instamos a reservar con antelación.|촉구하다|일찍 예약하시기를 촉구합니다.|敦促|我们敦促您尽早预订。
 additional-1|suplementario|No hay ningún cargo suplementario.|추가적인|추가적인 요금은 없습니다.|附加|没有附加费用。

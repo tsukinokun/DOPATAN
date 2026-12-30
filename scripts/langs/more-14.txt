@@ -2,14 +2,14 @@
 check-out-2|echar un vistazo a|Eche un vistazo a nuestro nuevo sitio web.|살펴보다|저희 새 웹사이트를 살펴보세요.|看看|来看看我们的新网站吧。
 sign-in-1|firmar en la entrada|Todos los visitantes deben firmar en la recepción.|방명록에 서명하다|모든 방문객은 프런트에서 서명해야 합니다.|签到|所有访客必须在前台签到。
 log-out-1|cerrar sesión|Cierre sesión antes de irse.|로그아웃하다|나가기 전에 로그아웃해 주세요.|退出登录|离开前请退出登录。
-show-up-1|aparecer|Puede que solo aparezcan diez personas.|나타나다|열 명만 나타날지도 모릅니다.|露面|可能只有十个人会来。
+show-up-1|aparecer|Puede que solo aparezcan diez personas.|나타나다|열 명만 나타날지도 모릅니다.|露面|可能只有十个人会露面。
 turn-up-1|presentarse en|Muchos fans se presentarán en el aeropuerto.|모습을 드러내다|많은 팬이 공항에 모일 것입니다.|到场|很多粉丝会到机场去。
 turn-down-1|rechazar oferta|Puede que ella rechace la oferta de trabajo.|거절하다|그녀는 그 일자리 제안을 거절할지도 모릅니다.|回绝|她可能会回绝这份工作邀请。
 hand-over-1|entregar llaves|Entregue las llaves al salir.|넘겨주다|나가실 때 열쇠를 넘겨주세요.|交出|离开时请交出钥匙。
 get-in-touch-1|ponerse en contacto|Me pondré en contacto contigo la próxima semana.|연락을 취하다|다음 주에 연락드리겠습니다.|取得联系|我下周和你取得联系。
 keep-in-touch-1|mantener el contacto|Mantengamos el contacto.|연락하고 지내다|계속 연락하고 지내요.|保持联系|我们保持联系吧。
 in-person-1|en persona|Debe presentar la solicitud en persona.|직접|직접 와서 신청하셔야 합니다.|亲自前来|您必须亲自前来申请。
-in-time-1|a tiempo justo|Llegamos justo a tiempo para el espectáculo.|시간에 맞춰|공연 시간에 딱 맞춰 도착했습니다.|及时赶到|我们正好及时赶上了演出。
+in-time-1|a tiempo justo|Llegamos justo a tiempo para el espectáculo.|시간에 맞춰|공연 시간에 딱 맞춰 도착했습니다.|及时|我们正好及时赶上了演出。
 in-advance-of-1|antes de|Llegue antes de la hora de inicio.|앞서|시작 시간보다 앞서 도착해 주세요.|提前到达|请在开始时间前提前到达。
 as-soon-as-possible-1|lo antes posible|Responda lo antes posible, por favor.|가능한 한 빨리|가능한 한 빨리 답장해 주세요.|尽快|请尽快回复。
 at-the-latest-1|a más tardar|Envíelo el viernes a más tardar.|늦어도|늦어도 금요일까지 보내 주세요.|最迟|请最迟星期五发过来。
@@ -21,9 +21,9 @@ out-of-service-1|fuera de uso|Este ascensor está fuera de uso.|운행 중지된
 up-to-date-1|al día|Mantenga sus registros al día.|최신 상태의|기록을 최신 상태로 유지해 주세요.|最新状态|请保持记录为最新状态。
 on-duty-1|de guardia|Dos enfermeras están de guardia esta noche.|근무 중인|오늘 밤에는 간호사 두 명이 근무 중입니다.|值班|今晚有两名护士值班。
 off-duty-1|fuera de servicio de guardia|El médico no está de guardia hoy.|비번인|그 의사는 오늘 비번입니다.|不当班|这位医生今天不当班。
-on-display-1|en exposición|Los coches nuevos están en exposición en el vestíbulo.|전시 중인|새 자동차들이 로비에 전시되어 있습니다.|展出中|新车正在大堂展出。
+on-display-1|en exposición|Los coches nuevos están en exposición en el vestíbulo.|전시 중인|새 자동차들이 로비에 전시되어 있습니다.|展出中|新车正在大堂展出中。
 on-track-1|bien encaminado|El proyecto está bien encaminado.|순조로운|프로젝트는 순조롭게 진행되고 있습니다.|进展顺利|项目进展顺利。
-take-place-1|tener lugar|La reunión tendrá lugar en la sala B.|열리다|회의는 B실에서 열립니다.|举办|会议将在B会议室举行。
+take-place-1|tener lugar|La reunión tendrá lugar en la sala B.|열리다|회의는 B실에서 열립니다.|举行|会议将在B会议室举行。
 make-sure-1|asegurarse de|Asegúrese de que la puerta esté cerrada con llave.|꼭 확인하다|문이 잠겼는지 꼭 확인하세요.|务必确认|请务必确认门已锁好。
 make-a-reservation-1|hacer una reserva|Quisiera hacer una reserva para dos.|예약을 하다|두 명 예약하고 싶습니다.|订位|我想订两个人的位子。
 make-a-decision-1|tomar una decisión|Tenemos que tomar una decisión hoy.|결정을 내리다|오늘 결정을 내려야 합니다.|做决定|我们今天得做决定。
@@ -40,16 +40,16 @@ conserve-1|conservar|Conserve el agua, por favor.|아끼다|물을 아껴 주세
 conservation-1|conservación|El parque es una zona de conservación de la naturaleza.|보전|그 공원은 자연 보전 지역입니다.|保护区|这个公园是自然保护区。
 preserve-1|preservar|Debemos preservar los edificios antiguos.|보존하다|옛 건물들을 보존해야 합니다.|保存|我们必须保存这些老建筑。
 disposal-1|eliminación|La ciudad se encarga de la eliminación de residuos.|처리|시에서 폐기물 처리를 담당합니다.|处置|市政府负责垃圾的处置。
-dispose-of-1|desechar|Deseche las pilas correctamente.|처분하다|건전지는 올바르게 처분하세요.|处理掉|请正确处理废旧电池。
-recycling-1|reciclaje|Los contenedores de reciclaje están junto a la puerta.|재활용|재활용함은 문 옆에 있습니다.|回收利用|回收箱在门旁边。
-garbage-1|basura|La basura se recoge los lunes.|쓰레기|쓰레기는 월요일에 수거합니다.|生活垃圾|垃圾每周一收。
-litter-1|desperdicios|No deje desperdicios en el parque.|쓰레기|공원에 쓰레기를 버리지 마세요.|乱扔的垃圾|请不要在公园里乱扔垃圾。
+dispose-of-1|desechar|Deseche las pilas correctamente.|처분하다|건전지는 올바르게 처분하세요.|处理掉|请正确处理掉废旧电池。
+recycling-1|reciclaje|Los contenedores de reciclaje están junto a la puerta.|재활용|재활용함은 문 옆에 있습니다.|回收利用|回收利用的箱子在门旁边。
+garbage-1|basura|La basura se recoge los lunes.|쓰레기|쓰레기는 월요일에 수거합니다.|垃圾|垃圾每周一收。
+litter-1|desperdicios|No deje desperdicios en el parque.|쓰레기|공원에 쓰레기를 버리지 마세요.|乱扔的垃圾|请不要在公园里留下乱扔的垃圾。
 resource-1|recurso|Debemos usar nuestros recursos con sensatez.|자원|자원을 현명하게 사용해야 합니다.|资源|我们必须明智地利用资源。
 natural-1|natural|La tienda vende productos naturales.|천연의|그 가게는 천연 제품을 팝니다.|天然|这家店卖天然产品。
 organic-1|orgánico|Vendemos verduras orgánicas.|유기농의|유기농 채소를 판매합니다.|有机|我们卖有机蔬菜。
 ingredient-1|ingrediente|Solo usamos ingredientes frescos.|재료|신선한 재료만 사용합니다.|食材|我们只用新鲜食材。
 recipe-1|receta|Esta receta es muy fácil.|조리법|이 조리법은 아주 쉽습니다.|食谱|这个食谱很简单。
-cuisine-1|cocina|El restaurante sirve cocina italiana.|요리|그 식당은 이탈리아 요리를 제공합니다.|菜肴|这家餐厅提供意大利菜。
+cuisine-1|cocina|El restaurante sirve cocina italiana.|요리|그 식당은 이탈리아 요리를 제공합니다.|菜肴|这家餐厅提供意大利菜肴。
 beverage-1|bebida|No se permiten bebidas en la biblioteca.|음료수|도서관에는 음료를 가지고 들어갈 수 없습니다.|饮品|图书馆内禁止携带饮品。
 appetizer-1|entrante|¿Quiere un entrante?|전채|전채 요리 드시겠어요?|开胃菜|您要开胃菜吗?
 main-course-1|plato principal|De plato principal tomaré el pescado.|메인 요리|메인 요리로 생선을 먹겠습니다.|主菜|主菜我要鱼。
@@ -74,7 +74,7 @@ institute-1|instituto|Él trabaja en un instituto de investigación.|연구원|�
 association-1|asociación|Ella es miembro de la asociación hotelera.|협회|그녀는 호텔 협회 회원입니다.|协会|她是酒店协会的会员。
 academic-1|académico|El año académico empieza en abril.|학업의|학년은 4월에 시작합니다.|学年的|学年从四月开始。
 education-1|educación|Apoyamos la educación en la comunidad.|교육|우리는 지역 사회의 교육을 지원합니다.|教育|我们支持社区教育。
-educational-1|educativo|El museo ofrece programas educativos.|교육적인|그 박물관은 교육 프로그램을 제공합니다.|教育性|博物馆提供教育项目。
+educational-1|educativo|El museo ofrece programas educativos.|교육적인|그 박물관은 교육 프로그램을 제공합니다.|教育|博物馆提供教育项目。
 instructor-1|instructor|El instructor nos enseñó a usar la máquina.|강사|강사가 기계 사용법을 보여 주었습니다.|讲师|讲师教我们如何使用这台机器。
 lecture-1|conferencia|La conferencia empieza a las siete.|강연|강연은 7시에 시작합니다.|讲座|讲座七点开始。
 enroll-1|matricularse|Puede matricularse en el curso en línea.|수강 신청하다|온라인으로 강좌에 등록할 수 있습니다.|报名参加|您可以在网上报名参加这门课。
@@ -149,7 +149,7 @@ specialist-1|especialista|Consultamos a un especialista en informática.|전문�
 specialize-1|especializarse|La empresa se especializa en derecho fiscal.|전문으로 하다|그 회사는 세법을 전문으로 합니다.|专门从事|这家公司专门从事税法业务。
 consult-1|consultar|Consulte primero a su médico.|상담하다|먼저 의사와 상담하세요.|咨询|请先咨询您的医生。
 consultant-1|consultor|Contratamos a un consultor para que nos ayudara.|컨설턴트|도움을 받으려고 컨설턴트를 고용했습니다.|顾问|我们请了一位顾问来帮忙。
-consultation-1|consulta|La primera consulta es gratis.|상담|첫 상담은 무료입니다.|咨询服务|首次咨询免费。
+consultation-1|consulta|La primera consulta es gratis.|상담|첫 상담은 무료입니다.|咨询|首次咨询免费。
 respondent-1|encuestado|A la mayoría de los encuestados les gustó el nuevo diseño.|응답자|대부분의 응답자가 새 디자인을 좋아했습니다.|受访者|大多数受访者喜欢新设计。
 sample-2|degustar|Los clientes pueden degustar el queso.|시식하다|고객들은 치즈를 시식할 수 있습니다.|品尝|顾客可以品尝奶酪。
 focus-group-1|grupo focal|Probamos el producto con un grupo focal.|포커스 그룹|포커스 그룹으로 제품을 시험했습니다.|焦点小组|我们用焦点小组测试了产品。

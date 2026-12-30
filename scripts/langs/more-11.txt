@@ -1,5 +1,5 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
-facilitate-1|moderar el debate|Ella moderará el debate.|진행하다|그녀가 토론을 진행할 것입니다.|促进|她将主持讨论。
+facilitate-1|moderar el debate|Ella moderará el debate.|진행하다|그녀가 토론을 진행할 것입니다.|主持|她将主持讨论。
 moderator-1|moderador|El moderador presentó a los ponentes.|사회자|사회자가 연사들을 소개했습니다.|主持人|主持人介绍了演讲者。
 keynote-speech-1|discurso principal|El discurso principal empieza a las diez.|기조연설|기조연설은 10시에 시작합니다.|主旨演讲|主旨演讲十点开始。
 session-1|sesión|La sesión de la mañana termina a mediodía.|세션|오전 세션은 정오에 끝납니다.|场次|上午的场次中午结束。
@@ -26,13 +26,13 @@ behind-schedule-1|con retraso|La construcción va con retraso.|예정보다 늦�
 reschedule-1|reprogramar|¿Podemos reprogramar la reunión?|일정을 변경하다|회의 일정을 변경할 수 있을까요?|重新安排|我们能重新安排会议时间吗?
 call-off-1|suspender el partido|Puede que suspendan el partido por la lluvia.|취소하다|비 때문에 경기를 취소할지도 모릅니다.|取消比赛|他们可能因为下雨取消比赛。
 put-off-1|aplazar|Tuvimos que aplazar el lanzamiento.|미루다|출시를 미뤄야 했습니다.|推迟|我们不得不推迟发布。
-convene-1|convocar|El comité se convocará el próximo lunes.|소집하다|위원회는 다음 주 월요일에 소집됩니다.|召集|委员会将于下周一召开会议。
+convene-1|convocar|El comité se convocará el próximo lunes.|소집하다|위원회는 다음 주 월요일에 소집됩니다.|召集|委员会将于下周一召集会议。
 convention-1|congreso|El centro de congresos tiene capacidad para cinco mil personas.|컨벤션|컨벤션 센터는 5천 명을 수용할 수 있습니다.|会展|会展中心可容纳五千人。
 venue-1|lugar del evento|El lugar de la fiesta ha cambiado.|행사장|파티 행사장이 바뀌었습니다.|场地|聚会的场地换了。
 registration-1|inscripción|La inscripción abre a las ocho y media.|등록|등록은 8시 30분에 시작합니다.|报到|报到八点半开始。
 register-1|registrarse|Regístrese en línea antes del viernes.|등록하다|금요일까지 온라인으로 등록하세요.|注册|请在星期五之前在网上注册。
 admission-1|entrada al museo|La entrada es gratis para los niños.|입장|어린이는 무료 입장입니다.|入场|儿童免费入场。
-admit-1|admitir|Esta entrada admite a una persona.|입장시키다|이 표로 한 사람이 입장할 수 있습니다.|准许进入|这张票限一人入场。
+admit-1|admitir|Esta entrada admite a una persona.|입장시키다|이 표로 한 사람이 입장할 수 있습니다.|准许进入|这张票只准许一人进入。
 refreshments-1|refrigerio|Se servirá un refrigerio después de la charla.|다과|강연 후에 다과가 제공됩니다.|茶点|讲座后会提供茶点。
 catering-1|servicio de catering|El servicio de catering del evento fue excelente.|출장 요리|행사의 출장 요리가 훌륭했습니다.|餐饮服务|活动的餐饮服务非常好。
 cater-1|ofrecer catering|Ofrecemos catering para bodas y fiestas.|음식을 제공하다|결혼식과 파티에 음식을 제공합니다.|承办|我们承办婚礼和聚会酒席。
@@ -51,14 +51,14 @@ administration-1|administración|Él trabaja en la administración del hospital.
 clerical-1|de oficina|Buscamos personal de oficina.|사무직의|사무직 직원을 채용하고 있습니다.|文书|我们正在招聘文书人员。
 paperwork-1|papeleo|Tengo mucho papeleo que hacer.|서류 작업|서류 작업이 많습니다.|文书工作|我有很多文书工作要做。
 filing-cabinet-1|archivador de cajones|Los expedientes están en el archivador de cajones.|서류 보관함|파일은 서류 보관함에 있습니다.|文件柜|文件在文件柜里。
-record-1|registro|Lleve un registro de sus gastos.|기록|경비 기록을 남겨 두세요.|记录本|请记录好您的开支。
+record-1|registro|Lleve un registro de sus gastos.|기록|경비 기록을 남겨 두세요.|记录|请记录好您的开支。
 record-2|grabar|La reunión se grabará.|녹화하다|회의는 녹화됩니다.|录音|会议将被录音。
 database-1|base de datos|Todos los datos de clientes se guardan en la base de datos.|데이터베이스|모든 고객 데이터는 데이터베이스에 저장됩니다.|数据库|所有客户数据都存储在数据库中。
 spreadsheet-1|hoja de cálculo|Puse las cifras en una hoja de cálculo.|스프레드시트|숫자를 스프레드시트에 넣었습니다.|电子表格|我把数字放进了电子表格。
 input-2|ingresar|Ingrese su número de empleado.|입력하다|사원 번호를 입력해 주세요.|录入|请录入您的员工编号。
 back-up-1|hacer una copia de seguridad|Haga una copia de seguridad de sus archivos cada día.|백업하다|매일 파일을 백업하세요.|备份|请每天备份文件。
-access-1|acceso|Todo el personal tiene acceso al gimnasio.|이용 권한|모든 직원은 체육관을 이용할 수 있습니다.|使用权|全体员工都可以使用健身房。
-accessible-1|accesible|El hotel es accesible en tren.|접근하기 쉬운|그 호텔은 기차로 접근하기 쉽습니다.|便于到达|坐火车很方便到达这家酒店。
+access-1|acceso|Todo el personal tiene acceso al gimnasio.|이용 권한|모든 직원은 체육관을 이용할 수 있습니다.|使用权|全体员工都有健身房的使用权。
+accessible-1|accesible|El hotel es accesible en tren.|접근하기 쉬운|그 호텔은 기차로 접근하기 쉽습니다.|便于到达|这家酒店坐火车便于到达。
 business-trip-1|viaje de negocios|Él está de viaje de negocios.|출장|그는 출장 중입니다.|出差|他出差去了。
 excursion-1|excursión|Hicimos una excursión al lago.|소풍|우리는 호수로 소풍을 갔습니다.|短途旅行|我们去湖边短途旅行了。
 sightseeing-1|turismo|Tenemos un día libre para hacer turismo.|관광|관광을 위한 자유 시간이 하루 있습니다.|观光|我们有一天自由时间去观光。
@@ -68,7 +68,7 @@ attractive-1|atractivo|El hotel ofrece tarifas atractivas.|매력적인|그 호�
 landmark-1|monumento emblemático|La torre es un monumento emblemático famoso.|랜드마크|그 탑은 유명한 랜드마크입니다.|地标|这座塔是著名的地标。
 scenery-1|paisaje|El paisaje de la costa es precioso.|경치|해안을 따라 펼쳐진 경치가 아름답습니다.|风景|沿海的风景很美。
 scenic-1|pintoresco|Tomamos la ruta pintoresca.|경치 좋은|우리는 경치 좋은 길로 갔습니다.|风景优美|我们走了一条风景优美的路线。
-view-1|vista|La habitación tiene vista al océano.|전망|그 방은 바다 전망입니다.|景观|房间可以看到海景。
+view-1|vista|La habitación tiene vista al océano.|전망|그 방은 바다 전망입니다.|景观|房间可以看到海的景观。
 historic-1|histórico|El hotel está en un edificio histórico.|역사적인|그 호텔은 역사적인 건물 안에 있습니다.|有历史意义|酒店位于一座有历史意义的建筑里。
 guided-tour-1|visita guiada|Hay visitas guiadas cada hora.|가이드 투어|가이드 투어는 매시간 있습니다.|导览|每小时都有导览。
 tour-guide-1|guía turístico|El guía turístico habla tres idiomas.|관광 가이드|관광 가이드는 세 개 언어를 합니다.|导游员|导游员会说三种语言。
@@ -78,7 +78,7 @@ agent-1|agente|Pregunte al agente de venta de billetes.|직원|매표 직원에�
 fully-booked-1|completo|El hotel está completo este fin de semana.|예약이 꽉 찬|그 호텔은 이번 주말 예약이 꽉 찼습니다.|订满|酒店这个周末已经订满了。
 availability-1|disponibilidad|Consulte la disponibilidad de habitaciones en línea.|이용 가능 여부|온라인으로 객실 이용 가능 여부를 확인하세요.|空房情况|请在网上查看空房情况。
 vacant-1|desocupado|¿Está desocupado este asiento?|비어 있는|이 자리 비어 있나요?|空着|这个座位空着吗?
-occupied-1|ocupado|La sala de reuniones está ocupada ahora mismo.|사용 중인|회의실은 지금 사용 중입니다.|占用|会议室现在有人用。
+occupied-1|ocupado|La sala de reuniones está ocupada ahora mismo.|사용 중인|회의실은 지금 사용 중입니다.|占用|会议室现在被占用了。
 lodging-1|hospedaje|El precio incluye comidas y hospedaje.|숙소|가격에는 식사와 숙소가 포함됩니다.|住处|价格包括餐食和住处。
 inn-1|posada|Nos alojamos en una pequeña posada junto al mar.|여관|우리는 바닷가의 작은 여관에 묵었습니다.|客栈|我们住在海边的一家小客栈。
 suite-1|suite|El director ejecutivo se alojó en la mejor suite del hotel.|스위트룸|최고 경영자는 호텔의 최고급 스위트룸에 묵었습니다.|套房|首席执行官住在酒店最好的套房。
@@ -148,7 +148,7 @@ expand-1|expandirse|Pensamos expandirnos a Asia.|확장하다|아시아로 확�
 expansion-1|ampliación|La ampliación de la fábrica creará empleo.|확장|공장 확장으로 일자리가 생길 것입니다.|扩建|工厂的扩建将创造就业机会。
 extend-1|ampliar|La tienda amplió su horario de apertura.|연장하다|그 가게는 영업시간을 연장했습니다.|延长|商店延长了营业时间。
 demolish-1|derribar|El edificio viejo será derribado.|철거하다|낡은 건물은 철거될 것입니다.|拆除|旧楼将被拆除。
-installation-1|instalación|La instalación es gratuita con cada compra.|설치|구매하시면 설치는 무료입니다.|安装服务|每次购买都免费安装。
+installation-1|instalación|La instalación es gratuita con cada compra.|설치|구매하시면 설치는 무료입니다.|安装服务|每次购买都提供免费安装服务。
 plumber-1|fontanero|Llamamos a un fontanero para arreglar la fuga.|배관공|누수를 고치려고 배관공을 불렀습니다.|水管工|我们叫了水管工来修漏水。
 electrician-1|electricista|Un electricista revisa los cables.|전기 기사|전기 기사가 전선을 점검하고 있습니다.|电工|一位电工正在检查电线。
 leak-1|fuga|Hay una fuga en el tejado.|누수|지붕에 누수가 있습니다.|漏水|屋顶漏水了。

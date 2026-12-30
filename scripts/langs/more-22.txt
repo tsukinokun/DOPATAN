@@ -1,7 +1,7 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
-susceptible-1|susceptible|Las máquinas viejas son susceptibles de averiarse.|영향받기 쉬운|오래된 기계는 고장에 영향받기 쉽습니다.|容易受影响|旧机器容易出故障。
-vulnerable-1|vulnerable|El sistema es vulnerable a los ataques.|취약한|그 시스템은 공격에 취약합니다.|脆弱|这个系统容易受到攻击。
-immune-1|inmune|Ninguna empresa es inmune al cambio.|면역이 있는|어떤 회사도 변화에 면역이 있지 않습니다.|免疫|没有一家公司能免受变化的影响。
+susceptible-1|susceptible|Las máquinas viejas son susceptibles de averiarse.|영향받기 쉬운|오래된 기계는 고장에 영향받기 쉽습니다.|容易受影响|旧机器容易受影响出故障。
+vulnerable-1|vulnerable|El sistema es vulnerable a los ataques.|취약한|그 시스템은 공격에 취약합니다.|脆弱|这个系统很脆弱,容易受到攻击。
+immune-1|inmune|Ninguna empresa es inmune al cambio.|면역이 있는|어떤 회사도 변화에 면역이 있지 않습니다.|免疫|没有一家公司能对变化免疫。
 indicative-1|indicativo|La subida es indicativa de una fuerte demanda.|나타내는|그 상승은 강한 수요를 나타냅니다.|表明|这一增长表明需求强劲。
 reminiscent-1|evocador|El hotel es evocador de un castillo antiguo.|연상시키는|그 호텔은 오래된 성을 연상시킵니다.|令人想起|这家酒店令人想起一座古堡。
 akin-1|afín|El sentimiento es afín a la alegría.|비슷한|그 감정은 기쁨과 비슷합니다.|类似于|这种感觉类似于喜悦。
@@ -52,7 +52,7 @@ bequeath-1|legar|Ella legó su casa a una organización benéfica.|유증하다|
 buttress-1|apuntalar|Los datos apuntalan nuestro argumento.|뒷받침해 주다|데이터가 우리의 주장을 뒷받침해 줍니다.|支撑|数据支撑了我们的论点。
 circumvent-1|eludir|Intentaron eludir las normas.|회피하다|그들은 규칙을 회피하려 했습니다.|规避|他们试图规避规定。
 coalesce-1|cuajar|Las ideas empezaron a cuajar en un plan.|합쳐지다|아이디어들이 하나의 계획으로 합쳐지기 시작했습니다.|融合|这些想法开始融合成一个计划。
-codify-1|codificar|Las normas se codificaron en un manual.|성문화하다|규칙이 안내서에 성문화되었습니다.|编纂成文|这些规定被编纂成手册。
+codify-1|codificar|Las normas se codificaron en un manual.|성문화하다|규칙이 안내서에 성문화되었습니다.|编纂成文|这些规定被编纂成文,写进手册。
 collate-1|cotejar|Coteje los resultados de la encuesta.|정리하다|설문 결과를 정리해 주세요.|整理|请整理调查结果。
 commandeer-1|apropiarse|El equipo se apropió de la sala de reuniones.|차지하다|그 팀이 회의실을 차지해 버렸습니다.|占用|这个团队占用了会议室。
 concur-1|coincidir|Coincido con su opinión.|동의하다|당신의 의견에 동의합니다.|赞同|我赞同您的意见。
@@ -69,7 +69,7 @@ encroach-1|invadir|El nuevo edificio invade terreno público.|침범하다|새 �
 engender-1|generar|La política generó confianza entre el personal.|낳다|그 정책은 직원들 사이에 신뢰를 낳았습니다.|产生|这项政策在员工中产生了信任。
 enumerate-1|enumerar|El informe enumera los principales riesgos.|열거하다|그 보고서는 주요 위험을 열거합니다.|列举|报告列举了主要风险。
 eradicate-1|erradicar|Nuestro objetivo es erradicar los errores.|근절하다|우리의 목표는 오류를 근절하는 것입니다.|根除|我们的目标是根除错误。
-exonerate-1|exonerar|El informe exoneró al gerente.|무죄를 밝히다|보고서로 관리자의 결백이 밝혀졌습니다.|洗清罪名|报告洗清了经理的嫌疑。
+exonerate-1|exonerar|El informe exoneró al gerente.|무죄를 밝히다|보고서로 관리자의 결백이 밝혀졌습니다.|洗清罪名|报告洗清了经理的罪名。
 expound-1|exponer|Ella expuso su teoría en detalle.|상술하다|그녀는 자신의 이론을 상세히 설명했습니다.|阐释|她详细阐释了自己的理论。
 expropriate-1|expropiar|El Estado expropió el terreno.|수용하다|국가가 그 토지를 수용했습니다.|征用|国家征用了这块土地。
 forestall-1|prevenir|Actuamos pronto para prevenir problemas.|미연에 방지하다|문제를 미연에 방지하려고 일찍 움직였습니다.|防患于未然|我们提早行动,防患于未然。
@@ -78,7 +78,7 @@ hamstring-1|lastrar|La falta de dinero lastrará el proyecto.|발목을 잡다|�
 inaugurate-1|investir|El nuevo presidente será investido en enero.|취임하다|새 대통령은 1월에 취임합니다.|就职|新总统将于一月就职。
 instigate-1|instigar|La junta instigó una revisión.|착수하게 하다|이사회는 검토에 착수했습니다.|发起|董事会发起了一次审查。
 juxtapose-1|yuxtaponer|El anuncio yuxtapone modelos viejos y nuevos.|나란히 놓다|그 광고는 옛 모델과 새 모델을 나란히 보여 줍니다.|并置|广告把新旧型号并置在一起。
-mollify-1|apaciguar|Una comida gratis ayudó a apaciguar a los huéspedes.|누그러뜨리다|무료 식사가 손님들을 누그러뜨리는 데 도움이 되었습니다.|安慰|一顿免费餐让客人们消了气。
+mollify-1|apaciguar|Una comida gratis ayudó a apaciguar a los huéspedes.|누그러뜨리다|무료 식사가 손님들을 누그러뜨리는 데 도움이 되었습니다.|安慰|一顿免费餐安慰了客人们。
 necessitate-1|hacer necesario|El cambio hará necesaria una nueva formación.|필요로 하다|그 변화로 새로운 교육이 필요해질 것입니다.|使成为必要|这一变化使新的培训成为必要。
 negate-1|anular|Los altos costes anulan los beneficios.|상쇄하다|높은 비용이 이점을 상쇄합니다.|抵消掉|高成本抵消掉了好处。
 obfuscate-1|ofuscar|El informe parece ofuscar los hechos.|흐리게 하다|그 보고서는 사실을 흐리는 것 같습니다.|混淆|这份报告似乎在混淆事实。
@@ -142,14 +142,14 @@ inadvertent-1|involuntario|Fue un error involuntario.|부주의한|그것은 부
 negligent-1|negligente|La empresa fue negligente en sus controles de seguridad.|태만한|그 회사는 안전 점검에 태만했습니다.|疏忽大意|公司在安全检查中疏忽大意。
 acumen-1|perspicacia|Ella tiene gran perspicacia para los negocios.|통찰력|그녀는 뛰어난 사업 통찰력을 지녔습니다.|敏锐|她有敏锐的商业头脑。
 attrition-1|bajas naturales|Reduciremos la plantilla mediante bajas naturales.|자연 감소|자연 감소로 인원을 줄일 것입니다.|自然减员|我们将通过自然减员来精简人员。
-caveat-1|salvedad|Hay una salvedad: la oferta termina el viernes.|단서|단서가 하나 있습니다. 행사는 금요일에 끝납니다.|附加说明|有一点要注意:优惠星期五结束。
+caveat-1|salvedad|Hay una salvedad: la oferta termina el viernes.|단서|단서가 하나 있습니다. 행사는 금요일에 끝납니다.|附加说明|有一条附加说明:优惠星期五结束。
 conjecture-1|conjetura|Eso es solo una conjetura.|억측|그것은 억측일 뿐입니다.|推测|那只是推测而已。
 contingent-1|contingente|Asistió un gran contingente de Japón.|파견단|일본에서 큰 파견단이 참석했습니다.|代表队|一支来自日本的庞大代表队出席了。
 contingent-2|supeditado|La oferta está supeditada a una verificación de antecedentes.|조건부의|그 제안은 신원 조회를 조건으로 합니다.|视而定|这份录用要视背景调查结果而定。
 deference-1|deferencia|Aplazamos el evento por deferencia a la familia.|존중|유가족을 존중해 행사를 연기했습니다.|尊重|出于对家属的尊重,我们推迟了活动。
 dexterity-1|destreza|El trabajo requiere destreza manual.|손재주|그 일에는 손재주가 필요합니다.|灵巧|这份工作需要手很灵巧。
 disparity-1|disparidad|Hay una disparidad salarial entre los dos grupos.|격차|두 집단 사이에 임금 격차가 있습니다.|差距|两个群体之间存在工资差距。
-echelon-1|escalafón|Ella llegó a los escalafones más altos de la empresa.|계층|그녀는 회사의 최고 계층에 올랐습니다.|阶层|她进入了公司的高层。
+echelon-1|escalafón|Ella llegó a los escalafones más altos de la empresa.|계층|그녀는 회사의 최고 계층에 올랐습니다.|阶层|她进入了公司的高阶层。
 exodus-1|éxodo|Hubo un éxodo de personal tras la fusión.|대이동|합병 후 직원들이 대거 떠났습니다.|大批离开|合并后员工大批离开。
 facet-1|faceta|Hablamos de cada faceta del plan.|측면|계획의 모든 측면을 논의했습니다.|方面|我们讨论了计划的各个方面。
 fallout-1|secuelas|La empresa afronta las secuelas del escándalo.|여파|그 회사는 추문의 여파를 수습하고 있습니다.|余波|公司正在处理丑闻的余波。

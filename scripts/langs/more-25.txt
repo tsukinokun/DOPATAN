@@ -5,7 +5,7 @@ cut-corners-1|escatimar esfuerzos|Nunca escatimamos en seguridad.|대충 하다|
 get-the-ball-rolling-1|poner en marcha|Pongamos esto en marcha.|시작하다|일을 시작해 봅시다.|开个头|我们开个头吧。
 in-the-pipeline-1|en preparación|Hay varios productos nuevos en preparación.|준비 중인|신제품 여러 개가 준비 중입니다.|筹备中|有几款新产品正在筹备中。
 on-the-same-page-1|en la misma sintonía|Asegurémonos de estar en la misma sintonía.|생각이 같은|우리가 같은 생각인지 확인합시다.|达成共识|我们要确保大家达成共识。
-touch-and-go-1|incierto|Durante un tiempo la cosa estuvo incierta.|아슬아슬한|한동안 아슬아슬했습니다.|悬而未决|有一段时间情况很危险。
+touch-and-go-1|incierto|Durante un tiempo la cosa estuvo incierta.|아슬아슬한|한동안 아슬아슬했습니다.|悬而未决|有一段时间情况悬而未决。
 up-in-the-air-1|en el aire|Nuestros planes siguen en el aire.|미정인|우리 계획은 아직 미정입니다.|悬而未定|我们的计划还悬而未定。
 autonomy-1|autonomía|Aquí los equipos tienen mucha autonomía.|자율성|이곳에서는 팀에 자율성이 많습니다.|自主权|这里的团队有很大的自主权。
 autonomous-1|autónomo|La empresa prueba camiones autónomos.|자율의|그 회사는 자율 주행 트럭을 시험하고 있습니다.|自动驾驶|公司正在测试自动驾驶卡车。
@@ -13,10 +13,10 @@ conglomeration-1|conglomerado|La ciudad es un conglomerado de pueblos pequeños.
 deflation-1|deflación|El país sufrió deflación.|디플레이션|그 나라는 디플레이션을 겪었습니다.|通货紧缩|这个国家遭遇了通货紧缩。
 devaluation-1|devaluación|La devaluación de la moneda perjudicó a los importadores.|평가 절하|통화 평가 절하가 수입업자에게 타격을 주었습니다.|贬值|货币贬值伤害了进口商。
 egalitarian-1|igualitario|La empresa tiene una cultura igualitaria.|평등주의적인|그 회사는 평등한 문화를 가지고 있습니다.|平等主义|公司有平等主义的文化。
-entitlement-1|derecho|Compruebe sus días de vacaciones a los que tiene derecho.|수급 자격|휴가 일수를 확인하세요.|享有权利|请查看您享有的假期天数。
+entitlement-1|derecho|Compruebe sus días de vacaciones a los que tiene derecho.|수급 자격|휴가 일수를 확인하세요.|享有权利|请查看您享有权利的假期天数。
 gentrification-1|gentrificación|La gentrificación subió los alquileres de la zona.|젠트리피케이션|젠트리피케이션으로 그 지역 임대료가 올랐습니다.|士绅化|士绅化推高了该地区的房租。
 globalization-1|globalización|La globalización ha cambiado la economía.|세계화|세계화가 경제를 바꾸었습니다.|全球化|全球化改变了经济。
-hegemony-1|hegemonía|La empresa tiene la hegemonía del mercado.|패권|그 회사가 시장의 패권을 쥐고 있습니다.|霸权|这家公司在市场上占据霸主地位。
+hegemony-1|hegemonía|La empresa tiene la hegemonía del mercado.|패권|그 회사가 시장의 패권을 쥐고 있습니다.|霸权|这家公司在市场上占据霸权地位。
 indigenous-1|indígena|El museo muestra arte indígena.|토착의|그 박물관에는 토착 미술이 전시되어 있습니다.|本土|博物馆展出本土艺术。
 legislative-1|legislativo|El proyecto superó el proceso legislativo.|입법의|그 법안은 입법 절차를 통과했습니다.|立法|该法案通过了立法程序。
 macroeconomic-1|macroeconómico|Las tendencias macroeconómicas afectan a todas las empresas.|거시 경제의|거시 경제 동향은 모든 기업에 영향을 줍니다.|宏观经济|宏观经济趋势影响所有企业。
@@ -41,7 +41,7 @@ attache-1|agregado|Ella trabaja como agregada comercial en París.|주재관|그
 cubicle-1|cubículo|Su escritorio está en un pequeño cubículo.|칸막이 자리|그의 책상은 작은 칸막이 자리에 있습니다.|隔间|他的办公桌在一个小隔间里。
 docket-1|agenda|¿Qué hay en la agenda de hoy?|일정표|오늘 일정에는 무엇이 있나요?|待办事项|今天有哪些待办事项?
 dossier-1|expediente|La policía tiene un expediente sobre él.|신상 파일|경찰은 그에 관한 파일을 가지고 있습니다.|档案材料|警方有他的档案材料。
-errand-1|recado|Tengo que hacer un recado a la hora de comer.|심부름|점심시간에 볼일을 봐야 합니다.|差事|我午饭时要去办点事。
+errand-1|recado|Tengo que hacer un recado a la hora de comer.|심부름|점심시간에 볼일을 봐야 합니다.|差事|我午饭时要去办点差事。
 excerpt-1|extracto|Aquí tiene un extracto del informe.|발췌문|보고서의 발췌문입니다.|摘录|这是报告的摘录。
 glossary-1|glosario|El manual tiene un glosario al final.|용어집|그 설명서 끝에는 용어집이 있습니다.|词汇表|手册末尾附有词汇表。
 handout-1|folleto|Tome un folleto, por favor.|유인물|유인물을 가져가세요.|讲义|请拿一份讲义。
@@ -66,7 +66,7 @@ template-1|plantilla|Use esta plantilla para su informe.|템플릿|보고서에 
 thumbtack-1|chincheta|Ponga el aviso con chinchetas.|압정|압정으로 공지를 붙이세요.|图钉|请用图钉把通知钉上去。
 toner-1|tóner|A la impresora se le acabó el tóner.|토너|프린터에 토너가 떨어졌습니다.|墨粉|打印机没有墨粉了。
 turnstile-1|torniquete|Pase por el torniquete con su tarjeta.|회전식 개찰구|카드를 대고 개찰구를 통과하세요.|闸机|请刷卡通过闸机。
-upholstery-1|tapicería|El sofá tiene tapicería de cuero.|천갈이|그 소파의 천갈이는 가죽입니다.|软垫面料|这张沙发是真皮面料。
+upholstery-1|tapicería|El sofá tiene tapicería de cuero.|천갈이|그 소파의 천갈이는 가죽입니다.|软垫面料|这张沙发的软垫面料是真皮。
 vending-machine-1|máquina expendedora|Hay una máquina expendedora en el vestíbulo.|자판기|로비에 자판기가 있습니다.|自动售货机|大堂里有一台自动售货机。
 wheelbarrow-1|carretilla|Un obrero empuja una carretilla.|외바퀴 손수레|인부가 손수레를 밀고 있습니다.|手推车|一名工人在推手推车。
 workstation-1|puesto de trabajo|Mantenga ordenado su puesto de trabajo.|작업 공간|작업 공간을 깔끔하게 유지하세요.|工位|请保持工位整洁。
@@ -80,7 +80,7 @@ dock-1|dársena|El barco está en la dársena.|선창|배가 선창에 있습니
 stack-up-1|acumularse|Los pedidos empiezan a acumularse.|쌓이다|주문이 쌓이기 시작했습니다.|堆积|订单开始堆积起来了。
 prop-1|apuntalar|Apuntale la puerta con un tope para que quede abierta.|받쳐 두다|문을 받쳐서 열어 두세요.|撑开|请把门撑开。
 mount-1|montar|El televisor está montado en la pared.|설치하다|텔레비전이 벽에 설치되어 있습니다.|安装在|电视安装在墙上。
-drape-1|cubrir|Un mantel cubre la mesa.|걸치다|탁자에 천이 걸쳐져 있습니다.|覆盖|桌子上铺着一块布。
+drape-1|cubrir|Un mantel cubre la mesa.|걸치다|탁자에 천이 걸쳐져 있습니다.|覆盖|桌子上覆盖着一块布。
 sweep-up-1|barrer|Un hombre barrerá las hojas.|쓸어 모으다|남자가 낙엽을 쓸어 모을 것입니다.|扫|一名男子要去扫落叶。
 rake-1|rastrillar|Un jardinero rastrilla las hojas.|갈퀴질하다|정원사가 갈퀴로 낙엽을 긁어모으고 있습니다.|耙|园丁正在耙落叶。
 prune-1|podar|Un trabajador poda los arbustos.|가지치기하다|작업자가 덤불을 가지치기하고 있습니다.|修剪|一名工人正在修剪灌木。
@@ -91,7 +91,7 @@ scrub-1|restregar|Ella está restregando el fregadero.|문질러 닦다|그녀�
 tidy-1|ordenar|Ordene su escritorio antes de irse.|정돈하다|퇴근 전에 책상을 정돈해 주세요.|收拾|离开前请收拾好办公桌。
 unroll-1|desenrollar|Él está desenrollando un póster.|펼치다|그는 포스터를 펼치고 있습니다.|展开|他正在展开一张海报。
 stroll-1|pasear|La gente pasea por la playa.|거닐다|사람들이 해변을 거닐고 있습니다.|散步|人们在海滩上散步。
-kneel-1|arrodillarse|Una mujer se arrodilla para arreglar una tubería.|무릎을 꿇다|여자가 무릎을 꿇고 파이프를 고치고 있습니다.|跪下|一名女子跪着修水管。
+kneel-1|arrodillarse|Una mujer se arrodilla para arreglar una tubería.|무릎을 꿇다|여자가 무릎을 꿇고 파이프를 고치고 있습니다.|跪下|一名女子跪下修水管。
 crouch-1|agacharse|Un hombre está agachado junto a un coche.|웅크리다|남자가 차 옆에 웅크리고 있습니다.|蹲|一名男子蹲在汽车旁边。
 gesture-1|gesticular|El orador gesticula hacia la pantalla.|손짓하다|연사가 화면 쪽으로 손짓합니다.|示意|演讲者指向屏幕示意。
 point-at-1|señalar|Ella señala un mapa.|가리키다|그녀는 지도를 가리키고 있습니다.|指着|她正指着一张地图。
@@ -116,9 +116,9 @@ abeyance-1|suspenso|El plan está en suspenso hasta el próximo año.|보류 상
 acrimonious-1|acre|La reunión fue acre.|신랄한|그 회의는 신랄했습니다.|激烈|会议气氛很激烈。
 adroit-1|diestro|Ella es diestra en tratar con clientes difíciles.|능숙한|그녀는 까다로운 고객을 능숙하게 다룹니다.|老练|她很老练地应付难缠的客户。
 bellwether-1|referente|La empresa es un referente del sector.|선행 지표|그 회사는 업계의 선행 지표입니다.|风向标|这家公司是行业的风向标。
-blatant-1|flagrante|Fue un error flagrante.|노골적인|그것은 노골적인 실수였습니다.|明目张胆|这是一个明显的错误。
+blatant-1|flagrante|Fue un error flagrante.|노골적인|그것은 노골적인 실수였습니다.|明目张胆|这是一个明目张胆的错误。
 brevity-1|brevedad|Procure la brevedad en su informe.|간결함|보고서는 간결하게 써 주세요.|简短|报告请力求简短。
-cajole-1|engatusar|Él engatusó al cliente para que firmara.|구슬리다|그는 고객을 구슬려 서명하게 했습니다.|哄骗|他哄着客户签了字。
+cajole-1|engatusar|Él engatusó al cliente para que firmara.|구슬리다|그는 고객을 구슬려 서명하게 했습니다.|哄骗|他哄骗客户签了字。
 capricious-1|caprichoso|El mercado puede ser caprichoso.|변덕스러운|시장은 변덕스러울 수 있습니다.|变幻莫测|市场可能变幻莫测。
 conundrum-1|rompecabezas|Fijar precios es un auténtico rompecabezas.|난제|가격 책정은 정말 난제입니다.|难题|定价是一个真正的难题。
 copious-1|copioso|Ella tomó notas copiosas.|많은 양의|그녀는 메모를 많이 했습니다.|大量的|她做了大量的笔记。

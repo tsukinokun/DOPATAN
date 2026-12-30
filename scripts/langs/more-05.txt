@@ -17,9 +17,9 @@ boss-1|jefe|Mi jefe está de viaje de negocios.|상관|제 상관은 출장 중�
 member-1|miembro|Los miembros tienen un diez por ciento de descuento.|회원|회원은 10퍼센트 할인을 받습니다.|会员|会员享受九折优惠。
 membership-1|membresía|Puede renovar su membresía en línea.|회원 자격|회원 자격은 온라인으로 갱신할 수 있습니다.|会员资格|您可以在网上续订会员资格。
 group-1|grupo|Las visitas en grupo empiezan a las diez.|단체|단체 투어는 10시에 시작합니다.|团体|团体游十点开始。
-public-1|público|El parque está abierto al público.|공공의|그 공원은 일반 대중에게 공개되어 있습니다.|公共|公园向公众开放。
+public-1|público|El parque está abierto al público.|공공의|그 공원은 일반 대중에게 공개되어 있습니다.|公共|公园是公共场所,向公众开放。
 private-1|privado|Esta es una reunión privada.|사적인|이것은 사적인 모임입니다.|私人|这是一次私人会议。
-personal-1|personal|No use el teléfono para llamadas personales.|개인의|개인 통화에는 전화를 사용하지 마세요.|个人|请不要用电话打私人电话。
+personal-1|personal|No use el teléfono para llamadas personales.|개인의|개인 통화에는 전화를 사용하지 마세요.|私人|请不要用电话打私人电话。
 international-1|internacional|Ella trabaja en una empresa internacional.|국제적인|그녀는 국제적인 회사에서 일합니다.|国际|她在一家国际公司工作。
 global-1|mundial|Somos una marca mundial.|세계적인|우리는 세계적인 브랜드입니다.|全球|我们是一个全球品牌。
 foreign-1|extranjero|Vienen muchos visitantes extranjeros.|외국의|많은 외국 방문객이 이곳에 옵니다.|外国|很多外国游客来这里。
@@ -84,7 +84,7 @@ community-1|comunidad|La empresa apoya a la comunidad local.|지역 사회|그 �
 neighbor-1|vecino|Nuestros vecinos son muy amables.|이웃|우리 이웃들은 아주 친절합니다.|邻居|我们的邻居很友善。
 resident-1|residente|Los residentes pueden aparcar gratis.|주민|주민은 무료로 주차할 수 있습니다.|居民|居民可以免费停车。
 town-1|pueblo|Ella creció en un pueblo pequeño.|마을|그녀는 작은 마을에서 자랐습니다.|小镇|她在一个小镇长大。
-village-1|aldea|La excursión visita una aldea de pescadores.|마을|투어는 어촌 시골 마을을 방문합니다.|村庄|游览行程包括参观一个渔村。
+village-1|aldea|La excursión visita una aldea de pescadores.|마을|투어는 어촌 시골 마을을 방문합니다.|村庄|游览行程包括参观一个渔民村庄。
 school-1|escuela|La empresa donó computadoras a la escuela.|학교|그 회사는 학교에 컴퓨터를 기증했습니다.|学校|公司向学校捐赠了电脑。
 university-1|universidad|Ella se graduó en la universidad el año pasado.|대학교|그녀는 작년에 대학교를 졸업했습니다.|大学|她去年大学毕业。
 student-1|estudiante|Los estudiantes tienen descuento en las entradas.|학생|학생은 표를 할인받습니다.|学生|学生买票有折扣。
@@ -96,7 +96,7 @@ newspaper-1|periódico|Lo leí en el periódico.|신문|신문에서 그 기사�
 magazine-1|revista|Nuestro producto salió en una revista popular.|잡지|우리 제품이 인기 잡지에 실렸습니다.|杂志|我们的产品登上了一本热门杂志。
 article-1|artículo|¿Leíste el artículo de prensa sobre nuestra empresa?|기사|우리 회사에 관한 기사 읽었어요?|文章|你看了那篇关于我们公司的文章吗?
 news-1|noticias|Escuché las noticias en la radio.|뉴스|라디오에서 뉴스를 들었습니다.|新闻|我在收音机里听到了新闻。
-radio-1|radio|El anuncio saldrá en la radio.|라디오|그 광고는 라디오에 나올 것입니다.|收音机|这则广告将在电台播出。
+radio-1|radio|El anuncio saldrá en la radio.|라디오|그 광고는 라디오에 나올 것입니다.|电台|这则广告将在电台播出。
 television-1|televisión|La entrevista salió en televisión.|텔레비전|그 인터뷰는 텔레비전에 방송되었습니다.|电视|这次采访在电视上播出了。
 movie-1|película|Veamos una película este fin de semana.|영화|이번 주말에 영화 봐요.|电影|我们这个周末去看电影吧。
 music-1|música|Ponen música suave en el vestíbulo.|음악|로비에는 잔잔한 음악이 흐릅니다.|音乐|大堂里播放着轻柔的音乐。
@@ -111,7 +111,7 @@ wedding-1|boda|El hotel celebra muchas bodas.|결혼식|그 호텔에서는 결�
 family-1|familia|Él se tomó un día libre para estar con su familia.|가족|그는 가족과 함께하려고 하루 쉬었습니다.|家人|他请了一天假陪家人。
 friend-1|amigo|Fui al concierto con un amigo.|친구|친구와 함께 음악회에 갔습니다.|朋友|我和一个朋友去听了音乐会。
 child-1|niño|Los niños menores de seis años entran gratis.|어린이|6세 미만 어린이는 무료 입장입니다.|孩子|六岁以下的孩子免费入场。
-people-1|gente|Mucha gente visitó el puesto.|사람들|많은 사람들이 부스를 방문했습니다.|人们|很多人参观了展位。
+people-1|gente|Mucha gente visitó el puesto.|사람들|많은 사람들이 부스를 방문했습니다.|人们|人们纷纷参观了展位。
 person-1|persona|Las entradas cuestan diez dólares por persona.|사람|표는 한 사람당 10달러입니다.|人|票价每人十美元。
 woman-1|mujer|La mujer del mostrador le ayudará.|여자|데스크에 있는 여자분이 도와드릴 겁니다.|女士|前台的女士会帮您。
 man-1|hombre|Un hombre espera en el vestíbulo.|남자|로비에서 한 남자가 기다리고 있습니다.|男士|一位男士在大堂等候。
@@ -124,7 +124,7 @@ culture-1|cultura|Los visitantes disfrutan de la cultura local.|문화|방문객
 history-1|historia|El pueblo tiene una larga historia.|역사|그 마을은 역사가 깁니다.|历史|这个小镇历史悠久。
 center-1|centro|El centro comercial abre a las diez.|센터|쇼핑센터는 10시에 문을 엽니다.|中心|购物中心十点开门。
 post-office-1|oficina de correos|Tengo que ir a la oficina de correos.|우체국|우체국에 가야 합니다.|邮局|我得去一趟邮局。
-police-1|policía|Llame a la policía, por favor.|경찰|경찰에 신고해 주세요.|警察|请报警。
+police-1|policía|Llame a la policía, por favor.|경찰|경찰에 신고해 주세요.|警察|请叫警察。
 fire-1|incendio|Habrá un simulacro de incendio a las dos.|화재|2시에 화재 대피 훈련이 있습니다.|火灾|两点有火灾演习。
 emergency-1|emergencia|En caso de emergencia, llame a este número.|비상사태|비상사태 시에는 이 번호로 전화하세요.|紧急情况|遇到紧急情况请拨打这个号码。
 accident-1|accidente|Hubo un accidente en la autopista.|사고|고속도로에서 사고가 났습니다.|事故|高速公路上发生了一起事故。

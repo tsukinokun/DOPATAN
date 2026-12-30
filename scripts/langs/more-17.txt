@@ -1,7 +1,7 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
 testimony-1|testimonio|Su testimonio fue muy importante.|증언|그녀의 증언은 매우 중요했습니다.|证词|她的证词非常重要。
 witness-1|testigo|¿Hubo testigos del accidente?|목격자|그 사고의 목격자가 있었나요?|目击者|这起事故有目击者吗?
-jurisdiction-1|jurisdicción|Este caso está fuera de nuestra jurisdicción.|관할권|이 사건은 우리 관할권 밖입니다.|管辖权|这个案子不在我们的管辖范围内。
+jurisdiction-1|jurisdicción|Este caso está fuera de nuestra jurisdicción.|관할권|이 사건은 우리 관할권 밖입니다.|管辖权|这个案子不在我们的管辖权范围内。
 intellectual-property-1|propiedad intelectual|Protegemos nuestra propiedad intelectual.|지식 재산|우리는 지식 재산을 보호합니다.|知识产权|我们保护自己的知识产权。
 copyright-1|derechos de autor|Las fotos están protegidas por derechos de autor.|저작권|그 사진들은 저작권으로 보호됩니다.|版权|这些照片受版权保护。
 trademark-1|marca registrada|El logotipo es una marca registrada.|상표|그 로고는 등록 상표입니다.|商标|这个标志是注册商标。
@@ -9,12 +9,12 @@ license-1|licencia|Necesita una licencia para vender comida.|면허|음식을 �
 licensing-1|concesión de licencias|El acuerdo de concesión de licencias dura cinco años.|라이선스 계약|라이선스 계약은 5년간 유효합니다.|许可协议|许可协议为期五年。
 royalty-1|regalías|El autor cobra regalías por cada libro.|인세|저자는 책 한 권당 인세를 받습니다.|版税|作者每本书都能拿到版税。
 warrant-1|justificar|La situación no justifica un reembolso.|정당화하다|그 상황은 환불을 정당화하지 않습니다.|有理由|这种情况没有理由退款。
-indemnify-1|resarcir|La aseguradora le resarcirá de las pérdidas.|배상하다|보험사가 손실을 배상해 줄 것입니다.|赔偿|保险公司将补偿您的损失。
+indemnify-1|resarcir|La aseguradora le resarcirá de las pérdidas.|배상하다|보험사가 손실을 배상해 줄 것입니다.|赔偿|保险公司将赔偿您的损失。
 waive-1|eximir|Esta vez le eximiremos del recargo.|면제하다|이번에는 연체료를 면제해 드리겠습니다.|免除|这次我们免除您的滞纳金。
 waiver-1|exención de responsabilidad|Firme la exención de responsabilidad antes de la actividad.|권리 포기서|활동 전에 권리 포기서에 서명해 주세요.|免责声明书|活动前请签署免责声明书。
 exempt-1|exento|Las pequeñas empresas están exentas del impuesto.|면제된|소기업은 그 세금이 면제됩니다.|免税的|小企业免交这项税。
 exemption-1|exención|Los estudiantes pueden solicitar una exención de tasas.|면제|학생은 수수료 면제를 신청할 수 있습니다.|减免|学生可以申请费用减免。
-stipulation-1|estipulación|El contrato tiene una estipulación sobre las fechas de entrega.|규정|계약서에는 배송 날짜에 관한 규정이 있습니다.|规定条款|合同中有关于交货日期的规定。
+stipulation-1|estipulación|El contrato tiene una estipulación sobre las fechas de entrega.|규정|계약서에는 배송 날짜에 관한 규정이 있습니다.|规定|合同中有关于交货日期的规定。
 provision-1|disposición|Las disposiciones del contrato son claras.|조항|계약서의 조항은 명확합니다.|条文|合同的条文很清楚。
 hereby-1|por la presente|Por la presente renuncio a mi puesto.|이에|이에 저는 직위에서 사임합니다.|特此|我特此辞去我的职务。
 henceforth-1|en adelante|En adelante, todas las reuniones empezarán a las nueve.|앞으로|앞으로 모든 회의는 9시에 시작합니다.|今后|今后所有会议都在九点开始。
@@ -22,7 +22,7 @@ aforementioned-1|mencionado|Las normas mencionadas se aplican a todo el personal
 undersigned-1|abajo firmante|Los abajo firmantes aceptan las condiciones.|서명인|아래 서명인은 조건에 동의합니다.|签名人|下列签名人同意这些条款。
 signatory-1|firmante|Ambos firmantes deben estar presentes.|서명 당사자|양측 서명 당사자가 모두 참석해야 합니다.|签署方|双方签署人都必须到场。
 ratify-1|ratificar|Ambos países ratificaron el tratado.|비준하다|두 나라가 그 조약을 비준했습니다.|批准|两国都批准了该条约。
-nullify-1|anular|El tribunal anuló el contrato.|무효화하다|법원이 그 계약을 무효화했습니다.|使无效|法院宣布合同无效。
+nullify-1|anular|El tribunal anuló el contrato.|무효화하다|법원이 그 계약을 무효화했습니다.|使无效|法院使合同无效。
 revoke-1|revocar|La ciudad puede revocar la licencia.|취소시키다|시에서 면허를 취소할 수 있습니다.|吊销|市政府可能会吊销执照。
 rescind-1|retirar|La empresa retiró la oferta de trabajo.|철회하다|그 회사는 채용 제안을 철회했습니다.|撤销|公司撤销了录用通知。
 retract-1|retractarse|El periódico se retractó de la noticia.|철회하다|신문사가 그 기사를 철회했습니다.|收回|报社收回了那篇报道。
@@ -53,13 +53,13 @@ revenue-stream-1|fuente de ingresos|Las ventas en línea son una nueva fuente de
 net-1|neto|Nuestro beneficio neto subió un diez por ciento.|순|순이익이 10퍼센트 올랐습니다.|净|我们的净利润增长了百分之十。
 gross-1|bruto|Las ventas brutas alcanzaron un millón de dólares.|총|총매출이 100만 달러에 달했습니다.|总额|销售总额达到一百万美元。
 pretax-1|antes de impuestos|Los beneficios antes de impuestos superaron lo esperado.|세전의|세전 이익이 예상보다 높았습니다.|税前|税前利润高于预期。
-deductible-1|deducible|Estos gastos son deducibles de impuestos.|공제 가능한|이 비용은 세금 공제가 가능합니다.|可扣除|这些费用可以抵税。
+deductible-1|deducible|Estos gastos son deducibles de impuestos.|공제 가능한|이 비용은 세금 공제가 가능합니다.|可扣除|这些费用可扣除税款。
 levy-1|gravamen|La ciudad añadió un gravamen a las habitaciones de hotel.|부과금|시에서 호텔 객실에 부과금을 추가했습니다.|附加税|市政府对酒店客房征收附加税。
 tariff-1|arancel|El gobierno subió los aranceles a las importaciones.|관세|정부는 수입품에 대한 관세를 올렸습니다.|关税|政府提高了进口关税。
-duty-2|derechos de aduana|Puede que tenga que pagar derechos de aduana por estos productos.|관세|이 물품에는 관세를 내야 할 수도 있습니다.|税费|这些商品可能需要缴税。
+duty-2|derechos de aduana|Puede que tenga que pagar derechos de aduana por estos productos.|관세|이 물품에는 관세를 내야 할 수도 있습니다.|税费|这些商品可能需要缴纳税费。
 subsidy-1|subvención|Los agricultores reciben una subvención del gobierno.|보조금|농민들은 정부 보조금을 받습니다.|补贴|农民可以获得政府补贴。
 subsidize-1|subvencionar|La ciudad subvenciona el transporte público.|보조금을 지급하다|시에서 대중교통에 보조금을 지급합니다.|补贴|市政府补贴公共交通。
-grant-1|subsidio|El museo recibió un subsidio de la ciudad.|보조금|박물관은 시로부터 보조금을 받았습니다.|拨款资助|博物馆获得了市政府的拨款。
+grant-1|subsidio|El museo recibió un subsidio de la ciudad.|보조금|박물관은 시로부터 보조금을 받았습니다.|拨款|博物馆获得了市政府的拨款。
 grant-2|conceder|El banco nos concedió un préstamo.|승인해 주다|은행이 대출을 승인해 주었습니다.|批准|银行批准了我们的贷款。
 endowment-1|dotación|La universidad tiene una gran dotación.|기부 기금|그 대학에는 기부 기금이 많습니다.|捐赠基金|这所大学有大笔捐赠基金。
 philanthropy-1|filantropía|El director ejecutivo es conocido por su filantropía.|자선 활동|그 최고 경영자는 자선 활동으로 유명합니다.|慈善事业|这位首席执行官以慈善事业闻名。
@@ -72,7 +72,7 @@ reconcile-1|conciliar|Conciliamos las cuentas cada mes.|대조하다|매달 계�
 discrepancy-1|discrepancia|Hay una discrepancia en las cifras.|불일치|수치에 불일치가 있습니다.|差异|数字上有差异。
 itemize-1|detallar|Detalle sus gastos, por favor.|항목별로 기재하다|경비를 항목별로 기재해 주세요.|逐项列出|请逐项列出您的开支。
 remit-1|remitir|Remita el pago en un plazo de treinta días.|송금하다|30일 이내에 대금을 송금해 주세요.|汇款|请在三十天内汇款。
-remittance-1|remesa|Hemos recibido su remesa.|송금액|송금액을 받았습니다.|汇款额|我们已收到您的汇款。
+remittance-1|remesa|Hemos recibido su remesa.|송금액|송금액을 받았습니다.|汇款|我们已收到您的汇款。
 wire-transfer-1|transferencia bancaria|Puede pagar por transferencia bancaria.|계좌 이체|계좌 이체로 지불하실 수 있습니다.|电汇|您可以通过电汇付款。
 direct-deposit-1|depósito directo|Los sueldos se pagan por depósito directo.|급여 계좌 입금|급여는 계좌로 입금됩니다.|直接转账|工资通过直接转账发放。
 petty-cash-1|caja chica|Use la caja chica para compras pequeñas.|소액 현금|소액 구매에는 소액 현금을 쓰세요.|零用现金|小额采购请用零用现金。
@@ -80,7 +80,7 @@ austerity-1|austeridad|El gobierno introdujo medidas de austeridad.|긴축|정�
 frugal-1|frugal|Este año tenemos que ser frugales.|검소한|올해는 검소하게 지내야 합니다.|节俭|今年我们需要节俭。
 lavish-1|fastuoso|Celebraron una fiesta fastuosa por la inauguración.|호화스러운|개업 기념으로 호화로운 파티를 열었습니다.|奢华|他们为开业举办了一场奢华的派对。
 exorbitant-1|desorbitado|El hotel cobra precios desorbitados.|터무니없는|그 호텔은 터무니없는 가격을 받습니다.|过高|这家酒店收费过高。
-steep-1|elevado|El alquiler aquí es elevado.|비싼|이곳 집세는 비쌉니다.|昂贵|这里的房租很贵。
+steep-1|elevado|El alquiler aquí es elevado.|비싼|이곳 집세는 비쌉니다.|昂贵|这里的房租很昂贵。
 nominal-1|simbólico|Hay una tarifa simbólica por el curso.|소액의|강좌에는 소액의 수수료가 있습니다.|象征性的|这门课只收象征性的费用。
 token-1|mínimo simbólico|Solo pagaron una cantidad mínima simbólica.|형식적인|그들은 형식적인 금액만 냈습니다.|形式上的|他们只付了一点形式上的钱。
 lump-sum-1|pago único|Puede pagar en un pago único o a plazos.|일시불|일시불이나 할부로 지불할 수 있습니다.|一次性付款|您可以一次性付款或分期付款。
@@ -102,12 +102,12 @@ testimonial-1|testimonio de clientes|Lea los testimonios de nuestros clientes.|�
 word-of-mouth-1|boca a boca|La mayoría de los nuevos clientes nos encuentran por el boca a boca.|입소문|새 고객 대부분은 입소문으로 저희를 찾습니다.|口碑|大多数新客户是通过口碑找到我们的。
 viral-1|viral|El vídeo se hizo viral de la noche a la mañana.|입소문이 난|그 영상은 하룻밤 사이에 입소문이 났습니다.|爆红|这段视频一夜之间爆红。
 buzz-1|revuelo|El nuevo teléfono causó mucho revuelo.|화제|새 휴대폰은 큰 화제가 되었습니다.|话题|新手机引发了很多话题。
-hype-1|bombo publicitario|La película no estuvo a la altura del bombo publicitario.|과대광고|그 영화는 과대광고에 미치지 못했습니다.|炒作|这部电影名不副实。
+hype-1|bombo publicitario|La película no estuvo a la altura del bombo publicitario.|과대광고|그 영화는 과대광고에 미치지 못했습니다.|炒作|这部电影的炒作名不副实。
 outreach-1|programa de difusión|El museo tiene un programa de difusión para escuelas.|봉사 활동|그 박물관은 학교 대상 봉사 활동을 합니다.|推广活动|博物馆为学校开展推广活动。
 incentivize-1|incentivar|Incentivamos a los clientes con puntos.|장려하다|포인트로 고객의 구매를 장려합니다.|激励|我们用积分激励顾客。
 upsell-1|vender un producto superior|El personal está formado para vender productos superiores.|상위 상품을 권하다|직원들은 상위 상품을 권하도록 교육받습니다.|追加销售|员工受过追加销售的培训。
 cross-sell-1|venta cruzada|El sitio web hace venta cruzada de artículos relacionados.|교차 판매하다|웹사이트에서 관련 상품을 교차 판매합니다.|交叉销售|网站会交叉销售相关商品。
-bundle-1|paquete|El programa viene en un paquete con el portátil.|묶음 상품|그 소프트웨어는 노트북과 묶음으로 판매됩니다.|捆绑套装|软件和笔记本电脑捆绑销售。
+bundle-1|paquete|El programa viene en un paquete con el portátil.|묶음 상품|그 소프트웨어는 노트북과 묶음으로 판매됩니다.|捆绑套装|软件和笔记本电脑作为捆绑套装销售。
 rebate-1|reembolso parcial|Puede obtener un reembolso de cincuenta dólares en este televisor.|환급|이 텔레비전은 50달러를 환급받을 수 있습니다.|返现|这台电视可以返现五十美元。
 markup-1|margen comercial|La tienda tiene un margen comercial alto en bebidas.|이윤|그 가게는 음료에 붙이는 이윤이 큽니다.|加价|这家店的饮料加价很高。
 clearance-1|liquidación|Todo en la liquidación está a mitad de precio.|재고 정리|재고 정리 세일 상품은 모두 반값입니다.|清仓|清仓商品全部半价。
@@ -130,11 +130,11 @@ eye-catching-1|llamativo|Necesitamos un cartel llamativo.|눈길을 끄는|눈�
 compelling-1|convincente|Ella presentó un argumento convincente.|설득력 있는|그녀는 설득력 있는 주장을 했습니다.|令人信服|她提出了令人信服的论点。
 persuasive-1|persuasivo|El anuncio fue muy persuasivo.|설득적인|그 광고는 아주 설득적이었습니다.|有说服力|这则广告很有说服力。
 appealing-1|atrayente|El diseño es atrayente para la gente joven.|매력 있는|그 디자인은 젊은 사람들에게 매력적입니다.|吸引人|这个设计很吸引年轻人。
-appeal-1|atraer|El producto atrae a las familias.|어필하다|그 제품은 가족들에게 어필합니다.|吸引|这款产品很受家庭欢迎。
-lure-1|tentar|Los precios bajos tientan a los compradores a entrar.|유인하다|낮은 가격이 쇼핑객을 가게로 유인합니다.|引诱|低价把顾客吸引到店里。
+appeal-1|atraer|El producto atrae a las familias.|어필하다|그 제품은 가족들에게 어필합니다.|吸引|这款产品很吸引家庭。
+lure-1|tentar|Los precios bajos tientan a los compradores a entrar.|유인하다|낮은 가격이 쇼핑객을 가게로 유인합니다.|引诱|低价引诱顾客到店里。
 entice-1|incitar|Los regalos gratis incitan a los clientes a comprar más.|부추기다|무료 선물은 고객이 더 사도록 부추깁니다.|诱使|免费赠品诱使顾客买得更多。
 solicit-1|solicitar|Solicitamos las opiniones de nuestros clientes.|요청하다|고객들에게 의견을 요청합니다.|征求|我们征求客户的反馈意见。
-canvass-1|sondear|Los voluntarios sondean el barrio.|가가호호 방문하다|자원봉사자들이 동네를 가가호호 방문합니다.|挨家挨户调查|志愿者们挨家挨户地走访社区。
+canvass-1|sondear|Los voluntarios sondean el barrio.|가가호호 방문하다|자원봉사자들이 동네를 가가호호 방문합니다.|挨家挨户调查|志愿者们在社区挨家挨户调查。
 poll-1|sondeo|Un sondeo reciente muestra un apoyo creciente.|여론 조사|최근 여론 조사에서 지지가 늘고 있습니다.|民意调查|最近的民意调查显示支持率上升。
 consumer-behavior-1|comportamiento del consumidor|Estudiamos el comportamiento del consumidor en línea.|소비자 행동|온라인 소비자 행동을 연구합니다.|消费者行为|我们研究网上的消费者行为。
 purchasing-power-1|poder adquisitivo|La inflación reduce el poder adquisitivo.|구매력|인플레이션은 구매력을 떨어뜨립니다.|购买力|通货膨胀降低购买力。

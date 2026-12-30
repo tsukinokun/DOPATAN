@@ -2,7 +2,7 @@
 exemplify-1|ejemplificar|Su trabajo ejemplifica nuestros valores.|잘 보여 주다|그녀의 업무는 우리의 가치를 잘 보여 줍니다.|体现|她的工作体现了我们的价值观。
 extol-1|ensalzar|La reseña ensalza el servicio del hotel.|극찬하다|그 리뷰는 호텔 서비스를 극찬합니다.|颂扬|这篇评论颂扬了酒店的服务。
 fabricate-1|fabricar|Las piezas se fabrican en Ohio.|제작하다|그 부품은 오하이오에서 제작됩니다.|制造|这些零件是在俄亥俄州制造的。
-flout-1|desacatar|Algunos conductores desacatan el límite de velocidad.|무시하다|일부 운전자는 제한 속도를 무시합니다.|藐视|有些司机无视限速规定。
+flout-1|desacatar|Algunos conductores desacatan el límite de velocidad.|무시하다|일부 운전자는 제한 속도를 무시합니다.|藐视|有些司机藐视限速规定。
 forgo-1|renunciar a|Renunciaremos a nuestra prima este año.|포기하다|올해는 상여금을 포기하겠습니다.|放弃|我们今年将放弃奖金。
 fortify-1|enriquecer|Los cereales están enriquecidos con vitaminas.|강화하다|그 시리얼에는 비타민이 강화되어 있습니다.|强化|这种麦片强化了维生素。
 gratify-1|complacer|Nos complació la respuesta.|만족시키다|반응에 만족했습니다.|欣慰|我们对反响感到欣慰。
@@ -55,7 +55,7 @@ propitious-1|propicio|Ahora es un momento propicio para invertir.|알맞은|지�
 ominous-1|ominoso|Hay señales ominosas en el mercado.|불길한|시장에 불길한 조짐이 있습니다.|不祥|市场上出现了不祥的迹象。
 dire-1|apremiante|La empresa tiene una necesidad apremiante de efectivo.|절박한|그 회사는 현금이 절박하게 필요합니다.|急需|公司急需现金。
 acute-1|agudo|Hay una escasez aguda de enfermeras.|심각한|간호사가 심각하게 부족합니다.|严重|护士严重短缺。
-chronic-1|crónico|La ciudad tiene una falta crónica de vivienda.|만성적인|그 도시는 만성적인 주택 부족을 겪고 있습니다.|长期性|这座城市长期住房短缺。
+chronic-1|crónico|La ciudad tiene una falta crónica de vivienda.|만성적인|그 도시는 만성적인 주택 부족을 겪고 있습니다.|长期性|这座城市住房短缺是长期性的。
 endemic-1|endémico|La corrupción era endémica en el sistema antiguo.|고질적인|예전 제도에서는 부패가 고질적이었습니다.|普遍盛行|腐败在旧体制中普遍盛行。
 systemic-1|sistémico|Hay un problema sistémico en el proceso.|구조적인|그 과정에는 구조적인 문제가 있습니다.|系统性|这个流程存在系统性问题。
 adherence-1|cumplimiento|Exigimos el cumplimiento estricto de las normas de seguridad.|준수|안전 규칙의 엄격한 준수를 요구합니다.|遵守|我们要求严格遵守安全规定。
@@ -68,10 +68,10 @@ conformity-1|conformidad|El producto está en conformidad con las normas europea
 consolidation-1|consolidación|El sector está en plena consolidación.|통합|그 업계는 통합 재편 중입니다.|整合|这个行业正在经历整合。
 depletion-1|agotamiento|El agotamiento de los recursos es preocupante.|고갈|자원 고갈이 우려됩니다.|枯竭|资源枯竭令人担忧。
 deterrent-1|elemento disuasorio|Las cámaras actúan como elemento disuasorio.|억지력|카메라는 억지 효과가 있습니다.|威慑作用|摄像头起到威慑作用。
-disbursement-1|desembolso|El desembolso de fondos se ha retrasado.|지급|자금 지급이 늦어지고 있습니다.|支付|资金的拨付被推迟了。
+disbursement-1|desembolso|El desembolso de fondos se ha retrasado.|지급|자금 지급이 늦어지고 있습니다.|支付|资金的支付被推迟了。
 dissemination-1|difusión|La difusión de información es importante.|보급|정보의 전달은 중요합니다.|传播|信息的传播很重要。
 efficacy-1|eficacia|Las pruebas demostraron la eficacia del fármaco.|효능|시험으로 그 약의 효능이 입증되었습니다.|疗效|试验证明了这种药的疗效。
-enactment-1|promulgación|La promulgación de la ley tardó dos años.|제정|그 법의 제정에는 2년이 걸렸습니다.|制定颁布|这部法律的制定花了两年。
+enactment-1|promulgación|La promulgación de la ley tardó dos años.|제정|그 법의 제정에는 2년이 걸렸습니다.|制定|这部法律的制定花了两年。
 encumbrance-1|carga|La propiedad está libre de cargas.|부담|그 부동산에는 아무런 부담이 없습니다.|产权负担|这处房产没有任何产权负担。
 impediment-1|impedimento|El coste es el principal impedimento para crecer.|장애물|비용이 성장의 주된 장애물입니다.|障碍|成本是发展的主要障碍。
 hindrance-1|estorbo|Las normas antiguas son un estorbo para el progreso.|방해물|낡은 규칙은 발전에 방해가 됩니다.|阻力|旧规定是进步的阻力。
@@ -80,7 +80,7 @@ inducement-1|incentivo|El regalo es un incentivo para comprar.|유인|그 선물
 infringement-1|infracción|Demandaron a la empresa por infracción de patente.|침해|그 회사는 특허 침해로 고소당했습니다.|侵犯|公司因侵犯专利被起诉。
 infringe-1|infringir|El producto infringe nuestros derechos de autor.|침해하다|그 제품은 우리의 저작권을 침해합니다.|侵犯|这个产品侵犯了我们的版权。
 mediation-1|mediación|La disputa se resolvió mediante mediación.|조정|그 분쟁은 조정을 통해 해결되었습니다.|调解|纠纷通过调解解决了。
-mitigation-1|mitigación|La mitigación de riesgos forma parte del plan.|완화|위험 완화가 계획의 일부입니다.|缓解措施|降低风险是计划的一部分。
+mitigation-1|mitigación|La mitigación de riesgos forma parte del plan.|완화|위험 완화가 계획의 일부입니다.|缓解措施|缓解措施是计划的一部分。
 noncompliance-1|incumplimiento|El incumplimiento puede acarrear una multa.|위반|위반 시 벌금이 부과될 수 있습니다.|违规|违规可能会被罚款。
 optimization-1|optimización|La optimización del sitio web aumentó las ventas.|최적화|웹사이트 최적화로 매출이 늘었습니다.|优化|网站优化提高了销售额。
 predecessor-1|predecesor|El nuevo modelo es más ligero que su predecesor.|전임자|새 모델은 이전 모델보다 가볍습니다.|前代|新型号比前代更轻。
@@ -105,7 +105,7 @@ ascribe-1|achacar|Achacan la caída de las ventas al tiempo.|탓으로 돌리다
 assimilate-1|asimilarse|El personal nuevo se asimila rápido al equipo.|동화되다|신입 직원들은 팀에 빠르게 동화됩니다.|融入|新员工很快融入了团队。
 chastise-1|reprochar|El entrenador reprochó a los jugadores.|나무라다|코치가 선수들을 나무랐습니다.|责骂|教练责骂了球员们。
 circumscribe-1|circunscribir|Su poder está circunscrito por la junta.|제약하다|그의 권한은 이사회에 의해 제한됩니다.|限制|他的权力受到董事会的限制。
-commiserate-1|compadecerse|Nos compadecemos de su pérdida.|위로하다|상심이 크신 당신을 위로합니다.|表示同情|对您的损失我们深表同情。
+commiserate-1|compadecerse|Nos compadecemos de su pérdida.|위로하다|상심이 크신 당신을 위로합니다.|表示同情|对您的损失我们表示同情。
 condense-1|condensar|Condense el informe en una página.|압축하다|보고서를 한 쪽으로 압축해 주세요.|浓缩|请把报告浓缩成一页。
 contravene-1|contravenir|El plan contraviene las normas municipales.|위반하다|그 계획은 시 규정을 위반합니다.|违反|这个计划违反了市里的规定。
 convoke-1|convocar|La presidenta convocará una reunión especial.|소집하다|의장이 임시 회의를 소집할 것입니다.|召集|主席将召集一次特别会议。
@@ -118,7 +118,7 @@ dispel-1|disipar|Queremos disipar cualquier duda.|불식시키다|모든 의심�
 encumber-1|lastrar|La empresa está lastrada por las deudas.|짐을 지우다|그 회사는 빚이라는 짐을 지고 있습니다.|拖累|公司被债务拖累。
 entrench-1|arraigar|Los viejos hábitos están muy arraigados.|뿌리박다|옛 습관이 깊이 뿌리박혀 있습니다.|根深蒂固|旧习惯根深蒂固。
 equivocate-1|andarse con rodeos|Él se anduvo con rodeos cuando le preguntaron por el presupuesto.|얼버무리다|그는 예산에 대해 질문받자 얼버무렸습니다.|含糊其辞|被问到预算时他含糊其辞。
-exhort-1|exhortar|El entrenador exhortó al equipo a esforzarse más.|촉구하다|코치는 팀에게 더 노력하라고 촉구했습니다.|劝勉|教练激励队员更加努力。
+exhort-1|exhortar|El entrenador exhortó al equipo a esforzarse más.|촉구하다|코치는 팀에게 더 노력하라고 촉구했습니다.|劝勉|教练劝勉队员更加努力。
 exploit-1|aprovechar|Debemos aprovechar esta oportunidad.|활용하다|이 기회를 활용해야 합니다.|把握|我们必须把握这次机会。
 fathom-1|comprender|No logro comprender por qué cayeron las ventas.|헤아리다|매출이 왜 떨어졌는지 도무지 헤아릴 수 없습니다.|想不通|我想不通为什么销量下降了。
 forge-1|forjar|Forjamos una alianza con una empresa coreana.|구축하다|한국 기업과 제휴를 구축했습니다.|建立|我们与一家韩国公司建立了合作关系。
@@ -141,7 +141,7 @@ cognizant-1|consciente|Somos conscientes de los riesgos.|인식하고 있는|우
 oblivious-1|ajeno|Él era ajeno al problema.|알아차리지 못하는|그는 그 문제를 알아차리지 못했습니다.|浑然不觉|他对这个问题浑然不觉。
 lax-1|laxo|La seguridad en el lugar era laxa.|느슨한|현장의 보안이 느슨했습니다.|松懈|现场的安保很松懈。
 punitive-1|punitivo|El tribunal concedió daños punitivos.|징벌적인|법원은 징벌적 손해 배상을 판결했습니다.|惩罚性|法院判处了惩罚性赔偿。
-remedial-1|correctivo|Tomamos medidas correctivas.|개선을 위한|개선 조치를 취했습니다.|补救性|我们采取了补救措施。
+remedial-1|correctivo|Tomamos medidas correctivas.|개선을 위한|개선 조치를 취했습니다.|补救性|我们采取了补救性措施。
 preventive-1|preventivo|Hacemos mantenimiento preventivo cada mes.|예방의|매달 예방 정비를 합니다.|预防性|我们每月进行预防性维护。
 retroactive-1|retroactivo|La subida salarial es retroactiva a abril.|소급 적용되는|임금 인상은 4월부터 소급 적용됩니다.|追溯|加薪追溯至四月。
 contractual-1|contractual|Tenemos una obligación contractual.|계약상의|우리에게는 계약상의 의무가 있습니다.|合同规定的|我们有合同规定的义务。
@@ -151,7 +151,7 @@ clandestine-1|clandestino|Celebraron una reunión clandestina.|은밀한|그들�
 covert-1|encubierto|La empresa hizo una encuesta encubierta.|비밀리의|그 회사는 비밀리에 설문 조사를 했습니다.|暗中|公司暗中进行了一项调查。
 overt-1|abierto|No hubo oposición abierta.|공공연한|공공연한 반대는 없었습니다.|公开|没有公开的反对。
 discretionary-1|discrecional|Las primas son discrecionales.|재량에 따른|상여금은 재량에 따라 지급됩니다.|酌情发放|奖金是酌情发放的。
-nonbinding-1|no vinculante|El acuerdo no es vinculante.|구속력 없는|그 합의는 구속력이 없습니다.|无约束力|这项协议没有约束力。
+nonbinding-1|no vinculante|El acuerdo no es vinculante.|구속력 없는|그 합의는 구속력이 없습니다.|无约束力|这项协议无约束力。
 irrevocable-1|irrevocable|La decisión es irrevocable.|취소할 수 없는|그 결정은 번복할 수 없습니다.|不可撤销|这个决定不可撤销。
 inalienable-1|inalienable|La libertad de expresión es un derecho inalienable.|양도할 수 없는|표현의 자유는 양도할 수 없는 권리입니다.|不可剥夺|言论自由是不可剥夺的权利。
 null-1|nulo|La votación se declaró nula.|무효의|그 투표는 무효로 선언되었습니다.|无效的|这次投票被宣布无效。

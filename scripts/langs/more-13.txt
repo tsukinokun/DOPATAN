@@ -2,14 +2,14 @@
 overall-1|global|Las ventas globales subieron un cinco por ciento.|전반적인|전반적인 매출이 5퍼센트 올랐습니다.|总体|总体销售额上升了百分之五。
 individual-1|individual|Cada habitación individual tiene televisión.|개별의|개별 객실마다 텔레비전이 있습니다.|单独|每个单独的房间都有电视。
 specific-1|concreto|Deme una fecha concreta, por favor.|구체적인|구체적인 날짜를 알려 주세요.|具体|请给我一个具体的日期。
-particular-1|en particular|¿Hay algún día en particular que prefiera?|특정한|선호하는 특정한 날이 있으세요?|特定|您有特别想要的日子吗?
+particular-1|en particular|¿Hay algún día en particular que prefiera?|특정한|선호하는 특정한 날이 있으세요?|特定|您有特定想要的日子吗?
 general-1|general|Es una reunión general para todo el personal.|일반적인|이것은 전 직원을 위한 일반 회의입니다.|全体|这是全体员工大会。
 common-1|común|Es un problema común.|흔한|이것은 흔한 문제입니다.|常见|这是一个常见的问题。
 rare-1|raro|Es una ocasión rara.|드문|이것은 드문 기회입니다.|难得|这是一个难得的机会。
 typical-1|típico|Un día típico empieza a las nueve.|전형적인|전형적인 하루는 9시에 시작합니다.|典型|典型的一天从九点开始。
 ordinary-1|corriente|Fue un día corriente en la oficina.|평범한|사무실에서의 평범한 하루였습니다.|普通|那是办公室里普通的一天。
 regular-1|periódico|Celebramos reuniones periódicas.|정기적인|우리는 정기적인 회의를 엽니다.|定期|我们定期开会。
-frequent-1|frecuente|Él es un viajero frecuente.|잦은|그는 비행기 이용이 잦은 승객입니다.|频繁|他是一位常旅客。
+frequent-1|frecuente|Él es un viajero frecuente.|잦은|그는 비행기 이용이 잦은 승객입니다.|频繁|他是一位频繁出行的旅客。
 frequently-1|con frecuencia|Este autobús pasa con frecuencia.|자주|이 버스는 자주 다닙니다.|频繁地|这路公交车班次很频繁。
 occasionally-1|de vez en cuando|De vez en cuando trabajo los fines de semana.|이따금|저는 이따금 주말에 일합니다.|偶尔|我偶尔周末加班。
 previous-1|anterior|Ella trabajaba en un banco en su empleo anterior.|이전의|그녀는 이전 직장에서 은행에 다녔습니다.|之前的|她之前的工作是在银行。
@@ -21,7 +21,7 @@ outdated-1|anticuado|Nuestros ordenadores están anticuados.|구식의|우리 �
 advanced-1|avanzado|La fábrica usa tecnología avanzada.|첨단의|그 공장은 첨단 기술을 사용합니다.|先进|工厂使用先进的技术。
 basic-1|básico|El curso enseña habilidades básicas.|기본적인|그 강좌는 기본 기술을 가르칩니다.|基本|这门课教授基本技能。
 essential-1|esencial|El agua es esencial para la vida.|필수적인|물은 생명에 필수적입니다.|必不可少|水是生命必不可少的。
-crucial-1|crucial|Esta reunión es crucial para nuestro futuro.|결정적인|이 회의는 우리의 미래에 결정적입니다.|关键|这次会议对我们的未来至关重要。
+crucial-1|crucial|Esta reunión es crucial para nuestro futuro.|결정적인|이 회의는 우리의 미래에 결정적입니다.|关键|这次会议对我们的未来是关键。
 vital-1|vital|La buena comunicación es vital.|매우 중요한|좋은 의사소통은 매우 중요합니다.|至关重要|良好的沟通至关重要。
 major-1|importante|Tenemos tres clientes importantes.|주요한|우리에게는 주요 고객이 세 곳 있습니다.|主要的|我们有三个主要客户。
 minor-1|menor|Hay algunos cambios menores.|사소한|사소한 변경 사항이 몇 가지 있습니다.|小的|有几处小的改动。
@@ -56,10 +56,10 @@ slight-1|leve|Hubo un leve aumento de las ventas.|약간의|매출이 약간 늘
 slightly-1|ligeramente|Los precios subieron ligeramente este mes.|약간|이번 달에 가격이 약간 올랐습니다.|略微|这个月价格略微上涨。
 moderate-1|moderado|Esperamos un crecimiento moderado.|적당한|적당한 성장을 예상합니다.|适度|我们预计会有适度增长。
 dramatic-1|espectacular|Hubo una subida espectacular de los precios.|극적인|가격이 극적으로 올랐습니다.|大幅|价格大幅上涨。
-rapid-1|rápido|La ciudad ha tenido un crecimiento rápido.|급속한|그 도시는 급속한 성장을 이루었습니다.|快速|这座城市发展迅速。
+rapid-1|rápido|La ciudad ha tenido un crecimiento rápido.|급속한|그 도시는 급속한 성장을 이루었습니다.|快速|这座城市发展快速。
 remarkable-1|notable|Ella hizo un progreso notable.|놀라운|그녀는 놀라운 발전을 이루었습니다.|显著的|她取得了显著的进步。
 outstanding-2|sobresaliente|Él recibió un premio por su servicio sobresaliente.|뛰어난|그는 뛰어난 근무로 상을 받았습니다.|杰出|他因杰出的服务获奖。
-exceptional-1|excepcional|La comida fue excepcional.|탁월한|음식이 탁월했습니다.|非凡|饭菜非常出色。
+exceptional-1|excepcional|La comida fue excepcional.|탁월한|음식이 탁월했습니다.|出色|饭菜非常出色。
 superior-1|superior|Nuestros productos son superiores en calidad.|우수한|저희 제품은 품질이 우수합니다.|优越|我们的产品质量更优越。
 excessive-1|excesivo|El uso excesivo de la máquina puede dañarla.|과도한|기계를 과도하게 사용하면 손상될 수 있습니다.|过度|过度使用机器会损坏它。
 adequate-1|adecuado|No tenemos espacio adecuado.|적절한|적절한 공간이 없습니다.|足够的|我们没有足够的空间。
@@ -82,7 +82,7 @@ eventually-1|finalmente|Finalmente encontramos una solución.|결국|결국 해�
 ultimately-1|en última instancia|En última instancia, la decisión es tuya.|궁극적으로|궁극적으로 결정은 당신에게 달려 있습니다.|归根结底|归根结底,决定权在你。
 permanently-1|permanentemente|La tienda cerró permanentemente.|영구적으로|그 가게는 영구적으로 문을 닫았습니다.|永久|这家店永久关闭了。
 mostly-1|en su mayoría|Nuestros clientes son en su mayoría jóvenes.|대개|우리 고객은 대개 젊은 사람들입니다.|大多|我们的顾客大多是年轻人。
-mainly-1|principalmente|Vendemos principalmente zapatos.|주로|우리는 주로 신발을 팝니다.|主要是|我们主要卖鞋。
+mainly-1|principalmente|Vendemos principalmente zapatos.|주로|우리는 주로 신발을 팝니다.|主要是|我们主要是卖鞋。
 primarily-1|fundamentalmente|El producto es fundamentalmente para niños.|주로|그 제품은 주로 어린이를 위한 것입니다.|主要|这款产品主要面向儿童。
 largely-1|en gran parte|El proyecto fue en gran parte un éxito.|대체로|그 프로젝트는 대체로 성공했습니다.|基本上|这个项目基本上是成功的。
 particularly-1|particularmente|Me gustó particularmente el postre.|특히|저는 특히 디저트가 좋았습니다.|特别|我特别喜欢甜点。
@@ -104,7 +104,7 @@ annually-1|anualmente|El evento se celebra anualmente.|매년|그 행사는 매�
 aspect-1|aspecto|Hablamos de todos los aspectos del plan.|측면|계획의 모든 측면을 논의했습니다.|方面|我们讨论了计划的各个方面。
 factor-1|factor|El precio es un factor clave para los clientes.|요인|가격은 고객에게 중요한 요인입니다.|因素|价格是顾客考虑的关键因素。
 element-1|elemento|La confianza es un elemento importante de los negocios.|요소|신뢰는 사업의 중요한 요소입니다.|要素|信任是商业的重要要素。
-basis-1|base|Nos reunimos sobre una base semanal.|기준|우리는 매주 기준으로 모입니다.|基础|我们每周开一次会。
+basis-1|base|Nos reunimos sobre una base semanal.|기준|우리는 매주 기준으로 모입니다.|基础|我们在每周一次的基础上开会。
 measure-2|medida|Tomamos medidas para prevenir accidentes.|대책|사고를 막기 위한 대책을 세웠습니다.|措施|我们采取了措施防止事故。
 approach-1|enfoque|Necesitamos un nuevo enfoque.|접근법|새로운 접근법이 필요합니다.|方式|我们需要一种新的方式。
 approach-2|acercarse|El tren se acerca a la estación.|다가오다|기차가 역에 다가오고 있습니다.|接近|火车正在接近车站。
@@ -118,10 +118,10 @@ circumstance-1|circunstancia|En estas circunstancias, debemos esperar.|사정|�
 situation-1|situación|La situación está mejorando.|상황|상황이 나아지고 있습니다.|形势|形势正在好转。
 occasion-1|ocasión|Este vestido es perfecto para ocasiones especiales.|경우|이 드레스는 특별한 경우에 딱 맞습니다.|场合|这条裙子非常适合特殊场合。
 incident-1|incidente|Informe a seguridad de cualquier incidente.|사건|어떤 사건이든 보안팀에 알려 주세요.|事件|如有任何事件请报告保安。
-risk-1|riesgo|Hay riesgo de lluvia mañana.|위험|내일 비가 올 위험이 있습니다.|风险|明天有下雨的可能。
+risk-1|riesgo|Hay riesgo de lluvia mañana.|위험|내일 비가 올 위험이 있습니다.|风险|明天有下雨的风险。
 threat-1|amenaza|Las tiendas en línea son una amenaza para las tiendas pequeñas.|위협|온라인 상점은 작은 가게들에게 위협입니다.|威胁|网店对小商店构成了威胁。
 obstacle-1|obstáculo|El coste es el mayor obstáculo.|장애물|비용이 가장 큰 장애물입니다.|障碍|成本是最大的障碍。
-difficulty-1|dificultad|Tuvimos dificultades para encontrar el hotel.|어려움|호텔을 찾는 데 어려움이 있었습니다.|困难|我们费了好大劲才找到酒店。
+difficulty-1|dificultad|Tuvimos dificultades para encontrar el hotel.|어려움|호텔을 찾는 데 어려움이 있었습니다.|困难|我们遇到了困难,好不容易才找到酒店。
 capability-1|capacidad|La máquina tiene nuevas capacidades.|성능|그 기계에는 새로운 성능이 있습니다.|性能|这台机器有新的性能。
 ability-1|habilidad|Ella tiene la habilidad de dirigir un equipo.|능력|그녀는 팀을 이끄는 능력이 있습니다.|能力|她有领导团队的能力。
 knowledge-1|conocimiento|Él tiene buenos conocimientos de informática.|지식|그는 컴퓨터 지식이 풍부합니다.|知识|他很懂电脑知识。
@@ -131,8 +131,8 @@ awareness-1|conciencia|La campaña aumentó la conciencia de la marca.|인지도
 aware-1|consciente|¿Es consciente de la nueva norma?|알고 있는|새 규칙을 알고 계세요?|知道|你知道新规定吗?
 familiar-1|familiarizado|¿Está familiarizado con este programa?|잘 아는|이 소프트웨어를 잘 아세요?|熟悉|你熟悉这个软件吗?
 set-aside-1|apartar|Apartamos dinero para reparaciones.|떼어 두다|수리를 위해 돈을 떼어 둡니다.|留出|我们留出了一笔维修费。
-lay-off-1|despedir temporalmente|La fábrica tuvo que despedir temporalmente a cincuenta trabajadores.|정리 해고하다|그 공장은 직원 50명을 정리 해고해야 했습니다.|裁员|工厂不得不裁掉五十名工人。
-take-over-1|asumir el cargo|Ella asumirá el cargo de gerente el próximo mes.|인계받다|그녀는 다음 달에 관리자 업무를 인계받습니다.|接管|她下个月将接任经理。
+lay-off-1|despedir temporalmente|La fábrica tuvo que despedir temporalmente a cincuenta trabajadores.|정리 해고하다|그 공장은 직원 50명을 정리 해고해야 했습니다.|裁员|工厂不得不裁员五十名。
+take-over-1|asumir el cargo|Ella asumirá el cargo de gerente el próximo mes.|인계받다|그녀는 다음 달에 관리자 업무를 인계받습니다.|接任|她下个月将接任经理。
 step-down-1|dimitir|El director ejecutivo dimitirá a finales de año.|사임하다|최고 경영자는 연말에 사임합니다.|辞职|首席执行官将在年底辞职。
 take-on-1|incorporar|Incorporaremos más personal en verano.|고용하다|여름에 직원을 더 고용할 것입니다.|招收|我们夏天会招收更多员工。
 turn-in-1|presentar informe|Presente su informe antes del lunes.|제출하다|월요일까지 보고서를 제출해 주세요.|交|请在星期一之前交报告。
@@ -144,18 +144,18 @@ work-out-1|salir bien|Espero que todo salga bien.|잘 풀리다|모든 일이 �
 come-up-with-1|idear|Tenemos que idear una nueva idea.|생각해 내다|새로운 아이디어를 생각해 내야 합니다.|想出|我们需要想出一个新主意。
 deal-with-1|ocuparse de|Ella tiene que ocuparse de las quejas de los clientes.|다루다|그녀는 고객 불만을 다뤄야 합니다.|应对|她需要应对顾客投诉。
 cope-with-1|hacer frente|Intentamos hacer frente al trabajo extra.|감당하다|추가 업무를 감당하려고 애쓰고 있습니다.|应付|我们正在设法应付额外的工作。
-take-care-of-1|encargarse de|Yo me encargaré de las entradas.|처리하다|표는 제가 처리하겠습니다.|照料|票的事我来处理。
+take-care-of-1|encargarse de|Yo me encargaré de las entradas.|처리하다|표는 제가 처리하겠습니다.|处理|票的事我来处理。
 look-forward-to-1|tener ganas de|Tengo ganas de conocerle.|고대하다|만나 뵙기를 고대합니다.|期待|我期待与您见面。
 keep-up-with-1|mantenerse al día|Es difícil mantenerse al día con la nueva tecnología.|따라잡다|새 기술을 따라잡기가 어렵습니다.|跟上|很难跟上新技术的发展。
-catch-up-1|ponerse al día|Tengo que ponerme al día con el correo.|밀린 것을 처리하다|밀린 이메일을 처리해야 합니다.|赶上进度|我得赶着处理积压的邮件。
+catch-up-1|ponerse al día|Tengo que ponerme al día con el correo.|밀린 것을 처리하다|밀린 이메일을 처리해야 합니다.|赶上|我得赶上处理积压邮件的进度。
 run-out-of-1|quedarse sin|Pronto nos quedaremos sin papel.|다 떨어지다|곧 종이가 다 떨어질 것입니다.|用完|我们的纸很快就要用完了。
 run-into-1|toparse con|Podemos toparnos con problemas en el calendario.|부딪히다|일정에서 문제에 부딪힐 수도 있습니다.|遇到|我们在日程上可能会遇到问题。
 break-down-1|averiarse|El autobús puede averiarse en el camino.|고장 나다|버스가 가는 도중에 고장 날 수도 있습니다.|坏掉|公交车可能会在路上坏掉。
-shut-down-1|apagar el equipo|Apague el ordenador por la noche.|종료하다|밤에는 컴퓨터를 종료해 주세요.|关机|晚上请关闭电脑。
+shut-down-1|apagar el equipo|Apague el ordenador por la noche.|종료하다|밤에는 컴퓨터를 종료해 주세요.|关机|晚上请把电脑关机。
 start-up-1|arrancar|El ordenador tarda un minuto en arrancar.|부팅되다|컴퓨터가 부팅되는 데 1분 걸립니다.|启动电脑|电脑启动需要一分钟。
 start-up-2|empresa emergente|Ella trabaja en una empresa emergente tecnológica.|스타트업|그녀는 기술 스타트업에서 일합니다.|初创公司|她在一家科技初创公司工作。
 put-together-1|elaborar|Tenemos que elaborar un informe.|정리하다|보고서를 정리해야 합니다.|整理|我们需要整理一份报告。
 put-away-1|guardar en su sitio|Guarde las herramientas en su sitio.|치우다|도구를 치워 주세요.|收起来|请把工具收起来。
 clean-up-1|recoger|Recojamos después de la fiesta.|청소하다|파티 후에 청소합시다.|收拾|聚会后我们收拾一下吧。
-pick-out-1|escoger|Escoja el color que le guste.|골라내다|마음에 드는 색을 골라 주세요.|挑出|请挑一个你喜欢的颜色。
+pick-out-1|escoger|Escoja el color que le guste.|골라내다|마음에 드는 색을 골라 주세요.|挑出|请挑出一个你喜欢的颜色。
 try-out-1|poner a prueba|Puede poner a prueba el nuevo teléfono en la tienda.|써 보다|매장에서 새 휴대폰을 써 보실 수 있습니다.|试用|您可以在店里试用新手机。

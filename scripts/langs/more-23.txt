@@ -6,17 +6,17 @@ nuance-1|matiz|El traductor entendió cada matiz.|뉘앙스|번역가는 모든 
 paradigm-1|paradigma|Internet creó un nuevo paradigma de negocio.|패러다임|인터넷은 새로운 비즈니스 패러다임을 만들었습니다.|范式|互联网创造了一种新的商业范式。
 paucity-1|escasez|Hay escasez de datos.|빈약함|데이터가 빈약합니다.|匮乏|数据很匮乏。
 dearth-1|falta|Hay falta de trabajadores cualificados.|결핍|숙련 노동자가 결핍되어 있습니다.|紧缺|熟练工人紧缺。
-plethora-1|plétora|Hay una plétora de opciones en línea.|과다|온라인에는 선택지가 과다합니다.|过多|网上的选择太多了。
+plethora-1|plétora|Hay una plétora de opciones en línea.|과다|온라인에는 선택지가 과다합니다.|过多|网上的选择过多了。
 proclivity-1|proclividad|Los clientes tienen proclividad por los descuentos.|성향|고객들은 할인을 좋아하는 성향이 있습니다.|偏好|顾客偏好折扣。
 propensity-1|propensión|Los jóvenes tienen propensión a comprar en línea.|경향|젊은이들은 온라인으로 쇼핑하는 경향이 있습니다.|倾向|年轻人倾向于网购。
 provenance-1|procedencia|Se desconoce la procedencia del cuadro.|출처|그 그림의 출처는 알려지지 않았습니다.|来源|这幅画的来源不明。
 ramification-1|ramificación|Debemos considerar las ramificaciones de la decisión.|파급 효과|결정의 파급 효과를 고려해야 합니다.|后果|我们必须考虑这个决定的后果。
 recompense-1|recompensa|Recibieron una recompensa por sus pérdidas.|보상|그들은 손실에 대한 보상을 받았습니다.|补偿|他们的损失得到了补偿。
 repercussion-1|repercusión|La decisión tuvo graves repercusiones.|악영향|그 결정은 심각한 악영향을 낳았습니다.|严重影响|这个决定产生了严重影响。
-reprieve-1|indulto|La fábrica obtuvo un indulto frente al cierre.|유예|그 공장은 폐쇄를 일시 유예받았습니다.|缓期|工厂暂时免于关闭。
+reprieve-1|indulto|La fábrica obtuvo un indulto frente al cierre.|유예|그 공장은 폐쇄를 일시 유예받았습니다.|缓期|工厂获得缓期,暂时免于关闭。
 respite-1|respiro|Las vacaciones nos dieron un breve respiro.|한숨 돌림|휴가 덕분에 잠시 한숨 돌렸습니다.|喘息|假期让我们得到了短暂的喘息。
 retribution-1|represalia|Los empleados temen represalias si se quejan.|보복|직원들은 불만을 말하면 보복당할까 두려워합니다.|报复|员工担心投诉会遭到报复。
-semblance-1|apariencia|La vida volvió a cierta apariencia de normalidad.|겉모습|생활이 어느 정도 정상의 겉모습을 되찾았습니다.|表象|生活恢复了些许正常的样子。
+semblance-1|apariencia|La vida volvió a cierta apariencia de normalidad.|겉모습|생활이 어느 정도 정상의 겉모습을 되찾았습니다.|表象|生活恢复了些许正常的表象。
 stalemate-1|punto muerto|Las negociaciones terminaron en un punto muerto.|교착 상태|협상은 교착 상태로 끝났습니다.|僵持|谈判以僵持告终。
 impasse-1|callejón sin salida|Las negociaciones llegaron a un callejón sin salida.|난관|협상이 난관에 부딪혔습니다.|僵局|谈判陷入了僵局。
 tenet-1|principio básico|La honestidad es un principio básico de nuestra empresa.|신조|정직은 우리 회사의 기본 신조입니다.|信条|诚实是我们公司的基本信条。
@@ -39,11 +39,11 @@ hedge-1|cubrirse|Los inversores se cubren contra la inflación.|헤지하다|투
 indemnity-1|indemnización|El contrato incluye una cláusula de indemnización.|손해 배상|계약서에는 손해 배상 조항이 있습니다.|赔偿|合同包含一项赔偿条款。
 insolvency-1|insolvencia|La empresa está cerca de la insolvencia.|지급 불능|그 회사는 지급 불능 직전입니다.|资不抵债|公司濒临资不抵债。
 lien-1|gravamen|El banco tiene un gravamen sobre la propiedad.|유치권|은행이 그 부동산에 유치권을 가지고 있습니다.|留置权|银行对该房产拥有留置权。
-moratorium-1|moratoria|Hay una moratoria sobre nuevas construcciones.|유예 조치|신규 건축에 대한 유예 조치가 있습니다.|暂停令|新建工程已被暂停。
+moratorium-1|moratoria|Hay una moratoria sobre nuevas construcciones.|유예 조치|신규 건축에 대한 유예 조치가 있습니다.|暂停令|新建工程已被暂停令叫停。
 nonpayment-1|impago|Cortaron el servicio por impago.|미납|미납으로 서비스가 끊겼습니다.|欠费|服务因欠费被停了。
 outlay-1|desembolso inicial|El desembolso inicial fue de cincuenta mil dólares.|지출액|초기 지출액은 5만 달러였습니다.|开支|初期开支是五万美元。
 overdraft-1|descubierto|Se le cobrará una comisión por descubierto.|당좌 대월|당좌 대월 시 수수료가 부과됩니다.|透支|透支会被收取手续费。
-payable-1|pagadero|El importe es pagadero en treinta días.|지급해야 할|금액은 30일 이내에 지급해야 합니다.|应付|该款项须在三十天内支付。
+payable-1|pagadero|El importe es pagadero en treinta días.|지급해야 할|금액은 30일 이내에 지급해야 합니다.|应付|该款项应付期限为三十天。
 receivable-1|por cobrar|Las cuentas por cobrar subieron este trimestre.|받을|이번 분기에 받을 돈이 늘었습니다.|应收|本季度应收账款增加了。
 proceeds-1|recaudación|La recaudación se destinará a beneficencia.|수익금|수익금은 자선 단체에 기부됩니다.|收益|收益将捐给慈善机构。
 promissory-note-1|pagaré|Él firmó un pagaré.|약속 어음|그는 약속 어음에 서명했습니다.|本票|他签了一张本票。
@@ -122,7 +122,7 @@ apathetic-1|apático|Los votantes parecen apáticos.|냉담한|유권자들이 �
 obstinate-1|obstinado|Él es demasiado obstinado para cambiar de opinión.|고집 센|그는 너무 고집이 세서 생각을 바꾸지 않습니다.|固执|他太固执了,不肯改变主意。
 stubborn-1|rebelde|La mancha rebelde no salía.|잘 안 지워지는|그 얼룩은 잘 지워지지 않았습니다.|顽固|这块顽固的污渍洗不掉。
 recalcitrant-1|recalcitrante|El gerente trató con un empleado recalcitrante.|반항적인|관리자는 반항적인 직원을 상대했습니다.|不服管教|经理应付了一个不服管教的员工。
-belligerent-1|beligerante|El cliente se puso beligerante.|공격적인|그 고객은 공격적으로 변했습니다.|好斗|那位顾客变得咄咄逼人。
+belligerent-1|beligerante|El cliente se puso beligerante.|공격적인|그 고객은 공격적으로 변했습니다.|好斗|那位顾客变得好斗。
 abrasive-1|áspero|Su trato áspero molestó a sus compañeros.|거친|그의 거친 태도가 동료들을 언짢게 했습니다.|粗鲁|他粗鲁的态度让同事们很不快。
 condescending-1|condescendiente|No sea condescendiente con los clientes.|거들먹거리는|고객에게 거들먹거리지 마세요.|居高临下|请不要对顾客居高临下。
 sycophant-1|adulador|El jefe estaba rodeado de aduladores.|아첨꾼|사장은 아첨꾼들에게 둘러싸여 있었습니다.|马屁精|老板身边围着一群马屁精。
@@ -147,7 +147,7 @@ belie-1|desmentir|Su cara tranquila desmentía su preocupación.|감추다|그�
 capitulate-1|capitular|La empresa por fin capituló ante las demandas.|굴복하다|회사는 결국 요구에 굴복했습니다.|屈服|公司最终屈服于这些要求。
 castigate-1|fustigar|El crítico fustigó la nueva película.|혹평하다|비평가는 새 영화를 혹평했습니다.|严厉批评|评论家严厉批评了这部新电影。
 coerce-1|coaccionar|Nadie debería ser coaccionado a hacer horas extra.|강요하다|누구도 초과 근무를 강요당해서는 안 됩니다.|强迫|任何人都不应被强迫加班。
-consummate-1|consumar|El acuerdo se consumó la semana pasada.|성사시키다|그 거래는 지난주에 성사되었습니다.|完成|这笔交易上周达成了。
+consummate-1|consumar|El acuerdo se consumó la semana pasada.|성사시키다|그 거래는 지난주에 성사되었습니다.|完成|这笔交易上周完成了。
 debunk-1|desmentir|El estudio desmintió varios mitos.|틀렸음을 밝히다|그 연구는 몇 가지 속설이 틀렸음을 밝혔습니다.|揭穿|这项研究揭穿了几个谣言。
 deem-1|considerar|El plan se consideró demasiado arriesgado.|여기다|그 계획은 너무 위험하다고 여겨졌습니다.|认为|这个计划被认为风险太大。
 deflect-1|desviar|Él intentó desviar las críticas.|피하다|그는 비판을 피하려 했습니다.|转移|他试图转移批评。

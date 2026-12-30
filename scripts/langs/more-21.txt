@@ -1,7 +1,7 @@
 # 英語ID|スペイン語|スペイン語の例文|韓国語|韓国語の例文|中国語(簡体字)|中国語の例文
 unsatisfactory-1|insatisfactorio|Los resultados fueron insatisfactorios.|불만족스러운|결과가 불만족스러웠습니다.|不令人满意|结果不令人满意。
 deficient-1|deficiente|El informe era deficiente en detalles.|부족한|그 보고서는 세부 내용이 부족했습니다.|欠缺|这份报告欠缺细节。
-inferior-1|inferior|La copia es inferior al original.|열등한|복사본은 원본보다 열등합니다.|劣于|复制品比原件差。
+inferior-1|inferior|La copia es inferior al original.|열등한|복사본은 원본보다 열등합니다.|劣于|复制品劣于原件。
 craftsmanship-1|artesanía|La silla muestra una artesanía excelente.|장인 정신|그 의자에는 뛰어난 장인 솜씨가 보입니다.|工艺|这把椅子工艺精湛。
 workmanship-1|mano de obra|Garantizamos la mano de obra durante cinco años.|만듦새|만듦새를 5년간 보증합니다.|做工|我们对做工提供五年保证。
 meticulously-1|meticulosamente|Cada reloj se monta meticulosamente.|꼼꼼하게|모든 시계는 꼼꼼하게 조립됩니다.|一丝不苟地|每块手表都是一丝不苟地组装的。
@@ -91,7 +91,7 @@ broadcaster-1|cadena de televisión|La cadena retransmitirá el partido en direc
 syndicate-1|sindicar|Su columna está sindicada en cien periódicos.|배급하다|그녀의 칼럼은 100개 신문에 배급됩니다.|同时刊登|她的专栏同时刊登在一百家报纸上。
 publicist-1|publicista|El publicista del actor respondió a las preguntas.|홍보 담당자|그 배우의 홍보 담당자가 질문에 답했습니다.|公关人员|这位演员的公关人员回答了问题。
 rumor-1|rumor|Hay un rumor sobre una fusión.|소문|합병에 관한 소문이 있습니다.|传闻|有传闻说要合并。
-speculation-1|especulación|Hay especulación sobre el nuevo director ejecutivo.|추측|새 최고 경영자에 대한 추측이 있습니다.|猜测|大家对新任首席执行官议论纷纷。
+speculation-1|especulación|Hay especulación sobre el nuevo director ejecutivo.|추측|새 최고 경영자에 대한 추측이 있습니다.|猜测|大家对新任首席执行官有很多猜测。
 controversy-1|controversia|El nuevo anuncio causó controversia.|논란|새 광고가 논란을 일으켰습니다.|争议|新广告引起了争议。
 controversial-1|polémico|Fue una decisión polémica.|논란이 많은|그것은 논란이 많은 결정이었습니다.|有争议的|那是一个有争议的决定。
 scandal-1|escándalo|El escándalo dañó la imagen de la empresa.|추문|그 추문이 회사 이미지를 해쳤습니다.|丑闻|丑闻损害了公司的形象。
@@ -114,9 +114,9 @@ acquaint-1|familiarizarse|Familiarícese con las normas, por favor.|숙지하다
 affix-1|pegar|Pegue un sello en el sobre.|붙이다|봉투에 우표를 붙여 주세요.|贴上|请在信封上贴上邮票。
 amass-1|amasar|Él amasó una gran fortuna.|축적하다|그는 큰 재산을 축적했습니다.|积聚|他积聚了一大笔财富。
 apprise-1|poner al tanto|Póngannos al tanto de cualquier cambio.|알려 주다|변경 사항이 있으면 알려 주세요.|告知|如有任何变化请告知我们。
-arbitrary-1|arbitrario|Las normas parecen arbitrarias.|자의적인|규칙이 자의적으로 보입니다.|随意武断|这些规定似乎很随意。
-archive-1|archivo|Los informes antiguos se guardan en el archivo.|기록 보관소|오래된 보고서는 기록 보관소에 보관됩니다.|档案馆|旧报告保存在档案室里。
-attain-1|alcanzar|Ella alcanzó su meta de correr un maratón.|달성하다|그녀는 마라톤 완주라는 목표를 달성했습니다.|达到|她实现了跑马拉松的目标。
+arbitrary-1|arbitrario|Las normas parecen arbitrarias.|자의적인|규칙이 자의적으로 보입니다.|随意|这些规定似乎很随意。
+archive-1|archivo|Los informes antiguos se guardan en el archivo.|기록 보관소|오래된 보고서는 기록 보관소에 보관됩니다.|档案室|旧报告保存在档案室里。
+attain-1|alcanzar|Ella alcanzó su meta de correr un maratón.|달성하다|그녀는 마라톤 완주라는 목표를 달성했습니다.|达到|她达到了跑马拉松的目标。
 avid-1|ávido|Él es un lector ávido.|열렬한|그는 열렬한 독서가입니다.|热衷|他热衷于阅读。
 brisk-1|animado|El negocio estuvo animado durante las fiestas.|활발한|연휴 동안 장사가 활발했습니다.|兴隆|假日期间生意兴隆。
 commemorate-1|conmemorar|La estatua conmemora al fundador de la ciudad.|기념하다|그 동상은 도시의 설립자를 기념합니다.|纪念|这座雕像是为了纪念城市的创始人。
@@ -124,7 +124,7 @@ commensurate-1|acorde|El salario será acorde con la experiencia.|상응하는|�
 complement-1|complementar|El vino complementa la comida.|보완하다|와인이 식사를 잘 보완해 줍니다.|相得益彰|葡萄酒和饭菜相得益彰。
 comprise-1|constar de|El equipo consta de cinco ingenieros.|구성되다|팀은 다섯 명의 엔지니어로 구성됩니다.|由组成|团队由五名工程师组成。
 culminate-1|culminar|El festival culminará con fuegos artificiales.|절정에 이르다|축제는 불꽃놀이로 절정에 이릅니다.|达到高潮|节日将以烟花表演达到高潮。
-dedicate-1|dedicar|Ella dedicó su vida a la enseñanza.|바치다|그녀는 가르치는 일에 평생을 바쳤습니다.|献身|她把一生献给了教育事业。
+dedicate-1|dedicar|Ella dedicó su vida a la enseñanza.|바치다|그녀는 가르치는 일에 평생을 바쳤습니다.|献身|她献身于教育事业。
 defer-1|aplazar|Puede aplazar el pago hasta el próximo mes.|미루다|다음 달까지 지불을 미룰 수 있습니다.|延期|您可以延期到下个月付款。
 designate-1|designar|Esta zona está designada para fumar.|지정하다|이 구역은 흡연 구역으로 지정되어 있습니다.|指定|这个区域被指定为吸烟区。
 detach-1|separar|Separe el formulario y envíelo de vuelta.|떼어 내다|양식을 떼어 내서 보내 주세요.|撕下|请撕下表格寄回。
@@ -136,7 +136,7 @@ fluctuation-1|fluctuación|Vimos grandes fluctuaciones de precios.|변동|가격
 forthcoming-1|próximo|Los detalles estarán en el próximo informe.|곧 나올|자세한 내용은 곧 나올 보고서에 있습니다.|即将发布|详情将在即将发布的报告中公布。
 garner-1|cosechar|La película cosechó excelentes críticas.|얻다|그 영화는 큰 호평을 얻었습니다.|赢得|这部电影赢得了极好的评价。
 impose-1|imponer|La ciudad impondrá un nuevo impuesto.|부과하다|시는 새로운 세금을 부과할 것입니다.|征收|市政府将征收一项新税。
-incur-1|incurrir|Puede incurrir en un recargo por demora.|발생시키다|연체료가 발생할 수 있습니다.|招致|您可能会产生滞纳金。
+incur-1|incurrir|Puede incurrir en un recargo por demora.|발생시키다|연체료가 발생할 수 있습니다.|产生|您可能会产生滞纳金。
 instill-1|inculcar|Queremos inculcar buenos hábitos al nuevo personal.|심어 주다|신입 사원에게 좋은 습관을 심어 주고 싶습니다.|灌输|我们想给新员工灌输良好的习惯。
 lapse-1|caducar|No deje que su seguro caduque.|실효되다|보험이 실효되지 않게 하세요.|失效|别让您的保险失效。
 lengthy-1|extenso|La reunión fue extensa.|장황한|회의가 장황하게 길었습니다.|冗长|会议很冗长。

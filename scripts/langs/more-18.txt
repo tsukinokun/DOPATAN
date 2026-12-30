@@ -13,7 +13,7 @@ ergonomic-1|ergonómico|Compramos sillas ergonómicas para la oficina.|인체 �
 machinery-1|maquinaria|La fábrica compró maquinaria nueva.|기계류|그 공장은 새 기계류를 샀습니다.|机械设备|工厂购买了新的机械设备。
 apparatus-1|aparato|El laboratorio tiene aparatos respiratorios especiales.|장치|실험실에는 특수 호흡 장치가 있습니다.|装置|实验室有专门的呼吸装置。
 fixture-1|instalación fija|Las instalaciones del baño son nuevas.|붙박이 설비|욕실 설비는 새것입니다.|固定装置|浴室的固定装置是新的。
-gauge-1|indicador|Compruebe el indicador de combustible antes de salir.|계기|출발 전에 연료 계기를 확인하세요.|仪表|出发前请检查油表。
+gauge-1|indicador|Compruebe el indicador de combustible antes de salir.|계기|출발 전에 연료 계기를 확인하세요.|仪表|出发前请检查油量仪表。
 gauge-2|calibrar|Usamos una encuesta para calibrar el interés.|가늠하다|관심도를 가늠하려고 설문 조사를 했습니다.|估量|我们用调查来估量大家的兴趣。
 sensor-1|sensor|Las luces tienen un sensor de movimiento.|센서|조명에는 동작 센서가 있습니다.|传感器|灯上装有运动传感器。
 circuit-1|circuito|Un electricista arregló el circuito.|회로|전기 기사가 회로를 고쳤습니다.|电路|电工修好了电路。
@@ -22,11 +22,11 @@ generator-1|generador|El hospital tiene un generador de reserva.|발전기|그 �
 turbine-1|turbina|Las turbinas eólicas producen electricidad.|터빈|풍력 터빈이 전기를 만듭니다.|涡轮机|风力涡轮机发电。
 carbon-footprint-1|huella de carbono|Queremos reducir nuestra huella de carbono.|탄소 발자국|탄소 발자국을 줄이고 싶습니다.|碳足迹|我们想减少碳足迹。
 biodegradable-1|biodegradable|Usamos embalaje biodegradable.|생분해성의|생분해성 포장재를 사용합니다.|可降解|我们使用可降解包装。
-packaging-1|embalaje|El embalaje está hecho de papel reciclado.|포장재|포장재는 재활용 종이로 만들었습니다.|包装材料|包装是用回收纸做的。
+packaging-1|embalaje|El embalaje está hecho de papel reciclado.|포장재|포장재는 재활용 종이로 만들었습니다.|包装材料|包装材料是用回收纸做的。
 shrink-wrap-1|retractilar|Los libros están retractilados.|비닐 포장하다|책들은 비닐로 포장되어 있습니다.|塑封|这些书都是塑封的。
 barcode-1|código de barras|Escanee el código de barras en la caja.|바코드|계산대에서 바코드를 스캔하세요.|条形码|请在收银台扫描条形码。
 serial-number-1|número de serie|Anote el número de serie, por favor.|일련번호|일련번호를 적어 두세요.|序列号|请记下序列号。
-batch-1|lote|El primer lote de productos está listo.|묶음|첫 번째 묶음 제품이 준비되었습니다.|批次|第一批产品已经准备好了。
+batch-1|lote|El primer lote de productos está listo.|묶음|첫 번째 묶음 제품이 준비되었습니다.|批次|第一批次的产品已经准备好了。
 consignee-1|consignatario|El consignatario debe firmar al recibir el paquete.|수하인|수하인이 소포 수령 서명을 해야 합니다.|收货人|收货人必须签收包裹。
 bill-of-lading-1|conocimiento de embarque|El conocimiento de embarque detalla toda la mercancía.|선하 증권|선하 증권에 모든 상품이 기재되어 있습니다.|提单|提单上列有所有货物。
 customs-clearance-1|despacho de aduanas|El despacho de aduanas tardó dos días.|통관|통관에 이틀이 걸렸습니다.|清关|清关花了两天。
@@ -39,9 +39,9 @@ inventory-control-1|control de inventario|Un buen control de inventario ahorra d
 replenish-1|reabastecer|Reabastecemos las existencias cada semana.|보충하다|매주 재고를 보충합니다.|补充|我们每周补充库存。
 alleviate-1|aliviar|La nueva carretera aliviará el tráfico.|완화하다|새 도로가 교통을 완화할 것입니다.|缓解|新公路将缓解交通压力。
 ease-1|calmar|La medicina calmará el dolor.|덜어 주다|그 약이 통증을 덜어 줄 것입니다.|减轻|这药能减轻疼痛。
-mitigate-1|mitigar|Tomamos medidas para mitigar el riesgo.|경감하다|위험을 경감하기 위한 조치를 취했습니다.|减轻|我们采取措施降低风险。
+mitigate-1|mitigar|Tomamos medidas para mitigar el riesgo.|경감하다|위험을 경감하기 위한 조치를 취했습니다.|减轻|我们采取措施减轻风险。
 exacerbate-1|exacerbar|La lluvia exacerbó el problema del tráfico.|악화시키다|비가 교통 문제를 악화시켰습니다.|加剧|雨水加剧了交通问题。
-deteriorate-1|deteriorarse|El edificio se ha deteriorado con el tiempo.|악화되다|그 건물은 시간이 지나며 상태가 악화되었습니다.|恶化|这栋楼随着时间推移逐渐破旧。
+deteriorate-1|deteriorarse|El edificio se ha deteriorado con el tiempo.|악화되다|그 건물은 시간이 지나며 상태가 악화되었습니다.|恶化|这栋楼随着时间推移逐渐恶化。
 aggravate-1|agravar|El estrés puede agravar la enfermedad.|심해지게 하다|스트레스는 병을 심해지게 할 수 있습니다.|加重|压力会加重病情。
 augment-1|incrementar|Ella trabaja a tiempo parcial para incrementar sus ingresos.|늘리다|그녀는 수입을 늘리려고 시간제로 일합니다.|增加|她做兼职来增加收入。
 bolster-1|reforzar|La campaña publicitaria reforzó las ventas.|북돋우다|광고 캠페인이 매출을 북돋웠습니다.|提振|广告宣传提振了销售。
@@ -52,19 +52,19 @@ stimulate-1|estimular|Bajar los impuestos puede estimular la economía.|활성�
 accelerate-1|acelerar|Tenemos que acelerar la producción.|가속하다|생산을 가속해야 합니다.|加快|我们需要加快生产。
 hinder-1|entorpecer|El mal tiempo entorpeció el trabajo.|지장을 주다|악천후가 작업에 지장을 주었습니다.|妨碍|恶劣天气妨碍了工作。
 impede-1|impedir|Los altos costes impiden el crecimiento.|가로막다|높은 비용이 성장을 가로막습니다.|阻碍|高成本阻碍了发展。
-hamper-1|obstaculizar|La huelga obstaculizó las entregas.|방해하다|파업이 배송을 방해했습니다.|阻挠|罢工影响了送货。
+hamper-1|obstaculizar|La huelga obstaculizó las entregas.|방해하다|파업이 배송을 방해했습니다.|阻挠|罢工阻挠了送货。
 deter-1|disuadir|Las cámaras disuaden los robos.|억제하다|카메라는 도난을 억제합니다.|威慑|摄像头能威慑偷窃行为。
 curb-1|frenar|El gobierno quiere frenar la inflación.|억누르다|정부는 인플레이션을 억누르려 합니다.|抑制|政府想抑制通货膨胀。
 curtail-1|cercenar|Tuvimos que cercenar el presupuesto de viajes.|축소하다|출장 예산을 축소해야 했습니다.|缩减|我们不得不缩减差旅预算。
 trim-2|ajustar|La empresa piensa ajustar los costes.|절감하다|그 회사는 비용을 절감할 계획입니다.|削减|公司计划削减开支。
 slash-1|rebajar drásticamente|La tienda rebajó drásticamente los precios a la mitad.|대폭 삭감하다|그 가게는 가격을 반으로 대폭 낮췄습니다.|大幅削减|商店把价格大幅削减了一半。
 allot-1|adjudicar|A cada ponente se le adjudican diez minutos.|할당하다|각 연사에게 10분씩 할당됩니다.|分配|每位演讲者分配十分钟。
-earmark-1|reservar|El dinero está reservado para reparaciones.|배정하다|그 돈은 수리비로 배정되어 있습니다.|指定用途|这笔钱专门用于维修。
+earmark-1|reservar|El dinero está reservado para reparaciones.|배정하다|그 돈은 수리비로 배정되어 있습니다.|指定用途|这笔钱的指定用途是维修。
 disburse-1|desembolsar|Los fondos se desembolsarán el próximo mes.|지출하다|자금은 다음 달에 지출됩니다.|拨付|资金将于下个月拨付。
 conform-1|ajustarse|El edificio debe ajustarse a la normativa contra incendios.|부합하다|그 건물은 소방 규정에 부합해야 합니다.|符合规定|这栋楼必须符合消防规定。
 deviate-1|desviarse|No se desvíe del plan, por favor.|벗어나다|계획에서 벗어나지 마세요.|偏离|请不要偏离计划。
 uphold-1|defender|Defendemos altos estándares éticos.|지키다|우리는 높은 윤리 기준을 지킵니다.|坚持|我们坚持高的道德标准。
-endorse-2|endosar|Endose el cheque por detrás.|배서하다|수표 뒷면에 배서해 주세요.|背书|请在支票背面签名。
+endorse-2|endosar|Endose el cheque por detrás.|배서하다|수표 뒷면에 배서해 주세요.|背书|请在支票背面背书签名。
 validate-1|validar|Valide su tique de aparcamiento en el mostrador.|인증받다|카운터에서 주차권을 인증받으세요.|确认|请在柜台给停车票盖章确认。
 corroborate-1|corroborar|Los datos corroboran nuestra teoría.|뒷받침하다|데이터가 우리 이론을 뒷받침합니다.|证实|数据证实了我们的理论。
 substantiate-1|fundamentar|¿Puede fundamentar su afirmación?|입증하다|주장을 입증할 수 있나요?|证明|你能证明你的说法吗?
@@ -106,7 +106,7 @@ pertinent-1|relevante|Incluya toda la información relevante.|관련 있는|관�
 applicable-1|aplicable|Rellene todas las secciones aplicables.|해당하는|해당하는 항목을 모두 작성해 주세요.|适用|请填写所有适用的部分。
 entitled-1|con derecho|Usted tiene derecho a un reembolso completo.|권리가 있는|전액 환불을 받으실 권리가 있습니다.|有权|您有权获得全额退款。
 liable-1|responsable|La empresa es responsable de los daños.|책임이 있는|그 회사는 손해에 대해 책임이 있습니다.|负有责任|公司对损失负有责任。
-accountable-1|responsable|Los gerentes son responsables de sus equipos.|책임을 지는|관리자는 자신의 팀에 대해 책임을 집니다.|问责|经理要对自己的团队负责。
+accountable-1|responsable|Los gerentes son responsables de sus equipos.|책임을 지는|관리자는 자신의 팀에 대해 책임을 집니다.|负责|经理要对自己的团队负责。
 authentic-1|auténtico|El restaurante sirve comida tailandesa auténtica.|정통의|그 식당은 정통 태국 음식을 제공합니다.|正宗|这家餐厅供应正宗的泰国菜。
 genuine-1|genuino|Este bolso es de cuero genuino.|진품의|이 가방은 진짜 가죽으로 만들었습니다.|真皮|这个包是真皮做的。
 legitimate-1|legítimo|¿Es este un negocio legítimo?|합법적인|이것은 합법적인 사업인가요?|合法|这是合法的生意吗?
@@ -129,7 +129,7 @@ sluggish-1|flojo|Las ventas han estado flojas este año.|부진한|올해 매출
 stagnant-1|estancado|Los salarios llevan años estancados.|정체된|임금이 수년째 정체되어 있습니다.|停滞|工资多年来一直停滞不前。
 robust-1|sólido|La economía es sólida.|견실한|경제가 견실합니다.|强劲|经济很强劲。
 resilient-1|resiliente|El sector turístico es resiliente.|회복력 있는|관광 산업은 회복력이 있습니다.|有韧性|旅游业很有韧性。
-imperative-1|imprescindible|Es imprescindible que actuemos ya.|긴요한|지금 행동하는 것이 긴요합니다.|势在必行|我们必须立即行动。
+imperative-1|imprescindible|Es imprescindible que actuemos ya.|긴요한|지금 행동하는 것이 긴요합니다.|势在必行|立即行动势在必行。
 indispensable-1|indispensable|Ella es indispensable para el equipo.|없어서는 안 될|그녀는 팀에 없어서는 안 될 사람입니다.|不可或缺|她对团队来说不可或缺。
 pivotal-1|fundamental|Él tuvo un papel fundamental en el acuerdo.|중추적인|그는 그 거래에서 중추적인 역할을 했습니다.|举足轻重|他在这笔交易中起了举足轻重的作用。
 paramount-1|supremo|La seguridad es lo supremo.|최우선의|안전이 최우선입니다.|至高无上|安全是至高无上的。
@@ -137,7 +137,7 @@ integral-1|esencial|La formación es una parte esencial del trabajo.|필수적�
 inherent-1|inherente|Toda inversión tiene riesgos inherentes.|내재된|모든 투자에는 내재된 위험이 있습니다.|固有|每项投资都有固有的风险。
 intrinsic-1|intrínseco|El valor intrínseco de la moneda es bajo.|본질적인|그 동전의 본질적 가치는 낮습니다.|内在|这枚硬币的内在价值很低。
 inevitable-1|inevitable|Algunos retrasos son inevitables.|불가피한|일부 지연은 불가피합니다.|不可避免|有些延误是不可避免的。
-imminent-1|inminente|El lanzamiento es inminente.|임박한|출시가 임박했습니다.|即将发生|产品即将发布。
+imminent-1|inminente|El lanzamiento es inminente.|임박한|출시가 임박했습니다.|即将|产品即将发布。
 impending-1|que se avecina|Nos preparamos para la tormenta que se avecina.|다가오는|다가오는 폭풍에 대비했습니다.|迫近|我们为迫近的暴风雨做了准备。
 subsequent-1|posterior|Las reuniones posteriores serán en línea.|이후의|이후 회의는 온라인으로 열립니다.|随后的|随后的会议将在线上举行。
 subsequently-1|posteriormente|Él entró en dos mil diez y posteriormente fue director ejecutivo.|그 후|그는 2010년에 입사했고 그 후 최고 경영자가 되었습니다.|随后|他二〇一〇年入职,随后成为首席执行官。
