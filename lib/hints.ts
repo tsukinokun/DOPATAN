@@ -1,4 +1,5 @@
 import { hashString, seededRng, shuffle } from "./random";
+import { sameMeaning } from "./distractors";
 import type { Question } from "./session";
 
 /** 答えずにこの時間がたつごとに、ヒントが1段階進む */
@@ -21,9 +22,9 @@ export function maxHints(question: Question): number {
   return question.mode === "listening" ? wrong + 1 : wrong;
 }
 
-/** ハズレを消す順番(同じ問題なら毎回同じ) */
+/** ハズレを消す順番(同じ問題なら毎回同じ)。正解と意味が同じ選択肢は正解扱いなので消さない */
 export function hintOrder(question: Question): string[] {
-  const wrong = question.options.filter((o) => o.id !== question.target.id).map((o) => o.id);
+  const wrong = question.options.filter((o) => !sameMeaning(o, question.target)).map((o) => o.id);
   return shuffle(wrong, seededRng(hashString(`${question.step}:${question.target.id}`)));
 }
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { conflicts, pickDistractors } from "./distractors";
+import { conflicts, meaningParts, pickDistractors, sameMeaning } from "./distractors";
 import { seededRng } from "./random";
 import { ALL_WORDS as WORDS } from "./testWords";
 import type { WordSense } from "./types";
@@ -22,6 +22,17 @@ describe("pickDistractors", () => {
         }
       }
     }
+  });
+
+  it("treats words that share part of their meaning as the same meaning", () => {
+    expect([...meaningParts("議題・予定表")]).toEqual(["議題", "予定表"]);
+    expect([...meaningParts("顧客(全体)")]).toEqual(["顧客"]);
+    expect([...meaningParts("延期する")]).toEqual(["延期"]);
+    expect(sameMeaning(byId("agenda-1"), byId("topic-1"))).toBe(true);
+    expect(sameMeaning(byId("customer-1"), byId("clientele-1"))).toBe(true);
+    expect(conflicts(byId("agenda-1"), byId("topic-1"))).toBe(true);
+    // 一部の文字が同じだけ(会議 と 会議室)は別の意味
+    expect(sameMeaning(byId("meeting-1"), byId("meeting-room-1"))).toBe(false);
   });
 
   it("treats polysemy, synonyms and same emoji as conflicts", () => {
