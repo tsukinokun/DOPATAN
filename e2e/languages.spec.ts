@@ -204,3 +204,22 @@ test("the word book shows pinyin for Chinese and romanization for Korean", async
   await page.getByTestId("word-row").first().click();
   await expect(page.getByTestId("word-sheet")).toContainText("boksagi");
 });
+
+test("other languages play their own audio files, even without a browser voice", async ({ page }) => {
+  await useModes(page, ["listening"]);
+  await onlyReviewIn(page, ru.map((w) => w.id), "ru-budget-1");
+  await page.addInitScript(() => {
+    // パソコンでよくある、ロシア語の声が無いブラウザ
+    Object.defineProperty(window, "speechSynthesis", { value: undefined });
+  });
+  const audioRequests: string[] = [];
+  page.on("request", (r) => {
+    const path = new URL(r.url()).pathname;
+    if (path.startsWith("/audio/ru/")) audioRequests.push(path);
+  });
+  await openHome(page);
+  await pickLang(page, "ru");
+  await page.getByTestId("play").click({ force: true });
+  await expect(page.getByTestId("speaker")).toBeVisible({ timeout: 10_000 });
+  await expect.poll(() => audioRequests.length).toBeGreaterThan(0);
+});

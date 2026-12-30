@@ -7,7 +7,8 @@ import koWords from "@/data/words/ko.json";
 import ruWords from "@/data/words/ru.json";
 import trWords from "@/data/words/tr.json";
 import zhWords from "@/data/words/zh.json";
-import { audioFileName } from "./fx/audio";
+import { audioFileName, voiceFileName } from "./fx/audio";
+import { kanaOf } from "./furigana";
 import { ALL_WORDS } from "./testWords";
 import { LANGS, POS_LABEL, SCORE_BANDS, THEMES, type WordSense } from "./types";
 import { langOfId } from "./words";
@@ -79,6 +80,29 @@ describe("word data", () => {
       expect(publicFile(`audio/${audioFileName(w.word)}.mp3`), `${w.word} の音声が無い。scripts/tts を実行する`).toBe(true);
     }
   });
+});
+
+describe("pronunciation audio in the other languages", () => {
+  const sets = { ko: koWords, ja: jaWords, zh: zhWords, es: esWords, ru: ruWords, tr: trWords } as Record<string, WordSense[]>;
+
+  it("names files the same way as scripts/tts/generate_langs.py", () => {
+    // generate_langs.py の voice_name("예산") と同じ値
+    expect(voiceFileName("예산")).toBe("3c3d82d7");
+    expect(voiceFileName("")).toBe("811c9dc5");
+  });
+
+  for (const [lang, words] of Object.entries(sets)) {
+    it(`has a file for every ${lang} word, and no two words share a file by accident`, () => {
+      const byName = new Map<string, string>();
+      for (const w of words) {
+        const text = kanaOf(w);
+        const name = voiceFileName(text);
+        expect(byName.get(name) ?? text, `${lang} の ${text} と ${byName.get(name)} のファイル名がぶつかる`).toBe(text);
+        byName.set(name, text);
+        expect(publicFile(`audio/${lang}/${name}.mp3`), `${lang} の ${w.word} の音声が無い。scripts/tts/generate_langs.py を実行する`).toBe(true);
+      }
+    });
+  }
 });
 
 describe("word data in the other languages", () => {

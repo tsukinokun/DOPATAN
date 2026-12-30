@@ -72,7 +72,7 @@ export function PracticeScreen() {
   // 問題が出たら(やり直しのときも)音を鳴らす
   useEffect(() => {
     if (!question) return;
-    preloadVoice(question.target.word, question.target.lang);
+    preloadVoice(question.target);
     if (question.mode === "listening") speakWord(question.target);
     if (!question.isIntro) return;
     later(() => setBanner({ text: "NEW!", sub: t("新しい単語"), className: "rainbow-text" }), 0);

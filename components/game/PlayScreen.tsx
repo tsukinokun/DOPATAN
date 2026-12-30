@@ -3,7 +3,7 @@
 import { motion, useAnimationControls } from "framer-motion";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Bgm, canSpeak, preloadVoice, sfx, speakWord, unlockAudio } from "@/lib/fx/audio";
+import { Bgm, preloadVoice, sfx, speakWord, unlockAudio } from "@/lib/fx/audio";
 import { burstConfetti, feverConfetti, useEffectLevel, vibrate } from "@/lib/fx/effects";
 import { applyLevelBonus } from "@/lib/economy/levelBonus";
 import { hintMultiplier, type HintUse } from "@/lib/hints";
@@ -73,13 +73,11 @@ export function PlayScreen() {
     const scope = wordsInScope(lang, settings.bands, settings.themes);
     const weak = mode === "weak" ? weakWords(getWords(lang), progress) : [];
     const useWeak = weak.length >= MIN_WEAK;
-    // 読み上げの声が無い言語ではリスニングを出さない(それしか選んでいなければ「単語 → 絵」にする)
-    const spoken = canSpeak(lang) ? settings.modes : settings.modes.filter((m) => m !== "listening");
     const engine = new SessionEngine({
       allWords: getWords(lang),
       scope: useWeak ? weak : scope,
       progress: useWeak ? weakProgress(weak, progress) : progress,
-      modes: spoken.length > 0 ? spoken : ["wordToPicture"],
+      modes: settings.modes.length > 0 ? settings.modes : ["wordToPicture"],
       now: Date.now(),
       rng: Math.random,
     });
@@ -136,7 +134,7 @@ export function PlayScreen() {
     (q: Question) => {
       setFeedback(null);
       setQuestion(q);
-      preloadVoice(q.target.word, q.target.lang);
+      preloadVoice(q.target);
       // リスニングは問題が出たらすぐ聞かせる(効果音の設定とは関係なく、聞かないと答えられないため)
       if (q.mode === "listening") speakWord(q.target);
       if (q.isIntro) {
