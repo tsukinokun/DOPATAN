@@ -101,6 +101,10 @@ def main() -> None:
     parser.add_argument("--models", default="models", help="Kokoro と Piper のモデルのあるフォルダ")
     parser.add_argument("--speed", type=float, default=0.9)
     parser.add_argument("--force", action="store_true", help="既にある音声も作り直す")
+    parser.add_argument(
+        "--limit", type=int, default=0,
+        help="1回に作る数(MeloTTS は使うメモリが少しずつ増えるので、区切って何度も実行する)",
+    )
     args = parser.parse_args()
 
     for lang in args.langs:
@@ -108,6 +112,8 @@ def main() -> None:
         texts = sorted({spoken(w) for w in words})
         out_dir = ROOT / "public" / "audio" / lang
         todo = [t for t in texts if args.force or not (out_dir / f"{voice_name(t)}.mp3").exists()]
+        if args.limit:
+            todo = todo[: args.limit]
         print(f"{lang}: {len(todo)} / {len(texts)}", file=sys.stderr)
         if not todo:
             continue
