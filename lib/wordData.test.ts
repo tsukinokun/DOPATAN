@@ -1,12 +1,14 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import images from "@/data/images.json";
+import exampleOk from "@/scripts/langs/example-ok.json";
 import esWords from "@/data/words/es.json";
 import jaWords from "@/data/words/ja.json";
 import koWords from "@/data/words/ko.json";
 import ruWords from "@/data/words/ru.json";
 import trWords from "@/data/words/tr.json";
 import zhWords from "@/data/words/zh.json";
+import { exampleMisses } from "./exampleCheck.mjs";
 import { audioFileName, voiceFileName } from "./fx/audio";
 import { kanaOf } from "./furigana";
 import { ALL_WORDS } from "./testWords";
@@ -121,6 +123,15 @@ describe("word data in the other languages", () => {
 
   it("has a word file for every language", () => {
     expect(LANGS.map((l) => l.value).sort()).toEqual(["en", ...sets.map((s) => s.lang)].sort());
+  });
+
+  it("uses the headword in every example sentence (scripts/check-examples.mjs)", () => {
+    // 活用で形が変わるだけの語は、目で見て scripts/langs/example-ok.json に書いてある
+    const ok = new Set<string>(exampleOk);
+    for (const { lang, words } of sets) {
+      const misses = exampleMisses(words).filter((w: WordSense) => !ok.has(w.id));
+      expect(misses.map((w: WordSense) => `${w.id} ${w.word}: ${w.example.en}`), lang).toEqual([]);
+    }
   });
 
   it("tells the language from an id", () => {

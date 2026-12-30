@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { conflicts, meaningParts, pickDistractors, sameMeaning } from "./distractors";
+import { answersTarget, conflicts, meaningParts, pickDistractors, sameMeaning } from "./distractors";
 import { seededRng } from "./random";
 import { ALL_WORDS as WORDS } from "./testWords";
 import type { WordSense } from "./types";
@@ -9,7 +9,7 @@ import ruWords from "../data/words/ru.json";
 const byId = (id: string) => WORDS.find((w) => w.id === id)!;
 
 describe("pickDistractors", () => {
-  it("never pairs senses of the same word or synonyms", () => {
+  it("never pairs senses of the same word, synonyms or words that share part of a meaning", () => {
     // 全単語 × 数シードで確かめる(単語が数千あるので、シードを増やすとテストが遅くなる)
     for (let seed = 0; seed < 5; seed++) {
       for (const target of WORDS) {
@@ -18,6 +18,7 @@ describe("pickDistractors", () => {
         for (let i = 0; i < options.length; i++) {
           for (let j = i + 1; j < options.length; j++) {
             expect(conflicts(options[i], options[j])).toBe(false);
+            expect(sameMeaning(options[i], options[j]), `${options[i].id} と ${options[j].id}`).toBe(false);
           }
         }
       }
@@ -33,6 +34,16 @@ describe("pickDistractors", () => {
     expect(conflicts(byId("agenda-1"), byId("topic-1"))).toBe(true);
     // 一部の文字が同じだけ(会議 と 会議室)は別の意味
     expect(sameMeaning(byId("meeting-1"), byId("meeting-room-1"))).toBe(false);
+  });
+
+  it("counts a card that shares the answer's meaning as correct", () => {
+    const options = ["agenda-1", "topic-1", "budget-1", "deadline-1"].map(byId);
+    const target = byId("agenda-1");
+    expect(answersTarget(options, "agenda-1", target)).toBe(true);
+    // 「議題・予定表」の問題で「話題・議題」を選んでも正解
+    expect(answersTarget(options, "topic-1", target)).toBe(true);
+    expect(answersTarget(options, "budget-1", target)).toBe(false);
+    expect(answersTarget(options, "no-such-id", target)).toBe(false);
   });
 
   it("treats polysemy, synonyms and same emoji as conflicts", () => {

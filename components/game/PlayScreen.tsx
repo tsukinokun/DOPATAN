@@ -12,7 +12,7 @@ import { levelFromXp } from "@/lib/economy/rewards";
 import { pointsFor } from "@/lib/score";
 import { daysUntilReview } from "@/lib/srs";
 import { skinCopies, totalXp } from "@/lib/economy/ledger";
-import { sameMeaning } from "@/lib/distractors";
+import { answersTarget } from "@/lib/distractors";
 import { SessionEngine, type Question } from "@/lib/session";
 import { MIN_WEAK, weakProgress, weakWords } from "@/lib/weak";
 import { getWords, wordsInScope } from "@/lib/words";
@@ -251,8 +251,7 @@ export function PlayScreen() {
     (chosenId: string, rect: DOMRect | undefined, hint?: HintUse) => {
       if (!question || feedback || phase !== "playing" || pausedRef.current) return;
       // 正解と意味が同じ(一部でも重なる)選択肢を選んだときも正解にする(並べないようにしているが念のため)
-      const chosen = question.options.find((o) => o.id === chosenId);
-      const correct = chosenId === question.target.id || (chosen !== undefined && sameMeaning(chosen, question.target));
+      const correct = answersTarget(question.options, chosenId, question.target);
       // ヒントを見て正解したときは、点は減らしてコンボは続ける。覚えたことにはせず、また近いうちに出す
       const hinted = correct && (hint?.used ?? 0) > 0;
       engine.answer(question, correct && !hinted);

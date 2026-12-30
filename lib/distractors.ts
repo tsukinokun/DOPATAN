@@ -35,6 +35,16 @@ export function sameMeaning(a: WordSense, b: WordSense): boolean {
 }
 
 /**
+ * 選んだ選択肢を正解とするか。正解の単語そのものか、正解と意味が同じ(一部でも重なる)単語なら正解。
+ * 意味が重なる単語は選択肢に並べないが、並んでしまったときにバツにしないための念のため。
+ */
+export function answersTarget(options: readonly WordSense[], chosenId: string, target: WordSense): boolean {
+  if (chosenId === target.id) return true;
+  const chosen = options.find((o) => o.id === chosenId);
+  return chosen !== undefined && sameMeaning(chosen, target);
+}
+
+/**
  * 同じ問題の選択肢に並べてはいけない組み合わせか。
  * 多義語の別の意味・類義語・意味の一部が同じもの・同じ絵は、どれが正解か曖昧になるので並べない。
  */
