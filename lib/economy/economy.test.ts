@@ -339,3 +339,11 @@ describe("skin levels and perks", () => {
     expect(pointsFor(0, false, true, { score: 10, combo: 50 })).toBe(55);
   });
 });
+
+describe("combo achievements", () => {
+  it("can be reached in one 90-second play (at most about 70 in a row)", () => {
+    const combos = ACHIEVEMENTS.filter((a) => a.id.startsWith("combo"));
+    expect(combos.map((a) => a.target)).toEqual([10, 20, 40, 60]);
+    for (const a of combos) expect(a.target).toBeLessThanOrEqual(70);
+  });
+});

@@ -101,6 +101,39 @@ test("falls back to the browser voice when an audio file is missing", async ({ p
   await expect.poll(() => page.evaluate(() => (window as unknown as { __spoken: string[] }).__spoken)).toContain("budget");
 });
 
+test("the word can be heard again and again with the speaker button", async ({ page }) => {
+  await useModes(page, ["wordToPicture"]);
+  await onlyReview(page, "budget-1");
+  // 音声ファイルを無くして、ブラウザの読み上げに回った回数で数える
+  await page.route("**/audio/**", (route) => route.fulfill({ status: 404, body: "" }));
+  await page.addInitScript(() => {
+    const spoken: string[] = [];
+    (window as unknown as { __spoken: string[] }).__spoken = spoken;
+    Object.defineProperty(window, "speechSynthesis", {
+      value: { speak: (u: SpeechSynthesisUtterance) => spoken.push(u.text), cancel: () => {} },
+    });
+  });
+  const count = () => page.evaluate(() => (window as unknown as { __spoken: string[] }).__spoken.filter((t) => t === "budget").length);
+  await start(page);
+  await expect(page.getByTestId("question-speak")).toBeVisible({ timeout: 10_000 });
+  const before = await count();
+  await page.getByTestId("question-speak").click();
+  await expect.poll(count).toBe(before + 1);
+  await page.getByTestId("question-speak").click();
+  await expect.poll(count).toBe(before + 2);
+});
+
+test("picture to word only offers the speaker button after answering", async ({ page }) => {
+  await useModes(page, ["pictureToWord"]);
+  await onlyReview(page, "budget-1");
+  await start(page);
+  await expect(page.getByTestId("drag-source")).toBeVisible({ timeout: 10_000 });
+  // 聞くと答えが分かるので、答える前は出さない
+  await expect(page.getByTestId("question-speak")).toHaveCount(0);
+  await page.getByTestId("drop-wrong").first().click({ force: true });
+  await expect(page.getByTestId("question-speak")).toBeVisible();
+});
+
 test("question modes can be switched in settings", async ({ page }) => {
   await page.goto("/settings");
   for (const mode of ["wordToPicture", "pictureToWord", "listening", "spelling"]) {

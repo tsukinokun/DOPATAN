@@ -11,15 +11,21 @@ import { needsPractice, useTutorial } from "@/stores/tutorial";
 
 export default function PlayPage() {
   // Next は離れたページを消さずに隠して残す(Activity)。そのままだと、やめたゲームが続きから再開してしまう。
-  // 画面が隠れるときに番号を進めて、次に開いたときは新しいゲームとして作り直す。
-  const [run, setRun] = useState(0);
-  useLayoutEffect(() => () => setRun((n) => n + 1), []);
+  // 画面が出るたびに番号を進めて新しいゲームを作り、隠れている間はゲームを持たない
+  // (隠れている間に作ると、そのときの設定=切り替える前の言語や出題形式のゲームになってしまう)。
+  const [run, setRun] = useState<number | null>(null);
+  useLayoutEffect(() => {
+    // 画面が出た(Activity が表示に戻った)ことは、この effect でしか分からないので、ここで作る
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setRun((n) => (n ?? 0) + 1);
+    return () => setRun(null);
+  }, []);
 
   return (
     <Hydrated>
       <PracticeGate>
         <WordsGate>
-          <PlayScreen key={run} />
+          {run !== null && <PlayScreen key={run} />}
         </WordsGate>
       </PracticeGate>
     </Hydrated>

@@ -9,9 +9,19 @@ import { kanaOf } from "@/lib/furigana";
 
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
+let watching = false;
 
+/**
+ * 音を鳴らす AudioContext。アプリを裏に回して戻ると、iPhone などでは止まったまま
+ * (suspended や interrupted)になったり、閉じられたり(closed)するので、使うたびに確かめて戻す。
+ */
 function audio(): { ctx: AudioContext; out: GainNode } | null {
   if (typeof window === "undefined") return null;
+  if (ctx?.state === "closed") {
+    // 閉じられたら作り直す。前のものに読み込んだ発音は使えないので、読み直す
+    ctx = null;
+    voiceCache.clear();
+  }
   if (!ctx) {
     const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
     if (!Ctor) return null;
@@ -19,9 +29,23 @@ function audio(): { ctx: AudioContext; out: GainNode } | null {
     master = ctx.createGain();
     master.gain.value = 0.5;
     master.connect(ctx.destination);
+    watchResume();
   }
-  if (ctx.state === "suspended") void ctx.resume();
+  if (ctx.state !== "running") void ctx.resume().catch(() => {});
   return { ctx, out: master! };
+}
+
+/** 画面に戻ったときと、次にタップしたときに、止まった音を戻す(1回だけ登録する) */
+function watchResume() {
+  if (watching) return;
+  watching = true;
+  const wake = () => {
+    if (ctx && ctx.state !== "running" && !document.hidden) audio();
+  };
+  document.addEventListener("visibilitychange", wake);
+  window.addEventListener("pageshow", wake);
+  window.addEventListener("pointerdown", wake, { capture: true });
+  window.addEventListener("keydown", wake, { capture: true });
 }
 
 /** ブラウザは操作の中でしか音を鳴らせないので、最初のタップで呼ぶ */
@@ -150,6 +174,8 @@ export class Bgm {
   start() {
     const a = audio();
     if (!a || this.timer) return;
+    // 音の出力先は、作り直した AudioContext のものを使う
+    this.gain?.disconnect();
     this.gain = a.ctx.createGain();
     this.gain.gain.value = 0.35;
     this.gain.connect(a.out);
@@ -180,6 +206,14 @@ export class Bgm {
 
   private tick() {
     if (!this.gain) return;
+    // 鳴らしている間に AudioContext が作り直されたら、出力先も作り直す
+    const a = audio();
+    if (a && this.gain.context !== a.ctx) {
+      this.gain.disconnect();
+      this.gain = a.ctx.createGain();
+      this.gain.gain.value = 0.35;
+      this.gain.connect(a.out);
+    }
     const i = this.stepIndex++ % Bgm.BASS.length;
     const root = this.fever ? 220 : 165;
     tone({ freq: semitone(root / 2, Bgm.BASS[i]), duration: 0.16, type: "triangle", volume: 0.3 }, this.gain);
@@ -198,27 +232,45 @@ export function audioFileName(word: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
+/**
+ * 英語以外の発音ファイルの名前。読ませる文字(UTF-8)の FNV-1a 32bit を16進8桁にしたもの。
+ * scripts/tts/generate_langs.py の voice_name と同じ規則
+ */
+export function voiceFileName(text: string): string {
+  let hash = 0x811c9dc5;
+  for (const byte of new TextEncoder().encode(text)) {
+    hash ^= byte;
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  return hash.toString(16).padStart(8, "0");
+}
+
+/** 発音ファイルの場所。英語は public/audio/<つづり>.mp3、ほかの言語は public/audio/<言語>/<ハッシュ>.mp3 */
+export function voicePath(text: string, lang: Lang = "en"): string {
+  return lang === "en" ? `/audio/${audioFileName(text)}.mp3` : `/audio/${lang}/${voiceFileName(text)}.mp3`;
+}
+
 /** 読み込んだ発音(失敗したものは null を覚えておき、読み上げ機能に任せる) */
 const voiceCache = new Map<string, Promise<AudioBuffer | null>>();
 
-function loadVoice(word: string): Promise<AudioBuffer | null> {
+function loadVoice(text: string, lang: Lang): Promise<AudioBuffer | null> {
   const a = audio();
   if (!a) return Promise.resolve(null);
-  const name = audioFileName(word);
-  let buffer = voiceCache.get(name);
+  const path = voicePath(text, lang);
+  let buffer = voiceCache.get(path);
   if (!buffer) {
-    buffer = fetch(`/audio/${name}.mp3`)
+    buffer = fetch(path)
       .then((res) => (res.ok ? res.arrayBuffer() : Promise.reject(new Error(String(res.status)))))
       .then((data) => a.ctx.decodeAudioData(data))
       .catch(() => null);
-    voiceCache.set(name, buffer);
+    voiceCache.set(path, buffer);
   }
   return buffer;
 }
 
-/** 次に出す単語の発音を先に読み込んでおく(音声ファイルがあるのは英語だけ) */
-export function preloadVoice(word: string, lang: Lang = "en"): void {
-  if (lang === "en") void loadVoice(word);
+/** 次に出す単語の発音を先に読み込んでおく */
+export function preloadVoice(w: Pick<WordSense, "word" | "lang" | "ipa">): void {
+  void loadVoice(kanaOf(w), w.lang ?? "en");
 }
 
 function speakWithBrowser(word: string, lang: Lang): void {
@@ -232,30 +284,14 @@ function speakWithBrowser(word: string, lang: Lang): void {
 
 let currentVoice: AudioBufferSourceNode | null = null;
 
-/**
- * この言語を読み上げられるか。英語は音声ファイルがあるので常に読める。
- * ほかの言語は端末の読み上げの声が必要。声の一覧がまだ読めないときは、読めるものとして扱う
- */
-export function canSpeak(lang: Lang = "en"): boolean {
-  if (lang === "en") return true;
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-  const voices = window.speechSynthesis.getVoices();
-  if (voices.length === 0) return true;
-  return voices.some((v) => v.lang.toLowerCase().startsWith(lang));
-}
-
 /** 単語の発音を再生する。日本語は読み(かな)を読ませる(漢字の読み違いを防ぐ) */
 export function speakWord(w: Pick<WordSense, "word" | "lang" | "ipa">): void {
   speak(kanaOf(w), w.lang);
 }
 
-/** 発音を再生する。英語以外と、音声ファイルが無い・読み込めないときはブラウザの読み上げを使う */
+/** 発音を再生する。音声ファイルが無い・読み込めないときはブラウザの読み上げを使う */
 export function speak(word: string, lang: Lang = "en"): void {
-  if (lang !== "en") {
-    speakWithBrowser(word, lang);
-    return;
-  }
-  void loadVoice(word).then((buffer) => {
+  void loadVoice(word, lang).then((buffer) => {
     const a = audio();
     if (!buffer || !a) {
       speakWithBrowser(word, lang);

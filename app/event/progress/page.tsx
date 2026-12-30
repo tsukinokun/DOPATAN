@@ -12,7 +12,7 @@ import { Hydrated } from "@/components/ui";
 import { skinCopies } from "@/lib/economy/ledger";
 import { eventAt, EVENTS, playsOfWeek, simulate } from "@/lib/events";
 import { seasonAt, seasonPlays, simulateSeason } from "@/lib/events/season";
-import type { Milestone } from "@/lib/events/types";
+import { isFinished, type Milestone } from "@/lib/events/types";
 import { sfx } from "@/lib/fx/audio";
 import { feverConfetti, useEffectLevel } from "@/lib/fx/effects";
 import { getSkin } from "@/lib/skins";
@@ -29,7 +29,10 @@ export default function EventProgressPage() {
   );
 }
 
-/** 直前のプレイで、今週のイベントがどう進んだか(開いたときの台帳で固定する) */
+/**
+ * 直前のプレイで、今週のイベントがどう進んだか(開いたときの台帳で固定する)。
+ * 今週のイベントをもう完走していて、季節イベントも進まない(期間外か完走済み)なら null(この画面を飛ばす)
+ */
 function snapshot() {
   const { ledger, lastRewards } = useWallet.getState();
   const session = lastRewards.find((e) => e.id.startsWith("session:"));
@@ -44,17 +47,21 @@ function snapshot() {
   const rules = EVENTS[ev.id];
   const milestones = new Map(rules.milestones(ev.week).map((m) => [m.id, m]));
   const fresh = after.run.reached.filter((id) => !had.has(id)).map((id) => milestones.get(id)!);
-  return { ev, rules, after, step: after.run.details[index], fresh, copies: skinCopies(ledger), season: seasonSnapshot(ledger, session) };
+  const season = seasonSnapshot(ledger, session);
+  if (isFinished(before.run.reached, [...milestones.values()]) && !season) return null;
+  return { ev, rules, after, step: after.run.details[index], fresh, copies: skinCopies(ledger), season };
 }
 
-/** 同じプレイで、季節イベント(期間中だけ)がどう進んだか */
+/** 同じプレイで、季節イベント(期間中だけ)がどう進んだか。完走済みなら null */
 function seasonSnapshot(ledger: ReturnType<typeof useWallet.getState>["ledger"], session: { id: string; at: number }) {
   const season = seasonAt(session.at);
   if (!season) return null;
   const plays = seasonPlays(ledger, season);
   const index = plays.findIndex((p) => p.id === session.id);
   if (index < 0) return null;
-  const had = new Set(simulateSeason(season, plays.slice(0, index)).reached);
+  const reachedBefore = simulateSeason(season, plays.slice(0, index)).reached;
+  if (isFinished(reachedBefore, season.rules.milestones(season.id))) return null;
+  const had = new Set(reachedBefore);
   const after = simulateSeason(season, plays.slice(0, index + 1));
   const milestones = new Map(season.rules.milestones(season.id).map((m) => [m.id, m]));
   const fresh: Milestone[] = after.reached.filter((id) => !had.has(id)).map((id) => milestones.get(id)!);

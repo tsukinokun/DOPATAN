@@ -260,8 +260,9 @@ export const ACHIEVEMENTS: readonly AchievementDef[] = [
   ...group("combo", [
     { id: "combo10", label: "コンボデビュー", description: "10コンボを出す", gems: 10, target: 10, value: (c) => c.bestCombo },
     { id: "combo20", label: "コンボ見習い", description: "20コンボを出す", gems: 20, target: 20, value: (c) => c.bestCombo },
-    { id: "combo50", label: "コンボ職人", description: "50コンボを出す", gems: 50, target: 50, value: (c) => c.bestCombo },
-    { id: "combo100", label: "コンボの神", description: "100コンボを出す", gems: 100, target: 100, value: (c) => c.bestCombo },
+    // 1回90秒で、正解のあと次の問題まで 0.65 秒かかるので、70コンボくらいが上限(ID は前の目標のまま)
+    { id: "combo50", label: "コンボ職人", description: "40コンボを出す", gems: 50, target: 40, value: (c) => c.bestCombo },
+    { id: "combo100", label: "コンボの神", description: "60コンボを出す", gems: 100, target: 60, value: (c) => c.bestCombo },
     { id: "fever1", label: "はじめてのフィーバー", description: "フィーバーを出す", gems: 10, target: 1, value: (c) => c.fevers },
     { id: "fever30", label: "フィーバー常習犯", description: "フィーバーを合計30回出す", gems: 50, target: 30, value: (c) => c.fevers },
     { id: "fever100", label: "お祭り男", description: "フィーバーを合計100回出す", gems: 100, target: 100, value: (c) => c.fevers },
