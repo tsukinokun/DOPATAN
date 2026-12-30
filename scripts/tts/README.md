@@ -33,12 +33,16 @@ cd ..
 | トルコ語 | Piper の [dcx514ai/piper-tr-turkish-tts-high](https://huggingface.co/dcx514ai/piper-tr-turkish-tts-high) | MIT |
 
 声は、各言語20語を作って音声認識(Whisper large-v3-turbo)にかけ、聞き取れた割合が一番高いものを選びました
-(中国語 17/20、スペイン語 20/20、韓国語 15/20、日本語 14/20、ロシア語 13/20、トルコ語 10/20。英語の Kokoro は 17/20)。
+(中国語 17/20、スペイン語 20/20、韓国語 15/20、日本語 14/20。英語の Kokoro は 17/20)。
 商用で使えないライセンスの声(Piper の tr_TR-dfki、ru_RU-ruslan など)は使っていません。
+
+Piper は単語を1つだけ読ませると最初の音が弱くなります(зима が「има」に聞こえる)。
+そこで「Это слово ○○.」「Bu kelime ○○.」と文で読ませ、Piper の音素ごとの長さ(アラインメント)を使って ○○ の部分だけを切り出しています。
+これで、音声認識で聞き取れた割合はトルコ語が 4/15 → 10/15 になりました(ロシア語は 10/15 で、聞き間違いが軽くなりました)。
 
 ```bash
 python3.11 -m venv .venv-tts-langs
-.venv-tts-langs/bin/pip install torch torchaudio kokoro-onnx soundfile "misaki[zh,ja]" piper-tts
+.venv-tts-langs/bin/pip install torch torchaudio kokoro-onnx soundfile "misaki[zh,ja]" "piper-tts[alignment]"
 git clone https://github.com/myshell-ai/MeloTTS.git && .venv-tts-langs/bin/pip install -e MeloTTS "numpy<2"
 .venv-tts-langs/bin/python -m unidic download
 
@@ -51,7 +55,9 @@ curl -L -o tr-high.onnx https://huggingface.co/dcx514ai/piper-tr-turkish-tts-hig
 curl -L -o tr-high.onnx.json https://huggingface.co/dcx514ai/piper-tr-turkish-tts-high/resolve/main/last.onnx.json
 cd ..
 
-.venv-tts-langs/bin/python scripts/tts/generate_langs.py ko ja zh es ru tr --models models
+.venv-tts-langs/bin/python scripts/tts/generate_langs.py ja zh ru tr --models models
+# MeloTTS は使うメモリが少しずつ増えるので、区切って何度も実行する(作り終えた語は飛ばす)
+for i in $(seq 30); do .venv-tts-langs/bin/python scripts/tts/generate_langs.py ko es --models models --limit 150; done
 ```
 
 - 読ませる文字は、日本語は読み(`ipa` に入れたかな)、ほかの言語は単語のつづりです。同じ文字の単語は1つのファイルを使います。

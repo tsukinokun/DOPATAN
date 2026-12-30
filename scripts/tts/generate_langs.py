@@ -24,6 +24,8 @@ ROOT = Path(__file__).resolve().parents[2]
 KOKORO = {"zh": "zm_yunjian", "ja": "jf_alpha"}
 MELO = {"ko": "KR", "es": "ES"}
 PIPER = {"ru": "ru_RU-dmitri-medium.onnx", "tr": "tr-high.onnx"}
+# Piper で単語の前に置く言葉(「これは単語」)。読ませたあと、この部分は切り捨てる
+CARRIER = {"ru": "Это слово", "tr": "Bu kelime"}
 
 
 def voice_name(text: str) -> str:
@@ -80,17 +82,37 @@ def melo_engine(lang: str, speed: float):
 
 
 def piper_engine(lang: str, models: Path, speed: float):
+    """Piper は単語を1つだけ読ませると最初の音が弱くなる(зима が「има」に聞こえる)。
+    そこで「これは単語 ○○」という文で読ませ、音素ごとの長さ(アラインメント)を使って ○○ の部分だけを切り出す"""
     import wave
 
+    import numpy as np
     from piper import PiperVoice, SynthesisConfig
 
-    voice = PiperVoice.load(str(models / PIPER[lang]))
+    voice = PiperVoice.load(str(models / PIPER[lang]), include_alignments=True)
     # Piper はもともと少しゆっくりなので、速さはそのまま
     config = SynthesisConfig(length_scale=1.0)
+    carrier = CARRIER[lang]
+    spaces = carrier.count(" ") + 1
 
     def run(text: str, wav: str) -> None:
+        chunk = next(iter(voice.synthesize(f"{carrier} {text}.", syn_config=config, include_alignments=True)))
+        # 前置きの単語の数だけ空白を数え、その後ろ(単語の最初の音)の位置を求める
+        start, seen = 0, 0
+        for a in chunk.phoneme_alignments:
+            start += a.num_samples
+            if a.phoneme == " ":
+                seen += 1
+                if seen == spaces:
+                    break
+        audio = chunk.audio_float_array[start:].copy()
+        fade = int(0.01 * chunk.sample_rate)
+        audio[:fade] *= np.linspace(0, 1, fade)
         with wave.open(wav, "wb") as f:
-            voice.synthesize_wav(text, f, syn_config=config)
+            f.setnchannels(1)
+            f.setsampwidth(2)
+            f.setframerate(chunk.sample_rate)
+            f.writeframes((np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
 
     return run
 
