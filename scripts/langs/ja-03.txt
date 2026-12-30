@@ -270,7 +270,7 @@ official-2|役人|やくにん
 document-2|記録する|きろくする
 duplicate-1|写し|うつし
 original-1|元の|もとの
-copy-2|写す|うつす
+copy-2|写しを送る|うつしをおくる
 enclose-1|同封する|どうふうする
 attached-1|添付された|てんぷされた
 forward-1|転送する|てんそうする

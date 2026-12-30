@@ -38,14 +38,14 @@ auditor-1|auditor|Los auditores vendrán la próxima semana.|감사관|감사관
 fraud-1|fraude|El banco advirtió a los clientes sobre el fraude.|사기|은행은 고객들에게 사기를 경고했습니다.|诈骗|银行提醒客户谨防诈骗。
 counterfeit-1|falsificado|La policía encontró relojes falsificados.|위조된|경찰이 위조 시계를 발견했습니다.|假冒|警方查获了假冒手表。
 embezzle-1|malversar|Acusaron al gerente de malversar fondos.|횡령하다|그 관리자는 자금을 횡령한 혐의를 받았습니다.|挪用|这位经理被指控挪用资金。
-accrue-1|acumularse|Los intereses se acumularán sobre el saldo impagado.|누적되다|미납 잔액에는 이자가 붙습니다.|累积|未付余额将累积利息。
+accrue-1|acumularse|Los intereses se acumularán sobre el saldo impagado.|누적되다|미납 잔액에는 이자가 누적됩니다.|累积|未付余额将累积利息。
 amortize-1|amortizar|El préstamo se amortizará en diez años.|분할 상환하다|대출은 10년에 걸쳐 분할 상환됩니다.|分期偿还|贷款将在十年内分期偿还。
 depreciation-1|depreciación|La depreciación reduce el valor de las máquinas.|감가상각|감가상각으로 기계의 가치가 줄어듭니다.|折旧|折旧降低了机器的价值。
 appreciate-2|revalorizarse|La casa se ha revalorizado.|가치가 오르다|그 집은 가치가 올랐습니다.|升值|这房子升值了。
 collateral-1|garantía prendaria|El banco pidió una garantía para el préstamo.|담보|은행이 대출 담보를 요구했습니다.|抵押品|银行要求提供贷款抵押品。
 creditor-1|acreedor|La empresa debe dinero a muchos acreedores.|채권자|그 회사는 많은 채권자에게 빚이 있습니다.|债权人|公司欠很多债权人的钱。
 debtor-1|deudor|El deudor aceptó pagar a plazos.|채무자|채무자는 분할 상환에 동의했습니다.|债务人|债务人同意分期付款。
-default-2|incumplir pago|La empresa incumplió el pago de su préstamo.|채무를 불이행하다|그 회사는 대출금을 갚지 못했습니다.|拖欠|公司拖欠了贷款。
+default-2|incumplir pago|La empresa incumplió el pago de su préstamo.|채무를 불이행하다|그 회사는 대출 채무를 불이행했습니다.|拖欠|公司拖欠了贷款。
 solvent-1|solvente|El banco sigue siendo solvente.|지급 능력이 있는|그 은행은 아직 지급 능력이 있습니다.|有偿付能力|这家银行仍有偿付能力。
 liquidity-1|liquidez|La empresa tiene suficiente liquidez para pagar sus facturas.|유동성|그 회사는 대금을 지불할 유동성이 충분합니다.|流动资金|公司有足够的流动资金支付账单。
 cash-flow-1|flujo de caja|Tenemos que mejorar nuestro flujo de caja.|현금 흐름|현금 흐름을 개선해야 합니다.|现金流|我们需要改善现金流。
@@ -59,7 +59,7 @@ tariff-1|arancel|El gobierno subió los aranceles a las importaciones.|관세|�
 duty-2|derechos de aduana|Puede que tenga que pagar derechos de aduana por estos productos.|관세|이 물품에는 관세를 내야 할 수도 있습니다.|税费|这些商品可能需要缴税。
 subsidy-1|subvención|Los agricultores reciben una subvención del gobierno.|보조금|농민들은 정부 보조금을 받습니다.|补贴|农民可以获得政府补贴。
 subsidize-1|subvencionar|La ciudad subvenciona el transporte público.|보조금을 지급하다|시에서 대중교통에 보조금을 지급합니다.|补贴|市政府补贴公共交通。
-grant-1|subsidio|El museo recibió un subsidio de la ciudad.|보조금|박물관은 시로부터 지원금을 받았습니다.|拨款资助|博物馆获得了市政府的拨款。
+grant-1|subsidio|El museo recibió un subsidio de la ciudad.|보조금|박물관은 시로부터 보조금을 받았습니다.|拨款资助|博物馆获得了市政府的拨款。
 grant-2|conceder|El banco nos concedió un préstamo.|승인해 주다|은행이 대출을 승인해 주었습니다.|批准|银行批准了我们的贷款。
 endowment-1|dotación|La universidad tiene una gran dotación.|기부 기금|그 대학에는 기부 기금이 많습니다.|捐赠基金|这所大学有大笔捐赠基金。
 philanthropy-1|filantropía|El director ejecutivo es conocido por su filantropía.|자선 활동|그 최고 경영자는 자선 활동으로 유명합니다.|慈善事业|这位首席执行官以慈善事业闻名。
@@ -85,14 +85,14 @@ nominal-1|simbólico|Hay una tarifa simbólica por el curso.|소액의|강좌에
 token-1|mínimo simbólico|Solo pagaron una cantidad mínima simbólica.|형식적인|그들은 형식적인 금액만 냈습니다.|形式上的|他们只付了一点形式上的钱。
 lump-sum-1|pago único|Puede pagar en un pago único o a plazos.|일시불|일시불이나 할부로 지불할 수 있습니다.|一次性付款|您可以一次性付款或分期付款。
 down-payment-1|entrada de la casa|Pagamos la entrada de la casa.|계약금|집 계약금을 냈습니다.|首付|我们付了房子的首付。
-underwrite-1|suscribir|El banco aceptó suscribir el préstamo.|인수하다|은행이 대출을 보증하기로 했습니다.|承保|银行同意为这笔贷款承保。
+underwrite-1|suscribir|El banco aceptó suscribir el préstamo.|보증하다|은행이 대출을 보증하기로 했습니다.|承保|银行同意为这笔贷款承保。
 fiduciary-1|fiduciario|Los directivos tienen un deber fiduciario con los accionistas.|수탁자의|이사들은 주주에 대한 수탁자의 의무가 있습니다.|受托|董事对股东负有受托责任。
 actuary-1|actuario|El actuario calculó el riesgo.|보험 계리사|보험 계리사가 위험을 계산했습니다.|精算师|精算师计算了风险。
 premium-1|prima|Las primas del seguro subirán el próximo año.|보험료|내년에 보험료가 오릅니다.|保费|保险费明年会上涨。
 premium-2|de primera calidad|Vendemos granos de café de primera calidad.|고급의|저희는 고급 커피 원두를 판매합니다.|优质|我们出售优质咖啡豆。
 policyholder-1|asegurado|Los asegurados pueden presentar reclamaciones en línea.|보험 가입자|보험 가입자는 온라인으로 청구할 수 있습니다.|投保人|投保人可以在网上申请理赔。
 beneficiary-1|beneficiario|Ella es la beneficiaria de la póliza de seguro.|수익자|그녀는 그 보험의 수익자입니다.|受益人|她是这份保单的受益人。
-demographic-1|grupo demográfico|El anuncio se dirige a un grupo demográfico joven.|인구 집단|그 광고는 젊은 층을 겨냥합니다.|人群|这则广告针对年轻人群。
+demographic-1|grupo demográfico|El anuncio se dirige a un grupo demográfico joven.|인구 집단|그 광고는 젊은 인구 집단을 겨냥합니다.|人群|这则广告针对年轻人群。
 segment-1|segmento|Este segmento del mercado está creciendo.|부분|시장의 이 부분이 성장하고 있습니다.|细分|这一细分市场正在增长。
 positioning-1|posicionamiento|El posicionamiento de la marca es claro.|포지셔닝|그 브랜드의 포지셔닝은 명확합니다.|定位|这个品牌的定位很清晰。
 branding-1|estrategia de marca|Una buena estrategia de marca genera confianza.|브랜딩|좋은 브랜딩은 고객 신뢰를 쌓습니다.|品牌建设|好的品牌建设能赢得顾客信任。
@@ -100,7 +100,7 @@ rebrand-1|cambiar de imagen|La empresa cambiará de imagen el próximo año.|브
 endorsement-1|aval|El producto recibió el aval de un chef famoso.|추천|그 제품은 유명 요리사의 추천을 받았습니다.|背书|这款产品得到了一位名厨的背书。
 testimonial-1|testimonio de clientes|Lea los testimonios de nuestros clientes.|사용 후기|고객들의 사용 후기를 읽어 보세요.|客户评价|请阅读我们客户的评价。
 word-of-mouth-1|boca a boca|La mayoría de los nuevos clientes nos encuentran por el boca a boca.|입소문|새 고객 대부분은 입소문으로 저희를 찾습니다.|口碑|大多数新客户是通过口碑找到我们的。
-viral-1|viral|El vídeo se hizo viral de la noche a la mañana.|입소문이 난|그 영상은 하룻밤 사이에 화제가 되었습니다.|爆红|这段视频一夜之间爆红。
+viral-1|viral|El vídeo se hizo viral de la noche a la mañana.|입소문이 난|그 영상은 하룻밤 사이에 입소문이 났습니다.|爆红|这段视频一夜之间爆红。
 buzz-1|revuelo|El nuevo teléfono causó mucho revuelo.|화제|새 휴대폰은 큰 화제가 되었습니다.|话题|新手机引发了很多话题。
 hype-1|bombo publicitario|La película no estuvo a la altura del bombo publicitario.|과대광고|그 영화는 과대광고에 미치지 못했습니다.|炒作|这部电影名不副实。
 outreach-1|programa de difusión|El museo tiene un programa de difusión para escuelas.|봉사 활동|그 박물관은 학교 대상 봉사 활동을 합니다.|推广活动|博物馆为学校开展推广活动。
@@ -133,13 +133,13 @@ appealing-1|atrayente|El diseño es atrayente para la gente joven.|매력 있는
 appeal-1|atraer|El producto atrae a las familias.|어필하다|그 제품은 가족들에게 어필합니다.|吸引|这款产品很受家庭欢迎。
 lure-1|tentar|Los precios bajos tientan a los compradores a entrar.|유인하다|낮은 가격이 쇼핑객을 가게로 유인합니다.|引诱|低价把顾客吸引到店里。
 entice-1|incitar|Los regalos gratis incitan a los clientes a comprar más.|부추기다|무료 선물은 고객이 더 사도록 부추깁니다.|诱使|免费赠品诱使顾客买得更多。
-solicit-1|solicitar|Solicitamos las opiniones de nuestros clientes.|요청하다|고객들에게 의견을 구합니다.|征求|我们征求客户的反馈意见。
+solicit-1|solicitar|Solicitamos las opiniones de nuestros clientes.|요청하다|고객들에게 의견을 요청합니다.|征求|我们征求客户的反馈意见。
 canvass-1|sondear|Los voluntarios sondean el barrio.|가가호호 방문하다|자원봉사자들이 동네를 가가호호 방문합니다.|挨家挨户调查|志愿者们挨家挨户地走访社区。
 poll-1|sondeo|Un sondeo reciente muestra un apoyo creciente.|여론 조사|최근 여론 조사에서 지지가 늘고 있습니다.|民意调查|最近的民意调查显示支持率上升。
 consumer-behavior-1|comportamiento del consumidor|Estudiamos el comportamiento del consumidor en línea.|소비자 행동|온라인 소비자 행동을 연구합니다.|消费者行为|我们研究网上的消费者行为。
 purchasing-power-1|poder adquisitivo|La inflación reduce el poder adquisitivo.|구매력|인플레이션은 구매력을 떨어뜨립니다.|购买力|通货膨胀降低购买力。
 affluent-1|acomodado|La tienda está en una zona acomodada.|부유한|그 가게는 부유한 지역에 있습니다.|富裕|这家店位于富裕地区。
-upscale-1|de categoría|Abrieron un restaurante de categoría.|상류층 대상의|그들은 고급 식당을 열었습니다.|高档|他们开了一家高档餐厅。
+upscale-1|de categoría|Abrieron un restaurante de categoría.|고급|그들은 고급 식당을 열었습니다.|高档|他们开了一家高档餐厅。
 high-end-1|de alta gama|La tienda vende relojes de alta gama.|최고급의|그 가게는 최고급 시계를 팝니다.|高端|这家店卖高端手表。
 budget-3|económico|Nos alojamos en un hotel económico.|저가의|우리는 저가 호텔에 묵었습니다.|经济型|我们住在一家经济型酒店。
 no-frills-1|sin extras|Es una aerolínea sin extras.|부가 서비스 없는|그곳은 부가 서비스가 없는 항공사입니다.|廉价|这是一家廉价航空公司。
@@ -148,14 +148,14 @@ tailor-1|adaptar|Adaptamos nuestros servicios a cada cliente.|맞추다|각 고�
 customize-1|personalizar|Puede personalizar la funda de su teléfono.|맞춤 제작하다|휴대폰 케이스를 맞춤 제작할 수 있습니다.|定制|您可以定制手机壳。
 personalized-1|personalizado|Enviamos ofertas personalizadas a los socios.|개인 맞춤형의|회원에게 맞춤형 혜택을 보냅니다.|个性化|我们向会员发送个性化优惠。
 procure-1|adquirir|Adquirimos piezas de cinco países.|조달하다|5개국에서 부품을 조달합니다.|采购|我们从五个国家采购零件。
-procurement-1|compras|Ella trabaja en compras.|조달|그녀는 구매 부서에서 일합니다.|采购部|她在采购部工作。
+procurement-1|compras|Ella trabaja en compras.|조달|그녀는 조달 부서에서 일합니다.|采购部|她在采购部工作。
 sourcing-1|abastecimiento|Nos centramos en un abastecimiento ético.|소싱|윤리적인 소싱에 중점을 둡니다.|货源采购|我们注重符合道德的货源采购。
 source-1|abastecerse|Nos abastecemos de café en Kenia.|공급받다|커피는 케냐에서 공급받습니다.|进货|我们的咖啡从肯尼亚进货。
-commodity-1|materia básica|El petróleo es una materia básica importante.|원자재|석유는 중요한 상품입니다.|大宗商品|石油是一种重要的大宗商品。
+commodity-1|materia básica|El petróleo es una materia básica importante.|원자재|석유는 중요한 원자재입니다.|大宗商品|石油是一种重要的大宗商品。
 stockpile-1|acaparar|Algunas tiendas acapararon mascarillas.|비축하다|일부 가게들은 마스크를 비축했습니다.|囤积|有些商店囤积了口罩。
 lead-time-1|plazo de entrega|El plazo de entrega de esta pieza es de seis semanas.|조달 기간|이 부품의 조달 기간은 6주입니다.|交货周期|这个零件的交货周期是六周。
 turnaround-time-1|tiempo de respuesta|Ofrecemos un tiempo de respuesta rápido.|처리 소요 시간|빠른 처리 시간을 제공합니다.|周转时间|我们提供快速的周转时间。
 throughput-1|rendimiento de producción|La nueva línea aumentó el rendimiento un veinte por ciento.|처리량|새 라인으로 처리량이 20퍼센트 늘었습니다.|吞吐量|新生产线把吞吐量提高了百分之二十。
 yield-1|cosecha|La cosecha de este año fue alta.|수확량|올해 수확량이 많았습니다.|收成|今年的收成很好。
-yield-2|producir rendimiento|La inversión produjo un buen rendimiento.|낳다|그 투자는 좋은 수익을 냈습니다.|产生|这项投资产生了不错的回报。
+yield-2|producir rendimiento|La inversión produjo un buen rendimiento.|낳다|그 투자는 좋은 수익을 낳았습니다.|产生|这项投资产生了不错的回报。
 bottleneck-1|cuello de botella|La máquina vieja es un cuello de botella.|병목|낡은 기계가 병목입니다.|瓶颈|旧机器是一个瓶颈。

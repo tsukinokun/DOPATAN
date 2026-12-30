@@ -37,7 +37,7 @@ refreshments-1|refrigerio|Se servirá un refrigerio después de la charla.|다�
 catering-1|servicio de catering|El servicio de catering del evento fue excelente.|출장 요리|행사의 출장 요리가 훌륭했습니다.|餐饮服务|活动的餐饮服务非常好。
 cater-1|ofrecer catering|Ofrecemos catering para bodas y fiestas.|음식을 제공하다|결혼식과 파티에 음식을 제공합니다.|承办|我们承办婚礼和聚会酒席。
 banquet-1|banquete|El banquete de premios es el viernes por la noche.|연회|시상식 연회는 금요일 밤입니다.|宴会|颁奖宴会在星期五晚上。
-ceremony-1|ceremonia|La ceremonia de apertura empieza a las diez.|의식|개막식은 10시에 시작합니다.|仪式|开幕仪式十点开始。
+ceremony-1|ceremonia|La ceremonia de apertura empieza a las diez.|의식|개막 의식은 10시에 시작합니다.|仪式|开幕仪式十点开始。
 organizer-1|organizador|Los organizadores esperan trescientos invitados.|주최자|주최자들은 300명의 손님을 예상합니다.|组织者|组织者预计有三百位客人。
 coordinate-1|coordinar|Ella coordina el calendario de entregas.|조율하다|그녀는 배송 일정을 조율합니다.|协调|她负责协调送货时间表。
 coordinator-1|coordinador|Contacte con el coordinador del evento.|코디네이터|행사 코디네이터에게 연락하세요.|协调员|请联系活动协调员。
@@ -58,7 +58,7 @@ spreadsheet-1|hoja de cálculo|Puse las cifras en una hoja de cálculo.|스프�
 input-2|ingresar|Ingrese su número de empleado.|입력하다|사원 번호를 입력해 주세요.|录入|请录入您的员工编号。
 back-up-1|hacer una copia de seguridad|Haga una copia de seguridad de sus archivos cada día.|백업하다|매일 파일을 백업하세요.|备份|请每天备份文件。
 access-1|acceso|Todo el personal tiene acceso al gimnasio.|이용 권한|모든 직원은 체육관을 이용할 수 있습니다.|使用权|全体员工都可以使用健身房。
-accessible-1|accesible|Se puede llegar al hotel en tren.|접근하기 쉬운|그 호텔은 기차로 가기 쉽습니다.|便于到达|坐火车很方便到达这家酒店。
+accessible-1|accesible|El hotel es accesible en tren.|접근하기 쉬운|그 호텔은 기차로 접근하기 쉽습니다.|便于到达|坐火车很方便到达这家酒店。
 business-trip-1|viaje de negocios|Él está de viaje de negocios.|출장|그는 출장 중입니다.|出差|他出差去了。
 excursion-1|excursión|Hicimos una excursión al lago.|소풍|우리는 호수로 소풍을 갔습니다.|短途旅行|我们去湖边短途旅行了。
 sightseeing-1|turismo|Tenemos un día libre para hacer turismo.|관광|관광을 위한 자유 시간이 하루 있습니다.|观光|我们有一天自由时间去观光。
@@ -106,7 +106,7 @@ traffic-jam-1|atasco|Estuve atrapado en un atasco.|교통 체증|교통 체증�
 detour-1|desvío|Tome el desvío alrededor de las obras.|우회로|공사 구간은 우회로로 돌아가세요.|绕行|请绕行施工路段。
 route-1|ruta|Esta ruta de autobús va al aeropuerto.|노선|이 버스 노선은 공항으로 갑니다.|路线|这条公交路线通往机场。
 toll-1|peaje|Hay que pagar peaje en esta carretera.|통행료|이 도로에서는 통행료를 내야 합니다.|过路费|这条路要交过路费。
-highway-1|autopista|Tome la carretera principal para ahorrar tiempo.|고속도로|시간을 아끼려면 고속도로를 타세요.|公路|走公路可以节省时间。
+highway-1|autopista|Tome la autopista para ahorrar tiempo.|고속도로|시간을 아끼려면 고속도로를 타세요.|公路|走公路可以节省时间。
 intersection-1|cruce|Gire a la derecha en el próximo cruce.|교차로|다음 교차로에서 오른쪽으로 도세요.|十字路口|在下一个十字路口右转。
 pedestrian-1|peatón|Esta calle es solo para peatones.|보행자|이 거리는 보행자 전용입니다.|行人|这条街只供行人通行。
 sidewalk-1|acera|La gente camina por la acera.|인도|사람들이 인도를 걷고 있습니다.|人行道|人们在人行道上走。

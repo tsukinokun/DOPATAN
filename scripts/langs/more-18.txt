@@ -41,14 +41,14 @@ alleviate-1|aliviar|La nueva carretera aliviará el tráfico.|완화하다|새 �
 ease-1|calmar|La medicina calmará el dolor.|덜어 주다|그 약이 통증을 덜어 줄 것입니다.|减轻|这药能减轻疼痛。
 mitigate-1|mitigar|Tomamos medidas para mitigar el riesgo.|경감하다|위험을 경감하기 위한 조치를 취했습니다.|减轻|我们采取措施降低风险。
 exacerbate-1|exacerbar|La lluvia exacerbó el problema del tráfico.|악화시키다|비가 교통 문제를 악화시켰습니다.|加剧|雨水加剧了交通问题。
-deteriorate-1|deteriorarse|El edificio se ha deteriorado con el tiempo.|악화되다|그 건물은 시간이 지나며 낡았습니다.|恶化|这栋楼随着时间推移逐渐破旧。
+deteriorate-1|deteriorarse|El edificio se ha deteriorado con el tiempo.|악화되다|그 건물은 시간이 지나며 상태가 악화되었습니다.|恶化|这栋楼随着时间推移逐渐破旧。
 aggravate-1|agravar|El estrés puede agravar la enfermedad.|심해지게 하다|스트레스는 병을 심해지게 할 수 있습니다.|加重|压力会加重病情。
 augment-1|incrementar|Ella trabaja a tiempo parcial para incrementar sus ingresos.|늘리다|그녀는 수입을 늘리려고 시간제로 일합니다.|增加|她做兼职来增加收入。
 bolster-1|reforzar|La campaña publicitaria reforzó las ventas.|북돋우다|광고 캠페인이 매출을 북돋웠습니다.|提振|广告宣传提振了销售。
 foster-1|fomentar|Queremos fomentar el trabajo en equipo.|조성하다|팀워크를 조성하고 싶습니다.|培养|我们想培养团队合作精神。
 cultivate-1|cultivar|Cultivamos buenas relaciones con los proveedores.|쌓다|공급업체와 좋은 관계를 쌓고 있습니다.|建立|我们与供应商建立良好的关系。
 nurture-1|nutrir|Los buenos gerentes nutren el talento.|키우다|좋은 관리자는 인재를 키웁니다.|培育|好的经理会培育人才。
-stimulate-1|estimular|Bajar los impuestos puede estimular la economía.|자극하다|세금을 낮추면 경제가 활성화될 수 있습니다.|刺激|减税可能会刺激经济。
+stimulate-1|estimular|Bajar los impuestos puede estimular la economía.|활성화하다|세금을 낮추면 경제가 활성화될 수 있습니다.|刺激|减税可能会刺激经济。
 accelerate-1|acelerar|Tenemos que acelerar la producción.|가속하다|생산을 가속해야 합니다.|加快|我们需要加快生产。
 hinder-1|entorpecer|El mal tiempo entorpeció el trabajo.|지장을 주다|악천후가 작업에 지장을 주었습니다.|妨碍|恶劣天气妨碍了工作。
 impede-1|impedir|Los altos costes impiden el crecimiento.|가로막다|높은 비용이 성장을 가로막습니다.|阻碍|高成本阻碍了发展。
@@ -68,7 +68,7 @@ endorse-2|endosar|Endose el cheque por detrás.|배서하다|수표 뒷면에 �
 validate-1|validar|Valide su tique de aparcamiento en el mostrador.|인증받다|카운터에서 주차권을 인증받으세요.|确认|请在柜台给停车票盖章确认。
 corroborate-1|corroborar|Los datos corroboran nuestra teoría.|뒷받침하다|데이터가 우리 이론을 뒷받침합니다.|证实|数据证实了我们的理论。
 substantiate-1|fundamentar|¿Puede fundamentar su afirmación?|입증하다|주장을 입증할 수 있나요?|证明|你能证明你的说法吗?
-ascertain-1|averiguar|Tenemos que averiguar los hechos.|규명하다|사실을 확인해야 합니다.|查明|我们需要查明事实。
+ascertain-1|averiguar|Tenemos que averiguar los hechos.|확인하다|사실을 확인해야 합니다.|查明|我们需要查明事实。
 discern-1|discernir|Es difícil discernir la diferencia.|분간하다|차이를 분간하기 어렵습니다.|辨别|很难辨别其中的差别。
 deduce-1|deducir|Podemos deducir la causa a partir de los datos.|추론하다|데이터로부터 원인을 추론할 수 있습니다.|推断|我们可以从数据中推断原因。
 infer-1|inferir|¿Qué podemos inferir de estos resultados?|추측하다|이 결과에서 무엇을 추측할 수 있을까요?|推论|我们能从这些结果中推论出什么?
@@ -76,7 +76,7 @@ speculate-1|especular|Es demasiado pronto para especular.|짐작하다|짐작하
 contemplate-1|contemplar|Ella está contemplando un cambio de carrera.|숙고하다|그녀는 진로 변경을 숙고하고 있습니다.|考虑|她正在考虑转行。
 deliberate-1|deliberar|El jurado deliberará mañana.|심의하다|배심원단은 내일 심의합니다.|商议|陪审团明天进行商议。
 reconsider-1|reconsiderar|Reconsidere su decisión, por favor.|재고하다|결정을 재고해 주세요.|重新考虑|请重新考虑您的决定。
-reiterate-1|reiterar|Quiero reiterar nuestro compromiso con la seguridad.|되풀이하다|안전에 대한 우리의 약속을 다시 강조하고 싶습니다.|重申|我想重申我们对安全的承诺。
+reiterate-1|reiterar|Quiero reiterar nuestro compromiso con la seguridad.|되풀이하다|안전에 대한 우리의 약속을 되풀이해 강조하고 싶습니다.|重申|我想重申我们对安全的承诺。
 elaborate-1|explicar en detalle|¿Podría explicar su plan en detalle?|자세히 설명하다|계획을 자세히 설명해 주시겠어요?|详细说明|您能详细说明一下您的计划吗?
 articulate-1|articular|Ella articuló sus ideas con claridad.|분명히 표현하다|그녀는 자신의 생각을 분명히 표현했습니다.|清楚表达|她清楚地表达了自己的想法。
 convey-1|transmitir|Transmita mi agradecimiento a su equipo.|전하다|팀원들에게 제 감사를 전해 주세요.|转达|请向您的团队转达我的谢意。
@@ -145,7 +145,7 @@ prior-1|previo|No se necesita experiencia previa.|사전의|사전 경험은 필
 foregoing-1|precedente|Lea la sección precedente.|앞의|앞의 항목을 읽어 주세요.|前面的|请阅读前面的部分。
 respective-1|respectivo|Volvieron a sus respectivas oficinas.|각자의|그들은 각자의 사무실로 돌아갔습니다.|各自|他们回到了各自的办公室。
 respectively-1|respectivamente|Las ventas subieron un cinco y un ocho por ciento respectivamente.|각각|매출이 각각 5퍼센트와 8퍼센트 올랐습니다.|分别|销售额分别增长了百分之五和百分之八。
-collectively-1|colectivamente|El personal decidió colectivamente hacer una donación.|집단적으로|직원들은 다 함께 기부하기로 결정했습니다.|共同|员工们共同决定捐款。
+collectively-1|colectivamente|El personal decidió colectivamente hacer una donación.|다 함께|직원들은 다 함께 기부하기로 결정했습니다.|共同|员工们共同决定捐款。
 deliberation-1|deliberación|Tras mucha deliberación, elegimos el segundo plan.|숙의|오랜 숙의 끝에 두 번째 계획을 골랐습니다.|深思熟虑|经过深思熟虑,我们选择了第二个方案。
 quorum-1|quórum|No podemos votar sin quórum.|정족수|정족수가 없으면 투표할 수 없습니다.|法定人数|没有达到法定人数就不能投票。
 motion-1|moción|La junta aprobó la moción.|안건 동의|이사회가 그 동의안을 통과시켰습니다.|动议|董事会通过了这项动议。
@@ -155,7 +155,7 @@ rapport-1|buena relación|Ella tiene buena relación con los clientes.|친밀한
 diplomacy-1|diplomacia|El asunto requiere diplomacia.|외교적 수완|그 문제에는 외교적 수완이 필요합니다.|外交手腕|这件事需要外交手腕。
 diplomatic-1|diplomático|Ella dio una respuesta diplomática.|외교적인|그녀는 외교적인 대답을 했습니다.|圆滑|她给出了一个圆滑的回答。
 tactful-1|discreto|Sea discreto con el cliente, por favor.|요령 있는|고객에게 요령 있게 대해 주세요.|得体|请对客户说话得体一些。
-candid-1|sincero|Gracias por sus comentarios tan francos.|솔직한|솔직한 의견 감사합니다.|坦诚|感谢您坦诚的反馈。
+candid-1|sincero|Gracias por sus comentarios tan sinceros.|솔직한|솔직한 의견 감사합니다.|坦诚|感谢您坦诚的反馈。
 frank-1|franco|Déjeme ser franco con usted.|숨김없는|숨김없이 말씀드리겠습니다.|坦率|我坦率地跟您说吧。
 constructive-1|constructivo|Tuvimos una discusión constructiva.|건설적인|건설적인 토론을 했습니다.|建设性|我们进行了建设性的讨论。
 dialogue-1|diálogo|Necesitamos un diálogo abierto con el personal.|대화|직원들과 열린 대화가 필요합니다.|对话|我们需要和员工开展开放的对话。

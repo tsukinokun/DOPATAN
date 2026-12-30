@@ -39,8 +39,8 @@ directive-1|directiva|La nueva directiva se aplica a todas las sucursales.|지�
 protocol-1|protocolo|Siga el protocolo de seguridad.|규약|안전 규약을 따라 주세요.|规程|请遵守安全规程。
 guideline-1|pauta|Siga las nuevas pautas.|가이드라인|새 가이드라인을 따라 주세요.|指导方针|请遵循新的指导方针。
 framework-1|marco|Necesitamos un marco claro para las decisiones.|틀|결정을 위한 명확한 틀이 필요합니다.|框架|我们需要一个清晰的决策框架。
-endeavor-1|empeño|Le deseamos éxito en su nuevo empeño.|노력|새로운 도전에 성공을 빕니다.|努力|祝您在新的事业中取得成功。
-undertaking-1|proyecto|Construir el puente fue una empresa enorme.|대사업|그 다리를 짓는 것은 엄청난 일이었습니다.|工程|建这座桥是一项巨大的工程。
+endeavor-1|empeño|Le deseamos éxito en su nuevo empeño.|노력|새로운 노력에 성공을 빕니다.|努力|祝您在新的事业中取得成功。
+undertaking-1|proyecto|Construir el puente fue un proyecto enorme.|사업|그 다리를 짓는 것은 엄청난 사업이었습니다.|工程|建这座桥是一项巨大的工程。
 feat-1|hazaña|Terminar a tiempo fue toda una hazaña.|위업|제때 끝낸 것은 대단한 위업이었습니다.|壮举|按时完成真是一项壮举。
 accolade-1|elogio|El restaurante recibió muchos elogios.|찬사|그 식당은 많은 찬사를 받았습니다.|赞誉|这家餐厅获得了很多赞誉。
 distinction-1|matrícula de honor|Ella se graduó con matrícula de honor.|우등|그녀는 우등으로 졸업했습니다.|优异成绩|她以优异成绩毕业。
@@ -57,11 +57,11 @@ crisis-1|crisis|La empresa sobrevivió a la crisis financiera.|위기|그 회사
 precedent-1|precedente|No hay precedente para este caso.|전례|이 사례에는 전례가 없습니다.|先例|这个案例没有先例。
 anomaly-1|anomalía|Los datos mostraron una anomalía.|이상 현상|데이터에 이상 현상이 나타났습니다.|异常|数据显示出一个异常。
 oversupply-1|exceso de oferta|Hay un exceso de oferta de petróleo.|공급 과잉|석유가 공급 과잉 상태입니다.|供过于求|石油供过于求。
-scarcity-1|carestía|La carestía de agua es un problema.|희소성|물 부족이 문제입니다.|稀缺|水资源稀缺是个问题。
+scarcity-1|carestía|La carestía de agua es un problema.|부족|물 부족이 문제입니다.|稀缺|水资源稀缺是个问题。
 abundance-1|abundancia|La región tiene abundancia de fruta fresca.|풍부함|그 지역에는 신선한 과일이 풍부합니다.|丰富|这个地区盛产新鲜水果。
-influx-1|afluencia|La ciudad vio una afluencia de turistas.|유입|그 도시에 관광객이 몰려들었습니다.|涌入|大量游客涌入这座城市。
+influx-1|afluencia|La ciudad vio una afluencia de turistas.|유입|그 도시에 관광객이 대거 유입되었습니다.|涌入|大量游客涌入这座城市。
 outflow-1|salida|Hubo una gran salida de efectivo.|유출|현금이 대량으로 유출되었습니다.|外流|有大量现金外流。
-momentum-1|impulso|La campaña está cobrando impulso.|추진력|그 캠페인은 탄력을 받고 있습니다.|势头|这次宣传活动势头越来越猛。
+momentum-1|impulso|La campaña está cobrando impulso.|탄력|그 캠페인은 탄력을 받고 있습니다.|势头|这次宣传活动势头越来越猛。
 leverage-2|poder de negociación|La empresa tiene mucho poder de negociación.|협상력|그 회사는 협상에서 큰 영향력을 가집니다.|筹码|公司在谈判中有很多筹码。
 clout-1|peso|Los grandes minoristas tienen mucho peso.|영향력|대형 소매업체는 영향력이 큽니다.|影响力|大型零售商很有影响力。
 prestige-1|prestigio|El premio aporta gran prestigio.|위신|그 상은 큰 위신을 가져다줍니다.|声望|这个奖项带来很高的声望。
@@ -71,7 +71,7 @@ synergy-1|sinergia|La fusión creó sinergia entre las empresas.|시너지|합�
 consortium-1|consorcio|Un consorcio de bancos financió el proyecto.|컨소시엄|은행 컨소시엄이 그 프로젝트에 자금을 댔습니다.|财团|一个银行财团为该项目提供了资金。
 cartel-1|cártel|El cártel controla los precios del petróleo.|카르텔|그 카르텔이 석유 가격을 좌우합니다.|卡特尔|这个卡特尔控制着油价。
 incumbent-1|titular|El titular del cargo se presentará de nuevo.|현직자|현직자가 다시 출마할 것입니다.|现任者|现任者将再次参选。
-appointee-1|designado|El nuevo designado empieza la próxima semana.|피임명자|새로 임명된 사람은 다음 주에 시작합니다.|被任命者|新任命的人下周上任。
+appointee-1|designado|El nuevo designado empieza la próxima semana.|임명된 사람|새로 임명된 사람은 다음 주에 시작합니다.|被任命者|新任命的人下周上任。
 nominee-1|nominado|Ella es nominada al premio.|후보자|그녀는 그 상의 후보입니다.|被提名人|她是这个奖项的被提名人。
 nominate-1|nominar|Lo nominaron a mejor actor.|지명하다|그는 남우주연상 후보로 지명되었습니다.|提名|他被提名为最佳男演员。
 laureate-1|galardonado|Ella es galardonada con el Nobel.|수상자|그녀는 노벨상 수상자입니다.|获奖者|她是诺贝尔奖获得者。
@@ -99,11 +99,11 @@ retrofit-1|readaptar|Readaptaremos los edificios viejos con paneles solares.|개
 dismantle-1|desmontar|Los trabajadores desmontarán el escenario viejo.|해체하다|작업자들이 낡은 무대를 해체할 것입니다.|拆卸|工人们将拆卸旧舞台。
 erect-1|erigir|Se erigió una estatua en la plaza.|세우다|광장에 동상이 세워졌습니다.|竖立|广场上竖立了一座雕像。
 relinquish-1|ceder|Él cedió el control de la empresa.|내놓다|그는 회사 경영권을 내놓았습니다.|放弃|他放弃了对公司的控制权。
-forfeit-1|perder|Si cancela, perderá su depósito.|몰수당하다|취소하시면 보증금을 잃게 됩니다.|没收|如果取消,您的押金将被没收。
+forfeit-1|perder|Si cancela, perderá su depósito.|몰수당하다|취소하시면 보증금을 몰수당합니다.|没收|如果取消,您的押金将被没收。
 reclaim-1|reclamar|Puede reclamar el impuesto en el aeropuerto.|돌려받다|공항에서 세금을 돌려받을 수 있습니다.|退还|您可以在机场申请退税。
 salvage-1|salvar|Salvamos parte de las existencias tras la inundación.|건져 내다|홍수 후 재고 일부를 건져 냈습니다.|抢救|洪水过后我们抢救出了一部分库存。
 dwindle-1|menguar|Nuestros ahorros están menguando.|점점 줄어들다|저축이 점점 줄고 있습니다.|逐渐减少|我们的积蓄在逐渐减少。
-diminish-1|disminuir|El riesgo ha disminuido.|감소하다|위험이 줄었습니다.|减小|风险已经减小了。
+diminish-1|disminuir|El riesgo ha disminuido.|감소하다|위험이 감소했습니다.|减小|风险已经减小了。
 escalate-1|agravarse|La disputa podría agravarse.|확대되다|분쟁이 확대될 수 있습니다.|升级|纠纷可能会升级。
 intensify-1|intensificarse|La competencia se ha intensificado.|격화되다|경쟁이 격화되었습니다.|加剧|竞争加剧了。
 proliferate-1|proliferar|Las tiendas en línea han proliferado.|급증하다|온라인 상점이 급증했습니다.|激增扩散|网店大量涌现。
@@ -134,11 +134,11 @@ complainant-1|reclamante|El reclamante pidió un reembolso.|민원인|민원인�
 goodwill-gesture-1|gesto de buena voluntad|Como gesto de buena voluntad, le daremos un vale.|호의의 표시|호의의 표시로 상품권을 드리겠습니다.|善意之举|作为善意之举,我们将送您一张代金券。
 appease-1|apaciguar|El gerente intentó apaciguar al cliente enfadado.|달래다|관리자가 화난 고객을 달래려 했습니다.|安抚|经理试图安抚生气的顾客。
 placate-1|aplacar|Ofrecimos un descuento para aplacar al cliente.|진정시키다|고객을 진정시키려고 할인을 제안했습니다.|抚慰|我们提供折扣来平息客户的不满。
-pacify-1|tranquilizar|Ella intentó tranquilizar al niño que lloraba.|가라앉히다|그녀는 우는 아이를 진정시키려 했습니다.|哄|她试着哄哭闹的孩子。
+pacify-1|tranquilizar|Ella intentó tranquilizar al niño que lloraba.|진정시키다|그녀는 우는 아이를 진정시키려 했습니다.|哄|她试着哄哭闹的孩子。
 redress-1|reparación|Los clientes pueden buscar reparación en los tribunales.|구제|고객은 법원을 통해 구제를 받을 수 있습니다.|补救措施|顾客可以通过法院寻求补救。
 recourse-1|recurso|No nos queda otro recurso que cancelar.|방도|취소하는 것 외에는 방법이 없습니다.|办法|我们别无办法,只能取消。
 discontinue-1|dejar de fabricar|Este modelo se ha dejado de fabricar.|단종하다|이 모델은 단종되었습니다.|停产|这款型号已经停产了。
-out-of-print-1|agotado de edición|El libro está descatalogado.|절판된|그 책은 절판되었습니다.|绝版|这本书已经绝版了。
+out-of-print-1|descatalogado|El libro está descatalogado.|절판된|그 책은 절판되었습니다.|绝版|这本书已经绝版了。
 backlog-1|acumulación de pedidos|Tenemos una acumulación de pedidos.|밀린 주문|밀린 주문이 쌓여 있습니다.|积压|我们有大量积压的订单。
 expedited-shipping-1|envío urgente|El envío urgente cuesta diez dólares.|빠른 배송|빠른 배송은 10달러입니다.|加急配送|加急配送收费十美元。
 loyalty-program-1|programa de fidelización|Únase a nuestro programa de fidelización para ganar puntos.|멤버십 프로그램|멤버십 프로그램에 가입해 포인트를 적립하세요.|会员计划|加入我们的会员计划赚取积分。
@@ -155,7 +155,7 @@ courtesy-call-1|visita de cortesía|El representante de ventas hizo una visita d
 discreet-1|reservado|Sea reservado con este asunto.|신중한|이 일에 대해서는 신중해 주세요.|谨慎|这件事请谨慎处理。
 discretion-1|discreción|Los reembolsos quedan a discreción del gerente.|재량|환불은 관리자의 재량입니다.|酌情决定|退款由经理酌情决定。
 impeccable-1|impecable|El servicio fue impecable.|흠잡을 데 없는|서비스가 흠잡을 데 없었습니다.|无可挑剔|服务无可挑剔。
-flawless-1|sin fallos|La presentación fue sin fallos.|결점 없는|발표가 완벽했습니다.|完美无瑕|演示完美无瑕。
+flawless-1|sin fallos|La presentación fue sin fallos.|결점 없는|발표에 결점이 없었습니다.|完美无瑕|演示完美无瑕。
 superb-1|soberbio|La comida estaba soberbia.|최상의|음식이 최상이었습니다.|极佳|饭菜极佳。
-mediocre-1|mediocre|La comida era mediocre.|평범한|음식은 그저 그랬습니다.|平庸|饭菜很平庸。
+mediocre-1|mediocre|La comida era mediocre.|평범한|음식은 평범했습니다.|平庸|饭菜很平庸。
 subpar-1|deficiente|Recibimos materiales deficientes.|기준 이하의|기준 이하의 자재를 받았습니다.|不合格|我们收到了不合格的材料。

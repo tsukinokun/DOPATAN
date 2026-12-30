@@ -8,7 +8,7 @@ corroborate-1|doğrulamak|подкрепля́ть|Veriler teorimizi doğruluyor
 substantiate-1|kanıtlamak|обосно́вывать|İddianızı kanıtlayabilir misiniz?|Можете обосновать своё утверждение?
 ascertain-1|tespit etmek|устана́вливать|Gerçekleri tespit etmemiz gerekiyor.|Нам нужно установить факты.
 discern-1|ayırt etmek|различа́ть|Farkı ayırt etmek zor.|Разницу трудно различить.
-deduce-1|sonuç çıkarmak|выводи́ть|Verilerden nedeni çıkarabiliriz.|Причину можно вывести из данных.
+deduce-1|sonuç çıkarmak|вы́вести|Verilerden nedeni çıkarabiliriz.|Причину можно вывести из данных.
 infer-1|çıkarım yapmak|заключа́ть|Bu sonuçlardan ne çıkarabiliriz?|Что мы можем заключить из этих результатов?
 speculate-1|spekülasyon yapmak|гада́ть|Spekülasyon yapmak için çok erken.|Гадать ещё слишком рано.
 contemplate-1|düşünmek|обду́мывать|Kariyer değişikliğini düşünüyor.|Она обдумывает смену карьеры.
@@ -22,7 +22,7 @@ outline-2|ana hatlarıyla anlatmak|излага́ть в о́бщих черта
 underscore-1|altını çizmek|подчёркивать|Rapor değişim ihtiyacının altını çiziyor.|Отчёт подчёркивает необходимость перемен.
 stress-1|vurgulamak|акценти́ровать|Güvenliğin önemini vurguladı.|Она акцентировала важность безопасности.
 concede-1|kabullenmek|признава́ть|Planın sorunları olduğunu kabullendi.|Он признал, что у плана есть проблемы.
-dispute-2|itiraz etmek|оспа́ривать|Müşteri ücrete itiraz etti.|Клиент оспорил списание.
+dispute-2|itiraz etmek|оспо́рить|Müşteri ücrete itiraz etti.|Клиент оспорил списание.
 refute-1|çürütmek|опроверга́ть|Şirket iddiaları çürüttü.|Компания опровергла обвинения.
 contradict-1|çelişmek|противоре́чить|İki rapor birbiriyle çelişiyor.|Два отчёта противоречат друг другу.
 comprehensive-1|kapsamlı|всесторо́нний|Kapsamlı bir eğitim programı sunuyoruz.|Мы предлагаем всестороннюю программу обучения.
@@ -81,7 +81,7 @@ subsequent-1|sonraki|после́дующий|Sonraki toplantılar çevrimiçi y
 subsequently-1|ardından|впосле́дствии|İki bin onda katıldı ve ardından genel müdür oldu.|Он пришёл в две тысячи десятом и впоследствии стал генеральным директором.
 prior-1|önceki|предвари́тельный|Önceden deneyim gerekmiyor.|Предварительный опыт не нужен.
 foregoing-1|önceki|предше́ствующий|Lütfen önceki bölümü okuyun.|Прочитайте, пожалуйста, предшествующий раздел.
-respective-1|kendi|соотве́тствующий|Kendi ofislerine döndüler.|Они вернулись в свои офисы.
+respective-1|kendi|соотве́тствующий|Kendi ofislerine döndüler.|Они вернулись в свои соответствующие офисы.
 respectively-1|sırasıyla|соотве́тственно|Satışlar sırasıyla yüzde beş ve yüzde sekiz arttı.|Продажи выросли на пять и восемь процентов соответственно.
 collectively-1|topluca|сообща́|Personel topluca bağış yapmaya karar verdi.|Сотрудники сообща решили сделать пожертвование.
 deliberation-1|müzakere|обсужде́ние|Uzun bir müzakereden sonra ikinci planı seçtik.|После долгого обсуждения мы выбрали второй план.
@@ -110,13 +110,13 @@ disseminate-1|yaymak|распространя́ть|Bilgileri çevrimiçi yayıy
 relay-1|aktarmak|передава́ть|Lütfen haberi ekibinize aktarın.|Пожалуйста, передайте новость команде.
 notification-1|bildirim|уведомле́ние|E-postayla bir bildirim alacaksınız.|Вы получите уведомление по почте.
 reminder-1|hatırlatma|напомина́ние|Bu yarınki toplantı için bir hatırlatma.|Это напоминание о завтрашнем совещании.
-follow-up-1|takip etmek|сле́довать|Bir e-postayla takip edeceğim.|Я пришлю письмо вдогонку.
+follow-up-1|takip etmek|присла́ть вдого́нку|Bir e-postayla takip edeceğim.|Я пришлю письмо вдогонку.
 follow-up-2|takip|повто́рное сообще́ние|Gelecek hafta bir takip mesajı göndereceğiz.|На следующей неделе мы пришлём повторное сообщение.
 correspond-1|uyuşmak|совпада́ть|Rakamlar uyuşmuyor.|Цифры не совпадают.
 cc-1|bilgi olarak eklemek|ста́вить в ко́пию|Lütfen beni e-postaya bilgi olarak ekleyin.|Пожалуйста, поставьте меня в копию письма.
 recipient-1|alıcı|получа́тель|Paketi alıcı imzalamalı.|Получатель должен расписаться за посылку.
 sender-1|gönderici|отправи́тель|Lütfen mektubu göndericiye iade edin.|Пожалуйста, верните письмо отправителю.
-undeliverable-1|teslim edilemez|недоста́вленный|E-posta teslim edilemedi.|Письмо не было доставлено.
+undeliverable-1|teslim edilemez|недоста́вленный|E-posta teslim edilemedi.|Письмо оказалось недоставленным.
 postmark-1|posta damgası|почто́вый ште́мпель|Başvuruların posta damgası en geç bir haziran olmalı.|На заявках должен быть почтовый штемпель не позднее первого июня.
 registered-mail-1|taahhütlü posta|заказно́е письмо́|Sözleşme taahhütlü postayla gönderildi.|Договор отправили заказным письмом.
 interpreter-1|tercüman|перево́дчик|Toplantı için bir tercüman tuttuk.|Мы наняли переводчика для совещания.
@@ -140,11 +140,11 @@ standby-1|yedek|в листе́ ожида́ния|Yedek listesindeyim.|Я в л
 reroute-1|güzergâhını değiştirmek|перенаправля́ть|Fırtına nedeniyle uçuşun güzergâhı değiştirildi.|Из-за шторма рейс перенаправили.
 divert-1|yönlendirmek|направля́ть в объе́зд|Trafik kazanın etrafından yönlendiriliyor.|Движение направляют в объезд места аварии.
 stopover-1|ara durak|остано́вка|Dubai'de bir ara durağımız var.|У нас остановка в Дубае.
-jet-lag-1|jet lag|сбой биори́тмов|Hâlâ jet lag yaşıyorum.|Я всё ещё страдаю от смены часовых поясов.
+jet-lag-1|jet lag|сбой биори́тмов|Hâlâ jet lag yaşıyorum.|У меня всё ещё сбой биоритмов после перелёта.
 time-zone-1|saat dilimi|часово́й по́яс|Londra farklı bir saat diliminde.|Лондон в другом часовом поясе.
 expatriate-1|yurt dışında yaşayan|экспа́т|Bu bölgede yurt dışında yaşayan birçok kişi var.|В этом районе живёт много экспатов.
 relocation-1|taşınma|перее́зд|Şirket taşınma masraflarını ödedi.|Компания оплатила её переезд.
-congestion-1|tıkanıklık|зато́р|Trafik tıkanıklığı burada büyük bir sorun.|Пробки здесь — большая проблема.
+congestion-1|tıkanıklık|про́бка|Trafik tıkanıklığı burada büyük bir sorun.|Пробки здесь — большая проблема.
 gridlock-1|trafik kilidi|тра́нспортный колла́пс|Kardan sonra şehirde trafik kilitlendi.|После снегопада в городе случился транспортный коллапс.
 transit-1|toplu taşıma|обще́ственный тра́нспорт|Şehir toplu taşımaya yatırım yapıyor.|Город вкладывает в общественный транспорт.
 thoroughfare-1|ana cadde|магистра́ль|Ana cadde kasabanın en işlek caddesi.|Главная улица — самая оживлённая магистраль города.

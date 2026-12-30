@@ -18,7 +18,7 @@ correspond-1|corresponder|Las cifras no corresponden.|일치하다|숫자가 일
 cc-1|enviar copia|Envíeme copia del correo.|참조하다|이메일에 저를 참조해 주세요.|抄送给|请把邮件抄送给我。
 recipient-1|destinatario|El destinatario debe firmar al recibir el paquete.|수취인|수취인이 소포 수령 서명을 해야 합니다.|收件人|收件人必须签收包裹。
 sender-1|remitente|Devuelva la carta al remitente.|발신인|편지를 발신인에게 돌려보내 주세요.|寄件人|请把信退还给寄件人。
-undeliverable-1|imposible de entregar|El correo no se pudo entregar.|배달 불가능한|그 이메일은 전달되지 않았습니다.|无法投递|这封邮件无法投递。
+undeliverable-1|imposible de entregar|El correo no se pudo entregar.|배달 불가능한|그 이메일은 배달 불가능한 상태였습니다.|无法投递|这封邮件无法投递。
 postmark-1|matasellos|Las solicitudes deben tener matasellos del uno de junio o anterior.|소인|신청서는 6월 1일 이전 소인이 찍혀 있어야 합니다.|邮戳|申请书的邮戳日期必须在六月一日或之前。
 registered-mail-1|correo certificado|El contrato se envió por correo certificado.|등기 우편|계약서는 등기 우편으로 보냈습니다.|挂号信|合同是用挂号信寄出的。
 interpreter-1|intérprete|Contratamos a un intérprete para la reunión.|통역사|회의를 위해 통역사를 고용했습니다.|口译员|我们为会议请了一位口译员。
@@ -51,7 +51,7 @@ gridlock-1|paralización del tráfico|La ciudad quedó paralizada tras la nevada
 transit-1|tránsito|La ciudad invierte en transporte de tránsito público.|대중교통|그 도시는 대중교통에 투자하고 있습니다.|公共交通|这座城市正在投资公共交通。
 thoroughfare-1|vía principal|La calle Mayor es la vía principal más concurrida del pueblo.|큰길|중앙로는 마을에서 가장 붐비는 큰길입니다.|大街|主街是镇上最繁忙的大街。
 vicinity-1|alrededores|Hay muchos hoteles en los alrededores.|부근|부근에 호텔이 많습니다.|附近一带|附近一带有很多酒店。
-proximity-1|proximidad|La proximidad del hotel al aeropuerto es práctica.|근접성|호텔이 공항과 가까워서 편리합니다.|邻近|酒店邻近机场,很方便。
+proximity-1|proximidad|La proximidad del hotel al aeropuerto es práctica.|근접성|호텔은 공항과의 근접성 덕분에 편리합니다.|邻近|酒店邻近机场,很方便。
 adjacent-1|adyacente|El aparcamiento es adyacente al hotel.|인접한|주차장은 호텔에 인접해 있습니다.|毗邻|停车场毗邻酒店。
 secluded-1|apartado|Nos alojamos en una casa de playa apartada.|외딴|우리는 외딴 해변 별장에 묵었습니다.|僻静|我们住在一栋僻静的海滨小屋里。
 picturesque-1|pintoresco|Es un pueblo pintoresco.|그림 같은|그곳은 그림 같은 마을입니다.|如画|这是一个风景如画的村庄。
@@ -79,7 +79,7 @@ metropolitan-1|metropolitano|El área metropolitana tiene diez millones de habit
 heritage-1|patrimonio|El templo es Patrimonio de la Humanidad.|유산|그 사원은 세계 유산입니다.|遗产|这座寺庙是世界遗产。
 monument-1|monumento|Visitamos un monumento famoso.|기념물|유명한 기념물을 방문했습니다.|纪念碑|我们参观了一座著名的纪念碑。
 memorial-1|memorial|El memorial honra a los soldados.|기념관|그 기념관은 군인들을 기립니다.|纪念馆|这座纪念馆是为纪念士兵而建的。
-pavilion-1|pabellón|Visite el pabellón de Japón en la feria.|전시관|박람회의 일본관을 방문하세요.|展馆|请参观博览会上的日本馆。
+pavilion-1|pabellón|Visite el pabellón de Japón en la feria.|전시관|박람회의 일본 전시관을 방문하세요.|展馆|请参观博览会上的日本馆。
 gratuity-1|propina|Se añade una propina del quince por ciento a la cuenta.|봉사료|계산서에 15퍼센트의 봉사료가 추가됩니다.|小费|账单中加收百分之十五的小费。
 cybersecurity-1|ciberseguridad|Invertimos mucho en ciberseguridad.|사이버 보안|우리는 사이버 보안에 많이 투자합니다.|网络安全|我们在网络安全方面投入很大。
 firewall-1|cortafuegos|El cortafuegos bloquea las conexiones desconocidas.|방화벽|방화벽이 알 수 없는 연결을 차단합니다.|防火墙|防火墙会阻止未知连接。
@@ -90,7 +90,7 @@ algorithm-1|algoritmo|La aplicación usa un algoritmo para sugerir productos.|�
 artificial-intelligence-1|inteligencia artificial|La inteligencia artificial está cambiando muchos trabajos.|인공 지능|인공 지능이 많은 일자리를 바꾸고 있습니다.|人工智能|人工智能正在改变很多工作。
 automation-1|automatización|La automatización ha reducido los costes.|자동화|자동화로 비용이 줄었습니다.|自动化技术|自动化降低了成本。
 digitize-1|digitalizar|Estamos digitalizando nuestros archivos antiguos.|디지털화하다|오래된 기록을 디지털화하고 있습니다.|数字化|我们正在把旧档案数字化。
-integrate-1|integrarse|La nueva aplicación se integra con su calendario.|통합하다|새 앱은 캘린더와 연동됩니다.|整合|新应用可以与您的日历整合。
+integrate-1|integrarse|La nueva aplicación se integra con su calendario.|연동되다|새 앱은 캘린더와 연동됩니다.|整合|新应用可以与您的日历整合。
 deploy-1|desplegar|Desplegaremos el nuevo sistema el próximo mes.|도입하다|다음 달에 새 시스템을 도입합니다.|部署|我们下个月部署新系统。
 migrate-1|migrar|Migraremos todos los datos al nuevo servidor.|이전하다|모든 데이터를 새 서버로 옮길 것입니다.|迁移|我们将把所有数据迁移到新服务器。
 pilot-program-1|programa piloto|Iniciamos un programa piloto en dos tiendas.|시범 사업|두 매장에서 시범 사업을 시작했습니다.|试点项目|我们在两家店启动了试点项目。
@@ -137,9 +137,9 @@ account-for-1|representar|Las ventas en línea representan el cuarenta por cient
 attribute-to-1|atribuir|Atribuimos nuestro éxito a nuestro personal.|덕분으로 돌리다|우리의 성공은 직원들 덕분입니다.|归功于|我们把成功归功于员工。
 boil-down-to-1|reducirse a|Estos problemas se reducen al dinero.|결국 귀결되다|이 문제들은 결국 돈 문제로 귀결됩니다.|归根到底|这些问题归根到底是钱的问题。
 bring-about-1|provocar|El nuevo director ejecutivo provocará muchos cambios.|가져오다|새 최고 경영자는 많은 변화를 가져올 것입니다.|带来变化|新任首席执行官将带来很多变化。
-bring-up-1|sacar a colación|Saque el tema en la reunión.|꺼내다|회의에서 그 문제를 꺼내 주세요.|提出|请在会上提出这个问题。
+bring-up-1|sacar a colación|Saque el tema a colación en la reunión.|꺼내다|회의에서 그 문제를 꺼내 주세요.|提出|请在会上提出这个问题。
 brush-up-on-1|repasar idioma|Tengo que repasar mi francés.|다시 다듬다|프랑스어 실력을 다시 다듬어야 합니다.|温习|我需要温习一下法语。
-build-up-1|acumular|Tenemos que acumular ahorros.|쌓아 올리다|저축을 늘려야 합니다.|积累|我们需要积累存款。
+build-up-1|acumular|Tenemos que acumular ahorros.|늘리다|저축을 늘려야 합니다.|积累|我们需要积累存款。
 carry-over-1|trasladar al año siguiente|Puede trasladar los días de permiso no usados al año siguiente.|이월하다|사용하지 않은 휴가는 내년으로 이월할 수 있습니다.|结转|未用完的假期可以结转到明年。
 cut-back-1|recortar gastos|Tenemos que recortar gastos.|줄이다|지출을 줄여야 합니다.|缩减开支|我们需要缩减开支。
 draw-up-1|redactar contrato|El abogado redactará el contrato.|작성하다|변호사가 계약서를 작성할 것입니다.|拟定|律师将拟定合同。
@@ -155,7 +155,7 @@ iron-out-1|limar|Tenemos que limar algunos detalles.|조율하다|몇 가지 세
 kick-off-1|dar inicio|Daremos inicio a la reunión a las nueve.|시작하다|9시에 회의를 시작하겠습니다.|开始会议|我们九点开始开会。
 lay-out-1|exponer|Ella expondrá el plan para el próximo año.|제시하다|그녀가 내년 계획을 제시할 것입니다.|阐述|她将阐述明年的计划。
 live-up-to-1|estar a la altura|El hotel no estuvo a la altura de nuestras expectativas.|부응하다|그 호텔은 우리 기대에 부응하지 못했습니다.|不负|这家酒店没有达到我们的期望。
-look-up-to-1|admirar|Muchos trabajadores jóvenes la admiran.|우러러보다|많은 젊은 직원들이 그녀를 존경합니다.|敬仰|很多年轻员工都敬仰她。
+look-up-to-1|admirar|Muchos trabajadores jóvenes la admiran.|존경하다|많은 젊은 직원들이 그녀를 존경합니다.|敬仰|很多年轻员工都敬仰她。
 make-up-for-1|recuperar|Recuperaremos el tiempo perdido.|만회하다|잃어버린 시간을 만회하겠습니다.|弥补|我们会弥补失去的时间。
 narrow-down-1|acotar|Acotamos la lista a tres candidatos.|좁히다|후보 명단을 세 명으로 좁혔습니다.|缩小范围|我们把名单缩小到三位候选人。
 opt-for-1|optar por|Muchos clientes optan por el tamaño grande.|택하다|많은 고객이 큰 사이즈를 택합니다.|选用|很多顾客选用大号。

@@ -46,15 +46,15 @@ best-1|mejor|Este es el mejor hotel de la ciudad.|최고의|이곳은 시내 최
 favorite-1|favorito|¿Cuál es tu restaurante favorito?|가장 좋아하는|가장 좋아하는 식당이 어디예요?|最喜欢|你最喜欢的餐厅是哪家?
 happy-1|feliz|Estamos felices de ayudarle.|기쁜|도와드릴 수 있어 기쁩니다.|乐意|我们很乐意帮助您。
 pleased-1|complacido|Nos complace anunciar nuestro nuevo producto.|기쁘게 생각하는|신제품을 발표하게 되어 기쁘게 생각합니다.|高兴|我们很高兴宣布推出新产品。
-sorry-1|apenado|Siento mucho el retraso.|미안한|늦어서 미안합니다.|抱歉|抱歉来晚了。
-glad-1|contento|Me alegra que hayas podido venir.|반가운|와 주셔서 반갑습니다.|开心|你能来我很开心。
+sorry-1|apenado|Estoy muy apenado por el retraso.|미안한|늦어서 미안합니다.|抱歉|抱歉来晚了。
+glad-1|contento|Estoy contento de que hayas podido venir.|반가운|와 주셔서 반갑습니다.|开心|你能来我很开心。
 interested-1|interesado|¿Está interesado en esta oferta?|관심 있는|이 제안에 관심 있으세요?|感兴趣|您对这个优惠感兴趣吗?
 interesting-1|interesante|La charla fue muy interesante.|재미있는|그 강연은 아주 재미있었습니다.|有趣|那个讲座非常有趣。
 tired-1|cansado|Estoy cansado después del largo vuelo.|피곤한|긴 비행 후라 피곤합니다.|累|长途飞行之后我很累。
 sick-1|enfermo|Él llamó diciendo que estaba enfermo.|아픈|그는 오늘 아파서 쉰다고 연락했습니다.|生病|他今天打电话请了病假。
 healthy-1|saludable|El comedor ofrece comidas saludables.|건강한|구내식당은 건강한 식사를 제공합니다.|健康|食堂提供健康的饭菜。
 friendly-1|amable|El personal es muy amable.|친절한|직원들이 아주 친절합니다.|友好|工作人员非常友好。
-kind-1|bondadoso|Gracias por sus palabras tan amables.|다정한|다정한 말씀 감사합니다.|亲切|谢谢您亲切的话语。
+kind-1|amable|Gracias por sus palabras tan amables.|다정한|다정한 말씀 감사합니다.|亲切|谢谢您亲切的话语。
 polite-1|educado|Sea educado con todos los clientes.|예의 바른|모든 고객에게 예의 바르게 대해 주세요.|有礼貌|请对每位顾客都有礼貌。
 helpful-1|útil|Gracias por el consejo tan útil.|도움이 되는|도움이 되는 조언 감사합니다.|有帮助|谢谢你有帮助的建议。
 useful-1|práctico|Esta aplicación es muy práctica para los viajeros.|유용한|이 앱은 여행자에게 아주 유용합니다.|有用|这个应用对旅行者很有用。
@@ -79,7 +79,7 @@ recent-1|reciente|¿Leíste el artículo reciente?|최근의|최근 기사를 �
 current-1|actual|¿Cuál es su dirección actual?|현재의|현재 주소가 어떻게 되세요?|目前|您目前的地址是什么?
 daily-1|diario|Ella revisa el informe diario de ventas.|매일의|그녀는 매일의 매출 보고서를 확인합니다.|每天|她每天查看销售日报。
 weekly-1|semanal|Tenemos una reunión semanal del equipo.|매주의|우리는 매주 팀 회의를 합니다.|每周|我们每周开一次团队会议。
-monthly-1|mensual|Entregue su informe mensual, por favor.|매월의|월간 보고서를 제출해 주세요.|每月|请提交您的月度报告。
+monthly-1|mensual|Entregue su informe mensual, por favor.|매월의|매월 보고서를 제출해 주세요.|每月|请提交您的月度报告。
 annual-1|anual|La reunión anual se celebra en junio.|연례의|연례 회의는 6월에 열립니다.|年度|年度会议在六月举行。
 today-1|hoy|La tienda está cerrada hoy.|오늘|가게는 오늘 문을 닫습니다.|今天|商店今天不营业。
 tomorrow-1|mañana|El paquete llegará mañana.|내일|소포는 내일 도착합니다.|明天|包裹明天到。
@@ -108,10 +108,10 @@ week-1|semana|La conferencia dura una semana.|주|회의는 일주일 동안 계
 month-1|mes|Las ventas fueron altas el mes pasado.|달|지난달 매출이 높았습니다.|月|上个月销售额很高。
 year-1|año|La empresa se fundó hace diez años.|년|그 회사는 10년 전에 설립되었습니다.|年|公司是十年前成立的。
 weekend-1|fin de semana|La tienda tiene mucho movimiento los fines de semana.|주말|가게는 주말에 붐빕니다.|周末|商店周末很忙。
-holiday-1|día festivo|La oficina cierra los días festivos nacionales.|공휴일|사무실은 국경일에 쉽니다.|节假日|办公室在法定节假日关闭。
+holiday-1|día festivo|La oficina cierra los días festivos nacionales.|공휴일|사무실은 공휴일에 쉽니다.|节假日|办公室在法定节假日关闭。
 morning-1|mañana|La reunión es por la mañana.|아침|회의는 아침에 있습니다.|早上|会议在早上。
 afternoon-1|tarde|Estoy libre esta tarde.|오후|오늘 오후에는 시간이 있습니다.|下午|我今天下午有空。
-evening-1|noche|La cena empieza a las seis de la tarde.|저녁|저녁 식사는 저녁 6시에 시작합니다.|晚上|晚宴晚上六点开始。
+evening-1|tarde|La cena empieza a las seis de la tarde.|저녁|저녁 식사는 저녁 6시에 시작합니다.|晚上|晚宴晚上六点开始。
 hour-1|hora|La reunión duró una hora.|시간|회의는 한 시간 동안 했습니다.|小时|会议开了一个小时。
 minute-1|minuto|El autobús pasa cada diez minutos.|분|버스는 10분마다 옵니다.|分钟|公交车每十分钟一班。
 date-1|fecha|Escriba la fecha arriba.|날짜|맨 위에 날짜를 써 주세요.|日期|请在顶部写上日期。

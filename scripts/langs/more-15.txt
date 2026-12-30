@@ -7,7 +7,7 @@ occupant-1|ocupante|Los ocupantes del edificio fueron evacuados.|거주자|건�
 spokesperson-1|portavoz|Un portavoz de la empresa hizo una declaración.|대변인|회사 대변인이 성명을 발표했습니다.|发言人|公司发言人发表了声明。
 correspondent-1|corresponsal|Ella es corresponsal en Londres.|특파원|그녀는 런던 특파원입니다.|驻外记者|她是驻伦敦的记者。
 laborer-1|jornalero|La granja contrata jornaleros en verano.|노동자|그 농장은 여름에 노동자를 고용합니다.|劳工|农场夏天雇用劳工。
-labor-1|mano de obra|Los costes de mano de obra están subiendo.|노동력|인건비가 오르고 있습니다.|人工|人工成本在上涨。
+labor-1|mano de obra|Los costes de mano de obra están subiendo.|인건비|인건비가 오르고 있습니다.|人工|人工成本在上涨。
 payroll-1|nómina|El departamento de nómina paga al personal cada mes.|급여 지급|급여 담당 부서는 매달 직원에게 급여를 지급합니다.|工资发放|工资部每月给员工发工资。
 paycheck-1|sueldo|Cobro el sueldo el viernes.|월급|저는 금요일에 월급을 받습니다.|工资单|我星期五领工资。
 expense-report-1|informe de gastos|Presente su informe de gastos antes del lunes.|경비 보고서|월요일까지 경비 보고서를 제출해 주세요.|报销单|请在星期一之前提交报销单。
@@ -17,9 +17,9 @@ purchase-order-1|orden de compra|Firme la orden de compra, por favor.|구매 주
 bid-1|oferta de licitación|Tres empresas presentaron ofertas para el proyecto.|입찰|세 회사가 그 프로젝트에 입찰했습니다.|投标|有三家公司为这个项目投标。
 auction-1|subasta|El cuadro se vendió en una subasta.|경매|그 그림은 경매에서 팔렸습니다.|拍卖|这幅画在拍卖会上卖出了。
 sum-1|suma|Pagaron una gran suma por el terreno.|액수|그들은 그 땅에 큰 액수를 지불했습니다.|一笔钱|他们花了一大笔钱买那块地。
-portion-1|ración|Las raciones en este restaurante son grandes.|분량|이 식당은 음식 양이 많습니다.|份量|这家餐厅的份量很大。
+portion-1|ración|Las raciones en este restaurante son grandes.|분량|이 식당은 음식 분량이 많습니다.|份量|这家餐厅的份量很大。
 proportion-1|proporción|Una gran proporción de nuestras ventas es en línea.|비율|우리 매출의 큰 비율이 온라인입니다.|比例|我们很大比例的销售额来自网上。
-percentage-1|porcentaje|¿Qué porcentaje del personal trabaja desde casa?|백분율|직원 중 몇 퍼센트가 재택근무를 하나요?|百分比|有百分之多少的员工在家办公?
+percentage-1|porcentaje|¿Qué porcentaje del personal trabaja desde casa?|퍼센트|직원 중 몇 퍼센트가 재택근무를 하나요?|百分比|有百分之多少的员工在家办公?
 ratio-1|relación|La relación entre hombres y mujeres es igual.|비|남녀 비가 같습니다.|比率|男女比率相同。
 dimension-1|dimensiones|¿Cuáles son las dimensiones de la caja?|치수|상자 치수가 어떻게 되나요?|尺寸|这个箱子的尺寸是多少?
 length-1|longitud|El puente tiene quinientos metros de longitud.|길이|그 다리는 길이가 500미터입니다.|长度|这座桥长五百米。
@@ -35,11 +35,11 @@ finding-1|hallazgo|Los hallazgos del estudio se publicarán.|조사 결과|연�
 evidence-1|prueba|No hay pruebas de un problema.|증거|문제가 있다는 증거는 없습니다.|证据|没有证据表明存在问题。
 fact-1|hecho|Compruebe los hechos antes de escribir.|사실|글을 쓰기 전에 사실을 확인하세요.|事实|写之前请核实事实。
 description-1|descripción|Escriba una breve descripción del producto.|설명|제품에 대한 짧은 설명을 써 주세요.|描述|请写一段简短的产品描述。
-describe-1|describir|¿Puede describir el problema?|묘사하다|문제를 설명해 주시겠어요?|描述|您能描述一下问题吗?
-explanation-1|explicación|Gracias por la explicación tan clara.|해설|명확한 설명 감사합니다.|解释|谢谢你清楚的解释。
+describe-1|describir|¿Puede describir el problema?|설명하다|문제를 설명해 주시겠어요?|描述|您能描述一下问题吗?
+explanation-1|explicación|Gracias por la explicación tan clara.|설명|명확한 설명 감사합니다.|解释|谢谢你清楚的解释。
 definition-1|definición|¿Cuál es la definición de esta palabra?|정의|이 단어의 정의가 뭔가요?|定义|这个词的定义是什么?
-term-1|plazo|El contrato tiene un plazo de vigencia de dos años.|조건|그 계약은 기간이 2년입니다.|期限|合同期限为两年。
-duration-1|duración|Permanezcan sentados durante toda la duración del vuelo.|지속 기간|비행하는 동안 내내 자리에 앉아 계세요.|期间|飞行期间请一直坐在座位上。
+term-1|plazo|El contrato tiene un plazo de vigencia de dos años.|기간|그 계약은 기간이 2년입니다.|期限|合同期限为两年。
+duration-1|duración|Permanezcan sentados durante toda la duración del vuelo.|지속 기간|비행 기간 내내 자리에 앉아 계세요.|期间|飞行期间请一直坐在座位上。
 interval-1|intervalo|Los autobuses pasan a intervalos de diez minutos.|간격|버스는 10분 간격으로 운행합니다.|间隔|公交车每隔十分钟一班。
 frequency-1|frecuencia|Aumentamos la frecuencia de los trenes.|빈도|열차 운행 빈도를 늘렸습니다.|频率|我们增加了火车的班次频率。
 sequence-1|secuencia|Ponga las páginas en secuencia.|차례|페이지를 차례대로 놓아 주세요.|次序|请把页面按次序排好。
@@ -73,11 +73,11 @@ prohibit-1|prohibir|Está prohibido fumar en el edificio.|금지하다|건물 �
 forbid-1|vedar|Las normas vedan comer en el laboratorio.|금하다|규칙상 실험실에서 음식을 먹는 것은 금합니다.|不准|规定不准在实验室吃东西。
 restrict-1|restringir|El acceso a esta zona está restringido.|제한되다|이 구역은 출입이 제한되어 있습니다.|限制|这个区域限制进入。
 limit-1|limitar|Limite su charla a diez minutos.|제한하다|발표는 10분으로 제한해 주세요.|限定|请把讲话限定在十分钟内。
-fulfill-1|tramitar|Tramitamos los pedidos en veinticuatro horas.|이행하다|주문은 24시간 안에 처리합니다.|履行|我们在二十四小时内处理订单。
+fulfill-1|tramitar|Tramitamos los pedidos en veinticuatro horas.|이행하다|주문은 24시간 안에 이행합니다.|履行|我们在二十四小时内处理订单。
 meet-2|cumplir|Debemos cumplir el plazo.|맞추다|마감을 맞춰야 합니다.|赶上|我们必须赶在期限前完成。
 process-2|procesar|Su pedido se está procesando.|처리하다|주문이 처리되고 있습니다.|处理中|您的订单正在处理中。
 sort-1|clasificar|Clasifique el correo por departamento.|분류하다|우편물을 부서별로 분류해 주세요.|分拣|请按部门分拣邮件。
-categorize-1|catalogar|Los libros están catalogados por tema.|범주화하다|책은 주제별로 분류되어 있습니다.|归类|书按主题归类。
+categorize-1|catalogar|Los libros están catalogados por tema.|분류하다|책은 주제별로 분류되어 있습니다.|归类|书按主题归类。
 weigh-1|pesar|El paquete pesa dos kilos.|무게가 나가다|소포는 2킬로그램이 나갑니다.|重达|包裹重两公斤。
 lift-1|levantar|No levante cajas pesadas solo.|들어 올리다|무거운 상자를 혼자 들어 올리지 마세요.|抬起|请不要一个人抬重箱子。
 pour-1|servir|El camarero está sirviendo agua.|따르다|웨이터가 물을 따르고 있습니다.|倒|服务员正在倒水。
@@ -90,7 +90,7 @@ represent-2|significar|La línea azul significa las ventas.|나타내다|파란 
 symbolize-1|simbolizar|El logotipo simboliza la paz.|상징하다|그 로고는 평화를 상징합니다.|象征|这个标志象征和平。
 reflect-1|reflejar|El precio refleja la alta calidad.|반영하다|가격은 높은 품질을 반영합니다.|反映|价格反映了高品质。
 illustrate-1|ilustrar|El gráfico ilustra la subida de las ventas.|보여 주다|그래프는 매출 증가를 보여 줍니다.|说明|图表说明了销售额的增长。
-compile-1|recopilar|Recopilamos una lista de proveedores.|편집하다|공급업체 목록을 정리해 만들었습니다.|汇编|我们汇编了一份供应商名单。
+compile-1|recopilar|Recopilamos una lista de proveedores.|정리하다|공급업체 목록을 정리해 만들었습니다.|汇编|我们汇编了一份供应商名单。
 gather-1|reunirse|Reúnanse en el vestíbulo a las nueve.|모이다|9시에 로비로 모여 주세요.|集合|请九点在大堂集合。
 collect-1|recolectar|Recolectamos pilas usadas.|수거하다|사용한 건전지를 수거합니다.|收集|我们收集废旧电池。
 assemble-2|congregarse|El personal se congregó en el salón.|집합하다|직원들이 홀에 집합했습니다.|聚集|员工们聚集在大厅里。
@@ -121,8 +121,8 @@ positive-1|positivo|Recibimos comentarios positivos de los clientes.|긍정적�
 negative-1|negativo|La tormenta tuvo un efecto negativo en las ventas.|부정적인|폭풍이 매출에 부정적인 영향을 미쳤습니다.|负面|暴风雨对销售产生了负面影响。
 neutral-1|neutral|La reunión se celebrará en un lugar neutral.|중립적인|회의는 중립적인 장소에서 열립니다.|中立|会议将在一个中立的地点举行。
 fair-2|justo|Todos deberían tener una oportunidad justa.|공정한|모두가 공정한 기회를 얻어야 합니다.|公平|每个人都应该有公平的机会。
-honest-1|honesto|Gracias por tu opinión honesta.|정직한|솔직한 의견 감사합니다.|诚实|谢谢你诚实的意见。
-generous-1|generoso|Gracias por tu generoso regalo.|너그러운|후한 선물 감사합니다.|慷慨|谢谢你慷慨的礼物。
+honest-1|honesto|Gracias por tu opinión honesta.|솔직한|솔직한 의견 감사합니다.|诚实|谢谢你诚实的意见。
+generous-1|generoso|Gracias por tu generoso regalo.|후한|후한 선물 감사합니다.|慷慨|谢谢你慷慨的礼物。
 cooperative-1|colaborador|El personal fue muy colaborador.|협조적인|직원들이 아주 협조적이었습니다.|合作的|工作人员非常配合。
 knowledgeable-1|entendido|Nuestro personal es amable y entendido.|박식한|저희 직원들은 친절하고 박식합니다.|知识渊博|我们的员工友好且知识渊博。
 talented-1|talentoso|Ella es una diseñadora talentosa.|재능 있는|그녀는 재능 있는 디자이너입니다.|有才华|她是一位有才华的设计师。
@@ -131,7 +131,7 @@ original-2|original|Su diseño es muy original.|독창적인|그녀의 디자인
 sophisticated-1|sofisticado|El hotel tiene un diseño sofisticado.|세련된|그 호텔은 디자인이 세련되었습니다.|精致|这家酒店的设计很精致。
 elegant-1|elegante|El restaurante es elegante pero no caro.|우아한|그 식당은 우아하지만 비싸지 않습니다.|优雅|这家餐厅很优雅,但不贵。
 luxurious-1|lujoso|Nos alojamos en un hotel lujoso.|호화로운|우리는 호화로운 호텔에 묵었습니다.|豪华|我们住在一家豪华酒店。
-luxury-1|lujo|La tienda vende artículos de lujo.|사치품|그 가게는 명품을 팝니다.|奢侈品|这家店卖奢侈品。
+luxury-1|lujo|La tienda vende artículos de lujo.|명품|그 가게는 명품을 팝니다.|奢侈品|这家店卖奢侈品。
 comfortable-1|cómodo|Los asientos son muy cómodos.|편안한|좌석이 아주 편안합니다.|舒适|座位非常舒适。
 cozy-1|acogedor|La cafetería es pequeña y acogedora.|아늑한|그 카페는 작고 아늑합니다.|温馨|这家咖啡馆小而温馨。
 crowd-1|multitud|Una gran multitud se reunió en la plaza.|군중|광장에 많은 군중이 모였습니다.|人群|广场上聚集了一大群人。
@@ -158,4 +158,4 @@ reimburse-1|reembolsar|La empresa le reembolsará los gastos de viaje.|변제하
 audit-1|auditoría|La auditoría anual empieza la próxima semana.|감사|연례 감사가 다음 주에 시작됩니다.|审计|年度审计下周开始。
 fiscal-1|fiscal|Las ventas subieron en el último año fiscal.|회계 연도의|지난 회계 연도에 매출이 올랐습니다.|财政|上一财政年度销售额上升了。
 merger-1|fusión|La fusión se anunció hoy.|합병|오늘 합병이 발표되었습니다.|合并案|合并案今天宣布了。
-mandatory-1|preceptivo|La asistencia es preceptiva para todo el personal.|강제적인|모든 직원은 반드시 참석해야 합니다.|强制性|全体员工必须参加。
+mandatory-1|preceptivo|La asistencia es preceptiva para todo el personal.|의무적인|모든 직원은 의무적으로 참석해야 합니다.|强制性|全体员工必须参加。

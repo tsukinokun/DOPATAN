@@ -5,7 +5,7 @@ promptly-1|puntualmente|La reunión empezará a las nueve en punto.|정각에|�
 confidential-1|confidencial|Esta información es estrictamente confidencial.|기밀의|이 정보는 엄격히 기밀입니다.|机密|这些信息是严格保密的。
 sensitive-1|delicado|No comparta datos delicados por correo.|민감한|민감한 데이터는 이메일로 공유하지 마세요.|敏感|请不要通过邮件分享敏感数据。
 disclose-1|revelar|La empresa no reveló el precio.|공개하다|그 회사는 가격을 공개하지 않았습니다.|透露|公司没有透露价格。
-vendor-1|proveedor|Buscamos un nuevo vendedor externo.|납품업체|새 납품업체를 찾고 있습니다.|卖方|我们正在寻找新的卖方。
+vendor-1|proveedor|Buscamos un nuevo proveedor externo.|납품업체|새 납품업체를 찾고 있습니다.|卖方|我们正在寻找新的卖方。
 distributor-1|distribuidor|El distribuidor vende nuestros productos en Asia.|유통업체|그 유통업체가 아시아에서 우리 제품을 팝니다.|经销商|经销商在亚洲销售我们的产品。
 wholesale-1|al por mayor|Compramos a precios al por mayor.|도매의|우리는 도매가로 구입합니다.|批发|我们以批发价购买。
 retail-1|al por menor|El precio al por menor es de cincuenta dólares.|소매의|소매가는 50달러입니다.|零售|零售价是五十美元。
@@ -40,7 +40,7 @@ return-3|rendimiento|Esperamos un alto rendimiento de esta inversión.|수익률
 gain-1|aumento|La empresa informó de un aumento de las ventas.|증가|그 회사는 매출 증가를 발표했습니다.|增长|公司报告销售额有所增长。
 loss-1|pérdida|La tienda tuvo pérdidas el año pasado.|손실|그 가게는 작년에 손실을 냈습니다.|亏损|这家店去年亏损了。
 deficit-1|déficit|La ciudad tiene un déficit presupuestario.|적자|그 시는 예산 적자 상태입니다.|赤字|这座城市有预算赤字。
-surplus-1|excedente|Este mes tenemos un excedente de papel.|흑자|이번 달에는 종이가 남습니다.|盈余|我们这个月的纸有富余。
+surplus-1|excedente|Este mes tenemos un excedente de papel.|여분|이번 달에는 종이 여분이 있습니다.|盈余|我们这个月的纸有富余。
 earnings-1|ganancias|Las ganancias trimestrales superaron lo esperado.|이익|분기 이익이 예상보다 높았습니다.|收益|季度收益高于预期。
 figure-1|cifra|Las cifras de ventas son buenas este mes.|수치|이번 달 매출 수치가 좋아 보입니다.|数字|这个月的销售数字看起来不错。
 statistics-1|estadísticas|Las estadísticas muestran un aumento de las ventas en línea.|통계|통계에 따르면 온라인 매출이 늘었습니다.|统计|统计显示网上销售额上升了。
@@ -135,7 +135,7 @@ promotion-1|ascenso|¡Felicidades por tu ascenso!|승진|승진 축하드립니�
 raise-1|aumento de sueldo|Ella le pidió un aumento de sueldo a su jefe.|임금 인상|그녀는 상사에게 임금 인상을 요청했습니다.|加薪|她向老板要求加薪。
 raise-2|subir|La tienda subirá los precios el próximo mes.|올리다|그 가게는 다음 달에 가격을 올릴 것입니다.|提高|商店下个月要提高价格。
 evaluation-1|evaluación|Su evaluación es la próxima semana.|평가|당신의 평가는 다음 주입니다.|评估|你的评估在下周。
-appraisal-1|evaluación|Las valoraciones anuales se hacen en marzo.|고과|연간 인사 고과는 3월에 있습니다.|考核|年度考核在三月进行。
+appraisal-1|evaluación|Las evaluaciones anuales se hacen en marzo.|고과|연간 인사 고과는 3월에 있습니다.|考核|年度考核在三月进行。
 assess-1|evaluar|Tenemos que evaluar los daños.|평가하다|피해를 평가해야 합니다.|评估|我们需要评估损失。
 productivity-1|productividad|El nuevo software mejoró la productividad.|생산성|새 소프트웨어가 생산성을 높였습니다.|生产率|新软件提高了生产率。
 productive-1|productivo|Fue una reunión muy productiva.|생산적인|아주 생산적인 회의였습니다.|富有成效|这是一次非常富有成效的会议。

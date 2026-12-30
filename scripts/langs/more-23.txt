@@ -5,24 +5,24 @@ misnomer-1|nombre inapropiado|El nombre regalo gratis es inapropiado.|잘못된 
 nuance-1|matiz|El traductor entendió cada matiz.|뉘앙스|번역가는 모든 뉘앙스를 이해했습니다.|细微差别|译者理解了每一处细微差别。
 paradigm-1|paradigma|Internet creó un nuevo paradigma de negocio.|패러다임|인터넷은 새로운 비즈니스 패러다임을 만들었습니다.|范式|互联网创造了一种新的商业范式。
 paucity-1|escasez|Hay escasez de datos.|빈약함|데이터가 빈약합니다.|匮乏|数据很匮乏。
-dearth-1|falta|Hay falta de trabajadores cualificados.|결핍|숙련 노동자가 부족합니다.|紧缺|熟练工人紧缺。
-plethora-1|plétora|Hay una plétora de opciones en línea.|과다|온라인에는 선택지가 넘쳐 납니다.|过多|网上的选择太多了。
+dearth-1|falta|Hay falta de trabajadores cualificados.|결핍|숙련 노동자가 결핍되어 있습니다.|紧缺|熟练工人紧缺。
+plethora-1|plétora|Hay una plétora de opciones en línea.|과다|온라인에는 선택지가 과다합니다.|过多|网上的选择太多了。
 proclivity-1|proclividad|Los clientes tienen proclividad por los descuentos.|성향|고객들은 할인을 좋아하는 성향이 있습니다.|偏好|顾客偏好折扣。
 propensity-1|propensión|Los jóvenes tienen propensión a comprar en línea.|경향|젊은이들은 온라인으로 쇼핑하는 경향이 있습니다.|倾向|年轻人倾向于网购。
 provenance-1|procedencia|Se desconoce la procedencia del cuadro.|출처|그 그림의 출처는 알려지지 않았습니다.|来源|这幅画的来源不明。
 ramification-1|ramificación|Debemos considerar las ramificaciones de la decisión.|파급 효과|결정의 파급 효과를 고려해야 합니다.|后果|我们必须考虑这个决定的后果。
 recompense-1|recompensa|Recibieron una recompensa por sus pérdidas.|보상|그들은 손실에 대한 보상을 받았습니다.|补偿|他们的损失得到了补偿。
-repercussion-1|repercusión|La decisión tuvo graves repercusiones.|악영향|그 결정은 심각한 영향을 낳았습니다.|严重影响|这个决定产生了严重影响。
+repercussion-1|repercusión|La decisión tuvo graves repercusiones.|악영향|그 결정은 심각한 악영향을 낳았습니다.|严重影响|这个决定产生了严重影响。
 reprieve-1|indulto|La fábrica obtuvo un indulto frente al cierre.|유예|그 공장은 폐쇄를 일시 유예받았습니다.|缓期|工厂暂时免于关闭。
 respite-1|respiro|Las vacaciones nos dieron un breve respiro.|한숨 돌림|휴가 덕분에 잠시 한숨 돌렸습니다.|喘息|假期让我们得到了短暂的喘息。
 retribution-1|represalia|Los empleados temen represalias si se quejan.|보복|직원들은 불만을 말하면 보복당할까 두려워합니다.|报复|员工担心投诉会遭到报复。
-semblance-1|apariencia|La vida volvió a cierta apariencia de normalidad.|겉모습|생활이 어느 정도 정상으로 돌아왔습니다.|表象|生活恢复了些许正常的样子。
+semblance-1|apariencia|La vida volvió a cierta apariencia de normalidad.|겉모습|생활이 어느 정도 정상의 겉모습을 되찾았습니다.|表象|生活恢复了些许正常的样子。
 stalemate-1|punto muerto|Las negociaciones terminaron en un punto muerto.|교착 상태|협상은 교착 상태로 끝났습니다.|僵持|谈判以僵持告终。
 impasse-1|callejón sin salida|Las negociaciones llegaron a un callejón sin salida.|난관|협상이 난관에 부딪혔습니다.|僵局|谈判陷入了僵局。
 tenet-1|principio básico|La honestidad es un principio básico de nuestra empresa.|신조|정직은 우리 회사의 기본 신조입니다.|信条|诚实是我们公司的基本信条。
 trajectory-1|trayectoria|La empresa está en una trayectoria ascendente.|궤도|회사가 상승 궤도에 있습니다.|轨道|公司正处于上升轨道。
 vestige-1|vestigio|Hay vestigios de la antigua muralla.|흔적|옛 성벽의 흔적이 남아 있습니다.|遗迹|这里有古城墙的遗迹。
-windfall-1|ganancia inesperada|La empresa obtuvo una ganancia inesperada de la venta.|횡재|그 회사는 매각으로 뜻밖의 큰 수익을 얻었습니다.|意外之财|公司从出售中获得了一笔意外之财。
+windfall-1|ganancia inesperada|La empresa obtuvo una ganancia inesperada de la venta.|횡재|그 회사는 매각으로 횡재를 했습니다.|意外之财|公司从出售中获得了一笔意外之财。
 zenith-1|cenit|La empresa estuvo en su cenit en los noventa.|전성기|그 회사는 1990년대에 전성기였습니다.|鼎盛时期|公司在九十年代处于鼎盛时期。
 pinnacle-1|cima|Ella llegó a la cima de su carrera.|정점|그녀는 경력의 정점에 이르렀습니다.|巅峰|她达到了职业生涯的巅峰。
 amortization-1|amortización|El periodo de amortización es de veinte años.|분할 상환|분할 상환 기간은 20년입니다.|分期偿还|分期偿还期限为二十年。
@@ -44,7 +44,7 @@ nonpayment-1|impago|Cortaron el servicio por impago.|미납|미납으로 서비�
 outlay-1|desembolso inicial|El desembolso inicial fue de cincuenta mil dólares.|지출액|초기 지출액은 5만 달러였습니다.|开支|初期开支是五万美元。
 overdraft-1|descubierto|Se le cobrará una comisión por descubierto.|당좌 대월|당좌 대월 시 수수료가 부과됩니다.|透支|透支会被收取手续费。
 payable-1|pagadero|El importe es pagadero en treinta días.|지급해야 할|금액은 30일 이내에 지급해야 합니다.|应付|该款项须在三十天内支付。
-receivable-1|por cobrar|Las cuentas por cobrar subieron este trimestre.|받을|이번 분기에 매출 채권이 늘었습니다.|应收|本季度应收账款增加了。
+receivable-1|por cobrar|Las cuentas por cobrar subieron este trimestre.|받을|이번 분기에 받을 돈이 늘었습니다.|应收|本季度应收账款增加了。
 proceeds-1|recaudación|La recaudación se destinará a beneficencia.|수익금|수익금은 자선 단체에 기부됩니다.|收益|收益将捐给慈善机构。
 promissory-note-1|pagaré|Él firmó un pagaré.|약속 어음|그는 약속 어음에 서명했습니다.|本票|他签了一张本票。
 restitution-1|restitución|El tribunal ordenó la restitución a las víctimas.|배상|법원은 피해자들에게 배상을 명령했습니다.|赔偿|法院下令向受害者作出赔偿。
@@ -60,11 +60,11 @@ injunction-1|orden judicial|El tribunal dictó una orden judicial contra la vent
 litigant-1|litigante|Ambos litigantes comparecieron ante el tribunal.|소송 당사자|양측 소송 당사자가 법정에 출석했습니다.|诉讼当事人|双方诉讼当事人都出庭了。
 subpoena-1|citación judicial|Él recibió una citación para testificar.|소환장|그는 증언하라는 소환장을 받았습니다.|传票|他收到了出庭作证的传票。
 tort-1|responsabilidad civil|Ella estudia derecho de responsabilidad civil.|불법 행위|그녀는 불법 행위법을 공부합니다.|侵权|她在学习侵权法。
-covenant-1|cláusula contractual|El préstamo tiene cláusulas estrictas.|계약 조항|그 대출에는 엄격한 약정이 있습니다.|契约条款|这笔贷款有严格的契约条款。
-bylaw-1|estatutos|La empresa cambió sus estatutos.|내규|그 회사는 정관을 바꿨습니다.|章程|公司修改了章程。
+covenant-1|cláusula contractual|El préstamo tiene cláusulas estrictas.|계약 조항|그 대출에는 엄격한 계약 조항이 있습니다.|契约条款|这笔贷款有严格的契约条款。
+bylaw-1|estatutos|La empresa cambió sus estatutos.|정관|그 회사는 정관을 바꿨습니다.|章程|公司修改了章程。
 proxy-1|por poder|Puede votar por poder.|대리인|대리인을 통해 투표할 수 있습니다.|委托代理|您可以委托代理人投票。
 ex-officio-1|nato|El director ejecutivo es miembro nato del comité.|당연직의|최고 경영자는 위원회의 당연직 위원입니다.|当然|首席执行官是委员会的当然成员。
-albeit-1|aunque|El plan funcionó, aunque lentamente.|비록|그 계획은 느리긴 했지만 효과가 있었습니다.|尽管|这个计划奏效了,尽管很慢。
+albeit-1|aunque|El plan funcionó, aunque lentamente.|비록|그 계획은 비록 느리긴 했지만 효과가 있었습니다.|尽管|这个计划奏效了,尽管很慢。
 expressly-1|expresamente|Está expresamente prohibido fumar.|명백히|흡연은 명백히 금지되어 있습니다.|明令|明令禁止吸烟。
 explicitly-1|explícitamente|Las normas prohíben explícitamente los teléfonos en el laboratorio.|명시적으로|규칙은 실험실에서 휴대폰 사용을 명시적으로 금지합니다.|明确地|规定明确禁止在实验室使用手机。
 implicitly-1|implícitamente|Él aceptó implícitamente el plan.|암묵적으로|그는 암묵적으로 그 계획에 동의했습니다.|默许|他默许了这个计划。
@@ -85,7 +85,7 @@ per-se-1|en sí|El precio en sí no es el problema.|그 자체|가격 그 자체
 de-facto-1|de facto|Ella es la líder de facto del equipo.|사실상의|그녀는 팀의 사실상 리더입니다.|实际上的|她是团队实际上的领导者。
 bona-fide-1|de buena fe|Esta es una oferta de buena fe.|진정한|이것은 진정한 제안입니다.|真诚|这是一个真诚的提议。
 ad-hoc-1|ad hoc|Se formó un comité ad hoc.|임시의|임시 특별 위원회가 구성되었습니다.|特设|成立了一个特设委员会。
-pro-rata-1|a prorrata|Su tarifa se calculará a prorrata.|비례 배분으로|요금은 일할 계산됩니다.|按比例|您的费用将按比例计算。
+pro-rata-1|a prorrata|Su tarifa se calculará a prorrata.|비례 배분으로|요금은 비례 배분으로 계산됩니다.|按比例|您的费用将按比例计算。
 per-capita-1|per cápita|La renta per cápita ha subido.|일인당|일인당 소득이 올랐습니다.|人均|人均收入提高了。
 status-quo-1|statu quo|Algunas personas prefieren el statu quo.|현상 유지|일부 사람들은 현상 유지를 선호합니다.|现状|有些人更喜欢维持现状。
 bottom-up-1|de abajo arriba|Usamos un enfoque de abajo arriba para planificar.|상향식의|우리는 상향식 계획 방식을 씁니다.|自下而上|我们采用自下而上的规划方式。
@@ -117,14 +117,14 @@ fortitude-1|fortaleza|Él mostró gran fortaleza durante su enfermedad.|불굴�
 magnanimous-1|magnánimo|Ella fue magnánima en la victoria.|너그러운|그녀는 승리했을 때 너그러웠습니다.|宽宏大量|她在胜利时表现得宽宏大量。
 benevolence-1|benevolencia|La fundadora era conocida por su benevolencia.|자애|창업자는 자애로운 사람으로 알려졌습니다.|仁慈|创始人以仁慈著称。
 altruistic-1|altruista|Ella tiene motivos altruistas.|이타적인|그녀에게는 이타적인 동기가 있습니다.|无私|她的动机是无私的。
-complacent-1|autocomplaciente|No podemos volvernos complacientes.|안주하는|우리는 안주해서는 안 됩니다.|自满|我们不能自满。
+complacent-1|complaciente|No podemos volvernos complacientes.|안주하는|우리는 안주해서는 안 됩니다.|自满|我们不能自满。
 apathetic-1|apático|Los votantes parecen apáticos.|냉담한|유권자들이 냉담해 보입니다.|冷漠|选民们似乎很冷漠。
 obstinate-1|obstinado|Él es demasiado obstinado para cambiar de opinión.|고집 센|그는 너무 고집이 세서 생각을 바꾸지 않습니다.|固执|他太固执了,不肯改变主意。
 stubborn-1|rebelde|La mancha rebelde no salía.|잘 안 지워지는|그 얼룩은 잘 지워지지 않았습니다.|顽固|这块顽固的污渍洗不掉。
 recalcitrant-1|recalcitrante|El gerente trató con un empleado recalcitrante.|반항적인|관리자는 반항적인 직원을 상대했습니다.|不服管教|经理应付了一个不服管教的员工。
 belligerent-1|beligerante|El cliente se puso beligerante.|공격적인|그 고객은 공격적으로 변했습니다.|好斗|那位顾客变得咄咄逼人。
 abrasive-1|áspero|Su trato áspero molestó a sus compañeros.|거친|그의 거친 태도가 동료들을 언짢게 했습니다.|粗鲁|他粗鲁的态度让同事们很不快。
-condescending-1|condescendiente|No sea condescendiente con los clientes.|거들먹거리는|고객을 깔보지 마세요.|居高临下|请不要对顾客居高临下。
+condescending-1|condescendiente|No sea condescendiente con los clientes.|거들먹거리는|고객에게 거들먹거리지 마세요.|居高临下|请不要对顾客居高临下。
 sycophant-1|adulador|El jefe estaba rodeado de aduladores.|아첨꾼|사장은 아첨꾼들에게 둘러싸여 있었습니다.|马屁精|老板身边围着一群马屁精。
 pragmatist-1|pragmatista|Ella es pragmatista, no soñadora.|실용주의자|그녀는 몽상가가 아니라 실용주의자입니다.|实用主义者|她是实用主义者,不是空想家。
 visionary-1|visionario|El fundador fue un verdadero visionario.|선각자|창업자는 진정한 선각자였습니다.|有远见的人|创始人是一位真正有远见的人。
@@ -134,15 +134,15 @@ neophyte-1|neófito|Como neófito, tenía mucho que aprender.|풋내기|풋내�
 veteran-1|veterano|Ella es una veterana del sector hotelero.|베테랑|그녀는 호텔업계의 베테랑입니다.|老手|她是酒店业的老手。
 connoisseur-1|entendido|Él es un entendido en vinos.|감정가|그는 와인 감정가입니다.|鉴赏家|他是一位葡萄酒鉴赏家。
 aficionado-1|aficionado|La tienda atrae a aficionados al jazz.|애호가|그 가게에는 재즈 애호가들이 모입니다.|爱好者|这家店吸引了很多爵士乐爱好者。
-adversary-1|adversario|Fueron adversarios en el tribunal.|적수|그들은 법정에서 맞섰습니다.|对手|他们在法庭上是对手。
+adversary-1|adversario|Fueron adversarios en el tribunal.|적수|그들은 법정에서 적수로 맞섰습니다.|对手|他们在法庭上是对手。
 protege-1|protegido|Ella fue protegida del famoso chef.|제자|그녀는 그 유명한 요리사의 제자였습니다.|门生|她是那位著名厨师的门生。
-confidant-1|confidente|Él es un confidente cercano del director ejecutivo.|막역한 친구|그는 최고 경영자의 측근입니다.|心腹|他是首席执行官的心腹。
+confidant-1|confidente|Él es un confidente cercano del director ejecutivo.|측근|그는 최고 경영자의 측근입니다.|心腹|他是首席执行官的心腹。
 envoy-1|enviado|El país envió un enviado a las negociaciones.|사절|그 나라는 회담에 사절을 보냈습니다.|特使|这个国家派特使参加会谈。
-emissary-1|emisario|El director ejecutivo envió un emisario a la reunión.|밀사|최고 경영자는 회의에 대리인을 보냈습니다.|使者|首席执行官派了一名使者去开会。
+emissary-1|emisario|El director ejecutivo envió un emisario a la reunión.|사절|최고 경영자는 회의에 사절을 보냈습니다.|使者|首席执行官派了一名使者去开会。
 abound-1|abundar|Las oportunidades abundan en este mercado.|많이 있다|이 시장에는 기회가 많습니다.|比比皆是|这个市场的机会比比皆是。
 acquiesce-1|consentir|La junta consintió el plan.|묵인하다|이사회는 그 계획을 묵인했습니다.|默认同意|董事会默认同意了这个计划。
 allay-1|disipar|El director ejecutivo intentó disipar los temores sobre recortes.|가라앉히다|최고 경영자는 감원에 대한 우려를 가라앉히려 했습니다.|消除|首席执行官试图消除大家对裁员的担忧。
-assuage-1|mitigar|La disculpa apenas mitigó su enfado.|달래 주다|사과는 그들의 분노를 별로 누그러뜨리지 못했습니다.|平息|道歉没能平息他们的愤怒。
+assuage-1|mitigar|La disculpa apenas mitigó su enfado.|달래 주다|사과는 그들의 분노를 별로 달래 주지 못했습니다.|平息|道歉没能平息他们的愤怒。
 belie-1|desmentir|Su cara tranquila desmentía su preocupación.|감추다|그녀의 차분한 얼굴은 걱정을 감추고 있었습니다.|掩饰|她平静的脸掩饰了内心的担忧。
 capitulate-1|capitular|La empresa por fin capituló ante las demandas.|굴복하다|회사는 결국 요구에 굴복했습니다.|屈服|公司最终屈服于这些要求。
 castigate-1|fustigar|El crítico fustigó la nueva película.|혹평하다|비평가는 새 영화를 혹평했습니다.|严厉批评|评论家严厉批评了这部新电影。
@@ -154,7 +154,7 @@ deflect-1|desviar|Él intentó desviar las críticas.|피하다|그는 비판을
 deprecate-1|desaprobar|Él desaprobó las nuevas normas.|못마땅해하다|그는 새 규칙을 못마땅해했습니다.|不赞成|他对新规定表示不赞成。
 disparage-1|menospreciar|No menosprecie a nuestros competidores.|깎아내리다|경쟁사를 깎아내리지 마세요.|贬低|不要贬低我们的竞争对手。
 dissuade-1|disuadir|Intentamos disuadirlo de renunciar.|만류하다|우리는 그가 그만두지 않도록 만류했습니다.|劝阻|我们试图劝阻他辞职。
-embellish-1|adornar|Él suele adornar sus historias.|꾸미다|그는 이야기를 부풀리는 경향이 있습니다.|添油加醋|他讲故事总爱添油加醋。
+embellish-1|adornar|Él suele adornar sus historias.|꾸미다|그는 이야기를 꾸며 부풀리는 경향이 있습니다.|添油加醋|他讲故事总爱添油加醋。
 emanate-1|emanar|Un olor extraño emanaba de la cocina.|풍기다|부엌에서 이상한 냄새가 풍겼습니다.|散发|厨房里散发出一股怪味。
 encapsulate-1|condensar|El lema condensa nuestros valores.|압축해 담다|그 슬로건에는 우리의 가치가 담겨 있습니다.|概括|这句口号概括了我们的价值观。
 enunciate-1|vocalizar|Vocalice con claridad, por favor.|또박또박 발음하다|또박또박 발음해 주세요.|吐字清晰|请吐字清晰。

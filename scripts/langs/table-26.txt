@@ -1,5 +1,5 @@
 discretionary-1|takdire bağlı|на усмотре́ние|İkramiyeler takdire bağlı.|Премии выплачиваются на усмотрение руководства.
-nonbinding-1|bağlayıcı olmayan|необяза́тельный|Anlaşma bağlayıcı değil.|Соглашение не имеет обязательной силы.
+nonbinding-1|bağlayıcı olmayan|необяза́тельный|Anlaşma bağlayıcı değil.|Соглашение носит необязательный характер.
 irrevocable-1|geri alınamaz|безотзы́вный|Karar geri alınamaz.|Решение безотзывное.
 inalienable-1|devredilemez|неотъе́млемый|İfade özgürlüğü devredilemez bir hak.|Свобода слова — неотъемлемое право.
 null-1|geçersiz|недействи́тельный|Oylama geçersiz ilan edildi.|Голосование признали недействительным.
@@ -86,7 +86,7 @@ wharf-1|rıhtım|при́стань|Tekneler rıhtıma bağlı.|Лодки пр�
 pier-1|iskele|пирс|İnsanlar iskeleden balık tutuyor.|Люди рыбачат с пирса.
 dock-1|liman|док|Gemi limanda.|Корабль стоит в доке.
 stack-up-1|birikmek|ска́пливаться|Siparişler birikmeye başladı.|Заказы начинают скапливаться.
-prop-1|dayamak|подпира́ть|Lütfen kapıyı açık tutacak şekilde dayayın.|Пожалуйста, подоприте дверь, чтобы она была открыта.
+prop-1|dayamak|подпира́ть|Lütfen kapıyı açık tutacak şekilde dayayın.|Пожалуйста, подпирайте дверь, чтобы она была открыта.
 mount-1|monte etmek|крепи́ть|Televizyon duvara monte edilmiş.|Телевизор закреплён на стене.
 drape-1|örtmek|накрыва́ть|Masaya bir örtü örtülmüş.|Стол накрыт тканью.
 sweep-up-1|süpürmek|сме́тать|Bir adam yaprakları süpürecek.|Мужчина сметёт листья.
@@ -105,7 +105,7 @@ gesture-1|el hareketiyle göstermek|ука́зывать же́стом|Konuşma
 point-at-1|işaret etmek|пока́зывать на|Bir haritayı işaret ediyor.|Она показывает на карту.
 greet-1|karşılamak|приве́тствовать|Ev sahibi misafirleri karşılıyor.|Хозяин приветствует гостей.
 lined-up-1|sıraya girmiş|вы́строившийся в о́чередь|İnsanlar tezgâhta sıraya girmiş.|Люди выстроились в очередь у стойки.
-unoccupied-1|boş|неза́нятый|Bazı koltuklar boş.|Некоторые места не заняты.
+unoccupied-1|boş|неза́нятый|Bazı koltuklar boş.|Некоторые места остаются незанятыми.
 deserted-1|ıssız|безлю́дный|Sokak ıssız.|Улица безлюдная.
 cluttered-1|dağınık|захламлённый|Masa kâğıtlarla dağınık.|Стол захламлён бумагами.
 stacked-1|üst üste konmuş|соста́вленный|Sandalyeler köşede üst üste konmuş.|Стулья составлены в углу.
@@ -126,7 +126,7 @@ adroit-1|maharetli|ло́вкий|Zor müşterilerle başa çıkmakta maharetli.
 bellwether-1|öncü gösterge|индика́тор|Şirket sektörün öncü göstergesi.|Компания — индикатор для всей отрасли.
 blatant-1|apaçık|вопию́щий|Apaçık bir hataydı.|Это была вопиющая ошибка.
 brevity-1|kısalık|кра́ткость|Lütfen raporunuzda kısalığı hedefleyin.|Стремитесь к краткости в отчёте.
-cajole-1|dil dökmek|уле́щивать|Müşteriye imzalatmak için dil döktü.|Он улестил клиента подписать договор.
+cajole-1|dil dökmek|улести́ть|Müşteriye imzalatmak için dil döktü.|Он улестил клиента подписать договор.
 capricious-1|kaprisli|капри́зный|Piyasa kaprisli olabilir.|Рынок бывает капризным.
 conundrum-1|bilmece|головоло́мка|Fiyatlandırma gerçek bir bilmece.|Ценообразование — настоящая головоломка.
 copious-1|bol bol|обстоя́тельный|Bol bol not aldı.|Она делала обстоятельные записи.

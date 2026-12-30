@@ -16,7 +16,7 @@ replace-1|sustituir|La señora Kim sustituirá al señor Lee como gerente.|대�
 replacement-1|repuesto|Le enviaremos un repuesto enseguida.|교환품|교환품을 바로 보내 드리겠습니다.|替换品|我们马上给您寄替换品。
 logistics-1|logística|Él trabaja en logística.|물류|그는 물류 분야에서 일합니다.|物流|他在物流行业工作。
 freight-1|flete|El flete llegará por barco.|화물|화물은 배로 도착합니다.|货运|货物将由海运送达。
-cargo-1|carga|La carga se subió al avión.|적하물|짐이 비행기에 실렸습니다.|货物|货物被装上了飞机。
+cargo-1|carga|La carga se subió al avión.|적하물|적하물이 비행기에 실렸습니다.|货物|货物被装上了飞机。
 courier-1|mensajería|Los documentos se enviaron por mensajería.|택배|서류는 택배로 보냈습니다.|快递|文件是用快递寄出的。
 dispatch-1|despachar|Su pedido se despachará hoy.|발송 처리하다|주문하신 상품은 오늘 발송 처리됩니다.|发出|您的订单今天发出。
 tracking-number-1|número de seguimiento|Aquí está el número de seguimiento de su paquete.|운송장 번호|소포의 운송장 번호입니다.|快递单号|这是您包裹的快递单号。
@@ -62,7 +62,7 @@ inspector-1|inspector|El inspector de seguridad visitó la planta.|검사관|안
 flaw-1|defecto|Encontramos un defecto en el diseño.|결점|디자인에서 결점을 발견했습니다.|缺陷|我们发现设计上有缺陷。
 fault-1|culpa|El retraso no fue culpa tuya.|잘못|지연은 당신 잘못이 아니었습니다.|过错|延误不是你的过错。
 recall-1|retirar del mercado|La empresa retiró del mercado diez mil coches.|리콜하다|그 회사는 자동차 만 대를 리콜했습니다.|召回|公司召回了一万辆汽车。
-durable-1|duradero|Estas botas son muy duraderas.|내구성 있는|이 부츠는 아주 튼튼합니다.|耐用|这双靴子很耐用。
+durable-1|duradero|Estas botas son muy duraderas.|내구성 있는|이 부츠는 아주 내구성이 있습니다.|耐用|这双靴子很耐用。
 precise-1|preciso|Necesitamos medidas precisas.|정밀한|정밀한 측정이 필요합니다.|精确|我们需要精确的测量。
 accurate-1|exacto|Asegúrese de que los datos sean exactos.|정확한|데이터가 정확한지 확인해 주세요.|准确|请确保数据准确。
 accuracy-1|exactitud|Compruebe la exactitud del informe.|정확성|보고서의 정확성을 확인해 주세요.|准确性|请检查报告的准确性。
@@ -116,7 +116,7 @@ pricing-1|fijación de precios|Nuestra fijación de precios es sencilla y clara.
 price-2|fijar el precio|El nuevo modelo tiene un precio de quinientos dólares.|가격을 매기다|새 모델은 500달러로 가격이 매겨졌습니다.|定价为|新款定价为五百美元。
 markdown-1|rebaja de precio|Hay grandes rebajas de precio en la ropa de verano.|가격 인하|여름옷 가격이 크게 인하되었습니다.|降价|夏装大幅降价。
 voucher-1|vale|Puede usar este vale en cualquiera de nuestras tiendas.|쿠폰|이 쿠폰은 모든 매장에서 사용할 수 있습니다.|代金券|这张代金券在我们的任何一家店都可以用。
-loyalty-1|fidelidad|Agradecemos a nuestros clientes su fidelidad.|충성도|고객 여러분의 변함없는 성원에 감사드립니다.|忠诚|感谢顾客们的忠诚支持。
+loyalty-1|fidelidad|Agradecemos a nuestros clientes su fidelidad.|성원|고객 여러분의 변함없는 성원에 감사드립니다.|忠诚|感谢顾客们的忠诚支持。
 loyal-1|fiel|Tenemos muchos clientes fieles.|단골의|저희는 단골 고객이 많습니다.|忠实|我们有很多忠实的顾客。
 satisfaction-1|satisfacción|La satisfacción del cliente es nuestro objetivo principal.|만족|고객 만족이 우리의 최우선 목표입니다.|满意度|顾客满意度是我们的首要目标。
 satisfy-1|satisfacer|Trabajamos duro para satisfacer a nuestros clientes.|만족시키다|고객을 만족시키려고 열심히 일합니다.|使满意|我们努力让顾客满意。

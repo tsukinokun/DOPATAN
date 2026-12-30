@@ -57,8 +57,8 @@ retrofit-1|sonradan donatmak|переоснаща́ть|Eski binaları güneş p
 dismantle-1|sökmek|демонти́ровать|İşçiler eski sahneyi sökecek.|Рабочие демонтируют старую сцену.
 erect-1|dikmek|воздвига́ть|Meydana bir heykel dikildi.|На площади воздвигли статую.
 relinquish-1|bırakmak|уступа́ть|Şirketin kontrolünü bıraktı.|Он уступил контроль над компанией.
-forfeit-1|kaybetmek|лиша́ться|İptal ederseniz depozitonuzu kaybedersiniz.|При отмене вы лишитесь залога.
-reclaim-1|geri almak|возвраща́ть|Vergiyi havalimanında geri alabilirsiniz.|Налог можно вернуть в аэропорту.
+forfeit-1|kaybetmek|лиши́ться|İptal ederseniz depozitonuzu kaybedersiniz.|При отмене вы лишитесь залога.
+reclaim-1|geri almak|верну́ть|Vergiyi havalimanında geri alabilirsiniz.|Налог можно вернуть в аэропорту.
 salvage-1|kurtarmak|спаса́ть|Selden sonra stokun bir kısmını kurtardık.|После наводнения мы спасли часть товара.
 dwindle-1|azalmak|та́ять|Birikimlerimiz azalıyor.|Наши сбережения тают.
 diminish-1|azalmak|уменьша́ться|Risk azaldı.|Риск уменьшился.
@@ -70,7 +70,7 @@ prosper-1|zenginleşmek|богате́ть|Kasaba demiryolu geldikten sonra zeng
 thrive-1|gelişmek|разви́ваться|İşletme gelişmeye devam ediyor.|Бизнес продолжает развиваться.
 falter-1|bocalamak|сдава́ть|Satışlar baharda bocalamaya başladı.|Весной продажи начали сдавать.
 stall-1|tıkanmak|заходи́ть в тупи́к|Görüşmeler fiyat yüzünden tıkandı.|Переговоры зашли в тупик из-за цены.
-collapse-1|çökmek|ру́шиться|Anlaşma son dakikada çöktü.|Сделка рухнула в последнюю минуту.
+collapse-1|çökmek|ру́хнуть|Anlaşma son dakikada çöktü.|Сделка рухнула в последнюю минуту.
 rebound-1|toparlanmak|отска́кивать|Fiyatlar öğleden sonra toparlandı.|Днём цены отскочили.
 stabilize-1|istikrar kazanmak|стабилизи́роваться|Fiyatlar istikrar kazandı.|Цены стабилизировались.
 predominantly-1|ağırlıklı olarak|преиму́щественно|Müşterilerimiz ağırlıklı olarak genç.|Наши клиенты преимущественно молодые.
@@ -87,20 +87,20 @@ provisionally-1|şimdilik|вре́менно|Tarih şimdilik ayrıldı.|Дата
 concurrently-1|eş zamanlı olarak|паралле́льно|İki proje eş zamanlı olarak yürüyor.|Два проекта идут параллельно.
 simultaneously-1|aynı anda|одновре́менно|Etkinlik beş ülkede aynı anda yayınlandı.|Мероприятие транслировали одновременно в пяти странах.
 consecutively-1|sırayla|подря́д|Sayfalar sırayla numaralandırılmış.|Страницы пронумерованы подряд.
-consecutive-1|art arda|после́довательный|Satışlar art arda beş ay arttı.|Продажи росли пять месяцев подряд.
+consecutive-1|art arda|подря́д|Satışlar art arda beş ay arttı.|Продажи росли пять месяцев подряд.
 complainant-1|şikâyetçi|зая́витель|Şikâyetçi para iadesi istedi.|Заявитель потребовал возврата денег.
 goodwill-gesture-1|iyi niyet jesti|жест до́брой во́ли|İyi niyet jesti olarak size bir kupon vereceğiz.|В качестве жеста доброй воли мы дадим вам ваучер.
 appease-1|yatıştırmak|умиротворя́ть|Müdür kızgın müşteriyi yatıştırmaya çalıştı.|Менеджер пытался умиротворить рассерженного клиента.
 placate-1|gönlünü almak|задо́брить|Müşterinin gönlünü almak için indirim önerdik.|Мы предложили скидку, чтобы задобрить клиента.
 pacify-1|sakinleştirmek|успока́ивать|Ağlayan çocuğu sakinleştirmeye çalıştı.|Она пыталась успокоить плачущего ребёнка.
 redress-1|tazmin|возмеще́ние вре́да|Müşteriler mahkemeler yoluyla tazmin isteyebilir.|Клиенты могут добиваться возмещения вреда через суд.
-recourse-1|başvuru yolu|вы́ход|İptal etmekten başka çaremiz yok.|У нас нет другого выхода, кроме отмены.
+recourse-1|başvuru yolu|вы́ход|İptal etmekten başka başvuru yolumuz yok.|У нас нет другого выхода, кроме отмены.
 discontinue-1|üretimini durdurmak|снима́ть с произво́дства|Bu modelin üretimi durduruldu.|Эту модель сняли с производства.
 out-of-print-1|baskısı tükenmiş|распро́данный тира́ж|Kitabın baskısı tükenmiş.|Тираж книги распродан.
 backlog-1|birikmiş iş|невы́полненные зака́зы|Birikmiş siparişlerimiz var.|У нас накопились невыполненные заказы.
 expedited-shipping-1|hızlı kargo|сро́чная доста́вка|Hızlı kargo on dolar.|Срочная доставка стоит десять долларов.
 loyalty-program-1|sadakat programı|програ́мма лоя́льности|Puan kazanmak için sadakat programımıza katılın.|Вступайте в нашу программу лояльности и копите баллы.
-redeem-1|kullanmak|обме́нивать|Puanlarınızı hediyelerle değiştirebilirsiniz.|Баллы можно обменять на подарки.
+redeem-1|kullanmak|обме́нивать|Puanlarınızı hediye almak için kullanabilirsiniz.|Баллы можно обменять на подарки.
 expiration-date-1|son kullanma tarihi|срок де́йствия|Kuponun son kullanma tarihini kontrol edin.|Проверьте срок действия купона.
 nonrefundable-1|iade edilmez|невозвра́тный|Bilet iade edilmez.|Билет невозвратный.
 transferable-1|devredilebilir|передава́емый|Bu bilet devredilemez.|Этот билет нельзя передать другому лицу.

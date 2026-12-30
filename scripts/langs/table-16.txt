@@ -1,10 +1,10 @@
 compile-1|derlemek|составля́ть|Tedarikçilerin bir listesini derledik.|Мы составили список поставщиков.
-gather-1|toplanmak|собира́ться|Lütfen dokuzda lobide toplanın.|Пожалуйста, соберитесь в лобби в девять.
+gather-1|toplanmak|собра́ться|Lütfen dokuzda lobide toplanın.|Пожалуйста, соберитесь в лобби в девять.
 collect-1|toplamak|собира́ть|Kullanılmış pilleri topluyoruz.|Мы собираем использованные батарейки.
-assemble-2|bir araya gelmek|сходи́ться|Personel salonda bir araya geldi.|Сотрудники сошлись в зале.
+assemble-2|bir araya gelmek|собра́ться|Personel salonda bir araya geldi.|Сотрудники собрались в зале.
 combine-1|birleştirmek|сочета́ть|Tur gezmeyi ve alışverişi birleştiriyor.|Тур сочетает экскурсии и шопинг.
 divide-1|bölünmek|дели́ться|Lütfen dörder kişilik gruplara bölünün.|Пожалуйста, разделитесь на группы по четыре.
-separate-2|ayırmak|разделя́ть|Lütfen kâğıdı plastikten ayırın.|Пожалуйста, отделяйте бумагу от пластика.
+separate-2|ayırmak|отделя́ть|Lütfen kâğıdı plastikten ayırın.|Пожалуйста, отделяйте бумагу от пластика.
 spread-1|yayılmak|распространя́ться|Haber hızla yayıldı.|Новость быстро распространилась.
 deliver-2|yapmak|выступа́ть с|Konferansta bir konuşma yapacak.|Она выступит с речью на конференции.
 punctually-1|tam saatinde|пунктуа́льно|Otobüs tam saat sekizde kalktı.|Автобус отправился пунктуально в восемь.
@@ -139,7 +139,7 @@ takeover-1|devralma|захва́т|Yönetim kurulu devralma teklifini reddetti.|
 bankrupt-1|iflas etmiş|обанкро́тившийся|Havayolu geçen yıl iflas etti.|Авиакомпания обанкротилась в прошлом году.
 insolvent-1|ödeme gücünü yitirmiş|неплатёжеспосо́бный|Şirketin ödeme gücünü yitirdiği açıklandı.|Компанию признали неплатёжеспособной.
 liquidate-1|tasfiye etmek|ликвиди́ровать|Firma varlıklarını tasfiye edecek.|Фирма ликвидирует свои активы.
-prerequisite-1|ön koşul|предпосы́лка|Diploma bu iş için bir ön koşul.|Диплом — обязательное условие для этой работы.
+prerequisite-1|ön koşul|обяза́тельное усло́вие|Diploma bu iş için bir ön koşul.|Диплом — обязательное условие для этой работы.
 proficient-1|usta|владе́ющий|Üç dilde usta.|Она свободно владеет тремя языками.
 proficiency-1|yeterlilik|владе́ние|Adaylar İngilizce yeterliliği göstermeli.|Кандидаты должны показать владение английским.
 adept-1|becerikli|уме́лый|Sorun çözmede becerikli.|Он умело решает проблемы.

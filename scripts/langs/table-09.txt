@@ -12,12 +12,12 @@ bulk-1|toptan alım|опт|Toptan alarak para tasarrufu yapabilirsiniz.|Поку
 quantity-1|miktar|коли́чество|Her ürünün miktarını kontrol edin.|Проверьте количество каждого товара.
 minimum-1|asgari|минима́льный|Asgari sipariş on kutu.|Минимальный заказ — десять коробок.
 maximum-1|azami|максима́льный|Azami misafir sayısı elli.|Максимальное число гостей — пятьдесят.
-specify-1|belirtmek|ука́зывать|Beden ve rengi belirtin lütfen.|Укажите, пожалуйста, размер и цвет.
+specify-1|belirtmek|указа́ть|Beden ve rengi belirtin lütfen.|Укажите, пожалуйста, размер и цвет.
 specification-1|teknik özellik|специфика́ция|Ürün tüm teknik özellikleri karşılıyor.|Продукт соответствует всем спецификациям.
 requirement-1|şart|тре́бование|Bu iş için ehliyet şart.|Водительские права — требование для этой работы.
 require-1|gerektirmek|тре́бовать|Bu iş iyi bilgisayar becerisi gerektiriyor.|Эта работа требует хороших навыков работы с компьютером.
 procedure-1|prosedür|процеду́ра|Güvenlik prosedürlerine uyun.|Соблюдайте процедуры безопасности.
-proceed-1|ilerlemek|проходи́ть|Yolcular beşinci kapıya ilerlemeli.|Пассажирам следует пройти к выходу номер пять.
+proceed-1|ilerlemek|пройти́|Yolcular beşinci kapıya ilerlemeli.|Пассажирам следует пройти к выходу номер пять.
 finance-1|finans|фина́нсы|Finans departmanında çalışıyor.|Она работает в отделе финансов.
 financial-1|mali|фина́нсовый|Mali rapor cuma günü teslim edilecek.|Финансовый отчёт нужно сдать в пятницу.
 fund-1|fon|фонд|Yeni hastane için fon topluyoruz.|Мы собираем средства в фонд новой больницы.
@@ -81,7 +81,7 @@ claim-1|talep|страхово́й иск|Sigorta talebinde bulunun.|Подай�
 claim-2|teslim almak|получа́ть|Çantanızı beşinci kontuardan teslim alabilirsiniz.|Сумку можно получить у стойки номер пять.
 outstanding-1|ödenmemiş|неопла́ченный|Elli dolarlık ödenmemiş bakiyeniz var.|У вас неоплаченный остаток в пятьдесят долларов.
 overdue-1|vadesi geçmiş|просро́ченный|Bu ödemenin vadesi iki hafta geçti.|Этот платёж просрочен на две недели.
-due-1|vadesi gelen|подлежа́щий опла́те|Kira ayın ilk günü ödenir.|Аренду нужно платить первого числа месяца.
+due-1|vadesi gelen|подлежа́щий опла́те|Kiranın vadesi ayın ilk günü geliyor.|Аренда подлежит оплате первого числа месяца.
 installment-1|taksit|взнос|Altı aylık taksitle ödeyebilirsiniz.|Можно заплатить шестью ежемесячными взносами.
 in-advance-1|önceden|зара́нее|Lütfen önceden ödeyin.|Пожалуйста, заплатите заранее.
 upfront-1|peşin|ава́нсом|Ücretin yarısını peşin istiyoruz.|Мы просим половину суммы авансом.

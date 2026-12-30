@@ -15,7 +15,7 @@ remodel-1|yenilemek|перестра́ивать|Mutfağı yeniliyoruz.|Мы п�
 expand-1|genişlemek|расширя́ться|Asya'ya genişlemeyi planlıyoruz.|Мы планируем расширяться в Азию.
 expansion-1|genişleme|расшире́ние|Fabrikanın genişlemesi iş yaratacak.|Расширение завода создаст рабочие места.
 extend-1|uzatmak|продлева́ть|Mağaza çalışma saatlerini uzattı.|Магазин продлил часы работы.
-demolish-1|yıkmak|сноси́ть|Eski bina yıkılacak.|Старое здание снесут.
+demolish-1|yıkmak|сноси́ть|Eski bina yıkılacak.|Старое здание будут сносить.
 installation-1|kurulum|устано́вка|Her alımda kurulum ücretsiz.|Установка бесплатна при каждой покупке.
 plumber-1|tesisatçı|санте́хник|Sızıntıyı onarmak için tesisatçı çağırdık.|Мы вызвали сантехника, чтобы устранить протечку.
 electrician-1|elektrikçi|эле́ктрик|Bir elektrikçi kabloları kontrol ediyor.|Электрик проверяет провода.
@@ -86,7 +86,7 @@ accommodate-1|ağırlamak|вмеща́ть|Salon üç yüz kişiyi ağırlayabil
 preference-1|tercih|предпочте́ние|Oturma tercihiniz var mı?|У вас есть предпочтения по месту?
 prefer-1|tercih etmek|предпочита́ть|Cam kenarı koltuğu tercih ederim.|Я предпочитаю место у окна.
 convenience-1|uygunluk|удо́бное вре́мя|Lütfen size uygun bir zamanda cevap verin.|Пожалуйста, ответьте в удобное время.
-courtesy-1|nezaket|любе́зность|Otel ücretsiz bir servis otobüsü sunuyor.|Отель по любезности предоставляет автобус.
+courtesy-1|nezaket|любе́зность|Otel nezaket olarak ücretsiz bir servis otobüsü sunuyor.|Отель по любезности предоставляет автобус.
 courteous-1|nazik|ве́жливый|Personel çok nazikti.|Персонал был очень вежливым.
 attentive-1|ilgili|внима́тельный|Garsonlar çok ilgiliydi.|Официанты были очень внимательны.
 patient-1|sabırlı|терпели́вый|Sabırlı olduğunuz için teşekkürler.|Спасибо, что были терпеливы.
@@ -94,20 +94,20 @@ patience-1|sabır|терпе́ние|Sabrınız için teşekkürler.|Спаси�
 appreciate-1|minnettar olmak|цени́ть|Yardımınıza minnettarım.|Я ценю вашу помощь.
 grateful-1|minnettar|благода́рный|Desteğiniz için minnettarız.|Мы благодарны за вашу поддержку.
 sincerely-1|içtenlikle|и́скренне|Hata için içtenlikle özür dileriz.|Мы искренне извиняемся за ошибку.
-regret-1|üzülmek|сожале́ть|Etkinliğin iptal edildiğini bildirmekten üzüntü duyuyoruz.|С сожалением сообщаем, что мероприятие отменено.
+regret-1|üzülmek|сожале́ть|Etkinliğin iptal edildiğini bildirdiğimiz için üzülüyoruz.|С сожалением сообщаем, что мероприятие отменено.
 unfortunately-1|maalesef|к сожале́нию|Maalesef ürün tükendi.|К сожалению, товар распродан.
 fortunately-1|neyse ki|к сча́стью|Neyse ki kimse yaralanmadı.|К счастью, никто не пострадал.
 apparently-1|görünüşe göre|по-ви́димому|Görünüşe göre tren gecikmeli.|По-видимому, поезд задерживается.
 obviously-1|açıkça|очеви́дно|Açıkça daha fazla personele ihtiyacımız var.|Очевидно, нам нужно больше сотрудников.
 incorrect-1|yanlış|непра́вильный|Etiketteki adres yanlış.|Адрес на этикетке неправильный.
-missing-1|eksik|недостаю́щий|Siparişimden bir ürün eksik.|В моём заказе не хватает одного товара.
+missing-1|eksik|недостаю́щий|Siparişimden bir ürün eksik.|В моём заказе есть недостающий товар.
 misplace-1|yerini unutmak|засу́нуть куда́-то|Anahtarlarımın yerini unuttum galiba.|Кажется, я куда-то засунул ключи.
 lost-and-found-1|kayıp eşya bürosu|бюро́ нахо́док|Lütfen kayıp eşya bürosuna bakın.|Загляните, пожалуйста, в бюро находок.
-lost-1|kaybolmuş|потеря́вшийся|Otele giderken kaybolduk.|Мы заблудились по дороге в отель.
+lost-1|kaybolmuş|потеря́вшийся|Otele giderken kaybolduk.|Мы потерялись по дороге в отель.
 retrieve-1|geri almak|забира́ть|Çantanızı resepsiyondan geri alabilirsiniz.|Сумку можно забрать на стойке регистрации.
 investigate-1|soruşturmak|рассле́довать|Sorunun nedenini soruşturacağız.|Мы расследуем причину проблемы.
 cause-1|neden|причи́на|Yangının nedeni bilinmiyor.|Причина пожара неизвестна.
-cause-2|neden olmak|вызыва́ть|Fırtına uzun gecikmelere neden oldu.|Шторм вызвал долгие задержки.
+cause-2|neden olmak|вы́звать|Fırtına uzun gecikmelere neden oldu.|Шторм вызвал долгие задержки.
 affect-1|etkilemek|влия́ть|Grev birçok uçuşu etkiledi.|Забастовка повлияла на многие рейсы.
 impact-1|etki|возде́йствие|Yeni yolun trafiğe büyük etkisi oldu.|Новая дорога оказала большое воздействие на движение.
 effect-1|yürürlük|си́ла|Yeni kurallar mayısta yürürlüğe girecek.|Новые правила вступят в силу в мае.
@@ -146,5 +146,5 @@ reorganize-1|yeniden düzenlemek|реорганизова́ть|Satış ekibini 
 restructure-1|yeniden yapılandırmak|реструктури́ровать|Şirket işini yeniden yapılandırıyor.|Компания реструктурирует бизнес.
 outsource-1|dış kaynak kullanmak|передава́ть на аутсо́рсинг|Muhasebe işimiz için dış kaynak kullanıyoruz.|Мы передаём бухгалтерию на аутсорсинг.
 monitor-1|izlemek|контроли́ровать|Sıcaklığı her saat izliyoruz.|Мы контролируем температуру каждый час.
-examine-1|muayene etmek|осма́тривать|Doktor hastayı muayene etti.|Врач осмотрел пациента.
+examine-1|muayene etmek|осмотре́ть|Doktor hastayı muayene etti.|Врач осмотрел пациента.
 verify-1|doğrulamak|подтвержда́ть|Lütfen e-posta adresinizi doğrulayın.|Пожалуйста, подтвердите адрес электронной почты.

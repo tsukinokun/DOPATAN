@@ -172,10 +172,10 @@ competitor-1|rakip|конкуре́нт|Rakibimiz yeni bir ürün çıkardı.|Н
 reception-1|resepsiyon|ресе́пшен|Anahtarı resepsiyona bırakın.|Оставьте ключ на ресепшене.|鍵は受付に預けてください。
 equipment-1|ekipman|обору́дование|Yeni ekipman geldi.|Пришло новое оборудование.|新しい設備が届きました。
 director-1|direktör|дире́ктор|Direktör raporu onayladı.|Директор одобрил отчёт.|責任者が報告書を承認しました。
-buy-1|almak|покупа́ть|Yeni bir bilgisayar almak istiyorum.|Я хочу купить новый компьютер.|新しいコンピューターを買いたいです。
+buy-1|almak|купи́ть|Yeni bir bilgisayar almak istiyorum.|Я хочу купить новый компьютер.|新しいコンピューターを買いたいです。
 sell-1|satmak|продава́ть|Bu mağaza kitap satıyor.|Этот магазин продаёт книги.|この店は本を売っています。
 send-1|göndermek|отправля́ть|Belgeleri bugün göndereceğim.|Я отправлю документы сегодня.|今日書類を送ります。
-wait-1|beklemek|ждать|Burada bekleyin lütfen.|Подождите здесь, пожалуйста.|ここで待ってください。
+wait-1|beklemek|ждать|Burada bekleyin lütfen.|Ждите здесь, пожалуйста.|ここで待ってください。
 drive-1|sürmek|води́ть|Araba sürmeyi biliyor musun?|Ты умеешь водить машину?|車を運転できますか。
 arrive-1|varmak|прибыва́ть|Tren saat dokuzda varıyor.|Поезд прибывает в девять.|列車は9時に到着します。
 pay-2|ödemek|плати́ть|Kartla ödemek istiyorum.|Я хочу платить картой.|カードで支払いたいです。
@@ -188,18 +188,18 @@ teach-1|öğretmek|преподава́ть|Okulda matematik öğretiyor.|Он �
 speak-1|konuşmak|говори́ть|Daha yavaş konuşur musunuz?|Говорите, пожалуйста, медленнее.|もっとゆっくり話してもらえますか。
 listen-1|dinlemek|слу́шать|Beni dinler misin?|Ты меня слушаешь?|私の話を聞いてくれますか。
 watch-1|izlemek|смотре́ть|Akşam film izleyelim.|Давайте вечером посмотрим фильм.|晩に映画を見ましょう。
-ask-1|sormak|спра́шивать|Bir şey sormak istiyorum.|Я хочу кое-что спросить.|聞きたいことがあります。
+ask-1|sormak|спроси́ть|Bir şey sormak istiyorum.|Я хочу кое-что спросить.|聞きたいことがあります。
 answer-1|cevaplamak|отвеча́ть|Soruyu cevaplayın lütfen.|Ответьте, пожалуйста, на вопрос.|質問に答えてください。
-start-1|başlamak|начина́ть|Toplantıya başlayalım.|Давайте начнём совещание.|会議を始めましょう。
-finish-1|bitirmek|зака́нчивать|İşi bugün bitirmeliyiz.|Мы должны закончить работу сегодня.|今日仕事を終えなければなりません。
+start-1|başlamak|начина́ть|Toplantıya başlayalım.|Давайте начинать совещание.|会議を始めましょう。
+finish-1|bitirmek|зако́нчить|İşi bugün bitirmeliyiz.|Мы должны закончить работу сегодня.|今日仕事を終えなければなりません。
 stop-1|durdurmak|остана́вливать|Makineyi durdurun.|Остановите машину.|機械を止めてください。
-choose-1|seçmek|выбира́ть|Bir renk seçin.|Выберите цвет.|色を選んでください。
+choose-1|seçmek|вы́брать|Bir renk seçin.|Выберите цвет.|色を選んでください。
 forget-1|unutmak|забыва́ть|Şifremi unuttum.|Я забыл пароль.|パスワードを忘れました。
 remember-1|hatırlamak|по́мнить|Onun adını hatırlıyor musun?|Ты помнишь его имя?|彼の名前を覚えていますか。
 understand-1|anlamak|понима́ть|Sizi anlamıyorum.|Я вас не понимаю.|おっしゃることがわかりません。
 think-1|düşünmek|ду́мать|Biraz düşünmem lazım.|Мне нужно немного подумать.|少し考える必要があります。
 know-1|bilmek|знать|Cevabı biliyorum.|Я знаю ответ.|答えを知っています。
-find-1|bulmak|находи́ть|Anahtarımı bulamıyorum.|Не могу найти ключ.|鍵が見つかりません。
+find-1|bulmak|найти́|Anahtarımı bulamıyorum.|Не могу найти ключ.|鍵が見つかりません。
 use-1|kullanmak|испо́льзовать|Bu yazıcıyı kullanabilir miyim?|Можно использовать этот принтер?|このプリンターを使ってもいいですか。
 carry-1|taşımak|носи́ть|Kutuları taşımama yardım et.|Помоги мне носить коробки.|箱を運ぶのを手伝って。
 bring-1|getirmek|приноси́ть|Yarın pasaportunuzu getirin.|Завтра приносите паспорт.|明日パスポートを持ってきてください。

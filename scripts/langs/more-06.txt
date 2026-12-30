@@ -47,11 +47,11 @@ true-1|verdadero|¿Es verdad que la tienda va a cerrar?|사실인|그 가게가 
 real-1|auténtico|Este es un bolso de cuero auténtico.|진짜의|이것은 진짜 가죽 가방입니다.|真正|这是真正的皮包。
 sure-1|seguro|¿Está seguro de la fecha?|확실한|날짜가 확실한가요?|确定|你确定是这个日期吗?
 free-2|libre|¿Está libre el jueves por la tarde?|한가한|목요일 오후에 한가하세요?|空闲|你星期四下午空闲吗?
-able-1|capaz|¿Podrás venir a la fiesta?|할 수 있는|파티에 올 수 있겠어요?|能够|你能够来参加聚会吗?
+able-1|capaz|¿Serás capaz de venir a la fiesta?|할 수 있는|파티에 올 수 있겠어요?|能够|你能够来参加聚会吗?
 late-2|hasta tarde|Ella trabaja hasta tarde a menudo.|늦게까지|그녀는 자주 늦게까지 일합니다.|很晚|她经常工作到很晚。
 hard-1|duro|Todos trabajaron duro en el proyecto.|열심히|모두가 그 프로젝트에 열심히 일했습니다.|努力|大家都在这个项目上努力工作。
 well-1|bien|El evento salió muy bien.|잘|행사는 아주 잘 진행되었습니다.|顺利|活动进行得非常顺利。
-very-1|muy|Muchas gracias.|아주|정말 아주 감사합니다.|非常|非常感谢。
+very-1|muy|Muy amable, muchas gracias.|아주|정말 아주 감사합니다.|非常|非常感谢。
 too-1|demasiado|Esta chaqueta es demasiado grande para mí.|너무|이 재킷은 저에게 너무 큽니다.|太|这件夹克对我来说太大了。
 really-1|realmente|Realmente disfruté del seminario.|정말|세미나가 정말 즐거웠습니다.|真|我真的很喜欢这次研讨会。
 check-3|cheque|Puede pagar con cheque.|수표|수표로 지불하셔도 됩니다.|支票|您可以用支票付款。
@@ -84,7 +84,7 @@ run-1|llevar|Ella lleva una pequeña panadería.|운영하다|그녀는 작은 �
 open-3|abrir sus puertas|La nueva sucursal abrirá sus puertas en abril.|개업하다|새 지점은 4월에 개업합니다.|开张|新分店将于四月开张。
 close-2|cerrar definitivamente|La fábrica cerrará definitivamente el próximo año.|폐쇄하다|그 공장은 내년에 폐쇄됩니다.|关闭|工厂明年将关闭。
 hire-2|nuevo empleado|Nuestros nuevos empleados empiezan el lunes.|신입 사원|신입 사원들은 월요일에 출근합니다.|新员工|我们的新员工星期一入职。
-staff-2|dotar de personal|La tienda está atendida por estudiantes.|인력을 배치하다|그 가게에는 학생들이 인력으로 배치되어 있습니다.|配备人员|这家店配备的员工都是学生。
+staff-2|dotar de personal|La tienda está dotada de personal estudiantil.|인력을 배치하다|그 가게에는 학생들이 인력으로 배치되어 있습니다.|配备人员|这家店配备的员工都是学生。
 fire-2|despedir|Lo despidieron por llegar tarde todos los días.|해고하다|그는 매일 지각해서 해고되었습니다.|解雇|他因为天天迟到被解雇了。
 office-hours-1|horario de oficina|Llámenos en horario de oficina.|업무 시간|업무 시간에 전화해 주세요.|办公时间|请在办公时间给我们打电话。
 break-1|pausa|Hagamos una pausa de diez minutos.|휴식 시간|10분간 휴식 시간을 가집시다.|休息时间|我们休息十分钟吧。

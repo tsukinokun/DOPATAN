@@ -1,20 +1,20 @@
 play-1|çalmak|игра́ть|Lobide bir grup çalacak.|В лобби будет играть группа.
 swim-1|yüzmek|пла́вать|Otelin havuzunda yüzebilirsiniz.|Можно плавать в бассейне отеля.
-draw-1|çizmek|рисова́ть|Ofisinize giden yolun haritasını çizin.|Нарисуйте, пожалуйста, схему проезда к офису.
-type-1|yazmak|набира́ть|Şifrenizi yazın lütfen.|Наберите, пожалуйста, пароль.
-lucky-1|şanslı|везу́чий|Bilet bulduğumuz için şanslıydık.|Нам повезло достать билеты.
-sad-1|üzgün|гру́стный|Onun ayrılmasına üzülüyoruz.|Нам грустно, что она уходит.
+draw-1|çizmek|нарисова́ть|Ofisinize giden yolun haritasını çizin.|Нарисуйте, пожалуйста, схему проезда к офису.
+type-1|yazmak|набра́ть|Şifrenizi yazın lütfen.|Наберите, пожалуйста, пароль.
+lucky-1|şanslı|везу́чий|Bilet bulduğumuz için şanslıydık.|Мы оказались везучими и достали билеты.
+sad-1|üzgün|гру́стный|Onun ayrılmasına üzgünüz.|Нам грустно, что она уходит.
 angry-1|kızgın|серди́тый|Müşteri gecikme yüzünden kızgındı.|Клиент был сердит из-за задержки.
 surprised-1|şaşırmış|удивлённый|Habere şaşırdım.|Я был удивлён новостью.
 excited-1|heyecanlı|взволно́ванный|Lansman için heyecanlıyız.|Мы взволнованы предстоящим запуском.
 nervous-1|gergin|не́рвный|Mülakattan önce gergindim.|Перед собеседованием я нервничал.
-afraid-1|korkmuş|испу́ганный|Korkarım mağaza kapalı.|Боюсь, магазин закрыт.
+afraid-1|korkmuş|боя́ться|Korkarım mağaza kapalı.|Боюсь, магазин закрыт.
 bored-1|sıkılmış|скуча́ющий|Uzun toplantıda çocuklar sıkıldı.|Дети скучали на долгом совещании.
 worried-1|endişeli|встрево́женный|Sınav için endişeli.|Она встревожена из-за экзамена.
 proud-1|gururlu|го́рдый|Ekibimizle gurur duyuyoruz.|Мы гордимся нашей командой.
-kind-2|tür|вид|Nasıl bir oda istersiniz?|Какой вид номера вы хотите?
+kind-2|tür|вид|Ne tür bir oda istersiniz?|Какой вид номера вы хотите?
 type-2|tip|тип|Bu tip yazıcı çok popüler.|Этот тип принтера очень популярен.
-double-1|ikiye katlanmak|удва́иваться|Satışlarımız geçen yıl ikiye katlandı.|В прошлом году наши продажи удвоились.
+double-1|ikiye katlanmak|удво́иться|Satışlarımız geçen yıl ikiye katlandı.|В прошлом году наши продажи удвоились.
 dozen-1|düzine|дю́жина|İki düzine kalem sipariş ettik.|Мы заказали две дюжины ручек.
 piece-1|parça|лист|Bir parça kâğıt alın.|Возьмите лист бумаги.
 bit-1|biraz|чуть-чу́ть|Biraz daha bekleyebilir misiniz?|Можете подождать ещё чуть-чуть?
@@ -43,7 +43,7 @@ wet-1|ıslak|мо́крый|Dikkat edin, yer ıslak.|Осторожно, пол 
 dry-1|kuru|сухо́й|Kutuyu kuru bir yerde saklayın.|Храните коробку в сухом месте.
 fine-1|iyi|в поря́дке|İyiyim, teşekkür ederim.|Я в порядке, спасибо.
 beautiful-1|güzel|краси́вый|Otelden manzara çok güzel.|Вид из отеля красивый.
-nice-1|hoş|прия́тный|Tanıştığımıza memnun oldum.|Было приятно познакомиться.
+nice-1|hoş|прия́тный|Sizinle tanışmak çok hoş.|Было приятно познакомиться.
 wonderful-1|muhteşem|замеча́тельный|Muhteşem vakit geçirdik.|Мы замечательно провели время.
 terrible-1|berbat|ужа́сный|Bu sabah trafik berbattı.|Сегодня утром движение было ужасным.
 strange-1|tuhaf|стра́нный|Makine tuhaf bir ses çıkarıyor.|Машина издаёт странный шум.
@@ -114,10 +114,10 @@ counteroffer-1|karşı teklif|встре́чное предложе́ние|Alı
 compromise-1|uzlaşma|компроми́сс|İki taraf uzlaşmaya vardı.|Стороны достигли компромисса.
 consensus-1|fikir birliği|консе́нсус|Ekip bütçe konusunda fikir birliğine vardı.|Команда достигла консенсуса по бюджету.
 concern-1|endişe|озабо́ченность|Müşteriler fiyat konusunda endişelerini dile getirdi.|Клиенты выразили озабоченность ценой.
-address-2|ele almak|реша́ть|Bu sorunu hızla ele almalıyız.|Нужно быстро решить эту проблему.
+address-2|ele almak|реши́ть|Bu sorunu hızla ele almalıyız.|Нужно быстро решить эту проблему.
 resolve-1|çözüme kavuşturmak|урегули́ровать|Sorun bir saat içinde çözüme kavuşturuldu.|Проблему урегулировали в течение часа.
 dispute-1|anlaşmazlık|спор|İki şirket anlaşmazlığı çözdü.|Две компании уладили спор.
-settle-1|halletmek|ула́живать|Meseleyi mahkemeye gitmeden hallettik.|Мы уладили дело без суда.
+settle-1|halletmek|ула́дить|Meseleyi mahkemeye gitmeden hallettik.|Мы уладили дело без суда.
 mutual-1|karşılıklı|взаи́мный|Anlaşma karşılıklı yararımıza.|Сделка в наших взаимных интересах.
 favorable-1|elverişli|вы́годный|Bankadan elverişli koşullar aldık.|Мы получили от банка выгодные условия.
 acceptable-1|kabul edilebilir|прие́млемый|Bu fiyat sizin için kabul edilebilir mi?|Эта цена для вас приемлема?
@@ -138,8 +138,8 @@ official-2|yetkili|чино́вник|Belediye yetkilileri fabrikayı ziyaret et
 document-2|belgelemek|документи́ровать|Sürecin her adımını belgeleyin.|Документируйте каждый шаг процесса.
 duplicate-1|suret|дублика́т|Formun bir suretini saklayın.|Сохраните дубликат формы.
 original-1|asıl|оригина́льный|Asıl fişi getirin lütfen.|Принесите, пожалуйста, оригинал чека.
-copy-2|bilgi vermek|ста́вить в ко́пию|Beni e-postada bilgiye ekleyin.|Поставьте меня в копию письма.
-enclose-1|iliştirmek|вкла́дывать|Fişinizin bir kopyasını iliştirin.|Вложите копию чека.
+copy-2|bilgiye eklemek|ста́вить в ко́пию|Beni e-postada bilgiye ekleyin.|Поставьте меня в копию письма.
+enclose-1|iliştirmek|вложи́ть|Fişinizin bir kopyasını iliştirin.|Вложите копию чека.
 attached-1|ekli|прило́женный|Ekli dosyaya bakın.|См. приложенный файл.
 forward-1|iletmek|пересыла́ть|E-postayı size ileteceğim.|Я перешлю вам письмо.
 acknowledge-1|teyit etmek|подтвержда́ть получе́ние|Bu mektubun alındığını teyit edin.|Подтвердите получение этого письма.

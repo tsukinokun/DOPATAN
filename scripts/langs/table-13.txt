@@ -1,4 +1,4 @@
-ensure-1|sağlamak|обеспе́чивать|Lütfen tüm kapıların kilitli olduğundan emin olun.|Пожалуйста, обеспечьте, чтобы все двери были заперты.
+ensure-1|sağlamak|обеспе́чивать|Lütfen tüm kapıların kilitli olmasını sağlayın.|Пожалуйста, обеспечьте, чтобы все двери были заперты.
 guarantee-1|garanti etmek|гаранти́ровать|İki gün içinde teslimatı garanti ediyoruz.|Мы гарантируем доставку в течение двух дней.
 determine-1|belirlemek|определя́ть|Nedeni belirlememiz gerekiyor.|Нам нужно определить причину.
 indicate-1|göstermek|ука́зывать|Anket müşterilerin mutlu olduğunu gösteriyor.|Опрос указывает, что клиенты довольны.
@@ -11,24 +11,24 @@ secure-1|sağlamak|обеспе́чивать|Proje için finansman sağladık.|
 retain-1|elde tutmak|удержа́ть|En iyi çalışanlarımızı elde tutmak istiyoruz.|Мы хотим удержать лучших сотрудников.
 pursue-1|peşinden gitmek|стреми́ться|Hukuk alanında kariyer peşinden gitmek istiyor.|Она стремится сделать карьеру в юриспруденции.
 seek-1|aramak|иска́ть|Yeni bir müdür arıyoruz.|Мы ищем нового менеджера.
-undergo-1|geçirmek|подверга́ться|Bina onarımdan geçecek.|Здание подвергнется ремонту.
+undergo-1|geçirmek|подверга́ться|Bina onarım geçirecek.|Здание подвергнется ремонту.
 conduct-1|yürütmek|проводи́ть|Müşterilerimiz arasında bir anket yürüttük.|Мы провели опрос клиентов.
 carry-out-1|yerine getirmek|осуществля́ть|İşçiler onarımları yerine getirecek.|Рабочие осуществят ремонт.
 perform-1|sahne almak|выступа́ть|Grup bu gece sahne alacak.|Группа выступит сегодня вечером.
 execute-1|uygulamak|выполня́ть|Planı dikkatle uygulamalıyız.|Мы должны тщательно выполнить план.
 undertake-1|üstlenmek|бра́ться|Projeyi gelecek yıl üstleneceğiz.|Мы возьмёмся за проект в следующем году.
 initiate-1|başlatmak|иниции́ровать|Şirket yeni bir program başlattı.|Компания инициировала новую программу.
-commence-1|başlamak|начина́ться|Tören öğlen başlayacak.|Церемония начнётся в полдень.
+commence-1|başlamak|начина́ться|Tören öğlen başlayacak.|Церемония начинается в полдень.
 conclude-1|sona ermek|заверша́ться|Toplantı beşte sona erdi.|Совещание завершилось в пять.
 conclusion-1|sonuç|вы́вод|Uzun bir konuşmadan sonra bir sonuca vardık.|После долгого разговора мы пришли к выводу.
 emerge-1|ortaya çıkmak|появля́ться|Asya'da yeni pazarlar ortaya çıkıyor.|В Азии появляются новые рынки.
 occur-1|meydana gelmek|происходи́ть|Kaza öğlen meydana geldi.|Авария произошла в полдень.
 arise-1|çıkmak|возника́ть|Taşınma sırasında sorunlar çıkabilir.|Во время переезда могут возникнуть проблемы.
-remain-1|kalmak|остава́ться|Lütfen oturmaya devam edin.|Пожалуйста, оставайтесь на местах.
+remain-1|kalmak|остава́ться|Lütfen oturur durumda kalın.|Пожалуйста, оставайтесь на местах.
 last-2|sürmek|дли́ться|Toplantı yaklaşık bir saat sürecek.|Совещание продлится около часа.
 consist-1|oluşmak|состоя́ть|Ekip beş üyeden oluşuyor.|Команда состоит из пяти человек.
 involve-1|içermek|включа́ть|İş çok seyahat içeriyor.|Работа включает много поездок.
-rely-1|güvenmek|полага́ться|Hizmetimize güvenebilirsiniz.|На наш сервис можно положиться.
+rely-1|güvenmek|полага́ться|Hizmetimize güvenebilirsiniz.|На наш сервис можно полагаться.
 depend-1|bağlı olmak|зави́сеть|Fiyat boyuta bağlı.|Цена зависит от размера.
 benefit-2|yararlanmak|извлека́ть по́льзу|Herkes yeni sistemden yararlanacak.|Все извлекут пользу из новой системы.
 qualify-1|hak kazanmak|име́ть пра́во|İndirime hak kazandınız.|Вы имеете право на скидку.
@@ -38,7 +38,7 @@ urge-1|ısrarla tavsiye etmek|призыва́ть|Erken rezervasyon yapmanızı
 additional-1|ek|дополни́тельный|Ek ücret yok.|Дополнительной платы нет.
 entire-1|bütün|весь|Bütün personel partiye katıldı.|Весь персонал пришёл на вечеринку.
 overall-1|toplam|о́бщий|Toplam satışlar yüzde beş arttı.|Общие продажи выросли на пять процентов.
-individual-1|bireysel|отде́льный|Her bir odada televizyon var.|В каждом отдельном номере есть телевизор.
+individual-1|bireysel|отде́льный|Bireysel odaların her birinde televizyon var.|В каждом отдельном номере есть телевизор.
 specific-1|belirli|конкре́тный|Lütfen bana belirli bir tarih verin.|Назовите, пожалуйста, конкретную дату.
 particular-1|özel|определённый|Tercih ettiğiniz özel bir gün var mı?|Есть определённый день, который вам удобен?
 general-1|genel|о́бщий|Bu, tüm personel için genel bir toplantı.|Это общее собрание для всех сотрудников.
@@ -75,7 +75,7 @@ demanding-1|yorucu|тре́бовательный|Hemşirelik yorucu bir iş.|Р
 rewarding-1|tatmin edici|благода́рный|Öğretmenlik tatmin edici bir iş.|Преподавание — благодарная работа.
 beneficial-1|yararlı|поле́зный|Eğitim herkes için yararlıydı.|Обучение было полезно для всех.
 valuable-1|değerli|це́нный|Değerli tavsiyeniz için teşekkürler.|Спасибо за ценный совет.
-worthwhile-1|zahmete değer|сто́ящий|Gezi gerçekten zahmete değerdi.|Поездка того стоила.
+worthwhile-1|zahmete değer|сто́ящий|Gezi gerçekten zahmete değerdi.|Это была стоящая поездка.
 practical-1|pratik|практи́ческий|Kurs pratik tavsiyeler veriyor.|Курс даёт практические советы.
 appropriate-1|uygun|надлежа́щий|Lütfen uygun kıyafetler giyin.|Пожалуйста, одевайтесь надлежащим образом.
 suitable-1|elverişli|подходя́щий|Bu oda küçük toplantılar için elverişli.|Эта комната подходит для небольших встреч.
@@ -138,7 +138,7 @@ personally-1|bizzat|ли́чно|Genel müdür her işçiye bizzat teşekkür et
 publicly-1|kamuoyu önünde|публи́чно|Şirket kamuoyu önünde özür diledi.|Компания публично извинилась.
 officially-1|resmen|официа́льно|Mağaza pazartesi resmen açılıyor.|Магазин официально открывается в понедельник.
 regularly-1|düzenli olarak|регуля́рно|Makineleri düzenli olarak kontrol ediyoruz.|Мы регулярно проверяем машины.
-annually-1|yıllık|ежего́дно|Etkinlik her yıl düzenleniyor.|Мероприятие проводится ежегодно.
+annually-1|yıllık|ежего́дно|Etkinlik yıllık olarak düzenleniyor.|Мероприятие проводится ежегодно.
 aspect-1|yön|аспе́кт|Planın her yönünü konuştuk.|Мы обсудили каждый аспект плана.
 factor-1|etken|фа́ктор|Fiyat müşteriler için önemli bir etken.|Цена — ключевой фактор для клиентов.
 element-1|unsur|элеме́нт|Güven, işin önemli bir unsuru.|Доверие — важный элемент бизнеса.

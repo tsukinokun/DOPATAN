@@ -9,7 +9,7 @@ rare-1|raro|Es una ocasión rara.|드문|이것은 드문 기회입니다.|难�
 typical-1|típico|Un día típico empieza a las nueve.|전형적인|전형적인 하루는 9시에 시작합니다.|典型|典型的一天从九点开始。
 ordinary-1|corriente|Fue un día corriente en la oficina.|평범한|사무실에서의 평범한 하루였습니다.|普通|那是办公室里普通的一天。
 regular-1|periódico|Celebramos reuniones periódicas.|정기적인|우리는 정기적인 회의를 엽니다.|定期|我们定期开会。
-frequent-1|frecuente|Él es un viajero frecuente.|잦은|그는 비행기를 자주 타는 승객입니다.|频繁|他是一位常旅客。
+frequent-1|frecuente|Él es un viajero frecuente.|잦은|그는 비행기 이용이 잦은 승객입니다.|频繁|他是一位常旅客。
 frequently-1|con frecuencia|Este autobús pasa con frecuencia.|자주|이 버스는 자주 다닙니다.|频繁地|这路公交车班次很频繁。
 occasionally-1|de vez en cuando|De vez en cuando trabajo los fines de semana.|이따금|저는 이따금 주말에 일합니다.|偶尔|我偶尔周末加班。
 previous-1|anterior|Ella trabajaba en un banco en su empleo anterior.|이전의|그녀는 이전 직장에서 은행에 다녔습니다.|之前的|她之前的工作是在银行。
@@ -47,7 +47,7 @@ independent-1|independiente|Es una librería independiente.|독립적인|그곳�
 separate-1|aparte|Use una hoja aparte, por favor.|별도의|별도의 종이를 사용해 주세요.|另外的|请用另外一张纸。
 separately-1|por separado|Las pilas se venden por separado.|따로|건전지는 따로 판매합니다.|单独地|电池单独出售。
 similar-1|parecido|Los dos planes son muy parecidos.|비슷한|두 계획은 아주 비슷합니다.|相似|这两个计划非常相似。
-equal-1|igual|Todos tienen las mismas oportunidades.|동등한|모두에게 동등한 기회가 있습니다.|平等|每个人都有平等的机会。
+equal-1|igual|Todos tienen igualdad de oportunidades.|동등한|모두에게 동등한 기회가 있습니다.|平等|每个人都有平等的机会。
 equivalent-1|equivalente|Diez dólares equivalen a unos mil quinientos yenes.|상당하는|10달러는 약 1,500엔에 상당합니다.|相当于|十美元相当于大约一千五百日元。
 comparable-1|comparable|Los precios son comparables a los del año pasado.|비교할 만한|가격은 작년과 비슷한 수준입니다.|相当|价格与去年相当。
 substantial-1|sustancial|Obtuvimos un beneficio sustancial.|상당한|상당한 이익을 냈습니다.|可观|我们获得了可观的利润。
@@ -56,7 +56,7 @@ slight-1|leve|Hubo un leve aumento de las ventas.|약간의|매출이 약간 늘
 slightly-1|ligeramente|Los precios subieron ligeramente este mes.|약간|이번 달에 가격이 약간 올랐습니다.|略微|这个月价格略微上涨。
 moderate-1|moderado|Esperamos un crecimiento moderado.|적당한|적당한 성장을 예상합니다.|适度|我们预计会有适度增长。
 dramatic-1|espectacular|Hubo una subida espectacular de los precios.|극적인|가격이 극적으로 올랐습니다.|大幅|价格大幅上涨。
-rapid-1|rápido|La ciudad ha tenido un crecimiento veloz.|급속한|그 도시는 급속한 성장을 이루었습니다.|快速|这座城市发展迅速。
+rapid-1|rápido|La ciudad ha tenido un crecimiento rápido.|급속한|그 도시는 급속한 성장을 이루었습니다.|快速|这座城市发展迅速。
 remarkable-1|notable|Ella hizo un progreso notable.|놀라운|그녀는 놀라운 발전을 이루었습니다.|显著的|她取得了显著的进步。
 outstanding-2|sobresaliente|Él recibió un premio por su servicio sobresaliente.|뛰어난|그는 뛰어난 근무로 상을 받았습니다.|杰出|他因杰出的服务获奖。
 exceptional-1|excepcional|La comida fue excepcional.|탁월한|음식이 탁월했습니다.|非凡|饭菜非常出色。
@@ -104,7 +104,7 @@ annually-1|anualmente|El evento se celebra anualmente.|매년|그 행사는 매�
 aspect-1|aspecto|Hablamos de todos los aspectos del plan.|측면|계획의 모든 측면을 논의했습니다.|方面|我们讨论了计划的各个方面。
 factor-1|factor|El precio es un factor clave para los clientes.|요인|가격은 고객에게 중요한 요인입니다.|因素|价格是顾客考虑的关键因素。
 element-1|elemento|La confianza es un elemento importante de los negocios.|요소|신뢰는 사업의 중요한 요소입니다.|要素|信任是商业的重要要素。
-basis-1|base|Nos reunimos de forma semanal.|기준|우리는 매주 기준으로 모입니다.|基础|我们每周开一次会。
+basis-1|base|Nos reunimos sobre una base semanal.|기준|우리는 매주 기준으로 모입니다.|基础|我们每周开一次会。
 measure-2|medida|Tomamos medidas para prevenir accidentes.|대책|사고를 막기 위한 대책을 세웠습니다.|措施|我们采取了措施防止事故。
 approach-1|enfoque|Necesitamos un nuevo enfoque.|접근법|새로운 접근법이 필요합니다.|方式|我们需要一种新的方式。
 approach-2|acercarse|El tren se acerca a la estación.|다가오다|기차가 역에 다가오고 있습니다.|接近|火车正在接近车站。
@@ -156,6 +156,6 @@ start-up-1|arrancar|El ordenador tarda un minuto en arrancar.|부팅되다|컴�
 start-up-2|empresa emergente|Ella trabaja en una empresa emergente tecnológica.|스타트업|그녀는 기술 스타트업에서 일합니다.|初创公司|她在一家科技初创公司工作。
 put-together-1|elaborar|Tenemos que elaborar un informe.|정리하다|보고서를 정리해야 합니다.|整理|我们需要整理一份报告。
 put-away-1|guardar en su sitio|Guarde las herramientas en su sitio.|치우다|도구를 치워 주세요.|收起来|请把工具收起来。
-clean-up-1|recoger|Recojamos después de la fiesta.|청소하다|파티 후에 정리합시다.|收拾|聚会后我们收拾一下吧。
+clean-up-1|recoger|Recojamos después de la fiesta.|청소하다|파티 후에 청소합시다.|收拾|聚会后我们收拾一下吧。
 pick-out-1|escoger|Escoja el color que le guste.|골라내다|마음에 드는 색을 골라 주세요.|挑出|请挑一个你喜欢的颜色。
 try-out-1|poner a prueba|Puede poner a prueba el nuevo teléfono en la tienda.|써 보다|매장에서 새 휴대폰을 써 보실 수 있습니다.|试用|您可以在店里试用新手机。

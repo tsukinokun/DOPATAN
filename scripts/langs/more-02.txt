@@ -7,7 +7,7 @@ sale-1|rebaja|Los zapatos están de rebaja esta semana.|할인 판매|그 신발
 sell-1|vender|Vendemos muebles de oficina.|팔다|저희는 사무용 가구를 팝니다.|卖|我们卖办公家具。
 buy-1|comprar|Quiero comprar un portátil nuevo.|사다|새 노트북을 사고 싶습니다.|买|我想买一台新笔记本电脑。
 store-1|tienda|La tienda abre a las diez.|가게|가게는 10시에 문을 엽니다.|商店|商店十点开门。
-shop-1|local|Hay una cafetería cerca de la estación.|상점|역 근처에 커피 상점이 있습니다.|店|车站附近有一家咖啡店。
+shop-1|local|Hay un local de café cerca de la estación.|상점|역 근처에 커피 상점이 있습니다.|店|车站附近有一家咖啡店。
 cashier-1|cajero|Pague al cajero en la entrada.|계산원|앞쪽 계산원에게 계산해 주세요.|收银员|请到前面找收银员付款。
 cash-1|efectivo|¿Aceptan efectivo?|현금|현금 받으시나요?|现金|你们收现金吗?
 credit-card-1|tarjeta de crédito|Aceptamos las principales tarjetas de crédito.|신용카드|주요 신용카드는 모두 받습니다.|信用卡|我们接受各大信用卡。

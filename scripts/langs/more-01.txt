@@ -129,7 +129,7 @@ volunteer-1|voluntario|Necesitamos voluntarios para el evento.|자원봉사자|�
 shift-1|turno|Él trabaja en el turno de noche.|교대 근무|그는 야간 교대 근무를 합니다.|班次|他上夜班。
 overtime-1|horas extra|Ella hizo horas extra para terminar el informe.|초과 근무|그녀는 보고서를 끝내려고 초과 근무를 했습니다.|加班|她加班完成了报告。
 vacation-1|vacaciones|Él está de vacaciones hasta el viernes.|휴가|그는 금요일까지 휴가입니다.|假期|他休假到星期五。
-leave-1|permiso|Ella está de baja por enfermedad esta semana.|휴가|그녀는 이번 주에 병가 중입니다.|休假|她这周请病假。
+leave-1|permiso|Ella está de permiso por enfermedad esta semana.|휴가|그녀는 이번 주에 병으로 휴가 중입니다.|休假|她这周请病假。
 leave-2|salir|El tren sale a las nueve.|출발하다|기차는 9시에 출발합니다.|出发|火车九点出发。
 wage-1|salario|El salario mínimo subirá el próximo año.|임금|최저 임금이 내년에 오릅니다.|工资|最低工资明年将上调。
 pay-1|paga|El trabajo ofrece buena paga.|보수|그 일은 보수가 좋습니다.|报酬|这份工作报酬不错。

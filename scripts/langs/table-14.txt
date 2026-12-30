@@ -22,13 +22,13 @@ set-aside-1|kenara ayırmak|откла́дывать|Onarımlar için para kenar
 lay-off-1|işten çıkarmak|сокраща́ть|Fabrika elli işçiyi işten çıkarmak zorunda kaldı.|Заводу пришлось сократить пятьдесят рабочих.
 take-over-1|devralmak|принима́ть дела́|Gelecek ay müdürlüğü devralacak.|В следующем месяце она примет дела менеджера.
 step-down-1|görevi bırakmak|уходи́ть в отста́вку|Genel müdür yıl sonunda görevi bırakacak.|Генеральный директор уйдёт в отставку в конце года.
-take-on-1|işe almak|нанима́ть|Yazın daha fazla personel işe alacağız.|Летом мы наймём больше сотрудников.
-turn-in-1|teslim etmek|сдава́ть|Lütfen raporunuzu pazartesiye kadar teslim edin.|Сдайте, пожалуйста, отчёт до понедельника.
+take-on-1|işe almak|нанима́ть|Yazın daha fazla personel işe alacağız.|Летом мы будем нанимать больше сотрудников.
+turn-in-1|teslim etmek|сдать|Lütfen raporunuzu pazartesiye kadar teslim edin.|Сдайте, пожалуйста, отчёт до понедельника.
 go-over-1|gözden geçirmek|пересма́тривать|Planı bir daha gözden geçirelim.|Давайте ещё раз пересмотрим план.
 look-over-1|göz gezdirmek|просма́тривать|Bu rapora göz gezdirebilir misiniz?|Не могли бы вы просмотреть этот отчёт?
 point-out-1|işaret etmek|ука́зывать на|Verilerdeki bir hataya işaret etti.|Она указала на ошибку в данных.
-figure-out-1|çözmek|разбира́ться|Sorunu çözmemiz gerekiyor.|Нам нужно разобраться в проблеме.
-work-out-1|yoluna girmek|ула́живаться|Umarım her şey yoluna girer.|Надеюсь, всё уладится.
+figure-out-1|çözmek|разобра́ться|Sorunu çözmemiz gerekiyor.|Нам нужно разобраться в проблеме.
+work-out-1|yoluna girmek|ула́диться|Umarım her şey yoluna girer.|Надеюсь, всё уладится.
 come-up-with-1|bulmak|приду́мывать|Yeni bir fikir bulmamız gerekiyor.|Нам нужно придумать новую идею.
 deal-with-1|ilgilenmek|занима́ться|Müşteri şikâyetleriyle ilgilenmek zorunda.|Ей приходится заниматься жалобами клиентов.
 cope-with-1|başa çıkmak|справля́ться|Ek işle başa çıkmaya çalışıyoruz.|Мы пытаемся справиться с дополнительной работой.
@@ -37,15 +37,15 @@ look-forward-to-1|dört gözle beklemek|с нетерпе́нием ждать|S
 keep-up-with-1|ayak uydurmak|поспева́ть|Yeni teknolojiye ayak uydurmak zor.|Трудно поспевать за новыми технологиями.
 catch-up-1|yetişmek|навёрстывать|E-postalarıma yetişmem gerekiyor.|Мне нужно навёрстывать почту.
 run-out-of-1|tüketmek|конча́ться|Yakında kâğıdımız tükenecek.|Скоро у нас закончится бумага.
-run-into-1|karşılaşmak|ста́лкиваться|Programla ilgili sorunlarla karşılaşabiliriz.|Мы можем столкнуться с проблемами в графике.
+run-into-1|karşılaşmak|столкну́ться|Programla ilgili sorunlarla karşılaşabiliriz.|Мы можем столкнуться с проблемами в графике.
 break-down-1|bozulmak|лома́ться|Otobüs yolda bozulabilir.|Автобус может сломаться в пути.
 shut-down-1|kapatmak|выключа́ть|Lütfen bilgisayarınızı gece kapatın.|Пожалуйста, выключайте компьютер на ночь.
 start-up-1|açılmak|загружа́ться|Bilgisayarın açılması bir dakika sürüyor.|Компьютер загружается минуту.
 start-up-2|girişim şirketi|ста́ртап|Bir teknoloji girişim şirketinde çalışıyor.|Она работает в технологическом стартапе.
 put-together-1|hazırlamak|составля́ть|Bir rapor hazırlamamız gerekiyor.|Нам нужно составить отчёт.
-put-away-1|kaldırmak|убира́ть|Lütfen aletleri kaldırın.|Пожалуйста, уберите инструменты.
+put-away-1|kaldırmak|убира́ть|Lütfen aletleri kaldırın.|Пожалуйста, убирайте инструменты на место.
 clean-up-1|toparlamak|прибира́ться|Partiden sonra toparlayalım.|Давайте приберёмся после вечеринки.
-pick-out-1|seçmek|выбира́ть|Lütfen beğendiğiniz bir renk seçin.|Выберите, пожалуйста, цвет, который вам нравится.
+pick-out-1|seçmek|вы́брать|Lütfen beğendiğiniz bir renk seçin.|Выберите, пожалуйста, цвет, который вам нравится.
 try-out-1|denemek|опро́бовать|Yeni telefonu mağazada deneyebilirsiniz.|Новый телефон можно опробовать в магазине.
 check-out-2|göz atmak|загляну́ть|Yeni web sitemize göz atın.|Загляните на наш новый сайт.
 sign-in-1|giriş yapmak|отмеча́ться|Tüm ziyaretçiler resepsiyonda giriş yapmalı.|Все посетители должны отметиться на стойке.
@@ -54,7 +54,7 @@ show-up-1|gelmek|появля́ться|Sadece on kişi gelebilir.|Может п
 turn-up-1|gelmek|прийти́|Havalimanına birçok hayran gelecek.|В аэропорт придёт много поклонников.
 turn-down-1|reddetmek|отка́зываться|İş teklifini reddedebilir.|Она может отказаться от предложения о работе.
 hand-over-1|teslim etmek|передава́ть|Ayrılırken lütfen anahtarları teslim edin.|Уходя, передайте, пожалуйста, ключи.
-get-in-touch-1|iletişime geçmek|свя́зываться|Gelecek hafta sizinle iletişime geçeceğim.|Я свяжусь с вами на следующей неделе.
+get-in-touch-1|iletişime geçmek|связа́ться|Gelecek hafta sizinle iletişime geçeceğim.|Я свяжусь с вами на следующей неделе.
 keep-in-touch-1|irtibatta kalmak|быть на свя́зи|İrtibatta kalalım.|Давайте будем на связи.
 in-person-1|şahsen|ли́чно|Şahsen başvurmanız gerekiyor.|Подавать заявление нужно лично.
 in-time-1|zamanında|во́время|Gösteriye tam zamanında geldik.|Мы пришли на шоу как раз вовремя.
@@ -71,8 +71,8 @@ on-duty-1|nöbetçi|на дежу́рстве|Bu gece iki hemşire nöbetçi.|С
 off-duty-1|izinli|не на сме́не|Doktor bugün izinli.|Врач сегодня не на смене.
 on-display-1|sergilenen|вы́ставленный|Yeni arabalar lobide sergileniyor.|Новые машины выставлены в лобби.
 on-track-1|yolunda|в гра́фике|Proje yolunda.|Проект идёт в графике.
-take-place-1|yapılmak|проходи́ть|Toplantı B salonunda yapılacak.|Совещание пройдёт в комнате Б.
-make-sure-1|emin olmak|убежда́ться|Lütfen kapının kilitli olduğundan emin olun.|Пожалуйста, убедитесь, что дверь заперта.
+take-place-1|yapılmak|пройти́|Toplantı B salonunda yapılacak.|Совещание пройдёт в комнате Б.
+make-sure-1|emin olmak|убеди́ться|Lütfen kapının kilitli olduğundan emin olun.|Пожалуйста, убедитесь, что дверь заперта.
 make-a-reservation-1|rezervasyon yapmak|брони́ровать|İki kişilik rezervasyon yapmak istiyorum.|Я хочу забронировать столик на двоих.
 make-a-decision-1|karar vermek|принима́ть реше́ние|Bugün karar vermemiz gerekiyor.|Сегодня нам нужно принять решение.
 pay-attention-1|dikkat etmek|обраща́ть внима́ние|Lütfen güvenlik kurallarına dikkat edin.|Пожалуйста, обращайте внимание на правила безопасности.
@@ -101,7 +101,7 @@ cuisine-1|mutfak|ку́хня|Restoran İtalyan mutfağı sunuyor.|Рестор�
 beverage-1|içecek|напи́ток|Kütüphanede içecek yasak.|В библиотеку нельзя с напитками.
 appetizer-1|meze|заку́ска|Bir meze ister misiniz?|Хотите закуску?
 main-course-1|ana yemek|основно́е блю́до|Ana yemek olarak balık alacağım.|На основное блюдо я возьму рыбу.
-diner-1|yemek yiyen|посети́тель рестора́на|Restoran yüz kişiyi ağırlayabiliyor.|Ресторан вмещает сто посетителей.
+diner-1|yemek yiyen|посети́тель рестора́на|Restoranda aynı anda yüz kişi yemek yiyebiliyor.|Ресторан вмещает сто посетителей.
 dine-1|yemek yemek|у́жинать|Bu akşam otelde yemek yiyeceğiz.|Сегодня вечером мы ужинаем в отеле.
 local-2|yerli|ме́стный жи́тель|Restoran yerliler arasında popüler.|Ресторан популярен среди местных жителей.
 council-1|meclis|сове́т|Belediye meclisi planı onayladı.|Городской совет одобрил план.
@@ -115,7 +115,7 @@ donate-1|bağışlamak|же́ртвовать|Okula kitap bağışladık.|Мы �
 donation-1|bağış|поже́ртвование|Cömert bağışınız için teşekkürler.|Спасибо за щедрое пожертвование.
 fundraiser-1|bağış etkinliği|благотвори́тельная а́кция|Hastane için bir bağış etkinliği düzenliyoruz.|Мы проводим благотворительную акцию для больницы.
 nonprofit-1|kâr amacı gütmeyen|некомме́рческий|Kâr amacı gütmeyen bir grupta çalışıyor.|Она работает в некоммерческой организации.
-volunteer-2|gönüllü olmak|вызыва́ться|Birçok öğrenci yardım etmeye gönüllü oldu.|Многие студенты вызвались помочь.
+volunteer-2|gönüllü olmak|вы́зваться|Birçok öğrenci yardım etmeye gönüllü oldu.|Многие студенты вызвались помочь.
 organization-1|kuruluş|организа́ция|Uluslararası bir kuruluşta çalışıyor.|Она работает в международной организации.
 institution-1|kurum|учрежде́ние|Banka büyük bir finans kurumu.|Банк — крупное финансовое учреждение.
 institute-1|enstitü|институ́т|Bir araştırma enstitüsünde çalışıyor.|Он работает в научно-исследовательском институте.

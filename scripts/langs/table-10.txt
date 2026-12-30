@@ -14,16 +14,16 @@ workload-1|iş yükü|нагру́зка|Bu ay iş yüküm ağır.|В этом �
 sick-leave-1|hastalık izni|больни́чный|Bu hafta hastalık iznindeyim.|Он на больничном на этой неделе.
 paid-leave-1|ücretli izin|опла́чиваемый о́тпуск|Çalışanlar yirmi gün ücretli izin alıyor.|Сотрудникам положено двадцать дней оплачиваемого отпуска.
 absence-1|devamsızlık|отсу́тствие|Her devamsızlığı müdürünüze bildirin.|Сообщайте руководителю о любом отсутствии.
-absent-1|devamsız|отсу́тствующий|Toplantıda üç kişi yoktu.|Трое отсутствовали на совещании.
+absent-1|devamsız|отсу́тствующий|Toplantıda üç kişi devamsızdı.|Трое отсутствовали на совещании.
 attendance-1|katılım|посеща́емость|Seminere katılım yüksekti.|Посещаемость семинара была высокой.
 punctual-1|dakik|пунктуа́льный|Toplantıya dakik gelin lütfen.|Пожалуйста, будьте пунктуальны.
 retirement-1|emeklilik|вы́ход на пе́нсию|Emekliliği için bir parti verdik.|Мы устроили вечеринку по случаю его выхода на пенсию.
 resignation-1|istifa|увольне́ние по со́бственному жела́нию|İstifasını verdi.|Она подала заявление об увольнении по собственному желанию.
 successor-1|halef|прее́мник|Henüz halefini bulamadık.|Мы ещё не нашли ему преемника.
 replace-1|yerini almak|заменя́ть|Bayan Kim müdür olarak Bay Lee'nin yerini alacak.|Госпожа Ким заменит господина Ли на посту менеджера.
-replacement-1|yedek|заме́на|Size hemen yenisini göndereceğiz.|Мы сразу пришлём вам замену.
+replacement-1|yedek|заме́на|Size hemen bir yedek ürün göndereceğiz.|Мы сразу пришлём вам замену.
 logistics-1|lojistik|логи́стика|Lojistikte çalışıyor.|Он работает в логистике.
-freight-1|navlun|груз|Yük gemiyle gelecek.|Груз прибудет морем.
+freight-1|yük|груз|Yük gemiyle gelecek.|Груз прибудет морем.
 cargo-1|kargo|гру́з на борту́|Kargo uçağa yüklendi.|Груз на борту самолёта уже погружен.
 courier-1|kurye|курье́р|Belgeler kuryeyle gönderildi.|Документы отправили с курьером.
 dispatch-1|sevk etmek|отправля́ть|Siparişiniz bugün sevk edilecek.|Ваш заказ отправят сегодня.
@@ -69,7 +69,7 @@ inspect-1|denetlemek|осма́тривать|Müfettiş makineleri her ay denet
 inspector-1|müfettiş|инспе́ктор|Güvenlik müfettişi tesisi ziyaret etti.|Инспектор по технике безопасности посетил завод.
 flaw-1|kusur|изъя́н|Tasarımda bir kusur bulduk.|Мы нашли изъян в конструкции.
 fault-1|kabahat|вина́|Gecikme sizin kabahatiniz değildi.|Задержка была не по вашей вине.
-recall-1|geri çağırmak|отзыва́ть|Şirket on bin arabayı geri çağırdı.|Компания отозвала десять тысяч машин.
+recall-1|geri çağırmak|отозва́ть|Şirket on bin arabayı geri çağırdı.|Компания отозвала десять тысяч машин.
 durable-1|dayanıklı|про́чный|Bu botlar çok dayanıklı.|Эти ботинки очень прочные.
 precise-1|kesin|то́чный|Kesin ölçümlere ihtiyacımız var.|Нам нужны точные измерения.
 accurate-1|doğru|достове́рный|Verilerin doğru olduğundan emin olun.|Убедитесь, что данные достоверны.
@@ -94,7 +94,7 @@ market-2|pazarlamak|продвига́ть|Ürün gençlere pazarlanıyor.|Пр�
 advertising-1|reklamcılık|рекла́ма|Reklama çok para harcıyoruz.|Мы много тратим на рекламу.
 commercial-1|reklam filmi|рекла́мный ро́лик|Yeni reklam filmi bu gece televizyonda yayınlanacak.|Новый рекламный ролик покажут по телевизору сегодня вечером.
 commercial-2|ticari|комме́рческий|Bölge ticari binalarla dolu.|Район полон коммерческих зданий.
-publicity-1|tanıtım|огла́ска|Etkinlik çok ilgi gördü.|Мероприятие получило широкую огласку.
+publicity-1|tanıtım|огла́ска|Etkinliğe çok tanıtım yapıldı.|Мероприятие получило широкую огласку.
 promotional-1|promosyon|промо́|Promosyon hediyeleri dağıtıyoruz.|Мы раздаём промо-подарки.
 endorse-1|desteklemek|реклами́ровать|Ünlü bir sporcu ayakkabıları destekliyor.|Знаменитый спортсмен рекламирует эти кроссовки.
 sponsor-1|sponsor|спо́нсор|Şirketimiz maratonun sponsoru.|Наша компания — спонсор марафона.
@@ -135,7 +135,7 @@ image-1|imaj|и́мидж|Marka imajımızı iyileştirmek istiyoruz.|Мы хо�
 logo-1|logo|лого́тип|Şirket logosunu değiştirdi.|Компания сменила логотип.
 slogan-1|slogan|сло́ган|Akılda kalıcı bir slogana ihtiyacımız var.|Нам нужен запоминающийся слоган.
 sales-figures-1|satış rakamları|показа́тели прода́ж|Mayıs satış rakamları güçlüydü.|Показатели продаж за май были высокими.
-quota-1|kota|норма́тив|Satış kotasını erkenden doldurdu.|Она рано выполнила план продаж.
+quota-1|kota|норма́тив|Satış kotasını erkenden doldurdu.|Она рано выполнила норматив продаж.
 prospective-1|olası|потенциа́льный|Olası bir müşteriyle görüştük.|Мы встретились с потенциальным клиентом.
 potential-1|potansiyel|возмо́жный|Potansiyel alıcılar arıyoruz.|Мы ищем возможных покупателей.
 pitch-1|satış konuşması|презента́ция|Harika bir satış konuşması yaptı.|Она провела отличную презентацию.

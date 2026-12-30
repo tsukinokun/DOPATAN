@@ -1,11 +1,11 @@
 press-1|basın|пре́сса|Genel müdür basına konuştu.|Генеральный директор выступил перед прессой.
-media-1|medya|ме́диа|Haber medyada yer aldı.|Новость осветили СМИ.
+media-1|medya|ме́диа|Haber medyada yer aldı.|Новость осветили в медиа.
 journalist-1|gazeteci|журнали́ст|Bir gazeteci belediye başkanıyla röportaj yaptı.|Журналист взял интервью у мэра.
 broadcast-1|yayınlamak|трансли́ровать|Konser canlı yayınlanacak.|Концерт будут транслировать в прямом эфире.
 publish-1|yayımlamak|издава́ть|Şirket seyahat rehberleri yayımlıyor.|Компания издаёт путеводители.
 publisher-1|yayınevi|изда́тельство|Yayınevi yeni kitabını mayısta çıkaracak.|Издательство выпустит её новую книгу в мае.
 edition-1|baskı|изда́ние|Yeni baskıda daha fazla fotoğraf var.|В новом издании больше фотографий.
-release-1|vizyona girmek|выходи́ть|Film temmuzda vizyona girecek.|Фильм выйдет в июле.
+release-1|vizyona girmek|вы́йти|Film temmuzda vizyona girecek.|Фильм выйдет в июле.
 upcoming-1|yaklaşan|предстоя́щий|Yaklaşan indirimimizi kaçırmayın.|Не пропустите нашу предстоящую распродажу.
 anniversary-1|yıl dönümü|годовщи́на|Ellinci yıl dönümümüzü kutluyoruz.|Мы празднуем пятидесятую годовщину.
 brief-1|bilgilendirmek|инструкти́ровать|Müdür bizi yeni plan hakkında bilgilendirdi.|Менеджер проинструктировал нас о новом плане.
@@ -43,8 +43,8 @@ on-schedule-1|planlandığı gibi|по гра́фику|Proje planlandığı gib
 behind-schedule-1|programın gerisinde|с отстава́нием от гра́фика|İnşaat programın gerisinde.|Строительство идёт с отставанием от графика.
 reschedule-1|yeniden planlamak|переноси́ть|Toplantıyı yeniden planlayabilir miyiz?|Можно перенести совещание?
 call-off-1|iptal etmek|отменя́ть|Yağmur yüzünden maçı iptal edebilirler.|Из-за дождя игру могут отменить.
-put-off-1|ertelemek|откла́дывать|Lansmanı ertelemek zorunda kaldık.|Нам пришлось отложить запуск.
-convene-1|toplanmak|собира́ться|Komite gelecek pazartesi toplanacak.|Комитет соберётся в следующий понедельник.
+put-off-1|ertelemek|отложи́ть|Lansmanı ertelemek zorunda kaldık.|Нам пришлось отложить запуск.
+convene-1|toplanmak|собра́ться|Komite gelecek pazartesi toplanacak.|Комитет соберётся в следующий понедельник.
 convention-1|kongre|съезд|Kongre merkezi beş bin kişi alabiliyor.|Центр для съездов вмещает пять тысяч человек.
 venue-1|mekân|ме́сто проведе́ния|Partinin mekânı değişti.|Место проведения вечеринки изменилось.
 registration-1|kayıt|регистра́ция|Kayıt sekiz buçukta açılıyor.|Регистрация открывается в восемь тридцать.
@@ -73,10 +73,10 @@ record-1|kayıt|учёт|Lütfen masraflarınızın kaydını tutun.|Пожал�
 record-2|kaydetmek|запи́сывать|Toplantı kaydedilecek.|Совещание будут записывать.
 database-1|veritabanı|ба́за да́нных|Tüm müşteri verileri veritabanında saklanıyor.|Все данные клиентов хранятся в базе данных.
 spreadsheet-1|elektronik tablo|электро́нная табли́ца|Rakamları elektronik tabloya girdim.|Я внёс цифры в электронную таблицу.
-input-2|girmek|вводи́ть|Lütfen personel numaranızı girin.|Пожалуйста, введите табельный номер.
+input-2|girmek|ввести́|Lütfen personel numaranızı girin.|Пожалуйста, введите табельный номер.
 back-up-1|yedeklemek|де́лать резе́рвную ко́пию|Lütfen dosyalarınızı her gün yedekleyin.|Пожалуйста, делайте резервную копию файлов каждый день.
 access-1|erişim|до́ступ|Tüm personelin spor salonuna erişimi var.|У всех сотрудников есть доступ в спортзал.
-accessible-1|ulaşılabilir|досту́пный|Otele trenle ulaşılabilir.|До отеля можно добраться на поезде.
+accessible-1|ulaşılabilir|досту́пный|Otele trenle ulaşılabilir.|Отель легко доступен на поезде.
 business-trip-1|iş seyahati|командиро́вка|İş seyahatinde.|Он в командировке.
 excursion-1|gezi|экску́рсия|Göle bir geziye çıktık.|Мы ездили на экскурсию к озеру.
 sightseeing-1|gezip görme|осмо́тр достопримеча́тельностей|Gezip görmek için boş bir günümüz var.|У нас свободный день для осмотра достопримечательностей.
@@ -118,7 +118,7 @@ layover-1|aktarma beklemesi|переса́дка|Seul'de iki saatlik aktarma bek
 connecting-flight-1|aktarmalı uçuş|стыко́вочный рейс|Aktarmalı uçuşumu kaçırdım.|Я опоздал на стыковочный рейс.
 direct-flight-1|direkt uçuş|прямо́й рейс|Londra'ya direkt uçuş var.|Есть прямой рейс в Лондон.
 nonstop-1|aktarmasız|беспереса́дочный|Paris'e aktarmasız bir uçuşla gittik.|Мы летели в Париж беспересадочным рейсом.
-commuter-1|işe gidip gelen|пассажи́р-ма́ятник|Tren işe gidip gelenlerle dolu.|Поезд полон людей, едущих на работу.
+commuter-1|işe gidip gelen|пассажи́р-ма́ятник|Tren işe gidip gelenlerle dolu.|Поезд полон пассажиров-маятников, едущих на работу.
 rush-hour-1|yoğun saat|час пик|Yoğun saatte araba kullanmaktan kaçının.|Не ездите на машине в час пик.
 traffic-jam-1|trafik sıkışıklığı|про́бка|Trafik sıkışıklığına takıldım.|Я застрял в пробке.
 detour-1|yan yol|объе́зд|Lütfen inşaatın etrafından yan yola sapın.|Пожалуйста, воспользуйтесь объездом вокруг стройки.

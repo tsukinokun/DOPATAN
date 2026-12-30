@@ -95,7 +95,7 @@ premiere-1|estreno|El estreno de la película es el próximo viernes.|시사회|
 critic-1|crítico|A los críticos les encantó la nueva obra.|평론가|평론가들이 새 연극을 극찬했습니다.|评论家|评论家们很喜欢这部新剧。
 review-2|reseña|El restaurante recibió una reseña excelente.|평|그 식당은 아주 좋은 평을 받았습니다.|评论|这家餐厅得到了很好的评论。
 craft-1|artesanía|El mercado vende artesanía local.|공예품|그 시장은 지역 공예품을 팝니다.|手工艺品|市场上卖当地的手工艺品。
-handmade-1|hecho a mano|Estas tazas están hechas a mano.|수제의|이 컵들은 손으로 만든 것입니다.|手工制作|这些杯子是手工制作的。
+handmade-1|hecho a mano|Estas tazas están hechas a mano.|수제의|이 컵들은 수제품입니다.|手工制作|这些杯子是手工制作的。
 pottery-1|cerámica|Ella hace cerámica en su tiempo libre.|도자기|그녀는 여가 시간에 도자기를 만듭니다.|陶器|她业余时间做陶器。
 sculpture-1|escultura|Hay una gran escultura en el vestíbulo.|조각상|로비에 큰 조각상이 있습니다.|雕塑|大堂里有一座大型雕塑。
 painting-1|cuadro|El museo tiene muchos cuadros famosos.|그림|그 박물관에는 유명한 그림이 많습니다.|画作|博物馆里有很多著名画作。
@@ -108,7 +108,7 @@ interface-1|interfaz|La nueva interfaz es fácil de entender.|인터페이스|�
 function-1|función del botón|Este botón tiene dos funciones.|용도|이 버튼은 두 가지 용도가 있습니다.|用途|这个按钮有两种用途。
 properly-1|correctamente|Asegúrese de que los cables estén conectados correctamente.|제대로|케이블이 제대로 연결되었는지 확인하세요.|正确地|请确保电缆连接正确。
 setting-1|ajuste|Puede cambiar los ajustes en la pantalla.|설정|화면에서 설정을 바꿀 수 있습니다.|设置|您可以在屏幕上更改设置。
-configure-1|configurar|Nuestro técnico configurará su ordenador.|구성하다|저희 기술자가 컴퓨터를 설정해 드릴 것입니다.|配置|我们的技术员会为您配置电脑。
+configure-1|configurar|Nuestro técnico configurará su ordenador.|설정하다|저희 기술자가 컴퓨터를 설정해 드릴 것입니다.|配置|我们的技术员会为您配置电脑。
 default-1|valor predeterminado|El idioma predeterminado es el inglés.|기본값|기본 언어는 영어입니다.|默认|默认语言是英语。
 virus-1|virus|No abra archivos de remitentes desconocidos. Pueden contener un virus.|바이러스|모르는 사람이 보낸 파일은 열지 마세요. 바이러스가 있을 수 있습니다.|病毒|不要打开陌生人发来的文件,可能含有病毒。
 secure-2|protegido|Nuestro sitio web es seguro y protegido.|안전하게 보호된|저희 웹사이트는 안전하게 보호됩니다.|安全可靠|我们的网站安全可靠。

@@ -58,7 +58,7 @@ spearhead-1|liderar|Ella liderará la nueva campaña.|앞장서다|그녀가 새
 pioneer-1|pionero|La empresa es pionera en energía solar.|선구자|그 회사는 태양 에너지의 선구자입니다.|先驱|这家公司是太阳能领域的先驱。
 cutting-edge-1|de vanguardia|Usan tecnología de vanguardia.|최첨단의|그들은 최첨단 기술을 사용합니다.|尖端|他们使用尖端技术。
 state-of-the-art-1|de última generación|El hospital tiene equipos de última generación.|최신식의|그 병원에는 최신식 장비가 있습니다.|最先进|医院拥有最先进的设备。
-obsolete-1|obsoleto|Este modelo ya está obsoleto.|쓸모없게 된|이 모델은 이제 구식이 되었습니다.|淘汰的|这款型号已经被淘汰了。
+obsolete-1|obsoleto|Este modelo ya está obsoleto.|구식이 된|이 모델은 이제 구식이 되었습니다.|淘汰的|这款型号已经被淘汰了。
 groundbreaking-1|pionero en su campo|El estudio fue pionero en su campo.|획기적인|그 연구는 획기적이었습니다.|开创性|这项研究具有开创性。
 breakthrough-1|avance|Los científicos lograron un avance en el diseño de baterías.|돌파구|과학자들이 배터리 설계에서 돌파구를 마련했습니다.|突破|科学家在电池设计上取得了突破。
 competitive-edge-1|ventaja competitiva|La entrega rápida nos da una ventaja competitiva.|경쟁 우위|빠른 배송이 우리에게 경쟁 우위를 줍니다.|竞争优势|快速送货给了我们竞争优势。
@@ -68,12 +68,12 @@ penetrate-1|penetrar|Esperamos penetrar en el mercado asiático.|진출하다|�
 monopoly-1|monopolio|La empresa tiene el monopolio del mercado local.|독점|그 회사는 지역 시장을 독점하고 있습니다.|垄断|这家公司垄断了当地市场。
 merger-and-acquisition-1|fusiones y adquisiciones|Él es experto en fusiones y adquisiciones.|인수 합병|그는 인수 합병 전문가입니다.|并购|他是并购方面的专家。
 takeover-1|absorción|La junta rechazó la oferta de absorción.|경영권 인수|이사회는 인수 제안을 거부했습니다.|收购要约|董事会拒绝了收购要约。
-bankrupt-1|en bancarrota|La aerolínea quebró el año pasado.|파산한|그 항공사는 작년에 파산했습니다.|破产|这家航空公司去年破产了。
+bankrupt-1|en bancarrota|La aerolínea se declaró en bancarrota el año pasado.|파산한|그 항공사는 작년에 파산했습니다.|破产|这家航空公司去年破产了。
 insolvent-1|insolvente|La empresa fue declarada insolvente.|지급 불능의|그 회사는 지급 불능 상태로 선언되었습니다.|无力偿债|该公司被宣布无力偿还债务。
 liquidate-1|liquidar|La empresa liquidará sus activos.|청산하다|그 회사는 자산을 청산할 것입니다.|清算|公司将清算其资产。
 prerequisite-1|requisito previo|Un título es requisito previo para el puesto.|전제 조건|학위는 그 일의 전제 조건입니다.|先决条件|学位是这份工作的先决条件。
 proficient-1|competente en idiomas|Ella domina tres idiomas.|능숙한|그녀는 세 개 언어에 능숙합니다.|精通|她精通三种语言。
-proficiency-1|dominio|Los candidatos deben demostrar dominio del inglés.|숙달|지원자는 영어 능력을 입증해야 합니다.|熟练程度|申请人必须证明英语熟练程度。
+proficiency-1|dominio|Los candidatos deben demostrar dominio del inglés.|숙달|지원자는 영어 숙달 정도를 입증해야 합니다.|熟练程度|申请人必须证明英语熟练程度。
 adept-1|hábil|Él es hábil para resolver problemas.|노련한|그는 문제 해결에 노련합니다.|擅长|他擅长解决问题。
 versatile-1|polifacético|Ella es una intérprete polifacética.|다재다능한|그녀는 다재다능한 연기자입니다.|多才多艺|她是一位多才多艺的表演者。
 resourceful-1|ingenioso|Necesitamos un gerente ingenioso.|수완 있는|수완 있는 관리자가 필요합니다.|足智多谋|我们需要一位足智多谋的经理。
@@ -132,7 +132,7 @@ dress-code-1|código de vestimenta|El código de vestimenta es informal de ofici
 etiquette-1|etiqueta|Siga la etiqueta básica del correo electrónico.|예절|기본적인 이메일 예절을 지켜 주세요.|礼仪|请遵守基本的邮件礼仪。
 code-of-conduct-1|código de conducta|Todo el personal debe firmar el código de conducta.|행동 강령|모든 직원은 행동 강령에 서명해야 합니다.|行为准则|全体员工必须签署行为准则。
 compliance-1|cumplimiento normativo|Nos tomamos muy en serio el cumplimiento normativo.|법규 준수|우리는 법규 준수를 매우 중요하게 여깁니다.|合规|我们非常重视合规。
-adhere-1|atenerse|Todo el personal debe atenerse a las normas.|고수하다|모든 직원은 규칙을 지켜야 합니다.|遵守|全体员工必须遵守规定。
+adhere-1|atenerse|Todo el personal debe atenerse a las normas.|준수하다|모든 직원은 규칙을 준수해야 합니다.|遵守|全体员工必须遵守规定。
 abide-by-1|acatar|Los visitantes deben acatar las normas de seguridad.|따르다|방문객은 안전 규칙을 따라야 합니다.|遵照|访客必须遵照安全规定。
 legislation-1|legislación|La nueva legislación protegerá a los consumidores.|법률 제정|새 법률이 소비자를 보호할 것입니다.|立法|新的立法将保护消费者。
 statute-1|estatuto|El estatuto se aprobó en dos mil diez.|법령|그 법령은 2010년에 통과되었습니다.|法令|该法令于二〇一〇年通过。

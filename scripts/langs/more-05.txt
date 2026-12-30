@@ -69,7 +69,7 @@ grocery-store-1|tienda de comestibles|Pasé por la tienda de comestibles despué
 supermarket-1|supermercado|El supermercado abre hasta medianoche.|슈퍼마켓|슈퍼마켓은 자정까지 엽니다.|超市|超市营业到午夜。
 clothes-1|ropa|Ella vende ropa en línea.|옷|그녀는 온라인으로 옷을 팝니다.|衣服|她在网上卖衣服。
 shoes-1|zapatos|Estos zapatos son cómodos.|신발|이 신발은 편합니다.|鞋|这双鞋很舒服。
-bag-1|bolsa|¿Necesita una bolsa?|가방|봉투 필요하세요?|袋子|您需要袋子吗?
+bag-1|bolsa|¿Necesita una bolsa?|봉투|봉투 필요하세요?|袋子|您需要袋子吗?
 gift-1|regalo|Compramos un regalo por su jubilación.|선물|그녀의 은퇴 선물을 샀습니다.|礼物|我们为她的退休买了礼物。
 present-1|obsequio|Gracias por el obsequio de cumpleaños.|선물|생일 선물 고마워요.|礼品|谢谢你的生日礼品。
 flower-1|flor|Enviamos flores al cliente.|꽃|고객에게 꽃을 보냈습니다.|花|我们给客户送了花。
@@ -112,7 +112,7 @@ family-1|familia|Él se tomó un día libre para estar con su familia.|가족|�
 friend-1|amigo|Fui al concierto con un amigo.|친구|친구와 함께 음악회에 갔습니다.|朋友|我和一个朋友去听了音乐会。
 child-1|niño|Los niños menores de seis años entran gratis.|어린이|6세 미만 어린이는 무료 입장입니다.|孩子|六岁以下的孩子免费入场。
 people-1|gente|Mucha gente visitó el puesto.|사람들|많은 사람들이 부스를 방문했습니다.|人们|很多人参观了展位。
-person-1|persona|Las entradas cuestan diez dólares por persona.|사람|표는 1인당 10달러입니다.|人|票价每人十美元。
+person-1|persona|Las entradas cuestan diez dólares por persona.|사람|표는 한 사람당 10달러입니다.|人|票价每人十美元。
 woman-1|mujer|La mujer del mostrador le ayudará.|여자|데스크에 있는 여자분이 도와드릴 겁니다.|女士|前台的女士会帮您。
 man-1|hombre|Un hombre espera en el vestíbulo.|남자|로비에서 한 남자가 기다리고 있습니다.|男士|一位男士在大堂等候。
 age-1|edad|No hay límite de edad para este trabajo.|나이|이 일에는 나이 제한이 없습니다.|年龄|这份工作没有年龄限制。

@@ -149,7 +149,7 @@ listen-1|escuchar|Escuche atentamente las instrucciones.|듣다|안내를 주의
 talk-1|hablar|¿Puedo hablar contigo un minuto?|이야기하다|잠깐 이야기할 수 있을까요?|谈|我能和你谈一下吗?
 speak-1|hablar|Ella habla tres idiomas.|말하다|그녀는 세 개 언어를 말합니다.|说|她会说三种语言。
 say-1|decir|¿Qué dijo el gerente?|말하다|부장님이 뭐라고 말했나요?|说|经理说了什么?
-tell-1|contar|Dígame su nombre, por favor.|알려 주다|성함을 알려 주세요.|告诉|请告诉我您的名字。
+tell-1|decir|Dígame su nombre, por favor.|알려 주다|성함을 알려 주세요.|告诉|请告诉我您的名字。
 write-1|escribir|Escriba su nombre aquí.|쓰다|여기에 이름을 써 주세요.|写|请在这里写上您的名字。
 read-1|leer|Lea primero el manual.|읽다|먼저 설명서를 읽어 주세요.|读|请先读说明书。
 learn-1|aprender|El personal nuevo aprende el sistema en una semana.|배우다|신입 직원은 일주일 만에 시스템을 배웁니다.|学|新员工一周就能学会这个系统。
