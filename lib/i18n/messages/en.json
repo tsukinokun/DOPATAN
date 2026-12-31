@@ -1,6 +1,7 @@
 {
  " 🛡️お休み券×{freezes}": " 🛡️Streak freeze ×{freezes}",
  "(メールアドレスなし)": "(no email address)",
+ "+{fuku}福": "+{fuku} luck",
  "+{gained}個({to}/{max})": "+{gained} ({to}/{max})",
  "+{gained}福({to}/{max})": "+{gained} luck ({to}/{max})",
  "1,000語を学習する": "Learn 1,000 words",
@@ -210,7 +211,7 @@
  "おしい! 光っているのが正解。発音も聞いてみてね。": "So close! The glowing one is correct. Listen to the pronunciation too.",
  "おしゃれさん": "Fashionista",
  "おつかれさま!": "Nice work!",
- "おみくじ:{name}!": "Omikuji: {name}!",
+ "おみくじ": "Omikuji",
  "おみくじで福あつめ": "Omikuji Luck Hunt",
  "お休み券で連続を守った({shortDate})": "Streak freeze kept your streak ({shortDate})",
  "お札": "Banknotes",

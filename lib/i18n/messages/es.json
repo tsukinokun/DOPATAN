@@ -1,6 +1,7 @@
 {
  " 🛡️お休み券×{freezes}": " 🛡️Protector de racha ×{freezes}",
  "(メールアドレスなし)": "(sin correo electrónico)",
+ "+{fuku}福": "+{fuku} de fortuna",
  "+{gained}個({to}/{max})": "+{gained} ({to}/{max})",
  "+{gained}福({to}/{max})": "+{gained} de fortuna ({to}/{max})",
  "1,000語を学習する": "Aprende 1000 palabras",
@@ -210,7 +211,7 @@
  "おしい! 光っているのが正解。発音も聞いてみてね。": "¡Casi! La que brilla es la correcta. Escucha también la pronunciación.",
  "おしゃれさん": "Fashionista",
  "おつかれさま!": "¡Buen trabajo!",
- "おみくじ:{name}!": "Omikuji: ¡{name}!",
+ "おみくじ": "Omikuji",
  "おみくじで福あつめ": "Fortuna del omikuji",
  "お休み券で連続を守った({shortDate})": "Un protector salvó tu racha ({shortDate})",
  "お札": "Billetes",
