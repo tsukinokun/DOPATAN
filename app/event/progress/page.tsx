@@ -11,7 +11,9 @@ import { SkinCard } from "@/components/skins/SkinCard";
 import { Hydrated } from "@/components/ui";
 import { skinCopies } from "@/lib/economy/ledger";
 import { eventAt, EVENTS, playsOfWeek, simulate } from "@/lib/events";
-import { seasonAt, seasonPlays, simulateSeason } from "@/lib/events/season";
+import { seasonAt, seasonMilestones, seasonPlays, simulateSeason } from "@/lib/events/season";
+import { fortuneById, TOTAL_FUKU } from "@/lib/events/omikuji";
+import { TOTAL_ORNAMENTS } from "@/lib/events/tree";
 import { isFinished, type Milestone } from "@/lib/events/types";
 import { sfx } from "@/lib/fx/audio";
 import { feverConfetti, useEffectLevel } from "@/lib/fx/effects";
@@ -60,12 +62,13 @@ function seasonSnapshot(ledger: ReturnType<typeof useWallet.getState>["ledger"],
   const index = plays.findIndex((p) => p.id === session.id);
   if (index < 0) return null;
   const reachedBefore = simulateSeason(season, plays.slice(0, index)).reached;
-  if (isFinished(reachedBefore, season.rules.milestones(season.id))) return null;
+  if (isFinished(reachedBefore, seasonMilestones(season))) return null;
   const had = new Set(reachedBefore);
   const after = simulateSeason(season, plays.slice(0, index + 1));
-  const milestones = new Map(season.rules.milestones(season.id).map((m) => [m.id, m]));
+  const milestones = new Map(seasonMilestones(season).map((m) => [m.id, m]));
   const fresh: Milestone[] = after.reached.filter((id) => !had.has(id)).map((id) => milestones.get(id)!);
-  return { season, step: after.details[index], fresh };
+  const step = after.kind === "tree" ? { kind: "tree" as const, ...after.details[index] } : { kind: "omikuji" as const, ...after.details[index] };
+  return { season, step, fresh };
 }
 
 function Progress() {
@@ -190,10 +193,17 @@ function SeasonResult({
           {season.rules.emoji} {tData(season.rules.name)}
         </span>
         <span data-testid="season-gained">
-          {t("+{gained}個({to}/{max})", { gained: step.gained, to: step.to, max: season.rules.progress({ ornaments: step.to }, season.id).max })}
+          {step.kind === "tree"
+            ? t("+{gained}個({to}/{max})", { gained: step.gained, to: step.to, max: TOTAL_ORNAMENTS })
+            : t("+{gained}福({to}/{max})", { gained: step.gained, to: step.to, max: TOTAL_FUKU })}
         </span>
       </div>
-      {step.doubled && <span className="text-xs font-black text-white text-stroke">{t("🎅 クリスマス当日は2倍!")}</span>}
+      {step.kind === "omikuji" && (
+        <span className="text-center text-2xl font-black text-white text-stroke-lg" data-testid="season-fortune">
+          {t("おみくじ:{name}!", { name: tData(fortuneById(step.fortune).name) })}
+        </span>
+      )}
+      {step.doubled && <span className="text-xs font-black text-white text-stroke">{tData(season.doubled)}</span>}
       {fresh.map((m) => (
         <div key={m.id} className="flex flex-col gap-1 rounded-xl bg-white/90 px-2 py-1.5">
           <span className="text-sm font-black">🎁 {tData(m.label)}</span>

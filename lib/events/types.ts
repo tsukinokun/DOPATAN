@@ -3,7 +3,7 @@ import type { PlayStats, Tickets } from "@/lib/economy/ledger";
 export type EventId = "sugoroku" | "bingo" | "boss" | "stamp";
 
 /** 期間限定の季節イベント(週イベントとは別枠で、同時に進む) */
-export type SeasonId = "xmas2026";
+export type SeasonId = "xmas2026" | "newyear2027";
 
 /** イベントの計算に使う1回分のプレイ(台帳のプレイ報酬から作る) */
 export type Play = { id: string; at: number; stats: PlayStats };

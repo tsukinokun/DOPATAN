@@ -1,11 +1,12 @@
 "use client";
 
-import { TreeBoard } from "@/components/events/Boards";
+import { OmikujiBoard, TreeBoard } from "@/components/events/Boards";
 import { MilestoneRow, NextGoal } from "@/components/events/Milestones";
 import { useCurrentSeason } from "@/components/events/useSeason";
 import { SkinCard } from "@/components/skins/SkinCard";
 import { Hydrated, Panel, PopButton } from "@/components/ui";
 import { skinCopies } from "@/lib/economy/ledger";
+import { seasonMilestones, seasonProgress } from "@/lib/events/season";
 import { timeLeftLabel } from "@/lib/events/week";
 import type { Milestone } from "@/lib/events/types";
 import { presentEventId } from "@/lib/presents/presents";
@@ -27,7 +28,7 @@ function Season() {
     return (
       <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col items-center justify-center gap-4 px-4 py-6">
         <Panel className="flex flex-col items-center gap-2 text-center" testId="season-closed">
-          <span className="text-5xl">🎄</span>
+          <span className="text-5xl">🎁</span>
           <span className="font-black">{t("期間限定イベントは終わりました")}</span>
           <span className="text-xs text-slate-500">{t("届いた報酬は、期限までプレゼントボックスで受け取れます。")}</span>
         </Panel>
@@ -40,10 +41,10 @@ function Season() {
 
   const rules = season.rules;
   const reached = new Set(run.reached);
-  const milestones = rules.milestones(season.id);
+  const milestones = seasonMilestones(season);
   const upcoming = milestones.filter((m) => !reached.has(m.id));
   const done = milestones.filter((m) => reached.has(m.id));
-  const progress = rules.progress(run.state, season.id);
+  const progress = seasonProgress(season, run);
   const received = (m: Milestone) => Boolean(ledger[presentEventId({ source: "event", id: `${season.id}:${m.id}` })]);
   const copies = skinCopies(ledger);
   const skinAt = new Map(milestones.filter((m) => m.reward.skin).map((m) => [m.reward.skin!, m.label]));
@@ -56,14 +57,14 @@ function Season() {
         </PopButton>
         <div className="flex flex-col">
           <span className="text-xs font-black text-white text-stroke">{t("期間限定・⏰ {timeLeftLabel}", { timeLeftLabel: timeLeftLabel(season.end, now) })}</span>
-          <h1 className="text-3xl font-black text-white text-stroke" data-testid="season-title">
+          <h1 className="text-2xl font-black text-white text-stroke sm:text-3xl" data-testid="season-title">
             {rules.emoji} {tData(rules.name)}
           </h1>
         </div>
       </header>
 
       <div className="flex justify-center">
-        <TreeBoard state={run.state} />
+        {run.kind === "tree" ? <TreeBoard state={run.state} /> : <OmikujiBoard state={run.state} />}
       </div>
 
       <NextGoal goal={upcoming[0]} progressText={progress.text} />
@@ -120,7 +121,7 @@ function Season() {
             {rules.rules.map((r) => (
               <li key={r}>{tData(r)}</li>
             ))}
-            <li>{t("期間は12月22日〜28日(日本時間)。週替わりのイベントとは別に、同じプレイで同時に進みます。")}</li>
+            <li>{tData(season.period)}</li>
           </ul>
         </details>
       </Panel>

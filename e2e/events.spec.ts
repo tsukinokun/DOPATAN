@@ -166,3 +166,40 @@ test("the christmas event is gone after 12/28", async ({ page }) => {
   await page.goto("/season");
   await expect(page.getByTestId("season-closed")).toBeVisible();
 });
+
+test("the new year event opens on 1/1 with omikuji and doubled luck", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2027-01-01T12:00:00+09:00"));
+  await seed(page, { plays: 2 });
+  await page.goto("/");
+  await expect(page.getByTestId("season-banner")).toContainText("おみくじで福あつめ");
+  await expect(page.getByTestId("season-banner")).toContainText("期間限定・お正月");
+  await page.getByTestId("season-banner").click();
+  await expect(page.getByTestId("season-title")).toContainText("おみくじで福あつめ");
+  await expect(page.getByTestId("omikuji-count")).toContainText("/ 100 福");
+  await expect(page.getByTestId("omikuji-last")).toContainText("さっきのおみくじ");
+  await expect(page.getByText("初日の出").first()).toBeVisible();
+  await expect(page.getByText("期間は1月1日〜7日")).toBeAttached();
+});
+
+test("the new year progress shows the drawn fortune after a play", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2027-01-03T12:00:00+09:00"));
+  await seed(page, { plays: 3 });
+  await page.addInitScript(() => {
+    const raw = JSON.parse(localStorage.getItem("dopatan-wallet")!);
+    if (raw.state.lastRewards.length === 0) {
+      raw.state.lastRewards = [raw.state.ledger["session:seed-2"]];
+      localStorage.setItem("dopatan-wallet", JSON.stringify(raw));
+    }
+  });
+  await page.goto("/event/progress");
+  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+  await expect(page.getByTestId("season-fortune")).toContainText(/おみくじ:(大吉|中吉|小吉|吉)!/);
+  await expect(page.getByTestId("season-gained")).toContainText(/\+\d+福\(\d+\/100\)/);
+});
+
+test("the new year event is gone after 1/7", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2027-01-08T12:00:00+09:00"));
+  await seed(page, { plays: 1 });
+  await page.goto("/");
+  await expect(page.getByTestId("season-banner")).toHaveCount(0);
+});

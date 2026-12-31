@@ -16,7 +16,7 @@ const logo = `data:image/svg+xml;base64,${readFileSync(join(ROOT, "public", "log
 
 const NEW_SKINS = ["bg-pancake", "bg-strawberry", "bg-jungle", "bg-sweets", "fx-ramen", "fx-cats", "fx-penguin", "fx-panda", "snd-chick"];
 const RARITY_COLOR = { N: "#e2e8f0", R: "#7dd3fc", SR: "#c4b5fd", SSR: "linear-gradient(90deg,#ff3d7f,#ffd23f,#3ee6c1,#2ec5ff)" };
-const SOUND_EMOJI = { "snd-chick": "🐤🔊", "ev-xmas-snd": "🔔🎶" };
+const SOUND_EMOJI = { "snd-chick": "🐤🔊", "ev-xmas-snd": "🔔🎶", "ev-ny-snd": "🎍🎶" };
 const CATEGORY = { background: "背景", effect: "エフェクト", sound: "効果音" };
 
 const page = (body, bg = "linear-gradient(135deg, #7b2ff7, #f107a3 55%, #ff9a3c)", height = 675) => `<!doctype html><html lang="ja"><head><meta charset="utf-8">
@@ -166,6 +166,60 @@ const xmasSkinsHtml = page(`
   </div>
   <div class="sub" style="margin-top:16px;text-align:center">50個飾ってツリーを完成させよう!12/28(月)まで</div>`, XMAS_BG);
 
+// お正月イベント
+const NY_BG = "linear-gradient(160deg, #0b1d51, #b91c1c 55%, #f59e0b)";
+const NY_SKINS = [
+  ["ev-ny-bg", "40福"],
+  ["ev-ny-fx", "80福"],
+  ["ev-ny-snd", "100福"],
+].map(([id, at]) => ({ skin: SKINS.find((s) => s.id === id), at }));
+const omikujiHtml = `<div style="display:flex;flex-direction:column;align-items:center;gap:14px">
+  <div class="pop" style="width:230px;padding:18px 0;background:#fffbeb;display:flex;flex-direction:column;align-items:center;gap:4px;transform:rotate(-4deg)">
+    <span style="font-size:22px;color:#b91c1c">おみくじ</span>
+    <span style="font-size:86px;line-height:1;color:#b91c1c;writing-mode:vertical-rl">大吉</span>
+    <span style="font-size:22px">+5福</span>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px">${Array.from({ length: 10 }, (_, i) => `<span class="emoji" style="font-size:34px;${i < 7 ? "" : "filter:grayscale(1);opacity:.35"}">🏮</span>`).join("")}</div>
+</div>`;
+const newYearEventHtml = page(`
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <img class="logo" src="${logo}">
+    <span class="pop" style="padding:6px 18px;font-size:24px;background:#ef4444;color:#fff">1/1(金)〜1/7(木)</span>
+  </div>
+  <span class="title" style="margin-top:6px"><span class="emoji">⛩️</span> お正月イベント開催!</span>
+  <div style="flex:1;display:flex;gap:40px;align-items:center;margin-top:8px">
+    ${omikujiHtml}
+    <div style="flex:1;display:flex;flex-direction:column;gap:14px">
+      <span class="sub" style="font-size:34px">「おみくじで福あつめ」</span>
+      ${step("🎮", "遊ぶたびにおみくじを1回引ける")}
+      ${step("🎍", "元日(1/1)はもらえる福が <span style='color:#dc2626'>2倍!</span>")}
+      ${step("🎁", "限定スキン <span style='color:#dc2626'>3種</span> がもらえる!")}
+    </div>
+  </div>`, NY_BG);
+const newYearSkinsHtml = page(`
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <img class="logo" src="${logo}">
+    <span class="pop" style="padding:6px 18px;font-size:24px;background:#f59e0b;color:#fff">期間限定・ガチャには出ません</span>
+  </div>
+  <span class="title" style="margin-top:6px"><span class="emoji">🎁</span> お正月限定スキン 3種!</span>
+  <div style="flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:22px">
+    ${NY_SKINS.map(({ skin, at }) => `<div style="display:flex;flex-direction:column;gap:12px">
+      <span class="pop" style="align-self:center;padding:4px 18px;font-size:24px;background:#fde047">⛩️ ${at}</span>
+      <div class="pop" style="flex:1;overflow:hidden;display:flex;flex-direction:column">
+        <div style="flex:1;border-bottom:4px solid #1a1033">${swatch(skin).replace("font-size:46px", "font-size:72px")}</div>
+        <div style="padding:10px 14px;display:flex;flex-direction:column;gap:4px">
+          <div style="display:flex;align-items:center;gap:8px">
+            <span style="background:${RARITY_COLOR.SSR};border:3px solid #1a1033;border-radius:8px;padding:0 8px;font-size:18px;color:#fff;-webkit-text-stroke:1px #1a1033;paint-order:stroke fill">SSR</span>
+            <span style="font-size:17px;color:#64748b">${CATEGORY[skin.category]}</span>
+          </div>
+          <span style="font-size:${skin.name.length > 8 ? 26 : 32}px;white-space:nowrap">${skin.name}</span>
+          <span style="font-size:18px;color:#047857">${PERK_LABEL[skin.perk]} +${perkPercent(skin, 1)}%〜</span>
+        </div>
+      </div>
+    </div>`).join("")}
+  </div>
+  <div class="sub" style="margin-top:16px;text-align:center">福を100集めて開運しよう!1/7(木)まで</div>`, NY_BG);
+
 // SNS で共有したときのカード(1200×630)
 const swipeCard = `<div style="position:relative;width:380px;display:flex;flex-direction:column;align-items:center;gap:26px">
   <div class="pop" style="width:300px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:6px;transform:rotate(-6deg) translateX(-20px)">
@@ -214,6 +268,8 @@ const ALL = [
   ["2026-12-skin-level10", levelHtml],
   ["2026-12-xmas-event", xmasEventHtml],
   ["2026-12-xmas-skins", xmasSkinsHtml],
+  ["2027-01-newyear-event", newYearEventHtml],
+  ["2027-01-newyear-skins", newYearSkinsHtml],
   ["og", ogHtml, "app/opengraph-image.png", 630],
   ["og-invite", inviteHtml, "app/invite/[code]/opengraph-image.png", 630],
 ];

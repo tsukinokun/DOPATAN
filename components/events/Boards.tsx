@@ -9,6 +9,7 @@ import { cardFor, CELLS, completedLines, LINES, SIZE, type BingoState, type Bing
 import { BOSSES, bossAt, TOTAL_HP, type BossState, type BossStep } from "@/lib/events/boss";
 import { PAGE_SIZE, PAGES, TOTAL_STAMPS, type StampState, type StampStep } from "@/lib/events/stamp";
 import { TIER_SIZE, TOTAL_ORNAMENTS, type TreeState, type TreeStep } from "@/lib/events/tree";
+import { FUKU_STEP, fortuneById, TOTAL_FUKU, type OmikujiState } from "@/lib/events/omikuji";
 import {
   BOARD,
   FORWARD_SQUARES,
@@ -535,6 +536,52 @@ export function TreeBoard({ state, step, skip = false, onDone }: Omit<BoardProps
         ))}
       </div>
       <div className="h-5 w-10 rounded-b-md bg-amber-800" aria-hidden />
+    </div>
+  );
+}
+
+// ---- おみくじ(お正月) ----
+
+/** 福の数を、10福ごとに灯るちょうちんで見せる。最後に引いた運勢の札も出す */
+export function OmikujiBoard({ state }: { state: OmikujiState }) {
+  const lit = Math.floor(state.fuku / FUKU_STEP);
+  const complete = state.fuku >= TOTAL_FUKU;
+  const last = state.last ? fortuneById(state.last) : null;
+  return (
+    <div
+      className="pop-border flex w-full max-w-sm flex-col items-center gap-2 rounded-3xl bg-gradient-to-b from-red-800 to-rose-950 p-3"
+      data-testid="omikuji-board"
+    >
+      <div className="flex w-full items-center justify-between font-black text-white">
+        <span>{t("⛩️ 福あつめ")}</span>
+        <span className="text-sm text-amber-200" data-testid="omikuji-count">
+          {t("{fuku} / {TOTAL_FUKU} 福", { fuku: state.fuku, TOTAL_FUKU })}
+        </span>
+      </div>
+      <div className="grid grid-cols-5 gap-1.5">
+        {Array.from({ length: TOTAL_FUKU / FUKU_STEP }, (_, i) => (
+          <motion.span
+            key={i}
+            className={`grid h-11 w-11 place-items-center rounded-full text-2xl ${i < lit ? "bg-amber-300/30" : "opacity-30 grayscale"}`}
+            animate={i < lit && complete ? { scale: [1, 1.15, 1] } : undefined}
+            transition={{ duration: 1.2, repeat: Infinity, delay: i * 0.1 }}
+          >
+            🏮
+          </motion.span>
+        ))}
+      </div>
+      <div className="flex items-center gap-2 rounded-2xl bg-amber-50 px-4 py-2" data-testid="omikuji-last">
+        <span className="text-3xl" aria-hidden>
+          {complete ? "🎍" : "🎋"}
+        </span>
+        <span className="text-sm font-black text-red-800">
+          {complete
+            ? t("福が満ちた!開運おめでとう!")
+            : last
+              ? t("さっきのおみくじ:{name}", { name: tData(last.name) })
+              : t("遊ぶとおみくじを1回引けるよ")}
+        </span>
+      </div>
     </div>
   );
 }
