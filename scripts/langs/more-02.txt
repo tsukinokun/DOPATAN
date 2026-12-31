@@ -7,7 +7,7 @@ sale-1|rebaja|Los zapatos están de rebaja esta semana.|할인 판매|그 신발
 sell-1|vender|Vendemos muebles de oficina.|팔다|저희는 사무용 가구를 팝니다.|卖|我们卖办公家具。
 buy-1|comprar|Quiero comprar un portátil nuevo.|사다|새 노트북을 사고 싶습니다.|买|我想买一台新笔记本电脑。
 store-1|tienda|La tienda abre a las diez.|가게|가게는 10시에 문을 엽니다.|商店|商店十点开门。
-shop-1|local|Hay una cafetería cerca de la estación.|상점|역 근처에 커피 상점이 있습니다.|店|车站附近有一家咖啡店。
+shop-1|local|Hay un local de café cerca de la estación.|상점|역 근처에 커피 상점이 있습니다.|店|车站附近有一家咖啡店。
 cashier-1|cajero|Pague al cajero en la entrada.|계산원|앞쪽 계산원에게 계산해 주세요.|收银员|请到前面找收银员付款。
 cash-1|efectivo|¿Aceptan efectivo?|현금|현금 받으시나요?|现金|你们收现金吗?
 credit-card-1|tarjeta de crédito|Aceptamos las principales tarjetas de crédito.|신용카드|주요 신용카드는 모두 받습니다.|信用卡|我们接受各大信用卡。
@@ -31,7 +31,7 @@ tax-1|impuesto|Los precios no incluyen impuestos.|세금|가격에는 세금이 
 bill-1|cuenta|¿Me trae la cuenta, por favor?|계산서|계산서 좀 주시겠어요?|账单|请给我账单。
 fee-1|cargo|Hay un pequeño cargo por el envío.|수수료|배송에는 약간의 수수료가 있습니다.|手续费|送货要收一点手续费。
 charge-1|coste adicional|Este servicio no tiene coste adicional.|청구 금액|이 서비스에는 청구 금액이 없습니다.|收费|这项服务不收费。
-charge-2|cobrar|El hotel me cobró una noche extra.|청구하다|호텔이 하룻밤 요금을 추가로 청구했습니다.|收取|酒店多收了我一晚的钱。
+charge-2|cobrar|El hotel me cobró una noche extra.|청구하다|호텔이 하룻밤 요금을 추가로 청구했습니다.|收取|酒店多收取了我一晚的费用。
 money-1|dinero|Ahorramos dinero con anuncios en línea.|돈|온라인 광고로 돈을 절약했습니다.|钱|我们用网络广告省了钱。
 bank-1|banco|Tengo que ir al banco.|은행|은행에 가야 합니다.|银行|我得去银行。
 loan-1|préstamo|La empresa obtuvo un préstamo del banco.|대출|그 회사는 은행에서 대출을 받았습니다.|贷款|公司从银行得到了贷款。
@@ -46,7 +46,7 @@ decrease-1|disminuir|Los costes disminuyeron tras el cambio.|감소하다|변경
 fall-1|caer|El precio de las acciones puede volver a caer.|떨어지다|주가가 다시 떨어질 수도 있습니다.|下跌|股价可能再次下跌。
 report-2|informar de|Informe de cualquier problema al departamento de informática.|보고하다|문제가 있으면 전산팀에 보고하세요.|汇报|有任何问题请向技术部汇报。
 number-1|número|¿Cuál es su número de teléfono?|번호|전화번호가 어떻게 되세요?|号码|您的电话号码是多少?
-percent-1|por ciento|Las ventas crecieron un cinco por ciento.|퍼센트|매출이 5퍼센트 성장했습니다.|百分比|销售额增长了百分之五。
+percent-1|por ciento|Las ventas crecieron un cinco por ciento.|퍼센트|매출이 5퍼센트 성장했습니다.|百分之|销售额增长了百分之五。
 market-1|mercado|El mercado de coches eléctricos está creciendo.|시장|전기차 시장이 성장하고 있습니다.|市场|电动汽车市场正在增长。
 customer-service-1|atención al cliente|Contacte con atención al cliente para obtener ayuda.|고객 서비스|도움이 필요하시면 고객 서비스에 연락하세요.|客户服务|需要帮助请联系客户服务。
 service-1|servicio|El servicio de este hotel es excelente.|서비스|이 호텔의 서비스는 훌륭합니다.|服务|这家酒店的服务非常好。
@@ -54,7 +54,7 @@ complaint-1|queja|Recibimos una queja por el ruido.|불만|소음에 대한 불�
 satisfied-1|satisfecho|La mayoría de los clientes están satisfechos con nuestro servicio.|만족한|대부분의 고객이 저희 서비스에 만족합니다.|满意|大多数顾客对我们的服务很满意。
 return-1|devolver|Puede devolver el artículo en treinta días.|반품하다|30일 이내에 상품을 반품할 수 있습니다.|退货|三十天内可以退货。
 exchange-1|cambiar por|¿Puedo cambiar esta camisa por una más pequeña?|교환하다|이 셔츠를 더 작은 것으로 교환할 수 있나요?|换|这件衬衫可以换小一号的吗?
-repair-1|reparar|El técnico reparó la fotocopiadora.|수리하다|기술자가 복사기를 수리했습니다.|修理|技术员修好了复印机。
+repair-1|reparar|El técnico reparó la fotocopiadora.|수리하다|기술자가 복사기를 수리했습니다.|修理|技术员修理好了复印机。
 fix-1|arreglar|¿Puedes arreglar mi computadora?|고치다|제 컴퓨터를 고쳐 줄 수 있어요?|修|你能修一下我的电脑吗?
 broken-1|roto|El ascensor está roto otra vez.|고장 난|엘리베이터가 또 고장 났습니다.|坏的|电梯又坏了。
 guest-1|huésped|Los huéspedes del hotel pueden usar la piscina gratis.|투숙객|호텔 투숙객은 수영장을 무료로 이용할 수 있습니다.|住客|酒店住客可以免费使用游泳池。
@@ -97,17 +97,17 @@ ticket-1|entrada|Compré dos entradas para el concierto.|표|콘서트 표를 �
 gate-1|puerta de embarque|Diríjase a la puerta de embarque doce.|탑승구|12번 탑승구로 가 주세요.|登机口|请前往十二号登机口。
 arrive-1|llegar|El tren llegará a mediodía.|도착하다|기차는 정오에 도착합니다.|到达|火车中午到达。
 depart-1|partir|El autobús parte cada quince minutos.|떠나다|버스는 15분마다 떠납니다.|发车|公交车每十五分钟发车一次。
-departure-1|salida|Llegue una hora antes de la salida.|출발|출발 한 시간 전에 도착해 주세요.|出发时间|请在出发前一小时到达。
+departure-1|salida|Llegue una hora antes de la salida.|출발|출발 한 시간 전에 도착해 주세요.|出发|请在出发前一小时到达。
 arrival-1|llegada|Consulte la hora de llegada en la pantalla.|도착|화면에서 도착 시간을 확인하세요.|到达时间|请在屏幕上查看到达时间。
 station-1|estación|El hotel está cerca de la estación.|역|호텔은 역 근처에 있습니다.|车站|酒店在车站附近。
 train-1|tren|Voy al trabajo en tren.|기차|저는 기차를 타고 출근합니다.|火车|我坐火车上班。
 bus-1|autobús|El autobús llegó tarde esta mañana.|버스|오늘 아침 버스가 늦었습니다.|公交车|今天早上公交车晚点了。
-taxi-1|taxi|Tomemos un taxi al hotel.|택시|호텔까지 택시를 탑시다.|出租车|我们打车去酒店吧。
+taxi-1|taxi|Tomemos un taxi al hotel.|택시|호텔까지 택시를 탑시다.|出租车|我们坐出租车去酒店吧。
 subway-1|metro|El metro es la forma más rápida de ir al centro.|지하철|시내로 가는 가장 빠른 방법은 지하철입니다.|地铁|坐地铁去市中心最快。
 platform-1|andén|El tren sale del andén tres.|승강장|기차는 3번 승강장에서 출발합니다.|站台|火车从三号站台出发。
 traffic-1|tráfico|Había mucho tráfico en la autopista.|교통량|고속도로에 교통량이 많았습니다.|交通|高速公路上交通拥堵。
 road-1|carretera|La carretera está cerrada por obras.|도로|도로가 보수 공사로 폐쇄되었습니다.|道路|道路因维修而封闭。
-street-1|calle|El banco está en la calle Mayor.|거리|은행은 메인 거리에 있습니다.|街道|银行在主街上。
+street-1|calle|El banco está en la calle Mayor.|거리|은행은 메인 거리에 있습니다.|街道|银行在主街道上。
 bridge-1|puente|El puente volverá a abrir la próxima semana.|다리|그 다리는 다음 주에 다시 개통됩니다.|桥|这座桥下周重新开通。
 park-1|aparcar|Puede aparcar delante del edificio.|주차하다|건물 앞에 주차하실 수 있습니다.|停车|您可以在大楼前停车。
 parking-lot-1|aparcamiento|El aparcamiento está detrás de la tienda.|주차장|주차장은 가게 뒤에 있습니다.|停车场|停车场在商店后面。
@@ -134,12 +134,12 @@ museum-1|museo|El museo cierra los lunes.|박물관|박물관은 월요일에 �
 gallery-1|galería|La galería expone a artistas locales.|화랑|그 화랑은 지역 작가들의 작품을 전시합니다.|画廊|这家画廊展出本地艺术家的作品。
 theater-1|teatro|El teatro tiene capacidad para quinientas personas.|극장|그 극장은 500명을 수용합니다.|剧院|这家剧院可容纳五百人。
 concert-1|concierto|El concierto empieza a las siete.|음악회|음악회는 7시에 시작합니다.|音乐会|音乐会七点开始。
-festival-1|festival|La ciudad celebra un festival de música cada verano.|축제|그 도시는 매년 여름 음악 축제를 엽니다.|节日|这座城市每年夏天都举办音乐节。
+festival-1|festival|La ciudad celebra un festival de música cada verano.|축제|그 도시는 매년 여름 음악 축제를 엽니다.|节日|这座城市每年夏天都有一个音乐节日。
 park-2|parque|Almorzamos en el parque.|공원|공원에서 점심을 먹었습니다.|公园|我们在公园里吃了午饭。
 beach-1|playa|El hotel está cerca de la playa.|해변|호텔은 해변 가까이에 있습니다.|海滩|酒店离海滩很近。
 library-1|biblioteca|La biblioteca tiene muchos libros de negocios.|도서관|그 도서관에는 경영 서적이 많습니다.|图书馆|图书馆有很多商业书籍。
-building-1|edificio|Nuestra oficina está en un edificio alto.|건물|우리 사무실은 높은 건물에 있습니다.|大楼|我们的办公室在一栋高楼里。
-floor-1|piso|La sala de reuniones está en el tercer piso.|층|회의실은 3층에 있습니다.|楼层|会议室在三楼。
+building-1|edificio|Nuestra oficina está en un edificio alto.|건물|우리 사무실은 높은 건물에 있습니다.|大楼|我们的办公室在一栋大楼里。
+floor-1|piso|La sala de reuniones está en el tercer piso.|층|회의실은 3층에 있습니다.|楼层|会议室在第三楼层。
 elevator-1|ascensor|Tome el ascensor hasta el décimo piso.|엘리베이터|엘리베이터를 타고 10층으로 가세요.|电梯|请坐电梯到十楼。
 stairs-1|escaleras|Use las escaleras durante la inspección.|계단|점검 중에는 계단을 이용해 주세요.|楼梯|检查期间请走楼梯。
 entrance-1|entrada|Use la entrada principal, por favor.|입구|정문 입구를 이용해 주세요.|入口|请走正门入口。

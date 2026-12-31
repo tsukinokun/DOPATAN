@@ -127,12 +127,19 @@ def main() -> None:
         "--limit", type=int, default=0,
         help="1回に作る数(MeloTTS は使うメモリが少しずつ増えるので、区切って何度も実行する)",
     )
+    parser.add_argument("--prune", action="store_true", help="どの単語にも使われなくなった mp3 を消す")
     args = parser.parse_args()
 
     for lang in args.langs:
         words = json.loads((ROOT / "data" / "words" / f"{lang}.json").read_text())
         texts = sorted({spoken(w) for w in words})
         out_dir = ROOT / "public" / "audio" / lang
+        if args.prune:
+            used = {f"{voice_name(t)}.mp3" for t in texts}
+            stale = [f for f in out_dir.glob("*.mp3") if f.name not in used]
+            for f in stale:
+                f.unlink()
+            print(f"{lang}: 使われなくなった音声を {len(stale)} 件消しました", file=sys.stderr)
         todo = [t for t in texts if args.force or not (out_dir / f"{voice_name(t)}.mp3").exists()]
         if args.limit:
             todo = todo[: args.limit]

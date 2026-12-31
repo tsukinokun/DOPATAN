@@ -3,16 +3,16 @@ conference-1|konferans|конфере́нция|Yıllık konferansta konuşacak.
 agenda-1|gündem|пове́стка|Toplantıdan önce gündemi kontrol edin.|Проверьте повестку перед совещанием.
 deadline-1|son tarih|сро́к|Raporun son tarihi cuma.|Срок сдачи отчёта — пятница.
 schedule-1|program|расписа́ние|Bu hafta programım dolu.|На этой неделе моё расписание заполнено.
-postpone-1|ertelemek|откла́дывать|Etkinlik gelecek aya ertelendi.|Мероприятие отложили до следующего месяца.
+postpone-1|ertelemek|откла́дывать|Etkinlik gelecek aya ertelendi.|Мероприятие откладывают до следующего месяца.
 delay-1|gecikme|заде́ржка|Gecikme için özür dileriz.|Приносим извинения за задержку.
 cancel-1|iptal etmek|отменя́ть|Rezervasyonumu iptal etmem gerekiyor.|Мне нужно отменить бронь.
 reserve-1|ayırtmak|резерви́ровать|Dört kişilik bir masa ayırttım.|Я зарезервировал столик на четверых.
 book-1|rezervasyon yapmak|брони́ровать|Londra'ya bir uçuş için rezervasyon yaptı.|Она забронировала рейс в Лондон.
 issue-1|mesele|вопро́с|Toplantıda birkaç meseleyi konuştuk.|На совещании мы обсудили несколько вопросов.
 purchase-1|satın almak|приобрета́ть|Biletleri internetten satın alabilirsiniz.|Билеты можно приобрести онлайн.
-client-1|müvekkil|зака́зчик|Yeni bir müşteriyle toplantımız var.|У нас встреча с новым заказчиком.
+client-1|müvekkil|зака́зчик|Yeni bir müvekkille toplantımız var.|У нас встреча с новым заказчиком.
 staff-1|personel|персона́л|Tüm personel eğitime katılmalı.|Весь персонал должен пройти обучение.
-hire-1|işe almak|нанима́ть|Üç mühendis işe almayı planlıyoruz.|Мы планируем нанять трёх инженеров.
+hire-1|işe almak|нанима́ть|Üç mühendis işe almayı planlıyoruz.|Мы будем нанимать трёх инженеров.
 applicant-1|başvuran|соиска́тель|Başvuranlar özgeçmiş göndermeli.|Соискатели должны прислать резюме.
 resume-1|özgeçmiş|резюме́|Özgeçmişinizi e-postaya ekleyin.|Приложите резюме к письму.
 promote-1|terfi ettirmek|повыша́ть|Müdürlüğe terfi ettirildi.|Его повысили до менеджера.
@@ -38,7 +38,7 @@ available-1|müsait|свобо́дный|Bay Lee bu öğleden sonra müsait mi?|
 approximately-1|yaklaşık|приблизи́тельно|Yolculuk yaklaşık iki saat sürüyor.|Поездка занимает приблизительно два часа.
 immediately-1|hemen|неме́дленно|Lütfen hemen cevap verin.|Пожалуйста, ответьте немедленно.
 approve-1|onaylamak|одобря́ть|Müdür bütçeyi onayladı.|Менеджер одобрил бюджет.
-division-1|birim|подразделе́ние|Pazarlama biriminin yeni bir başkanı var.|У отдела маркетинга новый руководитель.
+division-1|birim|подразделе́ние|Pazarlama biriminin yeni bir başkanı var.|У маркетингового подразделения новый руководитель.
 headquarters-1|genel merkez|головно́й о́фис|Genel merkezimiz Tokyo'da.|Наш головной офис в Токио.
 folder-1|klasör|скоросшива́тель|Fişleri mavi klasöre koyun.|Положите чеки в синий скоросшиватель.
 memo-1|not|служе́бная запи́ска|Not yeni kuralları açıklıyor.|Служебная записка объясняет новые правила.
@@ -52,7 +52,7 @@ inform-1|bilgilendirmek|информи́ровать|Değişikliklerden sizi bil
 notify-1|haber vermek|уведомля́ть|Geç kalırsanız bize haber verin.|Уведомите нас, если опаздываете.
 remind-1|hatırlatmak|напомина́ть|Bana toplantıyı hatırlatır mısın?|Напомни мне о совещании.
 discuss-1|görüşmek|обсужда́ть|Bunu bir sonraki toplantıda görüşelim.|Давайте обсудим это на следующем совещании.
-decide-1|karar vermek|реша́ть|İki kişi daha işe almaya karar verdik.|Мы решили нанять ещё двух человек.
+decide-1|karar vermek|реши́ть|İki kişi daha işe almaya karar verdik.|Мы решили нанять ещё двух человек.
 attend-1|katılmak|посеща́ть|Seminere yirmi kişi katıldı.|Семинар посетили двадцать человек.
 participate-1|yer almak|уча́ствовать|Tüm çalışanlar eğitimde yer almalı.|Все сотрудники должны участвовать в обучении.
 workshop-1|çalıştay|практи́кум|Yeni müdürler için bir çalıştay düzenledik.|Мы провели практикум для новых менеджеров.
@@ -68,7 +68,7 @@ apply-1|başvurmak|подава́ть зая́вку|İşe internetten başvurab
 employ-1|istihdam etmek|нанима́ть на рабо́ту|Fabrika üç yüz işçi istihdam ediyor.|На заводе работают триста человек.
 intern-1|stajyer|стажёр|Stajyer ankete yardım etti.|Стажёр помог с опросом.
 overtime-1|fazla mesai|сверхуро́чные|Raporu bitirmek için fazla mesai yaptı.|Она работала сверхурочно, чтобы закончить отчёт.
-leave-1|izin|о́тпуск по боле́зни|Bu hafta hastalık izninde.|На этой неделе она на больничном.
+leave-1|izin|о́тпуск по боле́зни|Bu hafta hastalık izninde.|На этой неделе она в отпуске по болезни.
 leave-2|ayrılmak|отправля́ться|Tren dokuzda ayrılıyor.|Поезд отправляется в девять.
 wage-1|ücret|за́работная пла́та|Asgari ücret gelecek yıl artacak.|Минимальная заработная плата вырастет в следующем году.
 pay-1|maaş|опла́та труда́|Bu iş iyi maaş veriyor.|На этой работе хорошая оплата труда.
@@ -84,7 +84,7 @@ responsible-1|sorumlu|отве́тственный|Bu projeden kim sorumlu?|Кт
 necessary-1|gerekli|необходи́мый|Gerekli belgeleri getirin lütfen.|Принесите, пожалуйста, необходимые документы.
 correct-1|doğru|пра́вильный|Bu adres doğru mu?|Этот адрес правильный?
 error-1|hata|сбой|Sistem bir hata mesajı gösterdi.|Система показала сообщение о сбое.
-solve-1|çözmek|реша́ть|Mühendis sorunu çözdü.|Инженер решил проблему.
+solve-1|çözmek|реши́ть|Mühendis sorunu çözdü.|Инженер решил проблему.
 handle-1|ilgilenmek|занима́ться|Müşteri şikayetleriyle o ilgileniyor.|Она занимается жалобами клиентов.
 organize-1|düzenlemek|организо́вывать|Şirket pikniğini o düzenledi.|Она организовала корпоративный пикник.
 arrange-1|ayarlamak|устра́ивать|Sizin için bir taksi ayarlayacağım.|Я устрою для вас такси.
@@ -107,12 +107,12 @@ sales-1|satışlar|объём прода́ж|Satışlar yüzde on arttı.|Объ
 increase-1|artmak|увели́чиваться|Ziyaretçi sayısı arttı.|Число посетителей увеличилось.
 rise-1|yükselmek|расти́|Fiyatlar mayısta yine yükselebilir.|Цены могут снова вырасти в мае.
 decrease-1|azalmak|уменьша́ться|Değişiklikten sonra maliyetler azaldı.|После изменений расходы уменьшились.
-fall-1|düşmek|па́дать|Hisse fiyatı yine düşebilir.|Цена акций может снова упасть.
+fall-1|düşmek|па́дать|Hisse fiyatı yine düşebilir.|Цены на акции могут снова начать падать.
 report-2|bildirmek|сообща́ть|Sorunları bilgi işleme bildirin.|Сообщайте о любых проблемах в ИТ-отдел.
 percent-1|yüzde|проце́нт|Satışlar yüzde beş büyüdü.|Продажи выросли на пять процентов.
 customer-service-1|müşteri hizmetleri|слу́жба подде́ржки|Yardım için müşteri hizmetlerine başvurun.|За помощью обратитесь в службу поддержки.
 satisfied-1|memnun|дово́льный|Müşterilerin çoğu hizmetimizden memnun.|Большинство клиентов довольны нашим сервисом.
-return-1|iade etmek|возвраща́ть|Ürünü otuz gün içinde iade edebilirsiniz.|Товар можно вернуть в течение тридцати дней.
+return-1|iade etmek|возвраща́ть|Ürünü otuz gün içinde iade edebilirsiniz.|Товар можно возвращать в течение тридцати дней.
 exchange-1|değiştirmek|обме́нивать|Bu gömleği daha küçüğüyle değiştirebilir miyim?|Можно обменять эту рубашку на размер меньше?
 repair-1|tamir etmek|ремонти́ровать|Teknisyen fotokopi makinesini tamir etti.|Техник отремонтировал копир.
 ad-1|ilan|объявле́ние|İlan gelecek hafta televizyonda yayınlanacak.|Объявление покажут по телевизору на следующей неделе.
@@ -137,7 +137,7 @@ parking-lot-1|otopark|парко́вка|Otopark mağazanın arkasında.|Пар�
 stay-1|kalmak|остана́вливаться|Paris'te üç gün kalacağız.|Мы остановимся в Париже на три дня.
 check-in-1|giriş yapmak|регистри́роваться|Saat üçten sonra giriş yapabilirsiniz.|Зарегистрироваться можно после трёх часов.
 check-out-1|çıkış yapmak|выезжа́ть|Lütfen öğlene kadar çıkış yapın.|Пожалуйста, выезжайте до полудня.
-meal-1|öğün|блю́до|Yemekler fiyata dahil.|Питание включено в стоимость.
+meal-1|öğün|пита́ние|Öğünler fiyata dahil.|Питание включено в стоимость.
 lunch-1|öğle yemeği|обе́д|Yarın birlikte öğle yemeği yiyelim.|Давайте завтра пообедаем вместе.
 dinner-1|akşam yemeği|у́жин|Müşterilerimizle akşam yemeği yedik.|Мы поужинали с клиентами.
 dish-1|yemek|блю́до|Bu yemek burada çok popüler.|Это блюдо здесь очень популярно.

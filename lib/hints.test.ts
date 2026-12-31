@@ -3,7 +3,8 @@ import { hiddenOptions, hintMultiplier, hintOrder, maxHints } from "./hints";
 import type { Question } from "./session";
 import { ALL_WORDS } from "./testWords";
 
-const [a, b, c, d] = ALL_WORDS;
+// 意味が重ならない4語(意味が同じ選択肢は正解扱いで、ヒントでも消さないため)
+const [a, b, c, d] = ["meeting-1", "agenda-1", "deadline-1", "budget-1"].map((id) => ALL_WORDS.find((w) => w.id === id)!);
 const q = (mode: Question["mode"], options = [a, b, c, d]): Question => ({ step: 3, target: a, options, mode, isIntro: options.length === 1, comeback: false });
 
 describe("hints", () => {
@@ -39,5 +40,14 @@ describe("hints", () => {
     expect(hiddenOptions(question, 1).size).toBe(0);
     expect(hiddenOptions(question, 2).size).toBe(1);
     expect(hiddenOptions(question, 4).size).toBe(3);
+  });
+});
+
+describe("hints and options with the same meaning", () => {
+  it("does not hide an option that means the same as the answer", () => {
+    const conference = ALL_WORDS.find((w) => w.id === "conference-1")!; // 協議会・会議(正解の 会議 と同じ意味)
+    const question = q("wordToPicture", [a, conference, c, d]);
+    expect(hintOrder(question)).not.toContain(conference.id);
+    expect(hintOrder(question)).toHaveLength(2);
   });
 });

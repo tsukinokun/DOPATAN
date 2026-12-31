@@ -87,32 +87,32 @@ boil-down-to-1|varmak|своди́ться к|Bu sorunlar sonunda paraya varıyo
 bring-about-1|getirmek|влечь за собо́й|Yeni genel müdür birçok değişiklik getirecek.|Новый генеральный директор повлечёт за собой много перемен.
 bring-up-1|gündeme getirmek|поднима́ть вопро́с|Lütfen konuyu toplantıda gündeme getirin.|Пожалуйста, поднимите этот вопрос на совещании.
 brush-up-on-1|tazelemek|освежа́ть|Fransızcamı tazelemem gerekiyor.|Мне нужно освежить французский.
-build-up-1|biriktirmek|нака́пливать|Birikimlerimizi artırmamız gerekiyor.|Нам нужно накопить сбережения.
+build-up-1|biriktirmek|накопи́ть|Birikimlerimizi artırmamız gerekiyor.|Нам нужно накопить сбережения.
 carry-over-1|devretmek|переноси́ть|Kullanılmayan izni gelecek yıla devredebilirsiniz.|Неиспользованный отпуск можно перенести на следующий год.
 cut-back-1|kısmak|уреза́ть|Harcamaları kısmamız gerekiyor.|Нам нужно урезать расходы.
 draw-up-1|düzenlemek|составля́ть|Avukat sözleşmeyi düzenleyecek.|Юрист составит договор.
 fall-behind-1|geride kalmak|отстава́ть|Programın gerisinde kalamayız.|Мы не можем отставать от графика.
-fall-through-1|suya düşmek|срыва́ться|Anlaşma suya düşebilir.|Сделка может сорваться.
+fall-through-1|suya düşmek|сорва́ться|Anlaşma suya düşebilir.|Сделка может сорваться.
 fill-in-for-1|yerine bakmak|заменя́ть|Yarın benim yerime bakabilir misin?|Можешь заменить меня завтра?
 cover-for-1|vekâlet etmek|подменя́ть|Sen yokken sana vekâlet edeceğim.|Я подменю тебя, пока тебя нет.
-get-across-1|anlatabilmek|доноси́ть|Karmaşık fikirleri anlatabilmek zor.|Сложные идеи трудно донести.
+get-across-1|anlatabilmek|донести́|Karmaşık fikirleri anlatabilmek zor.|Сложные идеи трудно донести.
 go-through-1|üzerinden geçmek|просма́тривать|Listenin üzerinden bir daha geçelim.|Давайте ещё раз просмотрим список.
 hand-down-1|devretmek|передава́ть по насле́дству|İşi oğullarına devredecekler.|Они передадут бизнес по наследству сыну.
 hold-off-1|beklemek|повремени́ть|Karar için biraz bekleyelim.|Давайте повременим с решением.
-iron-out-1|halletmek|ула́живать|Birkaç ayrıntıyı halletmemiz gerekiyor.|Нам нужно уладить несколько деталей.
+iron-out-1|halletmek|ула́дить|Birkaç ayrıntıyı halletmemiz gerekiyor.|Нам нужно уладить несколько деталей.
 kick-off-1|başlatmak|открыва́ть|Toplantıyı dokuzda başlatacağız.|Мы откроем совещание в девять.
-lay-out-1|ortaya koymak|излага́ть|Gelecek yılın planını ortaya koyacak.|Она изложит план на следующий год.
+lay-out-1|ortaya koymak|изложи́ть|Gelecek yılın planını ortaya koyacak.|Она изложит план на следующий год.
 live-up-to-1|karşılamak|опра́вдывать|Otel beklentilerimizi karşılamadı.|Отель не оправдал наших ожиданий.
 look-up-to-1|örnek almak|равня́ться на|Birçok genç çalışan onu örnek alıyor.|Многие молодые сотрудники равняются на неё.
 make-up-for-1|telafi etmek|навёрстывать|Kaybedilen zamanı telafi edeceğiz.|Мы наверстаем упущенное время.
-narrow-down-1|daraltmak|сужа́ть|Listeyi üç adaya daralttık.|Мы сузили список до трёх кандидатов.
+narrow-down-1|daraltmak|су́зить|Listeyi üç adaya daralttık.|Мы сузили список до трёх кандидатов.
 opt-for-1|tercih etmek|выбира́ть|Birçok müşteri büyük boyu tercih ediyor.|Многие покупатели выбирают больший размер.
 pass-on-1|iletmek|передава́ть|Lütfen mesajı müdürünüze iletin.|Пожалуйста, передайте сообщение менеджеру.
 phase-in-1|aşamalı olarak getirmek|вводи́ть поэта́пно|Yeni kurallar bir yıl içinde aşamalı olarak getirilecek.|Новые правила будут вводить поэтапно в течение года.
 pull-off-1|başarmak|провора́чивать|Ekip etkinliği bir haftada başarabilir mi?|Сможет ли команда провернуть мероприятие за неделю?
 put-forward-1|öne sürmek|выдвига́ть|Yeni bir fikir öne sürdü.|Она выдвинула новую идею.
 rule-out-1|göz ardı etmek|исключа́ть|Bir gecikmeyi göz ardı edemeyiz.|Мы не можем исключить задержку.
-scale-back-1|küçültmek|свора́чивать|Projeyi küçültmek zorunda kaldık.|Нам пришлось свернуть часть проекта.
+scale-back-1|küçültmek|сверну́ть|Projeyi küçültmek zorunda kaldık.|Нам пришлось свернуть часть проекта.
 see-to-1|ilgilenmek|взять на себя́|Seyahat düzenlemeleriyle ben ilgileneceğim.|Я возьму на себя организацию поездки.
 set-back-1|geciktirmek|заде́рживать|Fırtına işi bir hafta geciktirdi.|Шторм задержал работу на неделю.
 setback-1|aksilik|неуда́ча|Gecikme küçük bir aksilikti.|Задержка была небольшой неудачей.
@@ -120,13 +120,13 @@ sort-out-1|çözüme kavuşturmak|разреша́ть|Sorunu çözüme kavuştu
 spell-out-1|açık açık belirtmek|подро́бно пропи́сывать|Sözleşme tüm şartları açık açık belirtiyor.|В договоре подробно прописаны все условия.
 stand-out-1|öne çıkmak|выделя́ться|Özgeçmişi diğerlerinden öne çıkıyor.|Её резюме выделяется среди других.
 step-up-1|hızlandırmak|активизи́ровать|Pazarlamamızı hızlandırmamız gerekiyor.|Нам нужно активизировать маркетинг.
-take-into-account-1|hesaba katmak|учи́тывать|Lütfen kargo maliyetini hesaba katın.|Пожалуйста, учтите стоимость доставки.
+take-into-account-1|hesaba katmak|учи́тывать|Lütfen kargo maliyetini hesaba katın.|Пожалуйста, учитывайте стоимость доставки.
 think-over-1|iyice düşünmek|обду́мывать|Lütfen teklifimizi iyice düşünün.|Пожалуйста, обдумайте наше предложение.
 touch-base-1|görüşmek|созва́ниваться|Gelecek hafta görüşelim.|Давайте созвонимся на следующей неделе.
 weigh-up-1|tartmak|взве́шивать|Artıları ve eksileri tartmamız gerekiyor.|Нам нужно взвесить все за и против.
 wind-down-1|yavaş yavaş bitirmek|постепе́нно свора́чивать|Proje martta yavaş yavaş bitirilecek.|Проект постепенно свернут в марте.
 wrap-up-1|toparlamak|подводи́ть ито́ги|Toplantıyı toparlayalım.|Давайте подведём итоги совещания.
-write-off-1|silmek|спи́сывать|Banka borcu silecek.|Банк спишет долг.
+write-off-1|silmek|списа́ть|Banka borcu silecek.|Банк спишет долг.
 in-light-of-1|ışığında|в све́те|Veriler ışığında planı değiştirdik.|В свете данных мы изменили план.
 on-short-notice-1|kısa sürede|в после́дний моме́нт|Kısa sürede geldiğiniz için teşekkürler.|Спасибо, что пришли, хотя предупредили в последний момент.
 until-further-notice-1|ikinci bir duyuruya kadar|до дальне́йшего уведомле́ния|Havuz ikinci bir duyuruya kadar kapalı.|Бассейн закрыт до дальнейшего уведомления.

@@ -126,10 +126,10 @@ fleet-1|filo|парк|Şirketin elli kamyonluk bir filosu var.|У компани
 inventory-control-1|envanter kontrolü|контро́ль запа́сов|İyi envanter kontrolü para tasarrufu sağlar.|Хороший контроль запасов экономит деньги.
 replenish-1|ikmal etmek|восполня́ть|Stoku her hafta ikmal ediyoruz.|Мы восполняем запасы каждую неделю.
 alleviate-1|hafifletmek|облегча́ть|Yeni yol trafiği hafifletecek.|Новая дорога облегчит движение.
-ease-1|dindirmek|унима́ть|İlaç ağrıyı dindirecek.|Лекарство уймёт боль.
+ease-1|dindirmek|унима́ть|İlaç ağrıyı dindirecek.|Лекарство унимает боль.
 mitigate-1|azaltmak|смягча́ть|Riski azaltmak için adımlar attık.|Мы приняли меры, чтобы смягчить риск.
 exacerbate-1|şiddetlendirmek|усугубля́ть|Yağmur trafik sorununu şiddetlendirdi.|Дождь усугубил проблему с пробками.
-deteriorate-1|kötüleşmek|ухудша́ться|Bina zamanla kötüleşti.|Со временем здание обветшало.
+deteriorate-1|kötüleşmek|ухудша́ться|Bina zamanla kötüleşti.|Со временем состояние здания ухудшилось.
 aggravate-1|ağırlaştırmak|обостря́ть|Stres hastalığı ağırlaştırabilir.|Стресс может обострить болезнь.
 augment-1|artırmak|увели́чивать|Gelirini artırmak için yarı zamanlı çalışıyor.|Она подрабатывает, чтобы увеличить доход.
 bolster-1|desteklemek|подкрепля́ть|Reklam kampanyası satışları destekledi.|Рекламная кампания подкрепила продажи.

@@ -5,7 +5,7 @@ indifferent-1|kayıtsız|равноду́шный|Bazı müşteriler fiyata kay�
 reluctant-1|gönülsüz|неохо́тный|Değişime gönülsüzdü.|Он неохотно шёл на перемены.
 hesitant-1|tereddütlü|нереши́тельный|Teklifi kabul etmekte tereddütlüydü.|Она нерешительно отнеслась к предложению.
 apprehensive-1|endişeli|встрево́женный|Personel birleşme konusunda endişeli.|Сотрудники встревожены слиянием.
-anxious-1|sabırsız|жа́ждущий|Fikrinizi duymak için sabırsızlanıyoruz.|Мы с нетерпением ждём вашего мнения.
+anxious-1|sabırsız|с нетерпе́нием|Fikrinizi duymak için sabırsızlanıyoruz.|Мы с нетерпением ждём вашего мнения.
 content-1|halinden memnun|дово́льный|İşinden memnun.|Она довольна своей работой.
 elated-1|sevinçli|лику́ющий|Ekip habere çok sevindi.|Команда ликовала, узнав новость.
 dismayed-1|hayal kırıklığına uğramış|обескура́женный|Sonuçlar karşısında hayal kırıklığına uğradık.|Результаты нас обескуражили.
@@ -27,7 +27,7 @@ essentially-1|esasen|по су́ти|İki plan esasen aynı.|По сути, дв
 notably-1|bilhassa|в осо́бенности|Satışlar arttı, bilhassa Asya'da.|Продажи выросли, в особенности в Азии.
 namely-1|yani|а и́менно|Tek bir sorunumuz var, yani para.|У нас одна проблема, а именно деньги.
 likewise-1|aynı şekilde|аналоги́чно|Aynı şekilde Avrupa'da da fiyatlar arttı.|Аналогично выросли цены в Европе.
-conversely-1|aksine|наоборо́т|Aksine Asya'da satışlar düştü.|Напротив, в Азии продажи упали.
+conversely-1|aksine|наоборо́т|Aksine Asya'da satışlar düştü.|Наоборот, в Азии продажи упали.
 thereby-1|böylece|тем са́мым|Maliyetleri düşürdük, böylece kârı artırdık.|Мы сократили расходы и тем самым увеличили прибыль.
 hence-1|bu yüzden|отсю́да|Uçuş doluydu, bu yüzden gecikme oldu.|Рейс был полным, отсюда и задержка.
 thus-1|böylelikle|таки́м о́бразом|Satışlar arttı ve böylelikle kâr yükseldi.|Продажи выросли, и, таким образом, прибыль увеличилась.
@@ -80,7 +80,7 @@ abbreviate-1|kısaltmak|сокраща́ть|Departman kelimesini kısaltabilirs
 accessory-1|aksesuar|аксессуа́р|Mağaza telefon aksesuarları satıyor.|Магазин продаёт аксессуары для телефонов.
 acquaint-1|tanımak|ознакомля́ться|Lütfen kuralları tanıyın.|Пожалуйста, ознакомьтесь с правилами.
 affix-1|yapıştırmak|накле́ивать|Lütfen zarfa bir pul yapıştırın.|Пожалуйста, наклейте марку на конверт.
-amass-1|biriktirmek|ска́пливать|Büyük bir servet biriktirdi.|Он скопил большое состояние.
+amass-1|biriktirmek|скопи́ть|Büyük bir servet biriktirdi.|Он скопил большое состояние.
 apprise-1|haberdar etmek|уведомля́ть|Lütfen bizi her değişiklikten haberdar edin.|Пожалуйста, уведомляйте нас о любых изменениях.
 arbitrary-1|keyfi|произво́льный|Kurallar keyfi görünüyor.|Правила кажутся произвольными.
 archive-1|arşiv|архи́в|Eski raporlar arşivde saklanıyor.|Старые отчёты хранятся в архиве.
@@ -90,12 +90,12 @@ brisk-1|canlı|оживлённый|Tatil döneminde işler canlıydı.|В пр�
 commemorate-1|anmak|увекове́чивать|Heykel şehrin kurucusunu anıyor.|Статуя увековечивает основателя города.
 commensurate-1|orantılı|соразме́рный|Maaş deneyimle orantılı olacak.|Зарплата будет соразмерна опыту.
 complement-1|tamamlamak|дополня́ть|Şarap yemeği tamamlıyor.|Вино дополняет блюдо.
-comprise-1|kapsamak|включа́ть в себя́|Ekip beş mühendisten oluşuyor.|Команда включает в себя пять инженеров.
+comprise-1|oluşmak|включа́ть в себя́|Ekip beş mühendisten oluşuyor.|Команда включает в себя пять инженеров.
 culminate-1|doruğa ulaşmak|заверша́ться|Festival bir havai fişek gösterisiyle doruğa ulaşacak.|Фестиваль завершится фейерверком.
 dedicate-1|adamak|посвяща́ть|Hayatını öğretmenliğe adadı.|Она посвятила жизнь преподаванию.
 defer-1|ertelemek|отсро́чивать|Ödemeyi gelecek aya erteleyebilirsiniz.|Оплату можно отсрочить до следующего месяца.
-designate-1|belirlemek|отводи́ть|Bu alan sigara içmek için belirlendi.|Эта зона отведена для курения.
-detach-1|ayırmak|отрыва́ть|Lütfen formu ayırıp geri gönderin.|Пожалуйста, оторвите бланк и отправьте его обратно.
+designate-1|belirlemek|отвести́|Bu alan sigara içmek için belirlendi.|Эта зона отведена для курения.
+detach-1|ayırmak|оторва́ть|Lütfen formu ayırıp geri gönderin.|Пожалуйста, оторвите бланк и отправьте его обратно.
 eligibility-1|uygunluk|пра́во на уча́стие|Lütfen programa uygunluğunuzu kontrol edin.|Проверьте, есть ли у вас право на участие в программе.
 enclosed-1|ilişikte|прилага́емый|Lütfen ilişikteki formu inceleyin.|Пожалуйста, ознакомьтесь с прилагаемой формой.
 encompass-1|kapsamak|охва́тывать|Plan tüm departmanları kapsıyor.|План охватывает все отделы.
@@ -103,7 +103,7 @@ entail-1|gerektirmek|влечь|İş çok seyahat gerektiriyor.|Работа в�
 fluctuation-1|dalgalanma|колеба́ние|Fiyatlarda büyük dalgalanmalar gördük.|Мы наблюдали сильные колебания цен.
 forthcoming-1|yakında çıkacak|предстоя́щий|Ayrıntılar yakında çıkacak raporda olacak.|Подробности будут в предстоящем отчёте.
 garner-1|toplamak|сниска́ть|Film harika eleştiriler topladı.|Фильм снискал прекрасные отзывы.
-impose-1|koymak|вводи́ть|Belediye yeni bir vergi koyacak.|Город введёт новый налог.
+impose-1|koymak|ввести́|Belediye yeni bir vergi koyacak.|Город введёт новый налог.
 incur-1|ödemek zorunda kalmak|понести́|Gecikme ücreti ödemek zorunda kalabilirsiniz.|Вы можете понести штраф за просрочку.
 instill-1|aşılamak|привива́ть|Yeni personele iyi alışkanlıklar aşılamak istiyoruz.|Мы хотим привить новым сотрудникам хорошие привычки.
 lapse-1|süresi dolmak|истека́ть|Sigortanızın süresinin dolmasına izin vermeyin.|Не допускайте, чтобы страховка истекла.
@@ -129,7 +129,7 @@ conducive-1|elverişli|благоприя́тствующий|Sessiz oda çalı�
 instrumental-1|etkili|сыгра́вший ключеву́ю роль|Anlaşmanın kapanmasında etkiliydi.|Она сыграла ключевую роль в заключении сделки.
 susceptible-1|yatkın|подве́рженный|Eski makineler arızaya yatkın.|Старые машины подвержены поломкам.
 vulnerable-1|savunmasız|уязви́мый|Sistem saldırıya karşı savunmasız.|Система уязвима для атак.
-immune-1|bağışık|невосприи́мчивый|Hiçbir şirket değişime bağışık değil.|Ни одна компания не застрахована от перемен.
+immune-1|bağışık|невосприи́мчивый|Hiçbir şirket değişime bağışık değil.|Ни одна компания не является невосприимчивой к переменам.
 indicative-1|göstergesi|свиде́тельствующий|Artış güçlü talebin göstergesi.|Рост свидетельствует о высоком спросе.
 reminiscent-1|anımsatan|напомина́ющий|Otel eski bir şatoyu anımsatıyor.|Отель напоминает старинный замок.
 akin-1|benzer|сродни́|His sevince benzer.|Это чувство сродни радости.
@@ -143,7 +143,7 @@ intermittent-1|kesintili|перебо́йный|Kesintili internet sorunları ya
 perpetual-1|sürekli|ве́чный|Ofis sürekli bir değişim halinde.|Офис в состоянии вечных перемен.
 transient-1|geçici|преходя́щий|Sorun geçiciydi.|Проблема была преходящей.
 obsolescence-1|eskime|устарева́ние|Teknoloji hızla eskiyor.|Технологии быстро устаревают.
-redundant-1|gereksiz|сокращённый|Elli işçi işten çıkarıldı.|Пятьдесят работников попали под сокращение.
+redundant-1|gereksiz|сокращённый|Elli işçi gereksiz görülüp işten çıkarıldı.|Пятьдесят работников попали под сокращение.
 superfluous-1|fazladan|ли́шний|Lütfen fazladan kelimeleri çıkarın.|Пожалуйста, уберите лишние слова.
 ample-1|bol|обши́рный|Bol park yeri var.|Есть обширная парковка.
 plentiful-1|bol miktarda|оби́льный|Şehirde bol miktarda iş var.|В городе обилие рабочих мест.

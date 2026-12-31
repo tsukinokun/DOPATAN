@@ -152,7 +152,8 @@ export function QuestionBoard({
   const stateFor = (sense: WordSense): CardState => {
     if (feedback) {
       if (sense.id === feedback.chosenId) return feedback.correct ? "correct" : "wrong";
-      if (!feedback.correct && sense.id === target.id) return "reveal";
+      // ハズレのときと、意味が同じ別の選択肢で正解したときは、出題の答えも見せる
+      if (sense.id === target.id) return "reveal";
       return "idle";
     }
     return hoverId === sense.id || isPressed(sense.id) ? "hover" : "idle";

@@ -66,7 +66,7 @@ violation-1|kural ihlali|правонаруше́ние|Buraya park etmek kural 
 penalty-1|ceza|пе́ня|Geç ödeme için ceza var.|За просрочку платежа начисляется пеня.
 fine-2|para cezası|штраф|Yasadışı park ettiği için para cezası ödedi.|Ему пришлось заплатить штраф за неправильную парковку.
 lawsuit-1|dava|иск|Müşteri mağazaya dava açtı.|Покупатель подал иск против магазина.
-sue-1|dava etmek|суди́ться|Şirkete tazminat davası açabilirler.|Они могут подать в суд на компанию за ущерб.
+sue-1|dava etmek|пода́ть в суд|Şirkete tazminat davası açabilirler.|Они могут подать в суд на компанию за ущерб.
 plaintiff-1|davacı|исте́ц|Davacı tazminat istedi.|Истец потребовал компенсацию.
 defendant-1|sanık|отве́тчик|Sanık tüm suçlamaları reddetti.|Ответчик отверг все обвинения.
 litigation-1|yargılama|суде́бное разбира́тельство|Dava hâlâ yargılama aşamasında.|Дело всё ещё в судебном разбирательстве.
@@ -101,7 +101,7 @@ undersigned-1|aşağıda imzası bulunan|нижеподписа́вшийся|A�
 signatory-1|imzacı|подписа́нт|Her iki imzacı da hazır bulunmalı.|Оба подписанта должны присутствовать.
 ratify-1|onaylamak|ратифици́ровать|Antlaşma her iki ülke tarafından onaylandı.|Договор ратифицировали обе страны.
 nullify-1|geçersiz kılmak|аннули́ровать|Mahkeme sözleşmeyi geçersiz kıldı.|Суд аннулировал договор.
-revoke-1|iptal etmek|отзыва́ть|Belediye ruhsatı iptal edebilir.|Город может отозвать лицензию.
+revoke-1|iptal etmek|отозва́ть|Belediye ruhsatı iptal edebilir.|Город может отозвать лицензию.
 rescind-1|geri çekmek|отменя́ть|Şirket iş teklifini geri çekti.|Компания отменила предложение о работе.
 retract-1|geri almak|опроверга́ть|Gazete haberi geri aldı.|Газета опровергла статью.
 amendment-1|değişiklik|попра́вка|Yönetim kurulu değişikliği onayladı.|Правление одобрило поправку.

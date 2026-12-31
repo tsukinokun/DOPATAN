@@ -24,11 +24,11 @@ jacket-1|chaqueta|Puede que necesites una chaqueta esta noche.|재킷|오늘 밤
 hat-1|sombrero|Ponte un sombrero al sol.|모자|햇볕 아래에서는 모자를 쓰세요.|帽子|在太阳底下要戴帽子。
 dress-1|vestido|Ella compró un vestido para la boda.|원피스|그녀는 결혼식에 입을 원피스를 샀습니다.|连衣裙|她买了一条参加婚礼穿的连衣裙。
 wallet-1|cartera|Me dejé la cartera en el taxi.|지갑|택시에 지갑을 두고 내렸습니다.|钱包|我把钱包落在出租车上了。
-try-on-1|probarse|Puede probarse los zapatos aquí.|입어 보다|여기서 신발을 신어 보실 수 있습니다.|试穿|您可以在这里试穿鞋子。
+try-on-1|probarse|Puede probarse los zapatos aquí.|신어 보다|여기서 신발을 신어 보실 수 있습니다.|试穿|您可以在这里试穿鞋子。
 fitting-room-1|probador|Los probadores están al fondo.|탈의실|탈의실은 안쪽에 있습니다.|试衣间|试衣间在后面。
 fit-1|quedar bien|Estos pantalones no me quedan bien.|맞다|이 바지는 저에게 맞지 않습니다.|合身|这条裤子我穿着不合身。
 pay-for-1|pagar algo|¿Puedo pagar esto con tarjeta?|값을 치르다|이건 카드로 값을 치러도 되나요?|付钱|这个可以刷卡付钱吗?
-cost-2|costar|¿Cuánto cuesta este bolso?|비용이 들다|이 가방은 얼마인가요?|花费|这个包要多少钱?
+cost-2|costar|¿Cuánto cuesta este bolso?|비용이 들다|이 가방은 비용이 얼마나 드나요?|花费|买这个包要花费多少钱?
 on-sale-1|en oferta|Estos zapatos están en oferta esta semana.|세일 중인|이 신발은 이번 주에 세일 중입니다.|打折|这双鞋这周打折。
 half-price-1|mitad de precio|Todos los abrigos de invierno están a mitad de precio.|반값|모든 겨울 코트가 반값입니다.|半价|所有冬季大衣都半价。
 free-of-charge-1|sin cargo|El envío es sin cargo.|무료의|배송은 무료입니다.|免费的|送货是免费的。
@@ -74,7 +74,7 @@ stack-1|apilar|Las cajas están apiladas contra la pared.|쌓다|상자들이 �
 hang-1|colgar|Cuelgue su abrigo aquí.|걸다|코트는 여기에 걸어 주세요.|挂|请把外套挂在这里。
 lean-1|apoyarse|Una bicicleta está apoyada contra la pared.|기대다|자전거 한 대가 벽에 기대어 있습니다.|靠|一辆自行车靠在墙上。
 face-1|dar a|El hotel da al mar.|향하다|그 호텔은 바다를 향해 있습니다.|面向|酒店面向大海。
-arrange-2|colocar|Las sillas están colocadas en filas.|배열하다|의자들이 줄지어 배열되어 있습니다.|排列|椅子排成一排排。
+arrange-2|colocar|Las sillas están colocadas en filas.|배열하다|의자들이 줄지어 배열되어 있습니다.|排列|椅子排列成一排排。
 plant-3|plantar|Están plantando árboles en el parque.|심다|공원에 나무를 심고 있습니다.|种|他们正在公园里种树。
 water-2|regar|Ella está regando las plantas.|물을 주다|그녀는 식물에 물을 주고 있습니다.|浇水|她正在给植物浇水。
 body-1|cuerpo|El ejercicio es bueno para el cuerpo.|몸|운동은 몸에 좋습니다.|身体|锻炼对身体有好处。
@@ -91,7 +91,7 @@ medical-1|médico|Todo el personal necesita un examen médico.|의료의|모든 
 checkup-1|chequeo|Tengo un chequeo el próximo lunes.|건강 검진|다음 주 월요일에 건강 검진이 있습니다.|体检|我下星期一要体检。
 sunny-1|soleado|Mañana estará soleado.|맑은|내일은 맑겠습니다.|晴朗|明天天气晴朗。
 cloudy-1|nublado|Esta mañana está nublado.|흐린|오늘 아침은 흐립니다.|多云|今天早上多云。
-rainy-1|lluvioso|La temporada lluviosa empieza en junio.|비가 오는|장마철은 6월에 시작됩니다.|多雨|雨季从六月开始。
+rainy-1|lluvioso|La temporada lluviosa empieza en junio.|비가 오는|비가 오는 계절은 6월에 시작됩니다.|多雨|多雨的季节从六月开始。
 snow-1|nieve|El vuelo se canceló por la nieve.|눈|눈 때문에 항공편이 취소되었습니다.|雪|航班因为下雪取消了。
 wind-1|viento|Hoy el viento es muy fuerte.|바람|오늘은 바람이 아주 셉니다.|风|今天风很大。
 storm-1|tormenta|La tormenta retrasó muchos trenes.|폭풍|폭풍 때문에 많은 열차가 지연되었습니다.|暴风雨|暴风雨让很多火车晚点了。
@@ -99,7 +99,7 @@ forecast-1|pronóstico|El pronóstico del tiempo dice que lloverá.|예보|일�
 spring-1|primavera|El festival se celebra cada primavera.|봄|그 축제는 매년 봄에 열립니다.|春天|这个节日每年春天举行。
 summer-1|verano|Contratamos estudiantes en verano.|여름|여름에는 학생들을 고용합니다.|夏天|我们夏天招学生。
 autumn-1|otoño|Las hojas se ponen rojas en otoño.|가을|가을에는 잎이 붉게 물듭니다.|秋天|秋天树叶变红。
-winter-1|invierno|Nuestras rebajas de invierno empiezan en enero.|겨울|겨울 세일은 1월에 시작합니다.|冬天|我们的冬季特卖一月开始。
+winter-1|invierno|Nuestras rebajas de invierno empiezan en enero.|겨울|겨울 세일은 1월에 시작합니다.|冬季|我们的冬季特卖一月开始。
 moment-1|momento|Espere un momento, por favor.|잠시|잠시만 기다려 주세요.|一会儿|请稍等一会儿。
 second-1|segundo|La página carga en dos segundos.|초|페이지는 2초 만에 열립니다.|秒|页面两秒就能加载完。
 noon-1|mediodía|La reunión termina a mediodía.|정오|회의는 정오에 끝납니다.|中午|会议中午结束。
@@ -109,7 +109,7 @@ decade-1|década|La empresa lleva una década creciendo.|십 년|그 회사는 �
 quarter-1|trimestre|Las ventas subieron en el tercer trimestre.|분기|3분기에 매출이 올랐습니다.|季度|第三季度销售额上升了。
 weekday-1|día laborable|La oficina abre los días laborables.|평일|사무실은 평일에 엽니다.|工作日|办公室工作日开放。
 daytime-1|día|Llámenos durante el día, por favor.|낮|낮에 전화해 주세요.|白天|请在白天给我们打电话。
-yet-1|aún|¿Ha llegado ya el paquete?|아직|소포가 벌써 도착했나요?|已经|包裹已经到了吗?
+yet-1|aún|¿Aún no ha llegado el paquete?|아직|소포가 아직 도착하지 않았나요?|已经|包裹已经到了吗?
 recently-1|recientemente|Recientemente nos mudamos a una oficina nueva.|최근에|최근에 새 사무실로 이사했습니다.|最近|我们最近搬进了新办公室。
 finally-1|por fin|El proyecto por fin está terminado.|마침내|프로젝트가 마침내 끝났습니다.|终于|项目终于完成了。
 suddenly-1|de repente|Las luces se apagaron de repente.|갑자기|불이 갑자기 꺼졌습니다.|突然|灯突然灭了。
@@ -118,9 +118,9 @@ call-back-1|devolver la llamada|Te devolveré la llamada en diez minutos.|다시
 pick-up-1|recoger|Recogeré las entradas en el mostrador.|찾아가다|창구에서 표를 찾아가겠습니다.|取|我去柜台取票。
 drop-off-1|dejar en|Deje el paquete en recepción, por favor.|맡기다|소포는 프런트에 맡겨 주세요.|送到|请把包裹送到前台。
 hand-in-1|entregar|Entregue su informe antes del viernes.|내다|금요일까지 보고서를 내 주세요.|上交|请在星期五之前上交报告。
-look-at-1|mirar a|Miren la pantalla, por favor.|바라보다|화면을 봐 주세요.|看着|请看着屏幕。
+look-at-1|mirar a|Miren la pantalla, por favor.|바라보다|화면을 바라봐 주세요.|看着|请看着屏幕。
 look-into-1|investigar|Investigaremos el problema.|조사하다|문제를 조사하겠습니다.|调查|我们会调查这个问题。
-find-out-1|averiguar|Déjeme averiguar el precio.|알아보다|가격을 알아봐 드리겠습니다.|查明|我帮您查一下价格。
+find-out-1|averiguar|Déjeme averiguar el precio.|알아보다|가격을 알아봐 드리겠습니다.|查询|我帮您查询一下价格。
 put-on-1|ponerse|Póngase un casco antes de entrar.|착용하다|들어가기 전에 헬멧을 착용하세요.|戴上|进去之前请戴上头盔。
 take-off-1|despegar|El avión despegará pronto.|이륙하다|비행기가 곧 이륙합니다.|起飞|飞机马上就要起飞了。
 get-on-1|subir a|Suba al autobús en la puerta tres.|타다|3번 게이트에서 버스를 타세요.|上车|请在三号门上车。
@@ -130,7 +130,7 @@ give-out-1|regalar|El personal regalará muestras gratis.|나눠 주다|직원�
 hand-out-1|distribuir|Distribuya el orden del día, por favor.|배포하다|안건을 배포해 주세요.|分发|请分发议程。
 sign-up-1|inscribirse|Inscríbase hoy en nuestro boletín.|가입하다|오늘 뉴스레터에 가입하세요.|报名|今天就报名订阅我们的简报吧。
 fill-in-1|rellenar|Rellene su dirección, por favor.|기입하다|주소를 기입해 주세요.|填写|请填写您的地址。
-show-around-1|enseñar|Le enseñaré la fábrica.|구경시켜 주다|공장을 구경시켜 드리겠습니다.|带领参观|我带您参观一下工厂。
+show-around-1|enseñar|Le enseñaré la fábrica.|구경시켜 주다|공장을 구경시켜 드리겠습니다.|带领参观|我带领您参观一下工厂。
 wake-up-1|despertarse|Me despierto a las seis todos los días.|깨다|저는 매일 6시에 깹니다.|醒|我每天六点醒。
 get-up-1|levantarse|Mañana tengo que levantarme temprano.|일어나다|내일은 일찍 일어나야 합니다.|起床|我明天得早起床。
 come-back-1|regresar|Él regresará después del almuerzo.|돌아오다|그는 점심 후에 돌아올 것입니다.|回来|他午饭后回来。
@@ -138,8 +138,8 @@ go-out-1|salir|Ella saldrá a almorzar.|외출하다|그녀는 점심 먹으러 
 sit-down-1|sentarse|Siéntese y relájese.|앉다|앉아서 편히 쉬세요.|坐下|请坐下放松一下。
 stand-1|estar de pie|Una mujer está de pie en el podio.|서다|한 여자가 연단에 서 있습니다.|站|一位女士站在讲台上。
 walk-1|caminar|Se tarda cinco minutos en caminar a la estación.|걷다|역까지 걸어서 5분 걸립니다.|走路|走路到车站要五分钟。
-run-2|circular|Los trenes circulan cada diez minutos.|운행하다|열차는 10분마다 운행합니다.|运行|火车每十分钟一班。
-ride-1|montar|Voy al trabajo en bicicleta.|타고 가다|저는 자전거를 타고 출근합니다.|骑|我骑自行车上班。
+run-2|circular|Los trenes circulan cada diez minutos.|운행하다|열차는 10분마다 운행합니다.|运行|火车每十分钟运行一班。
+ride-1|montar|Voy al trabajo montando en bicicleta.|타고 가다|저는 자전거를 타고 출근합니다.|骑|我骑自行车上班。
 fly-1|volar|Volaremos a París la próxima semana.|비행기로 가다|다음 주에 비행기로 파리에 갑니다.|飞|我们下周飞往巴黎。
 shut-1|cerrar la puerta|Cierre la puerta al pasar.|닫다|들어오신 후 문을 닫아 주세요.|关|进来后请把门关上。
 push-1|empujar|Empuje el botón para empezar.|누르다|시작하려면 버튼을 누르세요.|按|按下按钮开始。
@@ -155,7 +155,7 @@ fill-1|llenar|Llene el depósito antes de devolver el coche.|채우다|차를 �
 empty-2|vaciar|Vacíe la papelera todos los días.|비우다|매일 쓰레기통을 비워 주세요.|倒空|请每天倒空垃圾桶。
 turn-1|girar|Gire a la izquierda en el próximo semáforo.|돌다|다음 신호등에서 왼쪽으로 도세요.|转|在下一个红绿灯左转。
 cross-1|cruzar|Cruce la calle en el semáforo.|건너다|신호등에서 길을 건너세요.|过|请在红绿灯处过马路。
-enjoy-1|disfrutar|Disfrute de su estancia.|즐기다|즐거운 시간 보내세요.|享受|祝您住得愉快。
+enjoy-1|disfrutar|Disfrute de su estancia.|즐기다|즐거운 시간 보내세요.|享受|祝您享受愉快的住宿。
 like-1|gustar|Me gusta este restaurante.|좋아하다|저는 이 식당을 좋아합니다.|喜欢|我喜欢这家餐厅。
-love-1|encantar|A nuestros clientes les encanta el nuevo diseño.|아주 좋아하다|고객들이 새 디자인을 아주 좋아합니다.|热爱|顾客们非常喜爱新设计。
+love-1|encantar|A nuestros clientes les encanta el nuevo diseño.|아주 좋아하다|고객들이 새 디자인을 아주 좋아합니다.|喜爱|顾客们非常喜爱新设计。
 hate-1|odiar|Odio hacer cola.|싫어하다|저는 줄 서는 것을 싫어합니다.|讨厌|我讨厌排队。

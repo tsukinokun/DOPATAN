@@ -16,7 +16,7 @@ replace-1|sustituir|La señora Kim sustituirá al señor Lee como gerente.|대�
 replacement-1|repuesto|Le enviaremos un repuesto enseguida.|교환품|교환품을 바로 보내 드리겠습니다.|替换品|我们马上给您寄替换品。
 logistics-1|logística|Él trabaja en logística.|물류|그는 물류 분야에서 일합니다.|物流|他在物流行业工作。
 freight-1|flete|El flete llegará por barco.|화물|화물은 배로 도착합니다.|货运|货物将由海运送达。
-cargo-1|carga|La carga se subió al avión.|적하물|짐이 비행기에 실렸습니다.|货物|货物被装上了飞机。
+cargo-1|carga|La carga se subió al avión.|적하물|적하물이 비행기에 실렸습니다.|货物|货物被装上了飞机。
 courier-1|mensajería|Los documentos se enviaron por mensajería.|택배|서류는 택배로 보냈습니다.|快递|文件是用快递寄出的。
 dispatch-1|despachar|Su pedido se despachará hoy.|발송 처리하다|주문하신 상품은 오늘 발송 처리됩니다.|发出|您的订单今天发出。
 tracking-number-1|número de seguimiento|Aquí está el número de seguimiento de su paquete.|운송장 번호|소포의 운송장 번호입니다.|快递单号|这是您包裹的快递单号。
@@ -30,7 +30,7 @@ supply-chain-1|cadena de suministro|La tormenta afectó a nuestra cadena de sumi
 shortage-1|escasez|Hay escasez de piezas.|부족|부품이 부족합니다.|短缺|零件短缺。
 sufficient-1|bastante|Tenemos existencias bastantes para la rebaja.|넉넉한|세일을 위한 재고는 넉넉합니다.|充足|我们有充足的库存应对特卖。
 restock-1|reponer|Reponemos los estantes cada noche.|다시 채우다|매일 밤 진열대를 다시 채웁니다.|补货|我们每晚给货架补货。
-backorder-1|pedido pendiente|Este artículo está en pedido pendiente.|입고 대기 주문|이 상품은 입고 대기 중입니다.|缺货订单|这件商品目前缺货待发。
+backorder-1|pedido pendiente|Este artículo está en pedido pendiente.|입고 대기 주문|이 상품은 입고 대기 중입니다.|缺货订单|这件商品目前是缺货订单,待发货。
 crate-1|cajón de madera|Las botellas están embaladas en cajones de madera.|나무 상자|병들은 나무 상자에 포장되어 있습니다.|木箱|瓶子装在木箱里。
 pallet-1|palé|Las cajas están apiladas en palés.|팔레트|상자들은 팔레트 위에 쌓여 있습니다.|托板|箱子堆放在托板上。
 forklift-1|carretilla elevadora|Solo el personal formado puede conducir la carretilla elevadora.|지게차|교육받은 직원만 지게차를 운전할 수 있습니다.|叉车|只有受过培训的员工才能开叉车。
@@ -42,7 +42,7 @@ assembly-line-1|línea de montaje|Los coches avanzan por la línea de montaje.|�
 component-1|componente|Compramos componentes en Alemania.|구성품|우리는 독일에서 구성품을 삽니다.|部件|我们从德国购买部件。
 raw-material-1|materia prima|El precio de las materias primas ha subido.|원자재|원자재 가격이 올랐습니다.|原材料|原材料的价格上涨了。
 output-1|producción|La fábrica duplicó su producción total.|생산량|그 공장은 생산량을 두 배로 늘렸습니다.|产量|工厂的产量翻了一番。
-capacity-1|capacidad|La sala tiene capacidad para quinientas personas.|수용 인원|그 홀의 수용 인원은 500명입니다.|容量|大厅可容纳五百人。
+capacity-1|capacidad|La sala tiene capacidad para quinientas personas.|수용 인원|그 홀의 수용 인원은 500명입니다.|容量|大厅的容量是五百人。
 operate-1|operar|Solo el personal formado puede operar esta máquina.|조작하다|교육받은 직원만 이 기계를 조작할 수 있습니다.|操作|只有受过培训的员工才能操作这台机器。
 operation-1|funcionamiento|La nueva planta entrará en funcionamiento en mayo.|가동|새 공장은 5월에 가동을 시작합니다.|投产|新工厂将于五月投产。
 operator-1|operario|El operario de la máquina revisó la configuración.|조작자|기계 조작자가 설정을 확인했습니다.|操作员|机器操作员检查了设置。
@@ -62,7 +62,7 @@ inspector-1|inspector|El inspector de seguridad visitó la planta.|검사관|안
 flaw-1|defecto|Encontramos un defecto en el diseño.|결점|디자인에서 결점을 발견했습니다.|缺陷|我们发现设计上有缺陷。
 fault-1|culpa|El retraso no fue culpa tuya.|잘못|지연은 당신 잘못이 아니었습니다.|过错|延误不是你的过错。
 recall-1|retirar del mercado|La empresa retiró del mercado diez mil coches.|리콜하다|그 회사는 자동차 만 대를 리콜했습니다.|召回|公司召回了一万辆汽车。
-durable-1|duradero|Estas botas son muy duraderas.|내구성 있는|이 부츠는 아주 튼튼합니다.|耐用|这双靴子很耐用。
+durable-1|duradero|Estas botas son muy duraderas.|내구성 있는|이 부츠는 아주 내구성이 있습니다.|耐用|这双靴子很耐用。
 precise-1|preciso|Necesitamos medidas precisas.|정밀한|정밀한 측정이 필요합니다.|精确|我们需要精确的测量。
 accurate-1|exacto|Asegúrese de que los datos sean exactos.|정확한|데이터가 정확한지 확인해 주세요.|准确|请确保数据准确。
 accuracy-1|exactitud|Compruebe la exactitud del informe.|정확성|보고서의 정확성을 확인해 주세요.|准确性|请检查报告的准确性。
@@ -82,7 +82,7 @@ innovative-1|innovador|Son conocidos por sus productos innovadores.|혁신적인
 innovation-1|innovación|La innovación es clave para nuestro éxito.|혁신|혁신은 우리 성공의 열쇠입니다.|创新|创新是我们成功的关键。
 patent-1|patente|La empresa tiene la patente de este diseño.|특허|그 회사가 이 디자인의 특허를 갖고 있습니다.|专利|公司拥有这项设计的专利。
 marketing-1|marketing|Ella es la jefa de marketing.|마케팅|그녀는 마케팅 책임자입니다.|市场营销|她是市场营销主管。
-market-2|comercializar|El producto se comercializa para gente joven.|판매하다|그 제품은 젊은 층을 대상으로 판매됩니다.|推销|这款产品面向年轻人销售。
+market-2|comercializar|El producto se comercializa para gente joven.|판매하다|그 제품은 젊은 층을 대상으로 판매됩니다.|推销|这款产品面向年轻人推销。
 advertising-1|publicidad|Gastamos mucho en publicidad.|광고|우리는 광고에 많은 돈을 씁니다.|广告|我们在广告上花了很多钱。
 commercial-1|anuncio televisivo|El nuevo anuncio televisivo se emitirá esta noche.|광고 방송|새 광고 방송이 오늘 밤 텔레비전에 나갑니다.|电视广告|新的电视广告今晚播出。
 commercial-2|comercial|La zona está llena de edificios comerciales.|상업의|그 지역은 상업 건물로 가득합니다.|商业|这个区域到处都是商业建筑。
@@ -116,11 +116,11 @@ pricing-1|fijación de precios|Nuestra fijación de precios es sencilla y clara.
 price-2|fijar el precio|El nuevo modelo tiene un precio de quinientos dólares.|가격을 매기다|새 모델은 500달러로 가격이 매겨졌습니다.|定价为|新款定价为五百美元。
 markdown-1|rebaja de precio|Hay grandes rebajas de precio en la ropa de verano.|가격 인하|여름옷 가격이 크게 인하되었습니다.|降价|夏装大幅降价。
 voucher-1|vale|Puede usar este vale en cualquiera de nuestras tiendas.|쿠폰|이 쿠폰은 모든 매장에서 사용할 수 있습니다.|代金券|这张代金券在我们的任何一家店都可以用。
-loyalty-1|fidelidad|Agradecemos a nuestros clientes su fidelidad.|충성도|고객 여러분의 변함없는 성원에 감사드립니다.|忠诚|感谢顾客们的忠诚支持。
+loyalty-1|fidelidad|Agradecemos a nuestros clientes su fidelidad.|성원|고객 여러분의 변함없는 성원에 감사드립니다.|忠诚|感谢顾客们的忠诚支持。
 loyal-1|fiel|Tenemos muchos clientes fieles.|단골의|저희는 단골 고객이 많습니다.|忠实|我们有很多忠实的顾客。
 satisfaction-1|satisfacción|La satisfacción del cliente es nuestro objetivo principal.|만족|고객 만족이 우리의 최우선 목표입니다.|满意度|顾客满意度是我们的首要目标。
-satisfy-1|satisfacer|Trabajamos duro para satisfacer a nuestros clientes.|만족시키다|고객을 만족시키려고 열심히 일합니다.|使满意|我们努力让顾客满意。
-impress-1|impresionar|El nuevo diseño impresionó al cliente.|감명을 주다|새 디자인이 고객에게 감명을 주었습니다.|给人留下深刻印象|新设计给客户留下了深刻印象。
+satisfy-1|satisfacer|Trabajamos duro para satisfacer a nuestros clientes.|만족시키다|고객을 만족시키려고 열심히 일합니다.|使满意|我们努力使顾客满意。
+impress-1|impresionar|El nuevo diseño impresionó al cliente.|감명을 주다|새 디자인이 고객에게 감명을 주었습니다.|给人留下深刻印象|新设计给人留下了深刻印象。
 impressive-1|impresionante|Los resultados son impresionantes.|인상적인|결과가 인상적입니다.|令人印象深刻|结果令人印象深刻。
 reputation-1|reputación|El restaurante tiene buena reputación.|평판|그 식당은 평판이 좋습니다.|声誉|这家餐厅声誉很好。
 image-1|imagen|Queremos mejorar nuestra imagen de marca.|이미지|브랜드 이미지를 개선하고 싶습니다.|形象|我们想改善品牌形象。
@@ -143,7 +143,7 @@ press-release-1|comunicado de prensa|Emitimos un comunicado de prensa sobre la f
 press-1|prensa|El director ejecutivo habló con la prensa.|언론|최고 경영자가 언론에 발표했습니다.|新闻界|首席执行官接受了新闻界的采访。
 media-1|medios de comunicación|Los medios de comunicación cubrieron la noticia.|매스컴|그 소식은 매스컴에 보도되었습니다.|媒体|媒体报道了这条新闻。
 journalist-1|periodista|Un periodista entrevistó al alcalde.|언론인|한 언론인이 시장을 인터뷰했습니다.|新闻记者|一位新闻记者采访了市长。
-broadcast-1|retransmitir|El concierto se retransmitirá en directo.|방송하다|그 콘서트는 생방송으로 방송됩니다.|播出|音乐会将现场直播。
+broadcast-1|retransmitir|El concierto se retransmitirá en directo.|방송하다|그 콘서트는 생방송으로 방송됩니다.|播出|音乐会将现场播出。
 publish-1|editar|La empresa edita guías de viaje.|출판하다|그 회사는 여행 안내서를 출판합니다.|出版|这家公司出版旅游指南。
 publisher-1|editorial|La editorial publicará su nuevo libro en mayo.|출판사|출판사는 5월에 그녀의 새 책을 냅니다.|出版社|出版社将在五月出版她的新书。
 edition-1|edición|La nueva edición tiene más fotos.|판|새 판에는 사진이 더 많습니다.|版本|新版本有更多照片。

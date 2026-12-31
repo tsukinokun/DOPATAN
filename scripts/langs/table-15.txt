@@ -12,7 +12,7 @@ virus-1|virüs|ви́рус|Bilinmeyen göndericilerden dosya açmayın, virüs 
 secure-2|güvenli|защищённый|Web sitemiz güvenli.|Наш сайт надёжно защищён.
 encrypt-1|şifrelemek|шифрова́ть|Tüm veriler şifreleniyor.|Все данные шифруются.
 username-1|kullanıcı adı|и́мя по́льзователя|Lütfen kullanıcı adınızı ve şifrenizi girin.|Введите, пожалуйста, имя пользователя и пароль.
-reset-1|sıfırlamak|сбра́сывать|Şifrenizi sıfırlamak için buraya tıklayın.|Нажмите здесь, чтобы сбросить пароль.
+reset-1|sıfırlamak|сбро́сить|Şifrenizi sıfırlamak için buraya tıklayın.|Нажмите здесь, чтобы сбросить пароль.
 restart-1|yeniden başlatmak|перезагружа́ть|Lütfen bilgisayarınızı yeniden başlatın.|Пожалуйста, перезагрузите компьютер.
 crash-1|çökmek|зависа́ть|Bilgisayarım bu sabah çöktü.|Мой компьютер завис сегодня утром.
 glitch-1|aksaklık|глюк|Sistemdeki bir aksaklık gecikmeye yol açtı.|Глюк в системе вызвал задержку.
@@ -76,7 +76,7 @@ bid-1|teklif|ста́вка|Üç şirket proje için teklif verdi.|Три ком
 auction-1|açık artırma|аукцио́н|Tablo açık artırmada satıldı.|Картину продали на аукционе.
 sum-1|meblağ|су́мма|Arazi için büyük bir meblağ ödediler.|Они заплатили за землю крупную сумму.
 portion-1|porsiyon|по́рция|Bu restoranda porsiyonlar büyük.|В этом ресторане большие порции.
-proportion-1|oran|до́ля|Satışlarımızın büyük bir kısmı çevrimiçi.|Большая доля наших продаж — онлайн.
+proportion-1|oran|до́ля|Satışlarımızın büyük bir oranı çevrimiçi.|Большая доля наших продаж — онлайн.
 percentage-1|yüzde|проце́нт|Personelin yüzde kaçı evden çalışıyor?|Какой процент сотрудников работает из дома?
 ratio-1|oran|соотноше́ние|Erkek kadın oranı eşit.|Соотношение мужчин и женщин равное.
 dimension-1|boyut|разме́р|Kutunun boyutları nedir?|Какие размеры у коробки?
@@ -97,10 +97,10 @@ describe-1|tarif etmek|опи́сывать|Sorunu tarif edebilir misiniz?|Мо�
 explanation-1|açıklama|объясне́ние|Net açıklama için teşekkürler.|Спасибо за понятное объяснение.
 definition-1|tanım|определе́ние|Bu kelimenin tanımı nedir?|Какое определение у этого слова?
 term-1|süre|срок|Sözleşmenin süresi iki yıl.|Срок договора — два года.
-duration-1|süre|продолжи́тельность|Lütfen uçuş süresince oturun.|Пожалуйста, оставайтесь на местах на протяжении всего полёта.
+duration-1|süre|продолжи́тельность|Lütfen uçuş süresince oturun.|Пожалуйста, оставайтесь на местах на всю продолжительность полёта.
 interval-1|aralık|интерва́л|Otobüsler on dakikalık aralıklarla geçiyor.|Автобусы ходят с интервалом в десять минут.
 frequency-1|sıklık|частота́|Trenlerin sıklığını artırdık.|Мы увеличили частоту поездов.
-sequence-1|sıra|после́довательность|Lütfen sayfaları sıraya koyun.|Разложите, пожалуйста, страницы по порядку.
+sequence-1|sıra|после́довательность|Lütfen sayfaları sıraya koyun.|Разложите, пожалуйста, страницы в правильной последовательности.
 priority-seating-1|öncelikli koltuk|приорите́тные места́|Lütfen öncelikli koltukları ihtiyacı olanlara bırakın.|Пожалуйста, уступайте приоритетные места нуждающимся.
 access-code-1|giriş kodu|код до́ступа|Kapıyı açmak için giriş kodunu girin.|Введите код доступа, чтобы открыть дверь.
 identification-1|kimlik|удостовере́ние ли́чности|Lütfen fotoğraflı kimlik gösterin.|Предъявите, пожалуйста, удостоверение личности с фото.
@@ -132,13 +132,13 @@ forbid-1|men etmek|воспреща́ть|Kurallar laboratuvarda yemek yemeyi me
 restrict-1|kısıtlamak|ограни́чивать|Bu alana erişim kısıtlı.|Доступ в эту зону ограничен.
 limit-1|sınırlamak|ограни́чивать|Lütfen konuşmanızı on dakikayla sınırlayın.|Пожалуйста, ограничьте выступление десятью минутами.
 fulfill-1|karşılamak|выполня́ть|Siparişleri yirmi dört saat içinde karşılıyoruz.|Мы выполняем заказы в течение суток.
-meet-2|yetiştirmek|укла́дываться в|Son teslim tarihine yetiştirmeliyiz.|Мы должны уложиться в срок.
+meet-2|yetiştirmek|уложи́ться в|Son teslim tarihine yetiştirmeliyiz.|Мы должны уложиться в срок.
 process-2|işlemek|обраба́тывать|Siparişiniz işleniyor.|Ваш заказ обрабатывается.
 sort-1|ayıklamak|сортирова́ть|Lütfen postaları bölümlere göre ayıklayın.|Рассортируйте, пожалуйста, почту по отделам.
 categorize-1|sınıflandırmak|классифици́ровать|Kitaplar konuya göre sınıflandırılmış.|Книги классифицированы по темам.
-weigh-1|tartmak|ве́сить|Paket iki kilo geliyor.|Посылка весит два килограмма.
+weigh-1|tartmak|ве́сить|Paketi tarttık, iki kilo geliyor.|Посылка весит два килограмма.
 lift-1|kaldırmak|поднима́ть|Lütfen ağır kutuları tek başınıza kaldırmayın.|Пожалуйста, не поднимайте тяжёлые коробки в одиночку.
-pour-1|dökmek|налива́ть|Garson su dolduruyor.|Официант наливает воду.
+pour-1|doldurmak|налива́ть|Garson su dolduruyor.|Официант наливает воду.
 stir-1|karıştırmak|поме́шивать|Çorbayı yavaşça karıştırın.|Медленно помешивайте суп.
 slice-1|dilimlemek|нареза́ть|Ekmek dilimliyor.|Он нарезает хлеб.
 chop-1|doğramak|руби́ть|Lütfen soğanları doğrayın.|Пожалуйста, порубите лук.

@@ -72,8 +72,8 @@ sweep-1|süpürmek|подмета́ть|Biri yeri süpürüyor.|Кто-то по
 wash-1|yıkamak|мыть|Yemekten önce ellerinizi yıkayın.|Мойте руки перед едой.
 wipe-1|silmek|протира́ть|Masayı siliyor.|Она протирает стол.
 pile-1|yığın|сто́пка|Masada bir yığın kitap var.|На столе стопка книг.
-stack-1|üst üste koymak|скла́дывать в шта́бель|Kutular duvara dayalı üst üste konmuş.|Коробки сложены у стены.
-hang-1|asmak|ве́шать|Ceketinizi buraya asın.|Повесьте пальто здесь.
+stack-1|üst üste koymak|скла́дывать в шта́бель|Kutular duvara dayalı üst üste konmuş.|Коробки сложены в штабель у стены.
+hang-1|asmak|ве́шать|Ceketinizi buraya asın.|Вешайте пальто здесь.
 lean-1|yaslanmak|прислоня́ться|Bir bisiklet duvara yaslanmış.|Велосипед прислонён к стене.
 face-1|bakmak|выходи́ть на|Otel denize bakıyor.|Отель выходит на море.
 arrange-2|dizmek|расставля́ть|Sandalyeler sıra sıra dizilmiş.|Стулья расставлены рядами.
@@ -99,8 +99,8 @@ suddenly-1|aniden|вдруг|Işıklar aniden söndü.|Свет вдруг по�
 ask-for-1|istemek|проси́ть|Gerekirse yardım isteyin.|Если нужно, просите помощи.
 call-back-1|geri aramak|перезва́нивать|On dakika içinde geri arayacağım.|Я перезвоню через десять минут.
 pick-up-1|teslim almak|забира́ть|Biletleri kontuardan teslim alacağım.|Я заберу билеты на стойке.
-drop-off-1|bırakmak|завози́ть|Paketi ön masaya bırakın lütfen.|Завезите, пожалуйста, посылку на ресепшен.
-hand-in-1|vermek|сдава́ть|Raporunuzu cumaya kadar verin.|Сдайте отчёт до пятницы.
+drop-off-1|bırakmak|завози́ть|Paketi ön masaya bırakın lütfen.|Завозите, пожалуйста, посылку на ресепшен.
+hand-in-1|vermek|сдать|Raporunuzu cumaya kadar verin.|Сдайте отчёт до пятницы.
 look-at-1|bakmak|смотре́ть на|Lütfen ekrana bakın.|Посмотрите, пожалуйста, на экран.
 look-into-1|araştırmak|разбира́ться|Sorunu araştıracağız.|Мы разберёмся с проблемой.
 find-out-1|öğrenmek|узнава́ть|Fiyatı sizin için öğreneyim.|Давайте я узнаю для вас цену.
@@ -112,31 +112,31 @@ go-ahead-1|devam etmek|приступа́ть|Sunumunuza devam edin lütfen.|П�
 give-out-1|dağıtmak|раздава́ть|Personel ücretsiz numune dağıtacak.|Персонал будет раздавать бесплатные образцы.
 hand-out-1|dağıtmak|раздава́ть|Gündemi dağıtın lütfen.|Раздайте, пожалуйста, повестку.
 sign-up-1|kaydolmak|подпи́сываться|Bültenimize bugün kaydolun.|Подпишитесь на нашу рассылку сегодня.
-fill-in-1|yazmak|впи́сывать|Adresinizi yazın lütfen.|Впишите, пожалуйста, ваш адрес.
+fill-in-1|yazmak|вписа́ть|Adresinizi yazın lütfen.|Впишите, пожалуйста, ваш адрес.
 show-around-1|gezdirmek|проводи́ть экску́рсию|Size fabrikayı gezdireyim.|Я проведу для вас экскурсию по заводу.
 wake-up-1|uyanmak|просыпа́ться|Her gün altıda uyanırım.|Я просыпаюсь в шесть каждый день.
 get-up-1|kalkmak|встава́ть|Yarın erken kalkmam lazım.|Завтра мне нужно рано вставать.
-come-back-1|geri gelmek|возвраща́ться|Öğle yemeğinden sonra geri gelecek.|Он вернётся после обеда.
-go-out-1|dışarı çıkmak|выходи́ть|Öğle yemeği için dışarı çıkacak.|Она выйдет пообедать.
+come-back-1|geri gelmek|верну́ться|Öğle yemeğinden sonra geri gelecek.|Он вернётся после обеда.
+go-out-1|dışarı çıkmak|вы́йти|Öğle yemeği için dışarı çıkacak.|Она выйдет пообедать.
 sit-down-1|oturmak|сади́ться|Oturun ve rahatlayın.|Садитесь и отдыхайте.
-stand-1|ayakta durmak|стоя́ть|Bir kadın kürsüde duruyor.|Женщина стоит за трибуной.
+stand-1|ayakta durmak|стоя́ть|Bir kadın kürsüde ayakta duruyor.|Женщина стоит за трибуной.
 walk-1|yürümek|идти́ пешко́м|İstasyona yürümek beş dakika sürüyor.|До станции пять минут пешком.
 run-2|işlemek|ходи́ть|Trenler her on dakikada bir işliyor.|Поезда ходят каждые десять минут.
-ride-1|binmek|е́здить|İşe bisikletle gidiyorum.|Я езжу на работу на велосипеде.
+ride-1|binmek|е́здить|İşe bisiklete binerek gidiyorum.|Я езжу на работу на велосипеде.
 fly-1|uçmak|лете́ть|Gelecek hafta Paris'e uçacağız.|На следующей неделе мы летим в Париж.
 shut-1|kapamak|затворя́ть|Arkanızdan kapıyı kapayın.|Затворите за собой дверь.
-push-1|basmak|нажима́ть|Başlatmak için düğmeye basın.|Нажмите кнопку, чтобы начать.
-pull-1|çekmek|тяну́ть|Açmak için kapıyı çekin.|Чтобы открыть, потяните дверь.
-drop-1|düşürmek|роня́ть|Kutuyu düşürmemeye dikkat et.|Смотри не урони коробку.
+push-1|basmak|нажа́ть|Başlatmak için düğmeye basın.|Нажмите кнопку, чтобы начать.
+pull-1|çekmek|тяну́ть|Açmak için kapıyı çekin.|Чтобы открыть, тяните дверь на себя.
+drop-1|düşürmek|роня́ть|Kutuyu düşürmemeye dikkat et.|Смотри, не роняй коробку.
 pass-1|uzatmak|передава́ть|Dosyayı bana uzatır mısın?|Передай мне, пожалуйста, папку.
 throw-away-1|atmak|выбра́сывать|Fişi atmayın.|Не выбрасывайте чек.
-fold-1|katlamak|скла́дывать|Mektubu üçe katlayın.|Сложите письмо втрое.
-wrap-1|paketlemek|завора́чивать|Bunu hediye olarak paketler misiniz?|Можете завернуть это как подарок?
+fold-1|katlamak|скла́дывать|Mektubu üçe katlayın.|Складывайте письмо втрое.
+wrap-1|paketlemek|заверну́ть|Bunu hediye olarak paketler misiniz?|Можете завернуть это как подарок?
 pack-1|toplamak|упако́вывать|Çantanı topladın mı?|Ты уже упаковал сумку?
 unpack-1|açmak|распако́вывать|Yeni sandalyeleri açmamız gerekiyor.|Нам нужно распаковать новые стулья.
-fill-1|doldurmak|наполня́ть|Arabayı iade etmeden önce depoyu doldurun.|Перед возвратом машины заправьте полный бак.
+fill-1|doldurmak|наполня́ть|Arabayı iade etmeden önce depoyu doldurun.|Перед возвратом машины наполните бак до конца.
 empty-2|boşaltmak|опустоша́ть|Çöpü her gün boşaltın.|Опустошайте мусорное ведро каждый день.
-turn-1|dönmek|повора́чивать|Bir sonraki ışıktan sola dönün.|На следующем светофоре поверните налево.
+turn-1|dönmek|поверну́ть|Bir sonraki ışıktan sola dönün.|На следующем светофоре поверните налево.
 cross-1|karşıya geçmek|переходи́ть|Caddeyi ışıktan karşıya geçin.|Переходите улицу на светофоре.
 enjoy-1|keyfini çıkarmak|наслажда́ться|Konaklamanızın keyfini çıkarın.|Наслаждайтесь пребыванием.
 like-1|beğenmek|нра́виться|Bu restoranı beğeniyorum.|Мне нравится этот ресторан.

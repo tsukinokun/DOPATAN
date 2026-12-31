@@ -18,8 +18,8 @@ paper-1|papel|La impresora no tiene papel.|종이|프린터에 종이가 없습�
 calendar-1|calendario|Marqué la fecha en mi calendario.|달력|달력에 날짜를 표시했습니다.|日历|我在日历上标出了日期。
 clock-1|reloj|El reloj de la sala de reuniones va atrasado.|시계|회의실 시계가 늦게 갑니다.|钟|会议室的钟走慢了。
 glasses-1|gafas|Me dejé las gafas en casa.|안경|안경을 집에 두고 왔습니다.|眼镜|我把眼镜落在家里了。
-bottle-1|botella|Traiga una botella de agua, por favor.|병|물 한 병 가져오세요.|瓶子|请带一瓶水。
-cup-1|taza|¿Quiere una taza de té?|컵|차 한 컵 드시겠어요?|杯子|您要来一杯茶吗?
+bottle-1|botella|Traiga una botella de agua, por favor.|병|물 한 병 가져오세요.|瓶|请带一瓶水。
+cup-1|taza|¿Quiere una taza de té?|컵|차 한 컵 드시겠어요?|杯|您要来一杯茶吗?
 glass-1|vidrio|El vidrio se rompió durante el envío.|유리|배송 중에 유리가 깨졌습니다.|玻璃|玻璃在运输途中碎了。
 color-1|color|Esta camisa viene en cuatro colores.|색|이 셔츠는 네 가지 색이 있습니다.|颜色|这件衬衫有四种颜色。
 red-1|rojo|Firme con tinta roja, por favor.|빨간|빨간 잉크로 서명해 주세요.|红|请用红墨水签名。
@@ -47,18 +47,18 @@ true-1|verdadero|¿Es verdad que la tienda va a cerrar?|사실인|그 가게가 
 real-1|auténtico|Este es un bolso de cuero auténtico.|진짜의|이것은 진짜 가죽 가방입니다.|真正|这是真正的皮包。
 sure-1|seguro|¿Está seguro de la fecha?|확실한|날짜가 확실한가요?|确定|你确定是这个日期吗?
 free-2|libre|¿Está libre el jueves por la tarde?|한가한|목요일 오후에 한가하세요?|空闲|你星期四下午空闲吗?
-able-1|capaz|¿Podrás venir a la fiesta?|할 수 있는|파티에 올 수 있겠어요?|能够|你能够来参加聚会吗?
+able-1|capaz|¿Serás capaz de venir a la fiesta?|할 수 있는|파티에 올 수 있겠어요?|能够|你能够来参加聚会吗?
 late-2|hasta tarde|Ella trabaja hasta tarde a menudo.|늦게까지|그녀는 자주 늦게까지 일합니다.|很晚|她经常工作到很晚。
 hard-1|duro|Todos trabajaron duro en el proyecto.|열심히|모두가 그 프로젝트에 열심히 일했습니다.|努力|大家都在这个项目上努力工作。
 well-1|bien|El evento salió muy bien.|잘|행사는 아주 잘 진행되었습니다.|顺利|活动进行得非常顺利。
-very-1|muy|Muchas gracias.|아주|정말 아주 감사합니다.|非常|非常感谢。
+very-1|muy|Muy amable, muchas gracias.|아주|정말 아주 감사합니다.|非常|非常感谢。
 too-1|demasiado|Esta chaqueta es demasiado grande para mí.|너무|이 재킷은 저에게 너무 큽니다.|太|这件夹克对我来说太大了。
 really-1|realmente|Realmente disfruté del seminario.|정말|세미나가 정말 즐거웠습니다.|真|我真的很喜欢这次研讨会。
 check-3|cheque|Puede pagar con cheque.|수표|수표로 지불하셔도 됩니다.|支票|您可以用支票付款。
 payment-1|pago|El pago vence en treinta días.|지불|지불 기한은 30일 이내입니다.|付款|付款期限为三十天。
 balance-1|saldo|Consulte el saldo de su cuenta.|잔액|계좌 잔액을 확인하세요.|余额|请查看您的账户余额。
 deposit-1|depósito|Se requiere un depósito para reservar la habitación.|보증금|방을 예약하려면 보증금이 필요합니다.|押金|预订房间需要付押金。
-withdraw-1|retirar|Necesito retirar algo de efectivo.|인출하다|현금을 좀 인출해야 합니다.|取款|我需要取点现金。
+withdraw-1|retirar|Necesito retirar algo de efectivo.|인출하다|현금을 좀 인출해야 합니다.|取款|我需要去取款机取款。
 atm-1|cajero automático|¿Hay un cajero automático por aquí?|현금 인출기|근처에 현금 인출기가 있나요?|自动取款机|这附近有自动取款机吗?
 coin-1|moneda|La máquina solo acepta monedas.|동전|그 기계는 동전만 받습니다.|硬币|这台机器只收硬币。
 dollar-1|dólar|La entrada cuesta veinte dólares.|달러|표는 20달러입니다.|美元|门票二十美元。
@@ -84,12 +84,12 @@ run-1|llevar|Ella lleva una pequeña panadería.|운영하다|그녀는 작은 �
 open-3|abrir sus puertas|La nueva sucursal abrirá sus puertas en abril.|개업하다|새 지점은 4월에 개업합니다.|开张|新分店将于四月开张。
 close-2|cerrar definitivamente|La fábrica cerrará definitivamente el próximo año.|폐쇄하다|그 공장은 내년에 폐쇄됩니다.|关闭|工厂明年将关闭。
 hire-2|nuevo empleado|Nuestros nuevos empleados empiezan el lunes.|신입 사원|신입 사원들은 월요일에 출근합니다.|新员工|我们的新员工星期一入职。
-staff-2|dotar de personal|La tienda está atendida por estudiantes.|인력을 배치하다|그 가게에는 학생들이 인력으로 배치되어 있습니다.|配备人员|这家店配备的员工都是学生。
+staff-2|dotar de personal|La tienda está dotada de personal estudiantil.|인력을 배치하다|그 가게에는 학생들이 인력으로 배치되어 있습니다.|配备人员|这家店配备的人员都是学生。
 fire-2|despedir|Lo despidieron por llegar tarde todos los días.|해고하다|그는 매일 지각해서 해고되었습니다.|解雇|他因为天天迟到被解雇了。
 office-hours-1|horario de oficina|Llámenos en horario de oficina.|업무 시간|업무 시간에 전화해 주세요.|办公时间|请在办公时间给我们打电话。
-break-1|pausa|Hagamos una pausa de diez minutos.|휴식 시간|10분간 휴식 시간을 가집시다.|休息时间|我们休息十分钟吧。
+break-1|pausa|Hagamos una pausa de diez minutos.|휴식 시간|10분간 휴식 시간을 가집시다.|休息|我们休息十分钟吧。
 lunch-break-1|hora del almuerzo|Suelo ir al banco en la hora del almuerzo.|점심시간|저는 보통 점심시간에 은행에 갑니다.|午休|我通常午休时去银行。
-day-off-1|día libre|Me tomo un día libre el viernes.|쉬는 날|금요일은 쉬는 날로 하겠습니다.|休息日|我星期五休息一天。
+day-off-1|día libre|Me tomo un día libre el viernes.|쉬는 날|금요일은 쉬는 날로 하겠습니다.|休息日|我星期五有一个休息日。
 full-time-1|a tiempo completo|Contratamos personal a tiempo completo.|정규직의|정규직 직원을 채용하고 있습니다.|全职|我们正在招聘全职员工。
 part-time-1|a tiempo parcial|Ella tiene un trabajo a tiempo parcial en una cafetería.|시간제의|그녀는 카페에서 시간제 일을 합니다.|兼职|她在一家咖啡馆做兼职。
 uniform-1|uniforme|Todo el personal debe llevar uniforme.|제복|모든 직원은 제복을 입어야 합니다.|制服|全体员工必须穿制服。
@@ -149,7 +149,7 @@ chicken-1|pollo|El pollo se cocina con hierbas.|닭고기|닭고기는 허브와
 egg-1|huevo|Compra una docena de huevos, por favor.|달걀|달걀 열두 개를 사 주세요.|鸡蛋|请买一打鸡蛋。
 cheese-1|queso|La tienda es famosa por su queso.|치즈|그 가게는 치즈로 유명합니다.|奶酪|这家店以奶酪闻名。
 milk-1|leche|Se nos acabó la leche.|우유|우유가 다 떨어졌습니다.|牛奶|我们的牛奶喝完了。
-juice-1|zumo|El zumo de naranja está incluido en el desayuno.|주스|오렌지 주스는 아침 식사에 포함되어 있습니다.|果汁|早餐包含橙汁。
+juice-1|zumo|El zumo de naranja está incluido en el desayuno.|주스|오렌지 주스는 아침 식사에 포함되어 있습니다.|果汁|早餐包含橙汁等果汁。
 tea-1|té|¿Quiere té o café?|차|차와 커피 중 무엇을 드시겠어요?|茶|您要茶还是咖啡?
 wine-1|vino|El restaurante tiene una buena carta de vinos.|와인|그 식당은 와인 목록이 좋습니다.|葡萄酒|这家餐厅的葡萄酒单很不错。
 apple-1|manzana|Estas manzanas vienen de una granja local.|사과|이 사과들은 지역 농장에서 왔습니다.|苹果|这些苹果来自当地农场。

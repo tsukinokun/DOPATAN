@@ -8,14 +8,14 @@ dance-1|bailar|Mucha gente bailó en el festival.|춤추다|축제에서 많은 
 play-1|tocar|Una banda tocará en el vestíbulo.|연주하다|로비에서 밴드가 연주할 것입니다.|演奏|一支乐队将在大堂演奏。
 swim-1|nadar|Puede nadar en la piscina del hotel.|수영하다|호텔 수영장에서 수영할 수 있습니다.|游泳|您可以在酒店的泳池里游泳。
 draw-1|dibujar|Dibuje un mapa hasta su oficina, por favor.|그리다|사무실까지 가는 지도를 그려 주세요.|画|请画一张去你办公室的地图。
-type-1|teclear|Teclee su contraseña, por favor.|타자를 치다|비밀번호를 쳐서 입력해 주세요.|打字|请打出您的密码。
+type-1|teclear|Teclee su contraseña, por favor.|타자를 치다|비밀번호를 타자로 쳐서 입력해 주세요.|打字|请打字输入您的密码。
 lucky-1|afortunado|Fuimos afortunados de conseguir entradas.|운이 좋은|표를 구하다니 운이 좋았습니다.|幸运|我们很幸运买到了票。
 sad-1|triste|Estamos tristes de verla marchar.|슬픈|그녀가 떠나서 슬픕니다.|难过|她要走了,我们很难过。
 angry-1|enfadado|El cliente estaba enfadado por el retraso.|화난|고객은 지연 때문에 화가 났습니다.|生气|顾客因为延误很生气。
 surprised-1|sorprendido|Me sorprendió la noticia.|놀란|그 소식에 놀랐습니다.|吃惊|我对这个消息很吃惊。
 excited-1|emocionado|Estamos emocionados con el lanzamiento.|신난|출시를 앞두고 신이 납니다.|兴奋|我们对产品发布感到很兴奋。
 nervous-1|nervioso|Estaba nervioso antes de la entrevista.|긴장한|면접 전에 긴장했습니다.|紧张|面试前我很紧张。
-afraid-1|temeroso|Me temo que la tienda está cerrada.|두려운|유감스럽게도 가게가 문을 닫은 것 같습니다.|恐怕|恐怕商店已经关门了。
+afraid-1|temeroso|Me temo que la tienda está cerrada.|유감스럽게도|유감스럽게도 가게가 문을 닫은 것 같습니다.|恐怕|恐怕商店已经关门了。
 bored-1|aburrido|Los niños se aburrieron en la larga reunión.|지루한|긴 회의 동안 아이들은 지루해했습니다.|无聊|孩子们在漫长的会议中觉得很无聊。
 worried-1|preocupado|Ella está preocupada por el examen.|걱정하는|그녀는 시험을 걱정하고 있습니다.|担忧|她很担忧考试。
 proud-1|orgulloso|Estamos orgullosos de nuestro equipo.|자랑스러운|우리 팀이 자랑스럽습니다.|骄傲|我们为我们的团队感到骄傲。
@@ -29,15 +29,15 @@ piece-1|trozo|Tome un trozo de papel, por favor.|장|종이 한 장 가져가세
 bit-1|poquito|¿Puede esperar un poquito más?|조금|조금만 더 기다려 주시겠어요?|一下|您能再等一下吗?
 lot-1|montón de|Tenemos un montón de trabajo esta semana.|많음|이번 주에는 일이 많습니다.|许多|我们这周有许多工作。
 most-1|la mayoría de|La mayoría de los empleados toman el tren.|대부분의|대부분의 직원은 기차를 탑니다.|大多数|大多数员工坐火车。
-several-1|varios|Recibimos varios correos.|여러|여러 통의 이메일을 받았습니다.|几个|我们收到了几封邮件。
-both-1|ambos|Ambas habitaciones tienen vista al mar.|양쪽의|두 방 모두 바다가 보입니다.|两个都|两个房间都能看到海。
+several-1|varios|Recibimos varios correos.|여러|여러 통의 이메일을 받았습니다.|几个|我们收到了几个客户的邮件。
+both-1|ambos|Ambas habitaciones tienen vista al mar.|양쪽의|양쪽 방 모두 바다가 보입니다.|两个都|两个房间都能看到海。
 either-1|cualquiera de los dos|Puede sentarse en cualquiera de los dos lados.|어느 쪽이든|어느 쪽이든 앉으셔도 됩니다.|任何一边|您可以坐在任何一边。
-another-1|otro|¿Quiere otra taza más?|또 하나의|한 잔 더 드시겠어요?|另一|您要再来一杯吗?
+another-1|otro|¿Quiere otra taza más?|또 하나의|또 한 잔 드시겠어요?|另一|您要再来另一杯吗?
 single-1|individual|Quisiera una habitación individual.|일인용의|일인실로 부탁드립니다.|单人|我想要一间单人房。
 round-trip-1|de ida y vuelta|Un billete de ida y vuelta es más barato.|왕복의|왕복 표가 더 쌉니다.|往返|往返票更便宜。
 one-way-1|de ida|Necesito un billete de ida a Boston.|편도의|보스턴행 편도 표가 필요합니다.|单程|我需要一张去波士顿的单程票。
 level-1|nivel|El aparcamiento tiene tres niveles.|층|주차장은 3개 층으로 되어 있습니다.|层|停车场有三层。
-shape-1|forma|La mesa tiene forma redonda.|모양|그 탁자는 둥근 모양입니다.|形状|这张桌子是圆形的。
+shape-1|forma|La mesa tiene forma redonda.|모양|그 탁자는 둥근 모양입니다.|形状|这张桌子的形状是圆的。
 round-1|redondo|Necesitamos una mesa redonda para la reunión.|둥근|회의에 둥근 탁자가 필요합니다.|圆|开会需要一张圆桌。
 square-1|cuadrado|La habitación es cuadrada.|네모난|방이 네모납니다.|方|这个房间是方的。
 wide-1|ancho|La calle es muy ancha.|넓은|그 길은 아주 넓습니다.|宽|这条街很宽。
@@ -47,12 +47,12 @@ thick-1|grueso|Este libro es muy grueso.|두꺼운|이 책은 아주 두껍습�
 thin-1|delgado|Las paredes son delgadas.|얇은|벽이 얇습니다.|薄|墙很薄。
 soft-1|blando|Esta almohada es muy blanda.|부드러운|이 베개는 아주 부드럽습니다.|软|这个枕头很软。
 clear-1|claro|Las instrucciones son muy claras.|분명한|설명이 아주 분명합니다.|清楚|说明写得很清楚。
-loud-1|fuerte|La música está demasiado fuerte.|시끄러운|음악 소리가 너무 큽니다.|大声|音乐太大声了。
+loud-1|fuerte|La música está demasiado fuerte.|시끄러운|음악 소리가 너무 시끄럽습니다.|大声|音乐太大声了。
 wet-1|mojado|Cuidado, el suelo está mojado.|젖은|조심하세요, 바닥이 젖어 있습니다.|湿|小心,地板是湿的。
 dry-1|seco|Guarde la caja en un lugar seco.|건조한|상자는 건조한 곳에 보관하세요.|干燥|请把箱子放在干燥的地方。
 fine-1|bien|Estoy bien, gracias.|괜찮은|저는 괜찮아요, 감사합니다.|很好|我很好,谢谢。
 beautiful-1|hermoso|La vista desde el hotel es hermosa.|아름다운|호텔에서 보는 경치가 아름답습니다.|美丽|从酒店看出去的景色很美丽。
-nice-1|agradable|Fue agradable conocerle.|좋은|만나서 정말 좋았습니다.|愉快|很高兴认识您。
+nice-1|agradable|Fue agradable conocerle.|좋은|만나서 정말 좋았습니다.|愉快|很高兴认识您,今天很愉快。
 wonderful-1|maravilloso|Lo pasamos de maravilla.|멋진|정말 멋진 시간을 보냈습니다.|美好|我们度过了美好的时光。
 terrible-1|terrible|El tráfico estaba terrible esta mañana.|끔찍한|오늘 아침 교통 체증이 끔찍했습니다.|糟糕|今天早上的交通很糟糕。
 strange-1|extraño|La máquina hace un ruido extraño.|이상한|기계에서 이상한 소리가 납니다.|奇怪|机器发出奇怪的声音。
@@ -64,15 +64,15 @@ instead-1|en cambio|No hay té, así que tomaré café en cambio.|대신에|차�
 maybe-1|quizás|Quizás podamos vernos la próxima semana.|아마|아마 다음 주에 만날 수 있을 거예요.|也许|也许我们下周可以见面。
 perhaps-1|tal vez|Tal vez el tren llegue tarde.|어쩌면|어쩌면 기차가 늦을지도 모릅니다.|或许|或许火车晚点了。
 probably-1|probablemente|Probablemente lloverá mañana.|아마도|내일은 아마도 비가 올 것입니다.|可能会|明天可能会下雨。
-exactly-1|exactamente|La reunión empieza exactamente a las nueve.|정확히|회의는 정확히 9시에 시작합니다.|准确地|会议九点整准时开始。
+exactly-1|exactamente|La reunión empieza exactamente a las nueve.|정확히|회의는 정확히 9시에 시작합니다.|准确地|会议准确地在九点开始。
 just-1|acabar de|Acabo de terminar el informe.|막|방금 막 보고서를 끝냈습니다.|刚|我刚写完报告。
 even-1|incluso|La tienda abre incluso los días festivos.|조차|그 가게는 공휴일에조차 엽니다.|甚至|这家店甚至节假日也开门。
 once-1|una vez|He estado en París una vez.|한 번|파리에 한 번 가 봤습니다.|一次|我去过一次巴黎。
-twice-1|dos veces|El autobús pasa dos veces por hora.|두 번|버스는 한 시간에 두 번 다닙니다.|两次|公交车每小时两班。
-ago-1|hace|Ella entró en la empresa hace dos años.|전에|그녀는 2년 전에 입사했습니다.|以前|她两年前加入了公司。
+twice-1|dos veces|El autobús pasa dos veces por hora.|두 번|버스는 한 시간에 두 번 다닙니다.|两次|公交车每小时来两次。
+ago-1|hace|Ella entró en la empresa hace dos años.|전에|그녀는 2년 전에 입사했습니다.|以前|她两年以前加入了公司。
 everyone-1|todo el mundo|Buenos días a todo el mundo.|모두|여러분 모두 좋은 아침입니다.|大家|大家早上好。
 someone-1|alguien|Alguien dejó un paraguas aquí.|누군가|누군가 여기에 우산을 두고 갔습니다.|有人|有人把伞落在这里了。
-anything-1|algo|¿Necesita algo más?|무엇이든|더 필요한 것이 있으세요?|什么|您还需要什么吗?
+anything-1|algo|¿Necesita algo más?|무엇이든|무엇이든 더 필요하시면 말씀하세요.|什么|您还需要什么吗?
 thing-1|cosa|Llévese sus cosas, por favor.|물건|물건을 챙겨 가세요.|东西|请带好您的东西。
 kid-1|chico|Los chicos menores de seis años entran gratis.|아이|6세 미만 아이는 무료로 들어갈 수 있습니다.|小孩|六岁以下的小孩免费入场。
 baby-1|bebé|Hay una sala para bebés en la segunda planta.|아기|2층에 아기를 위한 방이 있습니다.|婴儿|二楼有婴儿室。
@@ -88,13 +88,13 @@ extension-1|extensión|Llámeme a la extensión doscientos cinco.|내선|내선 
 extension-2|prórroga|Él pidió una prórroga del plazo.|연장|그는 마감 연장을 요청했습니다.|延期|他申请了截止日期延期。
 revenue-1|ingresos|Los ingresos aumentaron un veinte por ciento.|수익|수익이 20퍼센트 늘었습니다.|收入|收入增长了百分之二十。
 estimate-1|presupuesto|¿Me puede dar un presupuesto?|견적|견적을 내 주시겠어요?|估价|您能给我一个估价吗?
-negotiate-1|negociar|Negociamos un mejor precio.|협상하다|더 좋은 가격으로 협상했습니다.|谈判|我们谈下了一个更好的价格。
+negotiate-1|negociar|Negociamos un mejor precio.|협상하다|더 좋은 가격으로 협상했습니다.|谈判|我们通过谈判拿到了一个更好的价格。
 brochure-1|folleto informativo|Tome un folleto informativo gratis.|팸플릿|무료 팸플릿을 가져가세요.|小册子|请拿一本免费的小册子。
 itinerary-1|itinerario|Le envié el itinerario por correo.|여행 일정표|여행 일정표를 이메일로 보냈습니다.|行程表|我把行程表用邮件发给你了。
 board-2|junta directiva|La junta directiva aprobó el plan.|이사회|이사회가 계획을 승인했습니다.|董事会|董事会批准了计划。
 accommodation-1|alojamiento|El precio incluye el alojamiento.|숙박 시설|가격에는 숙박이 포함됩니다.|住宿|价格包括住宿。
 customs-1|aduana|Pasamos la aduana rápido.|세관|세관을 빨리 통과했습니다.|海关|我们很快就过了海关。
-reception-2|recepción|Habrá un cóctel de bienvenida después de la charla.|환영회|강연 후에 환영회가 열립니다.|招待会|讲座之后将举行招待会。
+reception-2|recepción|Habrá una recepción de bienvenida después de la charla.|환영회|강연 후에 환영회가 열립니다.|招待会|讲座之后将举行招待会。
 inventory-1|inventario|Revisamos el inventario cada mes.|재고|매달 재고를 확인합니다.|库存|我们每个月盘点库存。
 assemble-1|ensamblar|Los trabajadores ensamblan los coches a mano.|조립하다|작업자들이 자동차를 손으로 조립합니다.|组装|工人们手工组装汽车。
 inspection-1|inspección|Las máquinas pasaron la inspección de seguridad.|검사|기계는 안전 검사를 통과했습니다.|检验|机器通过了安全检验。
@@ -102,14 +102,14 @@ defective-1|defectuoso|Cambiaremos cualquier artículo defectuoso.|결함 있는
 warranty-1|garantía|El televisor tiene dos años de garantía.|보증|그 텔레비전은 2년 보증이 됩니다.|保修|这台电视有两年保修。
 temporarily-1|temporalmente|La tienda está cerrada temporalmente.|일시적으로|그 가게는 일시적으로 문을 닫았습니다.|暂时|商店暂时关闭。
 renovate-1|renovar|Están renovando el vestíbulo.|개조하다|로비를 개조하고 있습니다.|翻新|大堂正在翻新。
-relocate-1|trasladarse|Nuestra oficina se trasladará a Osaka.|이전하다|우리 사무실은 오사카로 이전합니다.|迁移|我们的办公室将迁往大阪。
+relocate-1|trasladarse|Nuestra oficina se trasladará a Osaka.|이전하다|우리 사무실은 오사카로 이전합니다.|迁移|我们的办公室将迁移到大阪。
 subscribe-1|suscribirse|Estoy suscrito a una revista de negocios.|구독하다|저는 경제 잡지를 구독하고 있습니다.|订阅|我订阅了一本商业杂志。
 contract-2|contratar|Contratamos a una empresa local para construir el almacén.|계약하다|창고 건설을 위해 지역 업체와 계약했습니다.|承包|我们把仓库的建设承包给了一家本地公司。
 contractor-1|contratista|El contratista terminará la obra en junio.|시공업체|시공업체는 6월까지 공사를 끝낼 것입니다.|承包商|承包商会在六月前完工。
 terms-1|términos|Lea los términos del acuerdo.|조건|계약 조건을 읽어 주세요.|条款|请阅读协议的条款。
 condition-1|estado|El coche está en excelente estado.|상태|그 차는 상태가 아주 좋습니다.|状况|这辆车状况很好。
 clause-1|cláusula|Esta cláusula trata de los pagos atrasados.|조항|이 조항은 연체에 관한 것입니다.|条款|这一条款涉及逾期付款。
-draft-1|borrador|Le envié el primer borrador del contrato.|초안|계약서 초안을 보냈습니다.|草稿|我把合同的初稿发给你了。
+draft-1|borrador|Le envié el primer borrador del contrato.|초안|계약서 초안을 보냈습니다.|草稿|我把合同的草稿发给你了。
 draft-2|redactar|Nuestro abogado redactará el acuerdo.|작성하다|우리 변호사가 합의서를 작성할 것입니다.|起草|我们的律师会起草协议。
 revise-1|revisar|Revisamos el plan después de la reunión.|수정하다|회의 후 계획을 수정했습니다.|修订|会后我们修订了计划。
 amend-1|enmendar|El contrato se enmendó para incluir una nueva cláusula.|개정하다|새 조항을 넣기 위해 계약서를 개정했습니다.|修改|合同经过修改,加入了一项新条款。
@@ -130,7 +130,7 @@ address-2|abordar|Tenemos que abordar este problema rápido.|대처하다|이 �
 resolve-1|resolver|El problema se resolvió en una hora.|해결하다|문제는 한 시간 안에 해결되었습니다.|解决|问题在一小时内解决了。
 dispute-1|disputa|Las dos empresas resolvieron la disputa.|분쟁|두 회사는 분쟁을 해결했습니다.|纠纷|两家公司解决了纠纷。
 settle-1|zanjar|Zanjamos el asunto sin ir a juicio.|합의하다|우리는 법정 밖에서 그 일을 합의했습니다.|了结|我们在庭外了结了此事。
-mutual-1|mutuo|El acuerdo es para nuestro beneficio mutuo.|상호의|그 거래는 상호 이익을 위한 것입니다.|互相|这笔交易对我们双方都有利。
+mutual-1|mutuo|El acuerdo es para nuestro beneficio mutuo.|상호의|그 거래는 상호 이익을 위한 것입니다.|互相|这笔交易对我们双方互相有利。
 favorable-1|favorable|Obtuvimos condiciones favorables del banco.|유리한|은행에서 유리한 조건을 받았습니다.|优惠|我们从银行获得了优惠的条件。
 acceptable-1|aceptable|¿Este precio le parece aceptable?|받아들일 만한|이 가격은 받아들일 만하신가요?|可以接受|这个价格您可以接受吗?
 reasonable-1|razonable|El hotel ofrece tarifas razonables.|합리적인|그 호텔은 합리적인 요금을 제공합니다.|合理|这家酒店价格合理。

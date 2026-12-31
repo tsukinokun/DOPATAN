@@ -8,7 +8,7 @@ impart-1|aktarmak|передава́ть|Öğretmenler öğrencilere bilgi aktar
 implore-1|yalvarmak|умоля́ть|Yeniden düşünmeniz için size yalvarıyoruz.|Умоляем вас передумать.
 inundate-1|boğmak|засыпа́ть|Aramalara boğulduk.|Нас засыпали звонками.
 jeopardize-1|tehlikeye atmak|ста́вить под угро́зу|Gecikme projeyi tehlikeye atabilir.|Задержка может поставить проект под угрозу.
-oust-1|görevden almak|смеща́ть|Yönetim kurulu genel müdürü görevden aldı.|Правление сместило генерального директора.
+oust-1|görevden almak|смести́ть|Yönetim kurulu genel müdürü görevden aldı.|Правление сместило генерального директора.
 overrule-1|reddetmek|отклоня́ть|Hâkim itirazı reddetti.|Судья отклонил возражение.
 perpetuate-1|sürdürmek|увекове́чивать|Eski hataları sürdürmemeliyiz.|Мы не должны увековечивать старые ошибки.
 precipitate-1|hızlandırmak|ускоря́ть|Skandal istifasını hızlandırdı.|Скандал ускорил его отставку.
@@ -96,18 +96,18 @@ validation-1|doğrulama|валида́ция|Verilerin doğrulanması gerekiyor.
 abridge-1|kısaltmak|сокраща́ть|Kitap genç okurlar için kısaltıldı.|Книгу сократили для юных читателей.
 accentuate-1|ön plana çıkarmak|подчёркивать|Aydınlatma ürünleri ön plana çıkarıyor.|Освещение подчёркивает товары.
 adulate-1|tapınmak|превозноси́ть|Hayranlar şarkıcıya tapıyor.|Фанаты превозносят певца.
-alienate-1|uzaklaştırmak|отта́лкивать|Yüksek fiyatlar müşterileri uzaklaştırabilir.|Высокие цены могут оттолкнуть клиентов.
+alienate-1|uzaklaştırmak|отта́лкивать|Yüksek fiyatlar müşterileri uzaklaştırabilir.|Высокие цены могут отталкивать клиентов.
 appropriate-2|tahsis etmek|ассигнова́ть|Belediye park için fon tahsis etti.|Город ассигновал средства на парк.
 arbitrate-1|hakemlik yapmak|выступа́ть арби́тром|Tarafsız bir taraf anlaşmazlıkta hakemlik yapacak.|Нейтральная сторона выступит арбитром в споре.
 ascribe-1|bağlamak|припи́сывать|Satışlardaki düşüşü havaya bağlıyorlar.|Падение продаж они приписывают погоде.
 assimilate-1|kaynaşmak|влива́ться|Yeni personel ekibe hızla kaynaşıyor.|Новые сотрудники быстро вливаются в команду.
 chastise-1|azarlamak|брани́ть|Antrenör oyuncuları azarladı.|Тренер бранил игроков.
 circumscribe-1|kısıtlamak|ограни́чивать|Yetkisi yönetim kurulu tarafından kısıtlanıyor.|Его власть ограничена правлением.
-commiserate-1|teselli etmek|сочу́вствовать|Kaybınız için başınız sağ olsun.|Мы сочувствуем вашей утрате.
+commiserate-1|teselli etmek|сочу́вствовать|Kaybınız için sizi teselli etmek isteriz.|Мы сочувствуем вашей утрате.
 condense-1|özetlemek|сжима́ть|Lütfen raporu bir sayfaya özetleyin.|Пожалуйста, сожмите отчёт до одной страницы.
 contravene-1|aykırı düşmek|противоре́чить|Plan belediye kurallarına aykırı düşüyor.|План противоречит городским правилам.
 convoke-1|toplantıya çağırmak|созыва́ть|Başkan özel bir toplantı çağıracak.|Председатель созовёт внеочередное собрание.
-debrief-1|değerlendirme yapmak|опра́шивать|Müdür geziden sonra ekiple değerlendirme yapacak.|После поездки менеджер опросит команду.
+debrief-1|değerlendirme yapmak|опроси́ть|Müdür geziden sonra ekiple değerlendirme yapacak.|После поездки менеджер опросит команду.
 decimate-1|kırıp geçirmek|уничтожа́ть|Fırtına ekini kırıp geçirdi.|Шторм уничтожил урожай.
 defray-1|karşılamak|покрыва́ть|Şirket yol masraflarınızı karşılayacak.|Компания покроет ваши расходы на поездку.
 delve-1|derinlemesine incelemek|вника́ть|Ayrıntıları derinlemesine inceleyelim.|Давайте вникнем в детали.
@@ -129,7 +129,7 @@ pinpoint-1|tam olarak belirlemek|то́чно определя́ть|Sorunun ned
 reinvigorate-1|yeniden canlandırmak|вдохну́ть но́вую жизнь|Yeni menü restoranı yeniden canlandırdı.|Новое меню вдохнуло в ресторан новую жизнь.
 renege-1|sözünden dönmek|наруша́ть обеща́ние|Alıcı anlaşmadaki sözünden döndü.|Покупатель нарушил обещание по сделке.
 repudiate-1|reddetmek|отверга́ть|Genel müdür iddiaları reddetti.|Генеральный директор отверг обвинения.
-reverberate-1|yankılanmak|отзыва́ться|Kriz sektör genelinde yankılandı.|Кризис отозвался во всей отрасли.
+reverberate-1|yankılanmak|отозва́ться|Kriz sektör genelinde yankılandı.|Кризис отозвался во всей отрасли.
 tout-1|övmek|расхва́ливать|Şirket yeni telefonunu en iyisi olarak övüyor.|Компания расхваливает свой новый телефон как лучший.
 underpin-1|desteklemek|служи́ть опо́рой|Güçlü satışlar büyümemizi destekliyor.|Высокие продажи служат опорой нашего роста.
 amenable-1|açık|сгово́рчивый|Müşteri daha sonraki bir tarihe açık.|Клиент сговорчив насчёт более поздней даты.
