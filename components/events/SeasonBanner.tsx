@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { AnimatedBar } from "@/components/fx/AnimatedBar";
 import { timeLeftLabel } from "@/lib/events/week";
+import { seasonProgress } from "@/lib/events/season";
 import { useCurrentSeason } from "./useSeason";
 import { t, tData } from "@/lib/i18n";
 
@@ -12,7 +13,7 @@ export function SeasonBanner() {
   const { now, season, run } = useCurrentSeason();
   if (!season || !run) return null;
   const rules = season.rules;
-  const progress = rules.progress(run.state, season.id);
+  const progress = seasonProgress(season, run);
   return (
     <Link
       href="/season"
@@ -30,7 +31,7 @@ export function SeasonBanner() {
         </motion.span>
         <div className="flex min-w-0 flex-1 flex-col">
           <span className="flex items-center gap-1.5 text-xs font-black text-white text-stroke">
-            {t("期間限定・クリスマス")}
+            {tData(season.label)}
             <span className="pop-border rounded-full bg-white px-2 py-0.5 text-[11px] text-slate-900 [text-shadow:none]">
               ⏰ {tData(timeLeftLabel(season.end, now))}
             </span>

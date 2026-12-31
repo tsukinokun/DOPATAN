@@ -60,7 +60,12 @@ export async function openHome(page: Page) {
 export async function passEventProgress(page: Page, { keepStreak = false } = {}) {
   await expect(page).toHaveURL(/\/event\/progress$/, { timeout: 10_000 });
   await expect(page.getByTestId("event-progress")).toBeVisible();
-  await page.getByTestId("event-next").click();
+  // 季節イベントの期間中は、季節イベント → 今週のイベントの順に出るので、結果画面まで「次へ」を押す
+  for (let i = 0; i < 3 && !/\/result$/.test(page.url()); i++) {
+    const stage = await page.getByTestId("event-progress").getAttribute("data-stage").catch(() => null);
+    await page.getByTestId("event-next").click().catch(() => {});
+    if (stage) await expect(page.getByTestId("event-progress")).not.toHaveAttribute("data-stage", stage).catch(() => {});
+  }
   await expect(page).toHaveURL(/\/result$/, { timeout: 10_000 });
   if (keepStreak) return;
   await dismissStreak(page);

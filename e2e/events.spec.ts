@@ -79,6 +79,18 @@ test("a skill ticket adds a copy of an owned skin", async ({ page }) => {
 });
 
 /** すごろくの週(2026-10-26 から4週ごと)に時計を合わせ、直前のプレイのすごろくの演出を開く */
+/** plays 回のプレイを入れ、最後のプレイを「直前のプレイ」にする */
+async function seedLastPlay(page: Page, plays: number) {
+  await seed(page, { plays });
+  await page.addInitScript((last) => {
+    const raw = JSON.parse(localStorage.getItem("dopatan-wallet")!);
+    if (raw.state.lastRewards.length === 0) {
+      raw.state.lastRewards = [raw.state.ledger[last]];
+      localStorage.setItem("dopatan-wallet", JSON.stringify(raw));
+    }
+  }, `session:seed-${plays - 1}`);
+}
+
 async function openSugorokuProgress(page: Page) {
   await page.clock.setSystemTime(new Date("2026-12-23T12:00:00+09:00"));
   await seed(page, { plays: 3 });
@@ -91,6 +103,11 @@ async function openSugorokuProgress(page: Page) {
     }
   });
   await page.goto("/event/progress");
+  // クリスマスの期間中なので、先にツリーの画面が出る。「次へ」ですごろくへ
+  await expect(page.getByTestId("event-progress")).toHaveAttribute("data-stage", "season");
+  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+  await page.getByTestId("event-next").click();
+  await expect(page.getByTestId("event-progress")).toHaveAttribute("data-stage", "weekly");
   await expect(page.getByTestId("event-progress")).toContainText("すごろく");
 }
 
@@ -151,10 +168,21 @@ test("the christmas event runs next to the weekly event and its tree grows after
   await expect(page.getByText(/ツリーを飾ろう:2段目まで飾る/)).toBeVisible();
 });
 
-test("the christmas progress shows after a play during the season", async ({ page }) => {
-  await openSugorokuProgress(page);
-  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+test("the christmas tree comes first after a play, then the weekly event, then the result", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2026-12-23T12:00:00+09:00"));
+  await seedLastPlay(page, 3);
+  await page.goto("/event/progress");
+  await expect(page.getByTestId("event-progress")).toHaveAttribute("data-stage", "season");
+  await expect(page.getByTestId("season-stage-title")).toContainText("ツリーを飾ろう");
   await expect(page.getByTestId("season-gained")).toContainText("+3個(9/50)");
+  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+  await expect(page.getByTestId("event-next")).toHaveText("次へ ▶");
+  await page.getByTestId("event-next").click();
+  await expect(page.getByTestId("event-progress")).toHaveAttribute("data-stage", "weekly");
+  await expect(page.getByTestId("event-progress")).toContainText("すごろく");
+  await expect(page.getByTestId("season-gained")).toHaveCount(0);
+  await page.getByTestId("event-next").click();
+  await expect(page).toHaveURL(/\/result$/);
 });
 
 test("the christmas event is gone after 12/28", async ({ page }) => {
@@ -165,4 +193,57 @@ test("the christmas event is gone after 12/28", async ({ page }) => {
   await expect(page.getByTestId("season-banner")).toHaveCount(0);
   await page.goto("/season");
   await expect(page.getByTestId("season-closed")).toBeVisible();
+});
+
+test("the new year event opens on 1/1 with omikuji and doubled luck", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2027-01-01T12:00:00+09:00"));
+  await seed(page, { plays: 2 });
+  await page.goto("/");
+  await expect(page.getByTestId("season-banner")).toContainText("おみくじで福あつめ");
+  await expect(page.getByTestId("season-banner")).toContainText("期間限定・お正月");
+  await page.getByTestId("season-banner").click();
+  await expect(page.getByTestId("season-title")).toContainText("おみくじで福あつめ");
+  await expect(page.getByTestId("omikuji-count")).toContainText("/ 100 福");
+  await expect(page.getByTestId("omikuji-last")).toContainText("さっきのおみくじ");
+  await expect(page.getByText("初日の出").first()).toBeVisible();
+  await expect(page.getByText("期間は1月1日〜7日")).toBeAttached();
+});
+
+test("the new year omikuji is drawn first after a play, then the weekly event", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2027-01-03T12:00:00+09:00"));
+  await seedLastPlay(page, 3);
+  await page.goto("/event/progress");
+  await expect(page.getByTestId("event-progress")).toHaveAttribute("data-stage", "season");
+  await expect(page.getByTestId("season-stage-title")).toContainText("おみくじで福あつめ");
+  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+  await expect(page.getByTestId("season-fortune")).toContainText(/(大吉|中吉|小吉|吉)/);
+  await expect(page.getByTestId("season-gained")).toContainText(/\+\d+福\(\d+\/100\)/);
+  await page.getByTestId("event-next").click();
+  await expect(page.getByTestId("event-progress")).toHaveAttribute("data-stage", "weekly");
+  await page.getByTestId("event-next").click();
+  await expect(page).toHaveURL(/\/result$/);
+});
+
+test("when the weekly event is already finished, the omikuji goes straight to the result", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2027-01-03T12:00:00+09:00"));
+  await seedLastPlay(page, 31);
+  // 最初の30回は12/31(同じ週・お正月の前)に遊んだことにして、今週のイベントだけ完走させる
+  await page.addInitScript(() => {
+    const raw = JSON.parse(localStorage.getItem("dopatan-wallet")!);
+    const base = Date.parse("2026-12-31T12:00:00+09:00");
+    for (let i = 0; i < 30; i++) raw.state.ledger[`session:seed-${i}`].at = base + i * 1000;
+    localStorage.setItem("dopatan-wallet", JSON.stringify(raw));
+  });
+  await page.goto("/event/progress");
+  await expect(page.getByTestId("event-progress")).toHaveAttribute("data-stage", "season");
+  await page.getByTestId("event-progress").click({ position: { x: 20, y: 20 } });
+  await page.getByTestId("event-next").click();
+  await expect(page).toHaveURL(/\/result$/);
+});
+
+test("the new year event is gone after 1/7", async ({ page }) => {
+  await page.clock.setSystemTime(new Date("2027-01-08T12:00:00+09:00"));
+  await seed(page, { plays: 1 });
+  await page.goto("/");
+  await expect(page.getByTestId("season-banner")).toHaveCount(0);
 });

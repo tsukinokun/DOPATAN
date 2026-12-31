@@ -9,6 +9,7 @@ import { boss, bossAt, TOTAL_HP } from "./boss";
 import { eventAt, eventPresents, EVENTS, playsOfWeek, simulate } from "./index";
 import { SEASON_EVENTS, seasonAt, seasonPlays, seasonPresents, simulateSeason } from "./season";
 import { stamp, stampsOf } from "./stamp";
+import { drawOf, FORTUNES, fukuOf, isNewYearsDay, TOTAL_FUKU } from "./omikuji";
 import { isChristmasDay, ornamentsOf, TOTAL_ORNAMENTS, tree } from "./tree";
 import { BOARD, diceCount, sugoroku } from "./sugoroku";
 import { isFinished, runEvent, type EventId, type Play } from "./types";
@@ -204,7 +205,7 @@ describe("tickets", () => {
 describe("limited skins and missions", () => {
   it("keeps limited skins out of the gacha", () => {
     const limited = SKINS.filter((s) => s.limited).map((s) => s.id);
-    expect(limited).toHaveLength(7);
+    expect(limited).toHaveLength(10);
     for (const kind of ["normal", "rare"] as const) {
       for (const { skin } of skinRates(kind)) expect(limited).not.toContain(skin.id);
     }
@@ -247,7 +248,7 @@ describe("christmas season", () => {
       at("2026-12-29T01:00:00+09:00"),
     ];
     const run = simulateSeason(s, seasonPlays(toLedger(ps), s));
-    expect(run.state.ornaments).toBe(TOTAL_ORNAMENTS);
+    expect(run.kind === "tree" && run.state.ornaments).toBe(TOTAL_ORNAMENTS);
     const skins = tree.milestones(s.id).filter((m) => m.reward.skin);
     expect(skins.map((m) => [m.id, m.reward.skin])).toEqual([
       ["t20", "ev-xmas-bg"],
@@ -269,6 +270,63 @@ describe("christmas season", () => {
     const weekly = eventPresents(ledger, Date.parse("2026-12-24T12:00:00+09:00")).map((p) => p.id);
     expect(weekly.some((id) => id.startsWith("xmas2026:"))).toBe(false);
     expect(eventAt(Date.parse("2026-12-24T12:00:00+09:00")).id).toBe("sugoroku");
+  });
+});
+
+describe("new year season", () => {
+  const at = (iso: string, stats: PlayStats = GREAT, id = `session:${iso}`): Play => ({ id, at: Date.parse(iso), stats });
+  const toLedger = (ps: Play[]): Ledger =>
+    Object.fromEntries(ps.map((p) => [p.id, { id: p.id, at: p.at, label: "play", stats: p.stats } as LedgerEvent]));
+
+  it("is open only from 1/1 to 1/7 in Japan, right after Christmas", () => {
+    expect(seasonAt(Date.parse("2026-12-31T23:59:59+09:00"))).toBeNull();
+    expect(seasonAt(Date.parse("2027-01-01T00:00:00+09:00"))?.id).toBe("newyear2027");
+    expect(seasonAt(Date.parse("2027-01-07T23:59:59+09:00"))?.id).toBe("newyear2027");
+    expect(seasonAt(Date.parse("2027-01-08T00:00:00+09:00"))).toBeNull();
+  });
+
+  it("draws the same fortune for the same play, roughly at the listed rates", () => {
+    expect(drawOf("session:abc")).toBe(drawOf("session:abc"));
+    const counts = new Map<string, number>();
+    for (let i = 0; i < 4000; i++) {
+      const f = drawOf(`session:x-${i}`).id;
+      counts.set(f, (counts.get(f) ?? 0) + 1);
+    }
+    for (const f of FORTUNES) expect(Math.abs((counts.get(f.id) ?? 0) / 40 - f.weight)).toBeLessThan(4);
+  });
+
+  it("adds score and accuracy bonuses, doubled on New Year's Day", () => {
+    const low: PlayStats = { score: 3000, correct: 5, wrong: 6, maxCombo: 2, fevers: 0, newWords: 0 };
+    const p = at("2027-01-03T12:00:00+09:00", low, "session:same");
+    const base = drawOf("session:same").fuku;
+    expect(fukuOf(p)).toBe(base);
+    expect(fukuOf({ ...p, stats: GREAT })).toBe(base + 2);
+    expect(fukuOf({ ...p, stats: GREAT, at: Date.parse("2027-01-01T23:59:59+09:00") })).toBe((base + 2) * 2);
+    expect(isNewYearsDay(Date.parse("2026-12-31T15:00:00Z"))).toBe(true);
+    expect(isNewYearsDay(Date.parse("2027-01-02T00:00:00+09:00"))).toBe(false);
+  });
+
+  it("ignores plays outside the season and gives the three skins at 40, 80 and 100", () => {
+    const s = SEASON_EVENTS.find((e) => e.id === "newyear2027")!;
+    const ps = [
+      at("2026-12-31T23:00:00+09:00"),
+      ...Array.from({ length: 34 }, (_, i) => at(`2027-01-0${2 + (i % 5)}T${String(i % 24).padStart(2, "0")}:${String(i).padStart(2, "0")}:00+09:00`)),
+      at("2027-01-08T01:00:00+09:00"),
+    ];
+    const run = simulateSeason(s, seasonPlays(toLedger(ps), s));
+    expect(run.kind === "omikuji" && run.state.fuku).toBe(TOTAL_FUKU);
+    expect(run.reached).toContain("f100");
+    const skins = s.rules.milestones(s.id).filter((m) => m.reward.skin);
+    expect(skins.map((m) => [m.id, m.reward.skin])).toEqual([
+      ["f40", "ev-ny-bg"],
+      ["f80", "ev-ny-fx"],
+      ["f100", "ev-ny-snd"],
+    ]);
+    for (const id of s.skins) expect(getSkin(id)?.limited).toBe(true);
+    const presents = seasonPresents(toLedger(ps), Date.parse("2027-01-05T12:00:00+09:00"));
+    expect(presents.find((p) => p.id === "newyear2027:f40")?.skin).toBe("ev-ny-bg");
+    expect(presents.every((p) => p.id.startsWith("newyear2027:"))).toBe(true);
+    expect(presents[0].expiresAt).toBe(Date.parse("2027-01-15T00:00:00+09:00"));
   });
 });
 
